@@ -125,19 +125,19 @@ endblock %} {% block head %}
     </div>
     <div class="audio-controls">
       <button
-        class="btn btn-primary btn-speak"
-        data-audio-text="{{ ex.audio_text }}"
-        data-audio-lang="{{ ex.audio_lang }}"
-      >
-        <i class="ph-duotone ph-microphone"></i> Gravar fala
-      </button>
-      <button
         class="btn btn-secondary btn-audio"
         data-audio-text="{{ ex.audio_text }}"
         data-audio-lang="{{ ex.audio_lang }}"
         data-speed="0.5"
       >
         <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="{{ ex.audio_text }}"
+        data-audio-lang="{{ ex.audio_lang }}"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
       </button>
     </div>
     <div class="speak-result" hidden></div>

@@ -50,8 +50,10 @@
         host.insertBefore(warning, host.firstChild);
     }
 
+    let recording = false; // gravando a fala: nada pode tocar, o microfone ouviria
+
     function speak(text, lang, speed) {
-        if (!text || !window.speechSynthesis) return;
+        if (!text || !window.speechSynthesis || recording) return;
         const voice = pickVoice(lang);
         // Lista vazia = vozes ainda carregando; aí vale tentar do jeito antigo.
         if (!voice && voices.length) {
@@ -67,7 +69,9 @@
         utterance.rate = speed || 1;
         // No Firefox, falar no mesmo tick de um cancel() às vezes engole a fala.
         if (wasSpeaking)
-            setTimeout(() => window.speechSynthesis.speak(utterance), 60);
+            setTimeout(() => {
+                if (!recording) window.speechSynthesis.speak(utterance);
+            }, 60);
         else window.speechSynthesis.speak(utterance);
     }
 
@@ -398,6 +402,47 @@
         input.setSelectionRange(pos, pos);
     }
 
+    // Na tela de toque, o teclado do celular cobriria este: ele só abre se a pessoa
+    // pedir, e a escolha fica guardada.
+    const touchScreen = matchMedia("(pointer: coarse)").matches;
+    const PHONE_KEYBOARD = "estudai:teclado-do-celular";
+    function phoneKeyboard() {
+        try {
+            return localStorage.getItem(PHONE_KEYBOARD) === "sim";
+        } catch (e) {
+            return false;
+        }
+    }
+    function paintKeyboards() {
+        const phone = phoneKeyboard();
+        document.querySelectorAll("[data-cyrillic-keyboard]").forEach((kb) => {
+            const input = kb.closest(".exercise").querySelector(".text-input");
+            if (phone) input.removeAttribute("inputmode");
+            else input.setAttribute("inputmode", "none");
+            kb.classList.toggle("is-phone", phone);
+            kb.querySelector(".kb-switch").lastChild.textContent = phone
+                ? " Teclado do app"
+                : " Teclado do celular";
+        });
+    }
+    function keyboardSwitch(input) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "kb-switch";
+        btn.innerHTML = '<i class="ph-duotone ph-keyboard"></i><span></span>';
+        btn.addEventListener("click", () => {
+            try {
+                localStorage.setItem(PHONE_KEYBOARD, phoneKeyboard() ? "nao" : "sim");
+            } catch (e) {
+                // Sem armazenamento, fica o teclado do app.
+            }
+            paintKeyboards();
+            input.blur(); // o celular só troca de teclado quando o campo ganha foco de novo
+            input.focus();
+        });
+        return btn;
+    }
+
     function setupCyrillicKeyboards() {
         document.querySelectorAll("[data-cyrillic-keyboard]").forEach((kb) => {
             const exercise = kb.closest(".exercise");
@@ -449,7 +494,9 @@
                 }
             });
             kb.appendChild(backBtn);
+            if (touchScreen) kb.appendChild(keyboardSwitch(input));
         });
+        if (touchScreen) paintKeyboards();
     }
 
     // --- 3. Pyodide (carregado sob demanda) ---
@@ -1538,9 +1585,22 @@ exec(_test_src, _ns)
         btn.disabled = true;
         resultEl.hidden = false;
         resultEl.className = "speak-result";
-        resultEl.textContent = "Fale agora...";
 
-        recognition.start();
+        // Cala o exemplo e espera o som sumir antes de abrir o microfone.
+        recording = true;
+        const listenBtn = ex.querySelector(".btn-audio");
+        if (listenBtn) listenBtn.disabled = true;
+        const synth = window.speechSynthesis;
+        const wasPlaying = !!synth && (synth.speaking || synth.pending);
+        if (synth) synth.cancel();
+        resultEl.textContent = "Preparando...";
+        setTimeout(
+            () => {
+                resultEl.textContent = "Fale agora...";
+                recognition.start();
+            },
+            wasPlaying ? 400 : 0,
+        );
 
         recognition.onresult = (event) => {
             const transcripts = Array.from(event.results[0]).map(
@@ -1587,6 +1647,8 @@ exec(_test_src, _ns)
         };
 
         recognition.onend = () => {
+            recording = false;
+            if (listenBtn) listenBtn.disabled = false;
             btn.innerHTML =
                 '<i class="ph-duotone ph-microphone"></i> Gravar fala';
             btn.disabled = false;
