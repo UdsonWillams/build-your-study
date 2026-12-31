@@ -5,31 +5,54 @@ titulo: Estilo e naturalidade
 
 # Estilo e naturalidade
 
-O estilo natural evita tradução palavra a palavra e usa blocos prontos:
+Compare:
 
-```
-Я хочу сказать, что...          Quero dizer que...
-Если честно, ...                Para ser sincero, ...
-Честно говоря, ...              Falando honestamente, ...
-На самом деле, ...              Na verdade, ...
-```
+- Я не согласен. Eu não concordo.
+- **Честно говоря**, я не согласен. Falando honestamente, eu não concordo.
 
-```
-Честно говоря, я не согласен.      Falando honestamente, eu não concordo.
-На самом деле это не так просто.   Na verdade, não é tão simples.
-```
+A segunda soa mais natural e menos seca. O segredo é **Честно говоря**, um bloco pronto que se põe no começo da frase.
 
-> 🎯 A naturalidade vem dos **chunks** (blocos prontos) — não de montar cada frase do zero. "Честно говоря" e "На самом деле" são o "well/actually" do russo.
+Bloco pronto (em inglês, *chunk*) é um grupo de palavras que se aprende inteiro. Quem fala bem não monta tudo palavra por palavra.
 
-## Aprofundando
+## Quatro blocos para começar
 
-Os blocos de abertura ficam separados por vírgula (exceto **на самом деле**, que normalmente não leva vírgula) e não mudam de forma, seja quem for o falante. Já **согласен** concorda com o sujeito: согласен, согласна, согласны. Para dizer com o que se concorda, usa-se **с** + Instrumental.
+- **Я хочу сказать, что...** Quero dizer que...
+- **Если честно, ...** Para ser sincero, ...
+- **Честно говоря, ...** Falando honestamente, ...
+- **На самом деле...** Na verdade, ...
 
-- Честно говоря, она не согласна с нами. (Sinceramente, ela não concorda conosco.)
-- На самом деле мы согласны. (Na verdade, concordamos.)
-- Я хочу сказать, что это не так. (Quero dizer que não é assim.)
+Nas frases:
 
-**Erro comum:** "Я есть согласен" (cópia de "estou de acordo") está errado; o certo é "Я согласен", porque o russo não usa o verbo ser no presente.
+- **Я хочу сказать, что** это не так. Quero dizer que não é assim.
+- **На самом деле** это не так просто. Na verdade, não é tão simples.
+
+**Если честно**, **Честно говоря** e **На самом деле** nunca mudam, seja homem ou mulher falando.
+
+> 💡 Depois de **Если честно** e **Честно говоря** vai vírgula. Depois de **На самом деле**, normalmente não vai.
+
+## Concordo, não concordo
+
+A palavra **согласен** combina com quem concorda:
+
+- Я **согласен**. Concordo. (homem)
+- Я **согласна**. Concordo. (mulher)
+- Мы **согласны**. Concordamos.
+
+Nas aulas, ela é chamada de **forma curta**: um jeito mais curto da palavra que diz como a pessoa é ou está. Ao pé da letra, é "estou de acordo".
+
+Para dizer com quem você concorda, use **с** e a forma de "com quem" (Instrumental):
+
+- Я согласен **с тобой**. Concordo com você.
+- На самом деле мы согласны **с вами**. Na verdade, concordamos com o senhor.
+- Честно говоря, она не согласна **с нами**. Sinceramente, ela não concorda conosco.
+
+> ⚠️ Não diga "Я есть согласен". Em russo, o "sou" e o "estou" não aparecem no presente. É só **Я согласен**.
+
+## Para lembrar
+
+- Falando honestamente, eu não concordo. **Честно говоря, я не согласен.**
+- Na verdade, não é tão simples. **На самом деле это не так просто.**
+- Concordo com você. **Я согласен с тобой.**
 
 # Exercícios
 
@@ -39,9 +62,9 @@ R: честно говоря я не согласен
 Aceita: честно говоря я не согласна
 
 ## quiz
-P: Como se diz "Na verdade, ..."?
-- [x] На самом деле, ...
-- [ ] Если честно, ...
+P: Como se diz "na verdade"?
+- [x] на самом деле
+- [ ] если честно
 - [ ] Привет!
 
 ## quiz

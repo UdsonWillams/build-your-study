@@ -5,44 +5,62 @@ titulo: Preposicional dos pronomes pessoais
 
 # Preposicional dos pronomes pessoais
 
-Assim como os substantivos, os pronomes pessoais também mudam de forma no Preposicional:
+Em português, a gente não diz "ele pensa em eu". Diz "ele pensa em **mim**". A palavra "eu" muda.
 
-| Nominativo | Preposicional (о + ...) |
-|---|---|
-| я | обо мне |
-| ты | о тебе |
-| он/оно | о нём |
-| она | о ней |
-| мы | о нас |
-| вы | о вас |
-| они | о них |
+Em russo é igual:
 
-```
-Он думает обо мне.       Ele pensa em mim.
-Мы говорим о них.        Nós falamos sobre eles.
-```
+- **Я** думаю. Eu penso.
+- Он думает **обо мне**. Ele pensa em mim.
 
-> ⚠️ Repare em "обо мне" — antes de "мне" o "о" ganha um "о" extra (обо) só por causa da pronúncia, é uma exceção que vale decorar de cor.
+**Я** virou **мне**. Isso acontece com todas as palavrinhas que ficam no lugar do nome: eu, você, ele, nós. Elas se chamam **pronomes pessoais**.
 
-## Explicação consolidada
+> 💡 A forma usada depois de **о** (sobre) se chama **Preposicional**. Com **думать** (pensar), esse **о** é o nosso "em": pensar em alguém.
 
-Pronomes pessoais têm formas próprias no Preposicional. Обо мне é uma combinação fixa; о нём, о ней e о них preservam a preposição e mudam a forma do pronome.
+## Eu e você
 
-## Exemplos guiados
+- Он думает **обо мне**. Ele pensa em mim.
+- Они говорят **обо мне**. Eles falam sobre mim.
+- Я думаю **о тебе**. Eu penso em você.
 
-Она думает о нём. — Ela pensa nele.
-Я думаю о тебе. — Eu penso em você.
-Они говорят обо мне. — Eles falam sobre mim.
+> ⚠️ Antes de **мне**, a palavrinha **о** vira **обо**. É só para ficar mais fácil de falar. Guarde **обо мне** como se fosse uma palavra só.
 
-## Erros comuns
+## Ele e ela
 
-- Usar о я ou о ты; pronomes não permanecem no Nominativo depois da preposição.
-- Confundir о нём, Preposicional, com его, forma de outros casos.
-- Esquecer о extra em обо мне, uma combinação motivada pela pronúncia.
+- Она думает **о нём**. Ela pensa nele.
+- Он думает **о ней**. Ele pensa nela.
 
-## Resumo prático
+Olhe a diferença: **нём** é ele, **ней** é ela.
 
-Memorize a tabela por blocos com о: обо мне, о тебе, о нём, о ней, о нас, о вас, о них.
+Você também vai encontrar **его** e **неё** para ele e ela. São de outros papéis na frase. Depois de **о**, use **нём** e **ней**.
+
+## Nós, vocês e eles
+
+- Они говорят **о нас**. Eles falam sobre nós.
+- Мы говорим **о вас**. Nós falamos sobre vocês.
+- Мы говорим **о них**. Nós falamos sobre eles.
+
+**Нас** e **вас** rimam, o que ajuda a guardar.
+
+## Todos juntos, para consultar
+
+| Quem | Sobre quem | Português |
+|---|---|---|
+| я | обо мне | sobre mim |
+| ты | о тебе | sobre você |
+| он, оно | о нём | sobre ele |
+| она | о ней | sobre ela |
+| мы | о нас | sobre nós |
+| вы | о вас | sobre vocês |
+| они | о них | sobre eles |
+
+Se quiser decorar, leia em voz alta sempre com o **о** junto.
+
+## Para lembrar
+
+- Ele pensa em mim. **Он думает обо мне.**
+- Eu penso em você. **Я думаю о тебе.**
+- Ela pensa nele. **Она думает о нём.**
+- Nós falamos sobre eles. **Мы говорим о них.**
 
 # Exercícios
 

@@ -5,56 +5,55 @@ titulo: Negação no futuro
 
 # Negação no futuro
 
-Para negar no futuro, a escolha do aspecto muda o sentido:
+Para dizer "não vou", o russo também tem dois jeitos:
 
-## Imperfectivo: "não vou (não pretendo)"
+- Я **не буду читать**. Eu não vou ler. (não pretendo)
+- Я **не прочитаю** это. Eu não vou conseguir ler isso até o fim.
 
-```
-Я не буду читать.         Eu não vou ler (não pretendo / não vou ficar lendo).
-```
+Na primeira, a pessoa nem quer começar. Na segunda, ela diz que não vai chegar ao fim.
 
-## Perfectivo: "não vou conseguir / não vai acontecer"
+## Não pretendo: не буду
 
-```
-Я не прочитаю это.        Eu não vou conseguir ler isso até o fim.
-Он не придёт.             Ele não vai vir. (perfectivo — a ação não vai acontecer)
-```
+Junte **не буду** com a palavra da ação acontecendo (**imperfectivo**):
 
-## A regra
+- Я **не буду покупать** билет. Eu não vou comprar a passagem.
+- Я **не буду звонить**. Eu não vou ligar.
 
-- **не + буду + imperfectivo** = negação de intenção/processo.
-- **не + perfectivo (futuro simples)** = negação de resultado/evento pontual.
+Aqui você nega a **intenção**: a vontade de fazer aquilo.
 
-> 🎯 "Он не придёт" (não vai vir, evento pontual) usa o perfectivo — você vai ver esse padrão de novo no Módulo 16 (imperativo) e no Módulo 20 (nuance).
+## Não vai acontecer: не e uma palavra só
 
-## Aprofundamento guiado
+Ponha **не** antes da palavra da ação pronta (**perfectivo**), já no futuro:
 
-A negação deixa a escolha de aspecto especialmente visível. не буду + imperfectivo nega intenção ou participação numa atividade; не + perfectivo nega a ocorrência ou o resultado de um evento específico. O contexto e marcadores como сегодня, завтра e до конца orientam a escolha.
+- Он **не придёт**. Ele não vai vir.
+- Он **не придёт** завтра. Ele não virá amanhã.
+- Я **не позвоню**. Eu não vou ligar. (essa ligação não vai acontecer)
+- Я **не куплю** билет. Eu não vou comprar a passagem. (a compra não vai sair)
 
-### Quadro de decisão
+Aqui você nega um fato único, que acontece uma vez (**evento pontual**), ou o **resultado**.
 
-| Ideia | Forma | Exemplo |
-|---|---|---|
-| Não vou realizar a atividade | не буду + imperfectivo | Я не буду читать |
-| O resultado não acontecerá | не + perfectivo | Я не прочитаю это |
-| Evento pontual não ocorrerá | perfectivo negativo | Он не придёт |
-| Falta de capacidade (no futuro) | не смогу | Я не смогу прийти |
+## Não vai ficar pronto
 
-### Exemplos em contexto
+Com **закончить** (terminar), que é perfectivo:
 
-```text
-Я не буду покупать билет. — Não vou comprar/ficar comprando o bilhete.
-Я не куплю билет. — Não comprarei o bilhete, decisão sobre o resultado.
-Он не придёт завтра. — Ele não virá amanhã.
-```
+- Мы **не закончим** проект сегодня. Nós não vamos terminar o projeto hoje.
+- Она **не закончит** работу. Ela não vai conseguir terminar o trabalho.
 
-### Erro comum
+O "conseguir" já fica subentendido.
 
-Tratar не буду читать e не прочитаю como sinônimos apaga a intenção versus resultado. O mesmo verbo pode mudar de aspecto sem que a tradução portuguesa mostre a diferença.
+> 💡 Para dizer com todas as letras "não vou poder", use **не смогу**: Я **не смогу** прийти. Eu não vou poder vir.
 
-### Resumo
+## Como escolher
 
-Pergunte se a negação recai sobre a atividade planejada ou sobre um evento que deveria ocorrer. Escolha o aspecto antes de conjugar.
+> 🎯 Pergunte: não quero fazer, ou não vai acontecer? Não quero é **не буду читать**. Não vai acontecer é **не прочитаю**.
+
+Em português, "não vou comprar" serve para os dois. Em russo, você precisa escolher.
+
+## Para lembrar
+
+- Não vou ler, não pretendo. **Я не буду читать.**
+- Não vou conseguir ler isso até o fim. **Я не прочитаю это.**
+- Ele não vai vir. **Он не придёт.**
 
 # Exercícios
 

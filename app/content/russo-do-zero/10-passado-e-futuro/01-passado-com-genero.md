@@ -5,53 +5,63 @@ titulo: Passado: concordância de gênero
 
 # Passado: concordância de gênero
 
-Uma particularidade marcante do russo: verbos no **passado** concordam em **gênero** com o sujeito (não com a pessoa gramatical, como no presente)!
+Veja a palavra "leu" em russo:
 
-## Formação: raiz + -л (masc.) / -ла (fem.) / -ло (neutro) / -ли (plural)
+- Он **читал** книгу. Ele leu o livro.
+- Она **читала** книгу. Ela leu o livro.
 
-| Sujeito | читать no passado |
-|---|---|
-| он (ele) | читал |
-| она (ela) | читала |
-| оно (isso, neutro) | читало |
-| они / мы / вы (plural) | читали |
+Mudou de **читал** para **читала** porque quem leu é mulher. Em português, "leu" serve para os dois. Em russo, a ação no passado combina com o grupo de quem faz: "ele", "ela" ou neutro. Esse grupo é o **gênero**.
 
-```
-Он читал книгу.          Ele lia/leu o livro.
-Она читала книгу.        Ela lia/leu o livro.
-Они читали книгу.        Eles liam/leram o livro.
-```
+> 💡 O português faz isso em "cansado" e "cansada". O russo faz com "leu", "trabalhou", "assistiu".
 
-> 🎯 Repare: não importa se é "eu", "tu" ou "ele" — o que importa para a terminação do passado é o **gênero** (e se é plural) do sujeito.
+## Os quatro finais
 
-## Aprofundamento guiado
+**Ele:** acaba em **л**
 
-No passado russo, a terminação concorda com o gênero do sujeito no singular e com o número no plural. A pessoa “eu” não determina sozinha a forma: я pode produzir читал ou читала conforme quem fala. A forma do passado termina em -л/-ла/-ло/-ли, com ajustes nos verbos irregulares.
+- Он **работал** вчера. Ele trabalhou ontem.
 
-### Quadro de decisão
+**Ela:** acaba em **ла**
 
-| Sujeito | Terminação | Exemplo |
+- Она **смотрела** фильм вчера. Ela assistiu a um filme ontem.
+
+**Neutro:** acaba em **ло**
+
+- Окно **открылось** само. A janela se abriu sozinha.
+
+Aqui, o pedacinho **сь** quer dizer "se" e vem depois do **ло**.
+
+**Mais de um:** acaba em **ли**, seja homem ou mulher
+
+- Они **писали** письмо. Eles estavam escrevendo uma carta.
+- Мы **работали** весь день. Nós trabalhamos o dia todo.
+
+Nos exercícios, esses finais aparecem com um risquinho na frente, como em -ла.
+
+## E quando sou eu?
+
+Depende de quem fala:
+
+- Homem: Я **читал** книгу. Eu li o livro.
+- Mulher: Я **читала** книгу. Eu li o livro.
+
+Não importa se é eu, você ou ele. Isso (a **pessoa**) só conta no presente. No passado, olhe quem faz a ação (**sujeito**) e pergunte: é "ele", "ela", neutro ou mais de um?
+
+> ⚠️ **Вы** (vocês, ou o senhor, a senhora) usa sempre a forma de mais de um: **вы читали**, mesmo falando com uma pessoa só.
+
+## Para consultar
+
+| Quem | ler | trabalhar |
 |---|---|---|
-| он / я masculino | -л | он читал |
-| она / я feminino | -ла | она читала |
-| оно | -ло | окно открылось |
-| мы, вы, они | -ли | они читали |
+| он | читал | работал |
+| она | читала | работала |
+| оно | читало | работало |
+| мы, вы, они | читали | работали |
 
-### Exemplos em contexto
+## Para lembrar
 
-```text
-Я читала книгу. — Eu, mulher, lia/estava lendo o livro.
-Он работал вчера. — Ele trabalhou ontem.
-Окно открылось само. — A janela se abriu sozinha.
-```
-
-### Erro comum
-
-Não use -л com todo sujeito singular. “Eu” não é automaticamente masculino; e um sujeito neutro como окно pede -ло. Identifique gênero e número antes de escolher a terminação.
-
-### Resumo
-
-Encontre o sujeito, determine gênero/número e só então forme o passado. No plural, abandone a distinção de gênero e use -ли.
+- Ele leu o livro. **Он читал книгу.**
+- Ela leu o livro. **Она читала книгу.**
+- Eles leram o livro. **Они читали книгу.**
 
 # Exercícios
 
@@ -66,7 +76,7 @@ P: Traduza: Ela leu o livro. (она + читала + книгу)
 R: она читала книгу
 
 ## quiz
-P: Complete: "Они ___ письмо." (eles escreveram uma carta — писать no passado)
+P: Complete: "Они ___ письмо." (eles estavam escrevendo uma carta; писать no passado)
 - [x] писали
 - [ ] писал
 - [ ] писала

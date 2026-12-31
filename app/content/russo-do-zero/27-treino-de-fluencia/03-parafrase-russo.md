@@ -5,56 +5,73 @@ titulo: Paráfrase
 
 # Paráfrase
 
-**Parafrasear** é dizer a mesma ideia com outras palavras — essencial quando você trava numa palavra.
+- Я устал. Estou cansado.
+- Я без сил. Estou sem forças.
+- У меня нет сил. Não tenho forças.
 
-## Exemplos
+A ideia é a mesma, com outras palavras. Isso é **parafrasear**.
 
-```
-Я устал.   ->   У меня нет сил / Я без сил.
-Она красивая.   ->   Она прекрасно выглядит.
-```
+Serve quando você esqueceu a palavra exata, quando a pessoa não entendeu ou quando você não quer se repetir. Assim a conversa não para (fluência). Descrever a palavra que falta, que se chama circunlocução, é o tema da próxima lição.
 
-## Quando usar
+## Quatro caminhos fáceis
 
-- Você esqueceu a palavra exata.
-- O ouvinte não entendeu.
-- Você quer evitar repetição.
+**1. Negar o contrário**
 
-> 💡 Paráfrase + sinônimos = o socorro da fluência quando falta a palavra.
+- Это трудно. É difícil.
+- Это **нелегко**. Não é fácil.
 
-## Aprofundando
+**2. Explicar**
 
-Para anunciar que vai reformular, diga **иначе говоря** (dito de outro modo) ou **другими словами**. Uma boa paráfrase muitas vezes troca a estrutura inteira, e não só uma palavra: um verbo vira uma expressão, ou um adjetivo vira uma negação do contrário.
+- Он врач. Ele é médico.
+- Он работает в больнице и лечит людей. Ele trabalha no hospital e trata pessoas.
 
-- Он **богат**. → Он **не нуждается в деньгах**. — Ele não precisa de dinheiro.
-- Это **легко**. → Это **не составляет труда**. — Isso não dá trabalho.
-- Я **забыл**. → У меня **вылетело из головы**. — Me fugiu da cabeça.
+**3. Trocar a ação pelo nome dela**
 
-**Erro comum:** "другими слова" está errado; o certo é "другими словами". A expressão está no Instrumental plural, e tanto o adjetivo quanto o substantivo precisam concordar.
+- Я люблю читать. Adoro ler.
+- **Чтение** — моё любимое занятие. A leitura é minha atividade favorita.
 
-## Na prática
+**4. Dizer o resultado**
 
-Existem quatro caminhos fáceis para dizer a mesma coisa de outro jeito:
+- Она купила машину. Ela comprou um carro.
+- Теперь у неё есть машина. Agora ela tem um carro.
+
+## Mudar a frase inteira
+
+| Jeito direto | Outro jeito |
+|---|---|
+| Она красивая. (Ela é bonita.) | Она прекрасно выглядит. (Ela está com ótima aparência.) |
+| Он богат. (Ele é rico.) | Он не нуждается в деньгах. (Ele não precisa de dinheiro.) |
+| Это легко. (Isso é fácil.) | Это не составляет труда. (Isso não dá trabalho.) |
+| Я забыл. (Esqueci.) | У меня вылетело из головы. (Me fugiu da cabeça.) |
+
+Com a coisa esquecida na frase: **Это слово вылетело у меня из головы.** Essa palavra me fugiu da cabeça.
+
+## Avisar que vai dizer de outro jeito
 
 | Em russo | Em português |
 |---|---|
-| Это трудно. → Это нелегко. | É difícil. → Não é fácil. (negar o contrário) |
-| Он врач. → Он работает в больнице и лечит людей. | Ele é médico. → Ele trabalha no hospital e trata pessoas. (explicar) |
-| Я люблю читать. → Чтение — моё любимое занятие. | Adoro ler. → Ler é minha atividade favorita. (mudar a classe da palavra) |
-| Она купила машину. → Теперь у неё есть машина. | Ela comprou um carro. → Agora ela tem um carro. (dizer o resultado) |
-
-Numa conversa, a paráfrase costuma vir com um aviso:
-
-| Em russo | Em português |
-|---|---|
+| Иначе говоря, у нас нет времени. | Dito de outro modo, não temos tempo. |
+| Другими словами, мне нужен отдых. | Em outras palavras, preciso de descanso. |
 | Я имею в виду, что он прав. | Quero dizer que ele tem razão. |
 | Проще говоря, у нас нет денег. | Falando de modo simples, não temos dinheiro. |
 | Скажу по-другому. | Vou dizer de outro jeito. |
 | Можно сказать и так. | Também dá para dizer assim. |
 
+> ⚠️ "Другими слова" está errado. O certo é **другими словами**: as duas palavras vão juntas para a forma do "com o quê" (instrumental), como em "com outras palavras".
+
 ## Treine agora
 
-Pegue a frase **Я занят** (estou ocupado) e diga a mesma ideia de três formas. Uma possibilidade: **У меня нет времени. У меня много дел. Сейчас я не могу.**
+Diga **Я занят** (estou ocupado) de três formas. Uma possibilidade:
+
+- У меня нет времени. Não tenho tempo.
+- У меня много дел. Tenho muita coisa para fazer.
+- Сейчас я не могу. Agora não posso.
+
+## Para lembrar
+
+- Estou muito cansado. **Я очень устал.**
+- Estou sem forças. **Я без сил. У меня нет сил.**
+- Dito de outro modo... **Иначе говоря...**
 
 # Exercícios
 

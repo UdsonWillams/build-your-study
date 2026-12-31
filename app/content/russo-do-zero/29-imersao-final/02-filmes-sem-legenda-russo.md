@@ -5,31 +5,42 @@ titulo: Assistir filmes sem legenda
 
 # Assistir filmes sem legenda
 
-Largar a legenda é **progressivo** — e um marco da imersão.
+A meta desta lição é poder dizer:
 
-## Como fazer
+- **Я могу смотреть это без субтитров.** Consigo assistir a isto sem legenda.
 
-1. **1ª fase**: legenda em russo.
-2. **2ª fase**: cenas conhecidas sem legenda.
-3. **3ª fase**: episódios/filmes inteiros sem legenda.
+Ninguém chega lá de uma vez. Você vai tirando a legenda aos poucos, e o ouvido se acostuma com a fala real e rápida.
 
-Ao travar, **rever a cena com legenda** — é assim que se conecta som e escrita.
+## Em três fases
 
-> 💡 Re-assistir algo que você já conhece sem legenda usa o **contexto** para preencher o que não ouviu.
+- **1ª fase:** legenda em russo.
+- **2ª fase:** cenas que você já conhece, sem legenda.
+- **3ª fase:** episódios e filmes inteiros sem legenda.
 
-## Aprofundando
+Travou? Veja a cena de novo com legenda. É assim que você liga o som à escrita.
 
-Use **смотреть** para o processo ou o hábito e **посмотреть** para uma sessão vista até o fim. **Пересмотреть** significa rever. Lembre ainda que **без** pede Genitivo e **с**, no sentido de "com", pede Instrumental.
+> 💡 Rever sem legenda algo que você já conhece funciona bem, porque o contexto (a história) completa o que você não ouviu.
 
-- Я часто **смотрю** советские комедии. — Costumo ver comédias soviéticas.
-- Вчера мы **посмотрели** две серии. — Ontem vimos dois episódios.
-- Этот фильм стоит **пересмотреть**. — Vale a pena rever esse filme.
+## Com legenda e sem legenda
 
-**Erro comum:** "Я буду посмотреть фильм" está errado; o certo é "Я посмотрю фильм" ou "Я буду смотреть фильм". O futuro com "буду" só aceita infinitivo imperfectivo.
+- Смотри **с русскими субтитрами**. Assista com legendas em russo.
+- Теперь я смотрю фильмы **без русских субтитров**. Agora vejo filmes sem legendas em russo.
+- **Сначала я смотрел этот сериал с субтитрами.** No começo eu via essa série com legenda.
 
-## Na prática
+Depois de **с** (com), é **субтитрами** (instrumental). Depois de **без** (sem), é **субтитров** (genitivo).
 
-Frases que aparecem em quase todo filme russo. Reconhecê-las de ouvido já ajuda a seguir a cena:
+## Ver, ver até o fim e rever
+
+- Я часто **смотрю** советские комедии. Costumo ver comédias soviéticas.
+- Вчера мы **посмотрели** две серии. Ontem vimos dois episódios.
+- Этот фильм стоит **пересмотреть**. Vale a pena rever esse filme.
+- Если не поймёшь, **пересмотри** эту сцену ещё раз. Se não entender, reveja essa cena mais uma vez.
+
+**Смотреть** é ver sem dizer se acabou, ou por hábito (imperfectivo). **Посмотреть** é ver até o fim (perfectivo).
+
+> ⚠️ "Я буду посмотреть" está errado. Diga **Завтра я посмотрю всю серию** (vou ver o episódio inteiro) ou **Я буду смотреть фильм** (vou ficar vendo o filme).
+
+## Frases de quase todo filme russo
 
 | Em russo | Em português |
 |---|---|
@@ -41,7 +52,7 @@ Frases que aparecem em quase todo filme russo. Reconhecê-las de ouvido já ajud
 | Оставь меня в покое! | Me deixe em paz! |
 | Всё будет хорошо. | Vai ficar tudo bem. |
 
-E para comentar o que você viu:
+## Comentar o que você viu
 
 | Em russo | Em português |
 |---|---|
@@ -53,7 +64,12 @@ E para comentar o que você viu:
 
 ## Treine agora
 
-Escolha uma cena de dois minutos. Assista sem legenda, anote as palavras que pegou, veja com legenda em russo e assista de novo sem ela. Compare quanto você entendeu na primeira e na última vez.
+Escolha uma cena de dois minutos. Assista sem legenda e anote as palavras que pegou. Veja com legenda em russo e depois sem ela de novo. Compare a primeira vez com a última.
+
+## Para lembrar
+
+- Com legenda, sem legenda: **с субтитрами, без субтитров**
+- Amanhã vou ver o episódio inteiro. **Завтра я посмотрю всю серию.**
 
 # Exercícios
 

@@ -5,31 +5,53 @@ titulo: Aspecto na conversa natural
 
 # Aspecto na conversa natural
 
-Na conversa, o aspecto aparece em pedidos, reações e histórias:
+**Aspecto** é a escolha entre mostrar a ação pronta ou acontecendo. Veja numa conversa:
 
-```
-— Ты уже прочитал книгу?     Você já leu o livro? (perfectivo, resultado)
-— Нет, ещё читаю.            Não, ainda estou lendo. (imperfectivo, processo)
+- **Ты уже прочитал книгу?** Você já leu o livro?
+- **Нет, ещё читаю.** Não, ainda estou lendo.
 
-— Позвони мне позже!         Ligue-me mais tarde! (perfectivo, pedido pontual)
-— Хорошо, позвоню.           Ok, ligarei. (perfectivo, futuro)
+A pergunta quer saber do resultado: terminou? Por isso, **прочитал** (perfectivo). A resposta mostra o processo: ainda estou no meio. Por isso, **читаю** (imperfectivo).
 
-Расскажи, что случилось!     Conte o que aconteceu! (perfectivo)
-```
+## Já fez ou alguma vez fez?
 
-> 🎯 Na pergunta "Ты уже...?", o perfectivo pergunta pelo RESULTADO (já terminou?), e a resposta acompanha: "Нет, ещё читаю". Já "Ты когда-нибудь...?" (você alguma vez...?) costuma usar o imperfectivo, que pergunta pela experiência: Ты когда-нибудь читал Толстого?
+- **Ты уже прочитал** книгу? Você já leu o livro? (já terminou?)
+- **Ты когда-нибудь читал** Толстого? Você alguma vez leu Tolstói?
 
-## Aprofundando
+**Когда-нибудь** é "alguma vez". A pergunta é sobre a experiência, não sobre chegar ao fim. Por isso, **читал**. Para uma mulher: **Ты когда-нибудь читала Толстого?**
 
-Nos pedidos, o perfectivo pede um resultado concreto; o imperativo imperfectivo aparece em convites e em "pode ir fazendo". Já a proibição geral usa **не** + imperfectivo.
+## Pedir uma coisa
 
-- Откройте окно, пожалуйста. (Abra a janela, por favor.)
-- Заходите, садитесь! (Entrem, sentem-se!)
-- Не звони мне так поздно. (Não me ligue tão tarde.)
+Para um pedido de uma vez, use a forma da ação completa (perfectivo):
 
-Nas perguntas sobre experiência (когда-нибудь), o imperfectivo pergunta se aquilo já aconteceu alguma vez, sem cobrar um resultado.
+- **Позвони** мне позже! Me ligue mais tarde!
+- Хорошо, **позвоню**. Está bem, vou ligar.
+- **Расскажи**, что случилось! Conte o que aconteceu!
+- **Откройте** окно, пожалуйста. Abra a janela, por favor.
 
-**Erro comum:** "Не позвони мне так поздно" está errado como proibição; o certo é "Не звони мне так поздно", porque a negação de um pedido normalmente usa o imperfectivo.
+A forma que usamos para pedir ou mandar se chama **imperativo**.
+
+## Convidar
+
+Para receber alguém com simpatia, use a outra forma (imperfectivo):
+
+- **Заходите, садитесь!** Entrem, sentem-se!
+
+É como dizer "vá entrando, fique à vontade".
+
+## Pedir para não fazer
+
+- **Не звони** мне так поздно. Não me ligue tão tarde.
+
+Compare: **позвони** (ligue), **не звони** (não ligue). Com **не**, o pedido normalmente troca para a forma imperfectiva.
+
+> ⚠️ Para proibir, não diga "Не позвони мне так поздно". Diga **Не звони мне так поздно**.
+
+## Para lembrar
+
+- Já leu o livro? **Ты уже прочитал книгу?**
+- Ainda estou lendo. **Ещё читаю.**
+- Me ligue mais tarde! **Позвони мне позже!**
+- Não me ligue tão tarde. **Не звони мне так поздно.**
 
 # Exercícios
 

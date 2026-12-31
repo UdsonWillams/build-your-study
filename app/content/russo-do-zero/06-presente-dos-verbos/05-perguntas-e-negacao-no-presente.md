@@ -5,49 +5,55 @@ titulo: Perguntas e negação no presente
 
 # Perguntas e negação no presente
 
-No presente, perguntar é só usar a entonação (ou uma palavra interrogativa) — o verbo não muda de ordem:
+Compare:
 
-```
-Ты говоришь по-русски?     Você fala russo?
-Что ты читаешь?            O que você lê?
-```
+- Ты говоришь по-русски. Você fala russo.
+- Ты говоришь по-русски? Você fala russo?
 
-## Negação com не
+As palavras são as mesmas e na mesma ordem, igual ao português. Só mudou o tom da voz (**entonação**).
 
-```
-Я не говорю по-русски.     Eu não falo russo.
-Он не работает сегодня.    Ele não trabalha hoje.
-```
+> 💡 Em russo, a voz costuma subir na palavra sobre a qual você pergunta, aqui **говоришь**, e não no fim da frase.
 
-## A resposta curta
+## Mais perguntas
 
-```
-— Ты работаешь?      — Você trabalha?
-— Да, работаю.       — Sim, trabalho.
-— Нет, не работаю.   — Não, não trabalho.
-```
+- Ты работаешь сегодня? Você trabalha hoje?
+- **Что** ты читаешь? O que você lê?
 
-> 💡 Diferente do inglês (do/does), no russo basta **não** (не) antes do verbo e a entonação para perguntar.
+Na segunda, a palavra de pergunta **что** (o quê) vem no começo. O resto da frase não muda.
 
-## Explicação consolidada
+O inglês precisa de uma palavrinha de ajuda para perguntar e negar (**do, does**). O russo não precisa.
 
-No presente, a pergunta normalmente mantém a ordem declarativa e ganha entonação interrogativa. A negação continua sendo не antes do verbo; a resposta curta pode omitir o sujeito quando ele já está claro.
+## Para dizer que não
 
-## Exemplos guiados
+Ponha **не** logo antes do **verbo**, a palavra que diz o que alguém faz:
 
-Ты работаешь сегодня? — Você trabalha hoje?
-Что ты читаешь? — O que você lê?
-Нет, не работаю. — Não, não trabalho.
+- Я знаю. Eu sei.
+- Я **не** знаю. Eu não sei.
+- Я **не** говорю по-русски. Eu não falo russo.
+- Он **не** работает сегодня. Ele não trabalha hoje.
 
-## Erros comuns
+É o mesmo lugar do "não" em português.
 
-- Criar um auxiliar equivalente a do/does; o verbo russo não precisa dele.
-- Colocar не no fim da frase: o padrão neutro é не + verbo.
-- Responder Нет, работаю quando o sentido correto é negar a ação.
+> ⚠️ O **не** não vai para o fim da frase. "Я работаю не" está errado.
 
-## Resumo prático
+## Resposta curta
 
-Mantenha o verbo conjugado, use entonação para perguntar e coloque не imediatamente antes do verbo para negar.
+Alguém pergunta: **Ты работаешь?** (Você trabalha?)
+
+- **Да, работаю.** Sim, trabalho.
+- **Нет, не работаю.** Não, não trabalho.
+
+Você pode deixar o **я** de fora, porque já se sabe de quem se fala. Também pode dizer: **Нет, я не знаю.** Não, eu não sei.
+
+Em português repetimos "não, não". Em russo são duas palavras diferentes: **нет** responde à pergunta e **не** nega a ação.
+
+> 🎯 Não esqueça o segundo "não". "Нет, работаю" quer dizer "não, eu trabalho", o contrário do que você quer.
+
+## Para lembrar
+
+- **Ты говоришь по-русски?** Você fala russo?
+- **Я не говорю по-русски.** Eu não falo russo.
+- **Нет, не работаю.** Não, não trabalho.
 
 # Exercícios
 

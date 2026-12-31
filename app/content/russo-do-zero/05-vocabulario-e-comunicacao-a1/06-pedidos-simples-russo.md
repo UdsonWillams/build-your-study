@@ -13,35 +13,45 @@ titulo: Pedidos simples
 | Пожалуйста! | Por favor / De nada! |
 | Извините! | Desculpe / Com licença! |
 
-## Exemplos
+## Perguntar se pode: можно
 
-```
-Можно воды?              Posso [ter] água? (воды = Genitivo de quantidade, M4)
-Дайте, пожалуйста, чай.  Dê-me chá, por favor. (чай = Acusativo)
-Спасибо большое!         Muito obrigado!
-```
+- **Можно** чай? Posso tomar um chá?
+- **Можно** воды? Pode me dar um pouco de água?
 
-> 🎯 "Можно воды?" usa o Genitivo para "um pouco de água" — mesmo caso de "у меня нет времени". A espiral continua!
+Basta dizer **можно** e a coisa que você quer, com tom de pergunta.
 
-## Explicação consolidada
+## Pedir que a pessoa dê: дайте
 
-Pedidos iniciais usam fórmulas curtas e corteses. Можно pergunta se algo é possível; Дайте, пожалуйста solicita algo; o Genitivo em Можно воды indica uma quantidade não especificada.
+- **Дайте, пожалуйста,** чай. Dê-me chá, por favor.
+- **Дайте, пожалуйста,** воды. Dê-me água, por favor.
 
-## Exemplos guiados
+> ⚠️ Não esqueça o **пожалуйста** depois de **дайте**. Sem ele, o pedido pode soar como ordem.
 
-Можно чай? — Posso tomar chá?
-Дайте, пожалуйста, воды. — Dê-me água, por favor.
-Извините! — Desculpe / Com licença!
+## Por que "воды" e não "вода"?
 
-## Erros comuns
+Água é **вода**. Quando você quer "um pouco de água", sem dizer quanto, ela vira **воды**. Em português também aparece um "de" nessa hora: um pouco **de** água.
 
-- Usar água no Nominativo em Можно воды quando a intenção é uma quantidade não especificada.
-- Confundir можно, possibilidade, com хочу, desejo direto.
-- Omitir пожалуйста em uma situação em que a polidez é importante.
+Esse papel se chama **genitivo**. É o mesmo de **у меня нет времени** (não tenho tempo).
 
-## Resumo prático
+Já em **Дайте, пожалуйста, чай**, você pede o chá, sem a ideia de "um pouco". Aí o chá é só o que a pessoa vai dar (**acusativo**), e a palavra fica igual: **чай**.
 
-Escolha Можно para pedir permissão ou oferta, Дайте para solicitar e acrescente пожалуйста quando quiser suavizar o pedido.
+## Можно ou хочу?
+
+**Хочу** quer dizer "quero". Está certo, mas é direto, como chegar em um balcão dizendo "quero água". Para pedir algo a alguém, prefira **можно** ou **дайте, пожалуйста**.
+
+## Agradecer e pedir desculpa
+
+- **Спасибо большое!** Muito obrigado!
+- **Пожалуйста!** De nada!
+- **Извините!** Desculpe. Também serve para "com licença", ao chamar alguém.
+
+> 💡 Você também vai ouvir **Большое спасибо!**. Quer dizer a mesma coisa.
+
+## Para lembrar
+
+- **Можно воды?** Pode me dar um pouco de água?
+- **Дайте, пожалуйста, чай.** Dê-me chá, por favor.
+- **Спасибо большое!** Muito obrigado!
 
 # Exercícios
 

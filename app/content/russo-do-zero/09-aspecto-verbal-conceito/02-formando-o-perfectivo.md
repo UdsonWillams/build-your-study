@@ -5,53 +5,58 @@ titulo: Formando o perfectivo
 
 # Formando o perfectivo
 
-Não existe uma regra única — mas dois padrões comuns:
+Veja a mesma ação, primeiro acontecendo e depois pronta:
 
-## 1. Adicionando um prefixo
+- Я **решал** задачу час. Eu fiquei uma hora resolvendo o problema.
+- Я **решил** задачу. Eu resolvi o problema.
 
-```
-читать -> прочитать        (ler -> ler até o fim)
-делать -> сделать          (fazer -> terminar de fazer)
-писать -> написать         (escrever -> terminar de escrever)
-```
+A palavra da ação que está acontecendo é o **imperfectivo**. A da ação pronta é o **perfectivo**. Como se chega de uma à outra? Há dois jeitos comuns.
 
-## 2. Trocando um sufixo
+## 1. Um pedacinho entra na frente
 
-```
-решать -> решить           (resolver, no processo -> resolver, concluído)
-покупать -> купить         (comprar, no processo -> comprar, concluído)
-```
+- **читать**: ler. **прочитать**: ler até o fim
+- **делать**: fazer. **сделать**: terminar de fazer
+- **писать**: escrever. **написать**: terminar de escrever
+- **смотреть**: assistir, olhar. **посмотреть**: assistir até o fim, dar uma olhada
 
-> 💡 Não tem jeito: os pares de aspecto precisam ser decorados verbo por verbo, como "vocabulário duplo". Com o tempo, os padrões vão ficando mais intuitivos.
+O resto da palavra ficou igual. O pedacinho grudado na frente se chama **prefixo**. Aqui apareceram quatro: про, с, на e по.
 
-## Aprofundamento guiado
+Nas frases:
 
-O perfectivo não é formado por uma regra mecânica única. Prefixos como про-, с-, на- e по- são frequentes, mas podem alterar o sentido lexical; pares como решать/решить e покупать/купить exigem memorização. Aprenda o verbo em par e observe também a conjugação resultante.
+- Она **написала** письмо за час. Ela escreveu a carta em uma hora.
+- Мы **сделали** проект. Nós fizemos o projeto. (ficou pronto)
 
-### Quadro de decisão
+## 2. O miolo da palavra muda
 
-| Relação | Imperfectivo | Perfectivo | Foco comum |
-|---|---|---|---|
-| Prefixo | читать | прочитать | concluir a leitura |
-| Prefixo | делать | сделать | concluir/fazer |
-| Alternância | решать | решить | chegar à solução |
-| Par lexical | покупать | купить | efetuar a compra |
+- **решать**: resolver, ainda tentando. **решить**: resolver e chegar à solução
+- **покупать**: comprar, estar comprando. **купить**: comprar, compra feita
 
-### Exemplos em contexto
+Aqui não entra nada na frente. A mudança é no pedaço que vem depois do começo da palavra (**sufixo**).
 
-```text
-Я решал задачу час. — Eu fiquei resolvendo o problema por uma hora.
-Я решил задачу. — Eu resolvi o problema, chegando à solução.
-Она написала письмо за час. — Ela escreveu a carta em uma hora, concluindo-a.
-```
+> ⚠️ Não ponha um pedacinho qualquer na frente para criar um perfectivo. Ele pode mudar o sentido. **Порешать**, por exemplo, é passar um tempo resolvendo, e não "resolver".
 
-### Erro comum
+## Como aprender
 
-Não se deve acrescentar qualquer prefixo para “fabricar” um perfectivo. прочитать é o par de читать, mas *порешать não significa simplesmente “resolver” como решил; consulte o par lexical e o sentido do prefixo.
+Não existe uma regra que diga qual jeito cada palavra usa. Aprenda sempre as duas juntas, como uma palavra dupla, e com uma frase.
 
-### Resumo
+> 💡 No dicionário, a palavra da ação aparece sem mexer: ler, fazer, **читать**, **делать**. Essa forma se chama **infinitivo**. É nela que você decora o par.
 
-Memorize infinitivo imperfectivo + infinitivo perfectivo + uma frase-modelo. Prefixo ajuda, mas o par e o significado precisam ser confirmados juntos.
+## Para consultar
+
+| Acontecendo (imperfectivo) | Pronto (perfectivo) | Português |
+|---|---|---|
+| читать | прочитать | ler |
+| делать | сделать | fazer |
+| писать | написать | escrever |
+| смотреть | посмотреть | assistir, olhar |
+| решать | решить | resolver |
+| покупать | купить | comprar |
+
+## Para lembrar
+
+- Entra algo na frente: **писать, написать**.
+- Muda o miolo: **покупать, купить**.
+- Ele resolveu o problema. **Он решил задачу.**
 
 # Exercícios
 

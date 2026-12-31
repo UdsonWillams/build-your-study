@@ -5,58 +5,59 @@ titulo: Verbos de movimento: бежать vs бегать
 
 # Verbos de movimento: бежать vs бегать
 
-E o último par comum — correr:
+O último par deste módulo é o de correr:
 
-| Verbo | Uso |
-|---|---|
-| бежать | unidirecional: correndo numa direção específica, AGORA |
-| бегать | multidirecional: correndo de um lado para outro, repetidamente, ou "saber correr" |
+- Я **бегу** в парк. Eu estou correndo para o parque. (agora)
+- Я **бегаю** по утрам. Eu corro de manhã. (é costume)
 
-```
-Я бегу в парк.            Eu estou correndo para o parque (agora).
-Я бегаю по утрам.         Eu corro de manhã (repetição).
-```
+As palavras do dicionário são **бежать** e **бегать**.
 
-## O panorama dos pares de movimento
+## бежать: está correndo agora, para algum lugar
 
-| Meio | Unidirecional | Multidirecional |
+- Ребёнок **бежит** к маме. A criança está correndo até a mãe.
+- Они **бегут** в парк сейчас. Eles estão correndo para o parque agora.
+
+Para um lugar, **в парк**. Até uma pessoa, **к маме**: mãe é **мама**, e depois de **к** ela muda (Dativo).
+
+## бегать: corre sempre, ou sem destino
+
+- Я **бегаю** по вечерам. Corro à noite, regularmente.
+- Он **бегает** по стадиону. Ele corre pelo estádio.
+
+Também serve para "saber correr".
+
+## Os cinco pares juntos
+
+| Como | Agora, um lado só (unidirecional) | Sempre, ida e volta, saber (multidirecional) |
 |---|---|---|
 | a pé | идти | ходить |
-| veículo | ехать | ездить |
-| voo | лететь | летать |
-| água | плыть | плавать |
-| corrida | бежать | бегать |
+| de veículo | ехать | ездить |
+| voando | лететь | летать |
+| na água | плыть | плавать |
+| correndo | бежать | бегать |
 
-> 🎯 Há uma tendência visível nos infinitivos (**идти/ходить**, **лететь/летать**), mas não transforme **-ть** versus **-ать** em regra universal. A distinção é lexical e aparece na conjugação: compare **я бегу/я бегаю** e **я плыву/я плаваю**. Memorize os cinco pares em contexto.
+> 🎯 Para habilidade (saber andar, saber nadar), use sempre a coluna da direita: **Он хорошо плавает.**
 
-## Aprofundamento guiado
+Alguns pares se parecem no final, outros não. Por isso, aprenda cada um dentro de uma frase.
 
-Бежать e бегать fecham o conjunto básico de movimento: correr agora em uma direção versus correr habitualmente, de um lado para outro ou como habilidade. O prefixo pode criar uma leitura perfectiva diferente, como побежать, portanto a oposição deve ser lida dentro da frase.
+> ⚠️ Você também vai encontrar **побежать**, "sair correndo". O **по** no começo cria outra palavra, que mostra a ação completa (perfectivo). Não é o par de **бегать**.
 
-### Quadro de decisão
+## Para consultar
 
-| Situação | Verbo | Exemplo |
+| Quem | Correndo agora | Corre sempre |
 |---|---|---|
-| correndo agora para um destino | бежать | Я бегу в парк |
-| hábito | бегать | Я бегаю по утрам |
-| direção a uma pessoa | к + Dativo | бежит к маме |
-| movimento em percurso | по + Dativo | бегает по стадиону |
+| я | бегу | бегаю |
+| ты | бежишь | бегаешь |
+| он, она | бежит | бегает |
+| мы | бежим | бегаем |
+| вы | бежите | бегаете |
+| они | бегут | бегают |
 
-### Exemplos em contexto
+## Para lembrar
 
-```text
-Ребёнок бежит к маме. — A criança corre até a mãe.
-Они бегут в парк сейчас. — Eles estão correndo para o parque agora.
-Я бегаю по вечерам. — Corro à noite regularmente.
-```
-
-### Erro comum
-
-Não confunda o par de movimento com o aspecto de побежать/побегать. Um prefixo pode mudar a estrutura aspectual, enquanto бежать/бегать sem prefixo descreve direção ou repetição.
-
-### Resumo
-
-Escolha a direção em curso ou a recorrência, observe o destino e só depois avalie se há algum prefixo que acrescenta limite ao evento.
+- Agora: **Я бегу в парк.**
+- De manhã, sempre: **Я бегаю по утрам.**
+- À noite, sempre: **Я бегаю по вечерам.**
 
 # Exercícios
 

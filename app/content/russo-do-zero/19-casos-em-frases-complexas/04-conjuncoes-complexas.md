@@ -5,34 +5,56 @@ titulo: Conjunções complexas
 
 # Conjunções complexas
 
-Para construir frases complexas, use as conjunções certas:
+**Conjunção** é a palavra que cola um pedaço da frase no outro, como "porque", "se" e "quando".
 
-| Conjunção | Sentido |
+| Russo | Português |
 |---|---|
 | хотя | embora |
 | потому что | porque |
-| чтобы | para que |
+| чтобы | para, para que |
 | если | se |
 | когда | quando |
-| который | que (relativo) |
+| который | que (o amigo que mora aqui) |
 
-```
-Хотя он устал, он работает.          Embora esteja cansado, ele trabalha.
-Я учусь, чтобы найти работу.          Eu estudo para encontrar trabalho. (чтобы + infinitivo se o sujeito é o mesmo; se muda, чтобы + passado: Я хочу, чтобы ты пришёл.)
-Если будет время, я позвоню.          Se tiver tempo, ligarei. (se + futuro)
-```
+## Хотя: embora
 
-> 🎯 Atenção ao aspecto: "я позвоню" (perfectivo futuro — ação única) em "Если будет время". A conjunção + o aspecto trabalham juntos.
+- **Хотя** он устал, он работает. Embora esteja cansado, ele trabalha.
 
-## Aprofundando
+## Если e когда: se e quando
 
-**Чтобы** muda de construção conforme o sujeito: com o mesmo sujeito, usa-se o infinitivo; com sujeitos diferentes, o verbo vai para o passado, mesmo falando do futuro. Já com **если** e **когда**, um fato futuro pede verbo no futuro nas duas orações.
+- **Если** будет время, я **позвоню**. Se eu tiver tempo, vou ligar.
+- **Когда** я **приду** домой, я **позвоню**. Quando eu chegar em casa, vou ligar.
 
-- Я звоню, чтобы пригласить тебя. (Ligo para convidar você.)
-- Я звоню, чтобы ты не забыл о встрече. (Ligo para que você não esqueça o encontro.)
-- Когда я приду домой, я позвоню. (Quando eu chegar em casa, ligarei.)
+Se tudo ainda vai acontecer, os dois lados da frase ficam no futuro.
 
-**Erro comum:** "Я хочу, чтобы ты позвонишь" está errado; o certo é "чтобы ты позвонил", porque depois de чтобы com outro sujeito o verbo fica no passado.
+**Позвоню** é uma ligação só, que vai ser feita e pronto. É a forma da ação completa (perfectivo). Outra que aparece muito é **найти** (encontrar): **я найду** (vou encontrar), **он найдёт** (ele vai encontrar).
+
+## Чтобы: para
+
+Quando é a mesma pessoa nas duas partes, use a palavra da ação sem mexer, como no dicionário (infinitivo):
+
+- Я учусь, **чтобы найти** работу. Estudo para encontrar trabalho.
+- Я звоню, **чтобы пригласить** тебя. Ligo para convidar você.
+
+Eu estudo e eu encontro. Eu ligo e eu convido.
+
+Quando muda a pessoa, a ação vai para a forma do passado:
+
+- Я звоню, **чтобы ты не забыл** о встрече. Ligo para que você não esqueça o encontro.
+- Я хочу, **чтобы ты пришёл**. Quero que você venha.
+
+Eu ligo, mas quem não pode esquecer é você. O sentido não é de passado. Só a forma é.
+
+Como é forma de passado, ela combina com a pessoa: **чтобы ты позвонил** (falando com um homem), **чтобы ты позвонила** (falando com uma mulher).
+
+> ⚠️ Não diga "Я хочу, чтобы ты позвонишь". O certo é **Я хочу, чтобы ты позвонил**. Quero que você ligue.
+
+## Para lembrar
+
+- Embora esteja cansado, ele trabalha. **Хотя он устал, он работает.**
+- Se eu tiver tempo, vou ligar. **Если будет время, я позвоню.**
+- Estudo para encontrar trabalho. **Я учусь, чтобы найти работу.**
+- Quero que você venha. **Я хочу, чтобы ты пришёл.**
 
 # Exercícios
 

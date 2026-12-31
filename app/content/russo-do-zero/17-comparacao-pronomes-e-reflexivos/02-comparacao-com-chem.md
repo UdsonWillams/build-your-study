@@ -5,50 +5,52 @@ titulo: Comparando com чем
 
 # Comparando com чем
 
-Para dizer "A é melhor QUE B", use o comparativo + **чем** (que):
+Para dizer "mais alto **do que** eu", o russo usa **чем**:
 
-```
-Он выше, чем я.            Ele é mais alto do que eu.
-Москва больше, чем Сочи.   Moscou é maior do que Sochi.
-Это лучше, чем то.         Isto é melhor do que aquilo.
-```
+- Он выше, **чем** я. Ele é mais alto do que eu.
+- Москва больше, **чем** Сочи. Moscou é maior do que Sochi.
+- Это лучше, **чем** то. Isto é melhor do que aquilo.
 
-Para igualdade: **такой же, как** (tão ... quanto):
+**Чем** é o nosso "do que". Nessas comparações, vem uma vírgula antes.
 
-```
-Он такой же высокий, как я.    Ele é tão alto quanto eu.
-```
+Veja mais duas:
 
-> 🎯 Diferente do português, o segundo termo da comparação pode ficar no **Genitivo** em vez de "чем": "Он выше меня" (= "mais alto [do] que eu"). Duas formas equivalentes!
+- Анна **старше**, чем Мария. Anna é mais velha do que Maria.
+- Этот фильм **интереснее**, чем тот. Este filme é mais interessante do que aquele.
 
-## Aprofundamento guiado
+> 💡 Palavras como **выше** (mais alto), **старше** (mais velho), **младше** (mais novo, de idade), **больше** (maior) e **меньше** (menor) são a forma de comparar, o **comparativo**.
 
-Чем liga duas partes de uma comparação explícita. O segundo termo pode aparecer depois de чем ou, em muitos comparativos, no Genitivo sem чем: Он выше меня. A igualdade usa такой же, как, com o padrão de caso esperado pela construção.
+## Outro jeito, sem чем
 
-### Quadro de decisão
+Você pode tirar o **чем**. Aí a pessoa muda de forma:
 
-| Relação | Estrutura | Exemplo |
-|---|---|---|
-| superioridade explícita | comparativo + чем | выше, чем я |
-| genitivo comparativo | comparativo + pronome | выше меня |
-| igualdade | такой же, как | такой же высокий, как я |
-| diferença | больше/меньше + чем | больше, чем Сочи |
+- Он выше, чем **я**. Ele é mais alto do que eu.
+- Он выше **меня**. Ele é mais alto do que eu.
 
-### Exemplos em contexto
+As duas dizem a mesma coisa. Na segunda, **я** virou **меня**. É a forma do **Genitivo**, a mesma de "у **меня** есть".
 
-```text
-Анна старше, чем Мария. — Anna é mais velha que Maria.
-Он младше меня. — Ele é mais novo que eu.
-Она такая же высокая, как я. — Ela é tão alta quanto eu.
-```
+Outro exemplo:
 
-### Erro comum
+- Он младше **меня**. Ele é mais novo do que eu.
 
-Não use o Nominativo depois de um comparativo sem чем: *Он младше я. A alternativa natural é Он младше меня ou Он младше, чем я.
+> ⚠️ Escolha um jeito só. Com **чем**, use **я**. Sem **чем**, use **меня**. "Он младше я" está errado.
 
-### Resumo
+## Tão alto quanto
 
-Escolha comparação explícita com чем ou Genitivo comparativo; para igualdade, use такой же... как e preserve a concordância.
+Quando os dois são iguais, use **такой же**, a palavra e **как**:
+
+- Он **такой же** высокий, **как** я. Ele é tão alto quanto eu.
+- Она **такая же** высокая, **как** я. Ela é tão alta quanto eu.
+
+**Такой** e **высокий** combinam com quem você descreve: para "ela", ficam **такая** e **высокая**. A palavrinha **же** não muda.
+
+> 🎯 Repare que aqui a palavra é **высокий** (alto), e não **выше** (mais alto). E a ligação é **как**, não **чем**.
+
+## Para lembrar
+
+- Ele é mais alto do que eu. **Он выше, чем я.** Ou: **Он выше меня.**
+- Moscou é maior do que Sochi. **Москва больше, чем Сочи.**
+- Ele é tão alto quanto eu. **Он такой же высокий, как я.**
 
 # Exercícios
 

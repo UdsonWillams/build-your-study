@@ -5,34 +5,60 @@ titulo: Registro informal
 
 # Registro informal
 
-Com amigos, o russo é coloquial e cheio de atalhos:
+**Registro** é o jeito de falar que combina com a situação. O informal é o jeito de falar com amigos, cheio de atalhos.
 
-| Formal | Informal |
-|---|---|
-| Здравствуйте! | Привет! / Здорово! |
-| спасибо | спасибо / спс |
-| извините | извини / прости |
-| что делаете? | чё делаешь? |
+- **Привет! Как дела?** Oi! Como vai?
+- **Ну, так себе.** Ah, mais ou menos.
+- **Пока! До встречи!** Tchau! Até mais!
 
-```
-Привет! Как дела?         Oi! Como vai?
-Ну, так себе.             Ah, mais ou menos.
-Пока! До встречи!         Tchau! Até mais!
-```
+## O mesmo recado, dos dois jeitos
 
-> 🎯 O informal usa **ты** (Módulo 2) e palavras coloquiais ("здорово", "чё"). Saber QUANDO usar é parte do C1.
+| Formal | Com amigos | Português |
+|---|---|---|
+| Здравствуйте! | Привет! / Здорово! | Olá! / Oi! / E aí! |
+| спасибо | спасибо / спс | obrigado / obg |
+| извините | извини / прости | desculpe / desculpa |
+| что делаете? | чё делаешь? | o que está fazendo? |
 
-## Aprofundando
+**Спс** só se usa em mensagem escrita, como o nosso "obg".
 
-A informalidade aparece também nas respostas curtas e nas formas de nome: entre amigos, Александр vira Саша, e Мария vira Маша. Com **ты**, o presente termina em -шь e o imperativo não leva -те.
+**Добрый день!** (boa tarde) e **До свидания!** (até logo) são mais formais que **Привет!** e **Пока!**.
 
-- Как жизнь? — Нормально. (Como vai a vida? — Normal.)
-- Саша, ты где? (Sacha, cadê você?)
-- Извини, я опоздал. (Desculpa, me atrasei.)
+> 💡 No cumprimento **здоро́во**, a parte forte é a do meio. É um "e aí" bem informal.
 
-Para duas ou mais pessoas, mesmo amigas, usa-se вы e o plural: извините, приходите.
+## Com amigo, use ты
 
-**Erro comum:** "Привет, как вы поживаете?" a um amigo próximo soa distante; o natural é "Привет, как ты?", porque привет já estabelece a relação de ты.
+A palavra **ты** é "você" para gente próxima. O resto da frase acompanha:
+
+- Что **ты делаешь**? O que você está fazendo?
+- **Извини**, я опоздал. Desculpa, me atrasei.
+- Саша, **ты** где? Sacha, cadê você?
+
+Compare com **вы**: **вы делаете**, **извините**.
+
+São dois amigos ou mais? Então é **вы** de novo, mesmo entre amigos: **извините** (desculpem), **приходите** (venham).
+
+## Respostas curtas
+
+- **Как жизнь?** Como vai a vida?
+- **Нормально.** Tudo normal.
+- **Так себе.** Mais ou menos.
+
+## Apelidos
+
+Quase todo nome russo tem uma forma para amigos:
+
+- **Александр** vira **Саша**.
+- **Мария** vira **Маша**.
+
+> ⚠️ Não misture os dois jeitos. Com um amigo próximo, "Привет, как вы поживаете?" soa distante. Diga **Привет, как ты?**
+
+## Para lembrar
+
+- Oi! Como vai? **Привет! Как дела?**
+- Mais ou menos. **Так себе.**
+- Desculpa, me atrasei. **Извини, я опоздал.**
+- Tchau! Até mais! **Пока! До встречи!**
 
 # Exercícios
 

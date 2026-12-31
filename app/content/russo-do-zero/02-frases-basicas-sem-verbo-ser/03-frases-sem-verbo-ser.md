@@ -5,45 +5,44 @@ titulo: Frases sem o verbo "ser/estar"
 
 # Frases sem o verbo "ser/estar"
 
-No **presente**, o russo **não usa** o verbo "ser/estar" (быть) — a frase simplesmente junta sujeito e predicado:
+Compare o russo com o português:
 
-```
-Я студент.        (ya student — Eu [sou] estudante.)
-Она врач.         (ona vrach — Ela [é] médica.)
-Это книга.        (eto kniga — Isso [é] um livro.)
-```
+- **Я студент.** (Ya student.) Eu sou estudante.
+- **Она врач.** (Ona vrach.) Ela é médica.
+- **Это книга.** (Eto kniga.) Isto é um livro.
 
-Repare: não existe um "é"/"sou" no meio da frase! Isso é bem diferente do português e do inglês.
+Conte as palavras: em russo são só duas. É como dizer "eu estudante", "ela médica". O "sou" e o "é" não aparecem.
 
-## O travessão no lugar do verbo "ser"
+> 💡 O título fala em **verbo**. É a palavra que diz o que alguém faz (ler, comer). "Ser" e "estar" também entram nesse grupo.
 
-Quando os dois lados da frase são substantivos (não pronomes), a língua escrita costuma marcar essa ausência de verbo com um travessão:
+## A regra
 
-```
-Москва — столица России.     Moscou é a capital da Rússia.
-```
+Quando você fala de agora, junte as duas partes e pronto. Não ponha nada no lugar do "é":
 
-> ⚠️ O verbo "быть" existe (você vai usá-lo no passado e no futuro, no Módulo 10), só não aparece no **presente**.
+- **Он врач.** (On vrach.) Ele é médico.
+- **Это окно.** (Eto okno.) Isto é uma janela.
 
-## Explicação consolidada
+Existe em russo a palavra **быть** (byt'), que é "ser" ou "estar". Você vai usá-la para falar do passado e do futuro, no Módulo 10. No presente, ela normalmente não aparece.
 
-No presente, a cópula быть normalmente não aparece. O russo coloca sujeito e predicado lado a lado; quando ambos são substantivos, um travessão pode marcar a relação na escrita, sem representar uma palavra pronunciada.
+> ⚠️ Talvez você encontre a palavra **есть** (yest') e pense que ela é o nosso "é". Não a ponha nessas frases. Diga **Я студент**, e não "Я есть студент".
 
-## Exemplos guiados
+## O risco no lugar do "é"
 
-Он врач. (On vrach.) — Ele é médico.
-Это окно. (Eto okno.) — Isto é uma janela.
-Москва — столица России. (Moskva — stolitsa Rossii.) — Moscou é a capital da Rússia.
+Na escrita, às vezes aparece um risco comprido:
 
-## Erros comuns
+- **Москва — столица России.** (Moskva — stolitsa Rossii.) Moscou é a capital da Rússia.
 
-- Inserir есть em toda frase no presente: Я есть студент não é a forma neutra ensinada aqui.
-- Usar o travessão como se fosse obrigatório na fala; ele é principalmente uma marca de escrita.
-- Concluir que быть não existe; ele reaparece no passado e no futuro.
+Esse risco se chama **travessão**. Ele costuma aparecer quando os dois lados são palavras que dão nome a uma coisa, pessoa ou lugar (**substantivos**), como "Moscou" e "capital".
 
-## Resumo prático
+Com palavrinhas como **я**, **он** e **это**, normalmente não se usa: **Он врач**.
 
-No presente, use sujeito + predicado e omita быть. Use o travessão apenas como recurso de pontuação quando a escrita pedir.
+O travessão é só da escrita. Ele não é uma palavra, e ninguém o pronuncia.
+
+## Para lembrar
+
+- Eu sou estudante: **Я студент.**
+- Isto é um livro: **Это книга.**
+- Moscou é a capital da Rússia: **Москва — столица России.**
 
 # Exercícios
 

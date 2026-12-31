@@ -5,46 +5,51 @@ titulo: Verbos comuns da rotina
 
 # Verbos comuns da rotina
 
-Verbos que você vai usar todos os dias, nas duas conjugações:
+Estas são ações do dia a dia. Na primeira coluna está a palavra como no dicionário. Na última, a forma para dizer "eu":
 
-| Infinitivo | Significado | 1ª pessoa (я) |
+| No dicionário | Português | Eu |
 |---|---|---|
-| работать | trabalhar | работаю |
-| жить | morar / viver | живу |
-| понимать | entender | понимаю |
-| любить | amar / gostar | люблю |
-| хотеть | querer | хочу |
-| знать | saber | знаю |
+| работать | trabalhar | я работаю |
+| жить | morar, viver | я живу |
+| понимать | entender | я понимаю |
+| любить | amar, gostar | я люблю |
+| хотеть | querer | я хочу |
+| знать | saber | я знаю |
 
-## Exemplos
+Palavras que dizem o que alguém faz são os **verbos**. A forma do dicionário é o **infinitivo**.
 
-```
-Я живу в Бразилии.        Eu moro no Brasil. (в + Бразилии = Preposicional, M4/M5)
-Я понимаю по-русски.     Eu entendo russo.
-Я люблю музыку.          Eu gosto de música. (музыку = Acusativo, M4)
-```
+> ⚠️ Não diga "я жить". Seria como dizer "eu morar". Use a forma da última coluna: **я живу**.
 
-> 🎯 Observe a espiral: "я живу в Бразилии" (Preposicional) e "я люблю музыку" (Acusativo) — os casos do Módulo 4 em verbos da rotina.
+## Morar
 
-## Explicação consolidada
+- Я **живу** в Бразилии. Eu moro no Brasil.
+- Я **работаю** дома. Eu trabalho em casa.
 
-Os verbos da rotina combinam conjugação, vocabulário e casos. Жить costuma aparecer com lugar, любить com objeto direto e понимать com a expressão по-русски.
+**В Бразилии** responde "onde?" (**preposicional**). Se fosse "para o Brasil", seria **в Бразилию**.
 
-## Exemplos guiados
+O verbo **жить** muda assim: я **живу** (eu moro), ты **живёшь** (você mora), они **живут** (eles moram).
 
-Я живу в Бразилии. — Eu moro no Brasil.
-Я понимаю по-русски. — Eu entendo russo.
-Я люблю музыку. — Eu gosto de música.
+## Gostar
 
-## Erros comuns
+- Я **люблю** музыку. Eu gosto de música.
 
-- Usar я жить em vez da forma conjugada я живу.
-- Trocar в Бразилии por в Бразилию quando a ideia é morar, não ir para lá.
-- Confundir знаю, saber um fato, com понимаю, entender.
+A música é o que recebe a ação: eu amo o quê? Por isso **музыка** vira **музыку**. Esse papel se chama **acusativo**.
 
-## Resumo prático
+## Entender e saber
 
-Conjugue o verbo antes de escolher o complemento. Para local estático use в + forma de lugar; para objeto direto, reconheça o Acusativo.
+- Я **понимаю** по-русски. Eu entendo russo.
+- Я **знаю** русский. Eu sei russo.
+
+**Понимаю** é entender o que alguém diz. **Знаю** é saber, ter a informação.
+
+> 💡 Repare na diferença: depois de **понимаю** usamos **по-русски**. Depois de **знаю**, usamos **русский**.
+
+## Para lembrar
+
+- Я **живу** в Бразилии. Eu moro no Brasil.
+- Я **люблю** музыку. Eu gosto de música.
+- Я **понимаю** по-русски. Eu entendo russo.
+- Я **знаю**. Eu sei.
 
 # Exercícios
 

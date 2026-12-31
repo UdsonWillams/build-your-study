@@ -5,6 +5,14 @@ titulo: Compras
 
 # Compras
 
+Na loja, a pergunta mais útil é esta:
+
+- **Сколько стоит это?** Quanto custa isso?
+
+Você também vai ouvir **Сколько это стоит?** O sentido é o mesmo.
+
+## Palavras da loja
+
 | Russo | Português |
 |---|---|
 | сколько стоит...? | quanto custa...? |
@@ -14,35 +22,44 @@ titulo: Compras
 | дорого | caro |
 | дёшево | barato |
 
-## Exemplos
+Para comentar o preço:
 
-```
-Сколько стоит это?        Quanto custa isso?
-Я хочу купить хлеб.       Eu quero comprar pão. (хлеб = Acusativo)
-Это дорого!               Isto é caro!
-```
+- **Это дорого!** Isto é caro!
+- **Это дёшево.** Isto é barato.
 
-> 🎯 Atenção ao caso: "купить ___" (objeto direto) exige o **Acusativo**: "Я хочу купить хлеб", "купить книгу".
+## Dizer o que você quer comprar
 
-## Explicação consolidada
+Comece com **я хочу купить** (eu quero comprar) e diga a coisa:
 
-Em compras, o objeto de купить e покупать recebe a ação. Para substantivos femininos em -а, o Acusativo costuma aparecer em -у: книга → книгу.
+- Я хочу купить **хлеб**. Eu quero comprar pão.
+- Я хочу купить **книгу**. Eu quero comprar um livro.
+- Я хочу купить **воду**. Eu quero comprar água.
 
-## Exemplos guiados
+Olhe bem para essas palavras. No dicionário, elas são assim:
 
-Я покупаю книгу. — Eu compro um livro.
-Я хочу купить воду. — Eu quero comprar água.
-Это дёшево. — Isto é barato.
+- pão: **хлеб**. Na frase: **хлеб**. Não mudou.
+- livro: **книга**. Na frase: **книгу**. Mudou.
+- água: **вода**. Na frase: **воду**. Mudou.
 
-## Erros comuns
+Quando a palavra termina em **а**, como livro e água, esse **а** dá lugar a **у** na hora de dizer o que você compra.
 
-- Usar книга depois de покупаю; o objeto feminino comum passa a книгу.
-- Confundir дорого, caro, com дёшево, barato.
-- Usar купить sem objeto quando a tarefa pede uma compra concreta.
+> 💡 A coisa comprada responde à pergunta "o quê?". Nas aulas, essa forma da palavra se chama **Acusativo**.
 
-## Resumo prático
+## Quero comprar ou estou comprando
 
-Use Сколько стоит...? para perguntar preço e flexione o objeto direto conforme a regra já estudada ou a forma memorizada.
+- Я **хочу купить** книгу. Eu quero comprar um livro.
+- Я **покупаю** книгу. Eu compro um livro.
+
+O livro fica igual nas duas: **книгу**.
+
+> ⚠️ Não diga "я покупаю книга". Depois de comprar, use **книгу**.
+
+## Para lembrar
+
+- Quanto custa isso? **Сколько стоит это?**
+- Isto é caro. Isto é barato. **Это дорого. Это дёшево.**
+- Eu quero comprar pão. **Я хочу купить хлеб.**
+- Eu compro um livro. **Я покупаю книгу.**
 
 # Exercícios
 

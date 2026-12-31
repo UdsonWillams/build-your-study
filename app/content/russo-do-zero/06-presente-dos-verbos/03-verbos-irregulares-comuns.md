@@ -5,60 +5,58 @@ titulo: Verbos irregulares comuns
 
 # Verbos irregulares comuns
 
-Alguns verbos muito usados fogem das duas conjugações regulares — vale decorar de cor.
+Em português, "eu vou" não se parece com "ir". Ninguém explica por quê, a gente só aprende. Em russo também há **verbos** (palavras que dizem o que alguém faz) que fogem do modelo. Eles se chamam **irregulares**.
 
-## хотеть (querer) — mistura as duas conjugações!
+São três, e você vai usar todos os dias. Aprenda primeiro as frases. As tabelas são para consulta.
 
-| Pessoa | хотеть |
+## 1. Querer: хотеть
+
+- Я **хочу** есть. Eu quero comer.
+- Она **хочет** кофе. Ela quer café.
+
+| Um só | Mais de um |
 |---|---|
-| я | хочу |
-| ты | хочешь |
-| он/она | хочет |
-| мы | хотим |
-| вы | хотите |
-| они | хотят |
+| я хочу (eu quero) | мы хотим (nós queremos) |
+| ты хочешь (você quer) | вы хотите (vocês querem) |
+| он / она хочет (ele / ela quer) | они хотят (eles querem) |
 
-## идти (ir, a pé, agora)
+A coluna da esquerda tem **ч** e segue a 1ª conjugação. A da direita tem **т** e segue a 2ª. É uma mistura dos dois modelos.
 
-| Pessoa | идти |
+Repare que se diz **хочу**, e não "хочую".
+
+## 2. Ir a pé, agora: идти
+
+- Я **иду** домой. Eu vou para casa (a pé).
+- Мы **идём** домой. Nós vamos para casa (a pé).
+
+| Um só | Mais de um |
 |---|---|
-| я | иду |
-| ты | идёшь |
-| он/она | идёт |
-| мы | идём |
-| вы | идёте |
-| они | идут |
+| я иду (eu vou) | мы идём (nós vamos) |
+| ты идёшь (você vai) | вы идёте (vocês vão) |
+| он / она идёт (ele / ela vai) | они идут (eles vão) |
 
-## есть (comer) — outro irregular comum
+> ⚠️ **Идти** é ir a pé. Para ir de carro ou de ônibus, o russo usa outro verbo: **ехать**.
 
-```
-я ем        eu como
-ты ешь      você come
-он ест      ele come
-мы едим     nós comemos
-вы едите    vocês comem
-они едят    eles comem
-```
+## 3. Comer: есть
 
-## Explicação consolidada
+- Ты **ешь**. Você come.
+- Мы **едим** суп. Nós comemos sopa.
 
-Хотеть, идти e есть são frequentes e não devem ser forçados nos modelos regulares. A forma precisa ser recuperada como vocabulário conjugado, especialmente em quero, vou e como.
+| Um só | Mais de um |
+|---|---|
+| я ем (eu como) | мы едим (nós comemos) |
+| ты ешь (você come) | вы едите (vocês comem) |
+| он / она ест (ele / ela come) | они едят (eles comem) |
 
-## Exemplos guiados
+> 💡 Este **есть** (comer) se escreve igual ao de **у меня есть** (eu tenho). São duas palavras diferentes, e a frase mostra qual é.
 
-Я хочу есть. — Eu quero comer.
-Я иду домой. — Eu vou para casa a pé.
-Ты ешь. — Você come.
+> 🎯 Os exercícios falam em "1ª pessoa". É só a forma de **я** (eu): **хочу, иду, ем**.
 
-## Erros comuns
+## Para lembrar
 
-- Formar хочую ou идю seguindo uma regra inexistente.
-- Confundir иду, movimento a pé agora, com uma forma de ехать, ir de veículo.
-- Usar ем com ты; o presente de есть é ты ешь.
-
-## Resumo prático
-
-Memorize as formas de alta frequência em frases inteiras: хочу, иду e ем/ешь/ест.
+- Я **хочу** кофе. Eu quero café.
+- Я **иду** домой. Eu vou para casa.
+- Я **ем**, ты **ешь**, он **ест**. Eu como, você come, ele come.
 
 # Exercícios
 

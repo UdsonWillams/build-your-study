@@ -5,50 +5,57 @@ titulo: Usando o aspecto no passado
 
 # Usando o aspecto no passado
 
-A escolha do aspecto no passado muda o sentido da frase:
+Compare estas duas frases, as duas no passado:
 
-```
-Я писал письмо.          (imperfectivo) Eu escrevia/estava escrevendo uma carta. (processo, talvez não terminou)
-Я написал письмо.        (perfectivo)   Eu escrevi a carta. (terminei, resultado pronto)
-```
+- Я **писал** письмо. Eu estava escrevendo uma carta. (talvez não terminei)
+- Я **написал** письмо. Eu escrevi a carta. (está pronta)
 
-Use **imperfectivo** quando quiser destacar:
-- Que a ação estava em andamento
-- Que a ação se repetiu várias vezes
-- Só o fato de que a ação aconteceu (sem focar no resultado)
+**Писал** mostra a ação acontecendo (**imperfectivo**, o filme). **Написал** mostra a ação pronta (**perfectivo**, a foto).
 
-Use **perfectivo** quando quiser destacar:
-- Que a ação foi concluída
-- Um resultado específico e único
+## Quando usar o filme
 
-## Aprofundamento guiado
+**Estava acontecendo:**
 
-No passado, os dois aspectos são possíveis. O imperfectivo constrói o pano de fundo, uma ação em curso ou um hábito; o perfectivo fecha um evento, apresenta uma mudança ou entrega um resultado. Em narrativas, essa alternância organiza a sequência sem exigir muitas palavras extras.
+- Она **писала** письмо. Ela estava escrevendo uma carta.
 
-### Quadro de decisão
+**Se repetia:**
 
-| Função na narrativa | Forma típica | Exemplo |
-|---|---|---|
-| Cenário/processo | imperfectivo | Я читал письмо |
-| Evento que interrompe | perfectivo | Друг позвонил |
-| Resultado alcançado | perfectivo | Я написал письмо |
-| Repetição/hábito passado | imperfectivo | Я часто читал |
+- В детстве я часто **читал**. Na infância eu lia com frequência.
+- Мы часто **читали** вместе. Nós líamos juntos com frequência.
 
-### Exemplos em contexto
+**Só conta que aconteceu:**
 
-```text
-Я писал письмо, когда зазвонил телефон. — Eu estava escrevendo uma carta quando o telefone tocou.
-Я написал письмо и отправил его. — Escrevi a carta e a enviei.
-В детстве я часто читал. — Na infância eu lia com frequência.
-```
+- Я **читал** эту книгу. Eu já li este livro.
 
-### Erro comum
+Nesta última, a pessoa diz que leu o livro em algum momento. Se terminou ou não, ela não está contando.
 
-Não traduza automaticamente todo perfectivo por “uma vez” nem todo imperfectivo por “não terminou”. O contexto pode apresentar uma sequência de eventos perfectivos ou um fato imperfectivo sem interesse pelo limite.
+## Quando usar a foto
 
-### Resumo
+**Terminou, está pronto:**
 
-Use imperfectivo para o filme da ação e perfectivo para o corte que marca o evento ou o resultado. Depois confira gênero e número da forma passada.
+- Я **сделал** работу. Eu fiz o trabalho. (com **делал**, seria "eu estava fazendo")
+- Я **написал** письмо за час. Eu escrevi a carta em uma hora.
+
+**Uma coisa depois da outra:**
+
+- Я **написал** письмо и **отправил** его. Eu escrevi a carta e a enviei.
+
+## Os dois na mesma frase
+
+Uma coisa estava acontecendo, e outra aconteceu no meio:
+
+- Я **писал** письмо, когда **зазвонил** телефон. Eu estava escrevendo uma carta quando o telefone tocou.
+- Когда я **вошёл**, он **писал** письмо. Quando eu entrei, ele estava escrevendo uma carta.
+
+O que estava em andamento é o filme. O que aconteceu de repente é a foto. O português faz igual: "estava escrevendo" e "tocou".
+
+> ⚠️ O filme não quer dizer sempre "não terminou". Ele só não fala do fim.
+
+## Para lembrar
+
+- Eu estava escrevendo uma carta. **Я писал письмо.**
+- Eu escrevi a carta, está pronta. **Я написал письмо.**
+- Eu lia com frequência. **Я часто читал.**
 
 # Exercícios
 

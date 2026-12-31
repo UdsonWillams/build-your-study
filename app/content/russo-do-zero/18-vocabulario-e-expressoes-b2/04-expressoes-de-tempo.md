@@ -5,53 +5,56 @@ titulo: Expressões de tempo e os casos
 
 # Expressões de tempo e os casos
 
-As expressões de tempo usam vários casos:
+Aqui estão os jeitos mais comuns de dizer **quando**. Cada um pede uma forma da palavra (**caso**), então aprenda a expressão inteira.
 
-| Expressão | Caso | Exemplo |
+## No dia e no mês
+
+- Я работаю **в понедельник**. Eu trabalho na segunda.
+- **в мае**: em maio
+
+A palavrinha é a mesma, **в**. Mas a forma muda:
+
+- com dia da semana, usamos a forma do **Acusativo**: **понедельник** fica igual
+- com mês, usamos a forma de "onde" (**Preposicional**): **май** vira **мае**
+
+> ⚠️ Não diga "в май" para "em maio". Com mês, é **в мае**.
+
+## Daqui a um tempo: через
+
+- Мы встретимся **через час**. Nós nos encontraremos daqui a uma hora.
+
+**Через** vem antes do tempo e fala do futuro.
+
+## Há um tempo: назад
+
+- Он уехал **год назад**. Ele partiu há um ano.
+- Я уехал **два года назад**. Eu parti há dois anos.
+
+**Назад** vem depois do tempo e fala do passado, do tempo que já correu. Funciona como o nosso "atrás": "um ano atrás".
+
+> 🎯 Olhe a posição: **через час** (daqui a uma hora), **час назад** (há uma hora). Nos dois, **час** está no Acusativo e não muda.
+
+## Do começo ao fim: с... до...
+
+- Мы работаем **с утра до вечера**. Trabalhamos de manhã até a noite.
+
+"Manhã" é **утро** e "noite" é **вечер**. Depois de **с** (desde) e **до** (até), viram **утра** e **вечера**. É a forma do **Genitivo**.
+
+## Para consultar
+
+| Expressão | Português | Caso |
 |---|---|---|
-| в + dia da semana (Acusativo) | Acusativo | в понедельник (na segunda) |
-| в + mês (Preposicional) | Preposicional | в мае (em maio) |
-| через + tempo (Acusativo) | Acusativo | через час (daqui a uma hora) |
-| tempo (Acusativo) + назад | Acusativo | год назад (há um ano) |
-| с утра до вечера | Genitivo | (de manhã até à noite) |
+| в понедельник | na segunda | Acusativo |
+| в мае | em maio | Preposicional |
+| через час | daqui a uma hora | Acusativo |
+| год назад | há um ano | Acusativo |
+| с утра до вечера | de manhã até a noite | Genitivo |
 
-```
-Я работаю в понедельник.     Eu trabalho na segunda. (в + понедельник = Acusativo)
-Мы встретимся через час.     Nós nos encontraremos daqui a uma hora.
-Он уехал год назад.          Ele partiu há um ano.
-```
+## Para lembrar
 
-> 🎯 Atenção ao caso: "в понедельник" (Acusativo), "в мае" (Preposicional), "с утра" (Genitivo) — as expressões de tempo são uma mini-espiral dos casos.
-
-## Aprofundamento guiado
-
-Expressões temporais reciclam casos já vistos e por isso são um ótimo teste de espiral. В понедельник trata o dia como ponto de agenda; в мае localiza no mês; через marca distância futura; назад mede distância passada; с... до... delimita intervalo.
-
-### Quadro de decisão
-
-| Expressão | Caso/estrutura | Sentido |
-|---|---|---|
-| в понедельник | Acusativo | na segunda |
-| в мае | Preposicional | em maio |
-| через час | Acusativo | daqui a uma hora |
-| год назад | forma de tempo | há um ano |
-| с утра до вечера | Genitivo após с/до | de manhã à noite |
-
-### Exemplos em contexto
-
-```text
-Мы встретимся через час. — Nós nos encontraremos daqui a uma hora.
-Я работаю в понедельник. — Trabalho na segunda-feira.
-Мы работаем с утра до вечера. — Trabalhamos da manhã à noite.
-```
-
-### Erro comum
-
-Não generalize в + Acusativo para todo tempo: в мае é Preposicional porque localiza a ação em um mês. A pergunta é agenda/duração/distância ou localização temporal.
-
-### Resumo
-
-Identifique o tipo de expressão, aplique a preposição e só então flexione a palavra temporal.
+- Na segunda: **в понедельник**. Em maio: **в мае**
+- Daqui a uma hora: **через час**
+- Há um ano: **год назад**
 
 # Exercícios
 

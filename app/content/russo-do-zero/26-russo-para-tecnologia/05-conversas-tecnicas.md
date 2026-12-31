@@ -5,29 +5,59 @@ titulo: Conversas técnicas
 
 # Conversas técnicas
 
-Para discutir tecnologia em russo:
+Perguntas e respostas de uma conversa entre desenvolvedores:
 
-```
-Как ты это реализовал?          Como você implementou isso? (это = Acusativo)
-Почему падает сервер?           Por que o servidor está caindo? (сервер = Nominativo)
-Какая архитектура у проекта?    Qual é a arquitetura do projeto? (у + проекта = Genitivo)
-Нам нужно увеличить скорость.   Precisamos aumentar a velocidade. (скорость = Acusativo)
+- **Как ты это реализовал?** Como você implementou isso?
+- **Почему падает сервер?** Por que o servidor está caindo?
+- **Какая архитектура у проекта?** Qual é a arquitetura do projeto?
+- **Мы используем микросервисы.** Nós usamos microsserviços.
+- **Это решение масштабируется.** Esta solução escala (cresce sem quebrar).
+- **Нам нужно увеличить скорость.** Precisamos aumentar a velocidade.
 
-Мы используем микросервисы.     Nós usamos microsserviços. (микросервисы = Acusativo)
-Это решение масштабируется.     Esta solução escala.
-```
+## Precisar: нужно
 
-> 🎯 Atenção ao caso: "у проекта" (Genitivo), "увеличить скорость" (Acusativo), "микросервисы" (Acusativo). A conversa técnica é a espiral completa em contexto real.
+Em **нам нужно**, quem precisa fica na forma de "para quem" (Dativo). É como dizer "para nós é necessário":
 
-## Aprofundando
+- мы: **Нам** нужно увеличить скорость. Precisamos aumentar a velocidade.
+- клиенты: **Клиентам** нужно обновить приложение. Os clientes precisam atualizar o aplicativo.
+- команда: **Команде** нужно тестировать. A equipe precisa testar.
+- наша команда: **Нашей команде** нужно тестировать. A nossa equipe precisa testar.
 
-Em **нужно** + infinitivo, quem precisa vai para o **Dativo**: **мне, нам, команде**. Nas perguntas no passado, o verbo concorda com o sujeito: **ты реализовал** (homem), **ты реализовала** (mulher), **вы реализовали** (formal ou plural).
+A ação vem como no dicionário (infinitivo): **увеличить**, **обновить**.
 
-- **Разработчику** нужно время. — O desenvolvedor precisa de tempo.
-- **Клиентам** нужно обновить приложение. — Os clientes precisam atualizar o aplicativo.
-- Как вы **решили** эту задачу? — Como o senhor resolveu essa tarefa?
+> ⚠️ "Команда нужно тестировать" está errado. Diga **Команде нужно тестировать**.
 
-**Erro comum:** "Команда нужно тестировать" está errado; o certo é "Команде нужно тестировать". A construção é impessoal: não há sujeito no Nominativo, e a pessoa que tem a necessidade fica no Dativo.
+Também dá para precisar de uma coisa: **Разработчику нужно время.** O desenvolvedor precisa de tempo.
+
+## Homem, mulher, "vocês"
+
+No passado, a ação combina com quem fez:
+
+- a um homem: Как **ты** это **реализовал**?
+- a uma mulher: Как **ты** это **реализовала**?
+- a várias pessoas ou com respeito: Как **вы** это **реализовали**?
+- Как **вы решили** эту задачу? Como o senhor resolveu essa tarefa?
+
+> 💡 Com **вы**, use sempre a forma de "vocês", mesmo falando com uma pessoa só.
+
+## O projeto tem, o servidor cai
+
+Para perguntar o que o projeto tem, use **у**. A palavra vai para o Genitivo:
+
+- проект: Какая архитектура **у проекта**? Qual é a arquitetura do projeto?
+- этот сервис: Какая база данных **у этого сервиса**? Qual é o banco de dados deste serviço?
+
+Em **Почему падает сервер?**, o servidor é quem cai (sujeito). Fica igual ao dicionário (Nominativo), mesmo no fim da frase:
+
+- Почему **сервер** снова не отвечает? Por que o servidor está sem responder de novo?
+
+Já em **увеличить скорость** e **используем микросервисы**, a coisa recebe a ação: é o "o quê" (Acusativo). Nestas duas palavras, ele é igual ao dicionário.
+
+## Para lembrar
+
+- Precisamos aumentar a velocidade. **Нам нужно увеличить скорость.**
+- Com respeito: **Как вы это реализовали?**
+- Do projeto: **у проекта**. Deste serviço: **у этого сервиса**.
 
 # Exercícios
 

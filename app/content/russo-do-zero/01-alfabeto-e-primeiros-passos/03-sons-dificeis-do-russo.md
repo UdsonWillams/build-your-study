@@ -5,44 +5,62 @@ titulo: Sons difíceis do russo
 
 # Sons difíceis do russo
 
-## O sinal mole (ь) e o sinal duro (ъ)
+São quatro coisas para aprender aqui. Não precisa decorar: ouça os exemplos e repita.
 
-Esses dois símbolos não têm som próprio — eles **alteram a pronúncia da consoante anterior**:
+## 1. O ь deixa o som mais macio
 
-- **ь** (sinal mole, мягкий знак): "amolece" (palataliza) a consoante anterior. Ex.: `мать` (mãe).
-- **ъ** (sinal duro, твёрдый знак): bem mais raro, mantém a consoante "dura" antes de uma vogal iotizada. Ex.: `объект` (objeto).
+A letra **ь** não tem som. Ela só muda a letra que vem antes, deixando o som mais macio.
 
-## Vogais que amolecem a consoante
+Pense no "n" de "Ana" e no "nh" de "Aninha". A língua encosta mais no céu da boca. O **ь** faz algo parecido.
 
-As vogais **я, ё, ю, е** são chamadas de **iotizadas**: no começo da palavra, depois de vogal e depois de ь ou ъ, elas têm um "i" na frente — "ia", "io", "iu", "ie". Junto com **и**, elas "amolecem" a consoante anterior. Já **а, о, у, э, ы** mantêm a consoante "dura". Exceções: **ж, ш, ц** são sempre duras, mesmo antes de и/е/ё (жить soa "jyt'"), e **ч, щ** são sempre moles. Isso é sutil no início — o ouvido vai se acostumando com a prática.
+- **мать** (mat'): mãe
+- **пять** (pyat'): cinco
 
-## O acento tônico (ударение)
+> 💡 O nome dele é **sinal mole**. Quando a aula falar em "amolecer" um som, é isto.
 
-O **acento tônico** pode cair em qualquer sílaba da palavra, e isso muda a pronúncia das vogais átonas (um "o" átono, por exemplo, costuma soar como "a"). Nos textos do dia a dia o acento não é marcado — por isso ouvir bastante é fundamental.
+## 2. O ъ faz uma pausinha
 
-Exemplo clássico: **молоко** (leite) tem o acento na última sílaba, então soa como "malakó" — o primeiro e o segundo "о" (átonos) viram um som de "a", e só o último "о" (tônico) soa como "o" de verdade.
+A letra **ъ** também não tem som, e é bem rara. Ela separa a letra de antes da letra de depois, como uma pausa bem curta.
 
-> ⚠️ Isso significa que ler uma palavra russa em voz alta letra por letra muitas vezes não dá a pronúncia certa — é preciso saber onde cai o acento. Além disso, no fim da palavra as consoantes sonoras ensurdecem: год soa "got", юг soa "yuk", хлеб soa "khlep".
+- **объект** (obyekt): objeto. Diga "ab", pausa, "iékt".
 
-## Explicação consolidada
+O nome dele é **sinal duro**.
 
-O sinal mole não é uma vogal: ele modifica a consoante anterior. O sinal duro separa uma consoante dura de uma vogal iotizada. Além disso, o acento tônico controla a pronúncia das vogais átonas, por isso a palavra escrita nem sempre revela sozinha o som.
+## 3. Quatro letras que começam com som de "i"
 
-## Exemplos guiados
+| Letra | Sozinha, soa como | Exemplo |
+|---|---|---|
+| я | ia | я (ya): eu |
+| ё | io | ёлка (yolka): pinheiro |
+| ю | iu | юг (yug): sul |
+| е | ie | есть (yest'): há, tem |
 
-Мать (mat') — mãe.
-Пять (pyat') — cinco.
-Молоко (moloko) — leite; o acento está na última sílaba.
+Quando vêm depois de letras como **т** ou **н**, elas fazem o mesmo que o **ь**: deixam o som macio. A letra **и** ("i") também faz isso.
 
-## Erros comuns
+> 💡 Nos exercícios, essas quatro letras são chamadas de **vogais iotizadas**. Quer dizer só "vogais que começam com som de i".
 
-- Pronunciar ь e ъ como se fossem vogais independentes.
-- Supor que todo о não acentuado mantém o mesmo som do о tônico.
-- Tratar я, ё, ю, е e и como simples vogais, ignorando a possível palatalização.
+## 4. A sílaba forte muda o som
 
-## Resumo prático
+Toda palavra tem um pedaço (**sílaba**) que a gente fala mais forte. Em "café", é o "fé". Nas aulas, essa força se chama **acento tônico**.
 
-Marque mentalmente o acento, observe os sinais e repita a palavra inteira. Não tente resolver a pronúncia apenas letra por letra.
+Em russo, o **о** só soa como "o" no pedaço forte. Fora dele, soa quase como "a".
+
+- **молоко** (moloko): leite. A sílaba forte é a última, então se diz "malakó".
+
+> ⚠️ O russo quase nunca marca a sílaba forte na escrita. Por isso, ouça toda palavra nova antes de repetir.
+
+## Um detalhe do fim da palavra
+
+No fim da palavra, algumas letras ficam mais secas:
+
+- **год** (god), ano: soa "got"
+- **хлеб** (khleb), pão: soa "khlep"
+
+## Para lembrar
+
+- **ь** amacia e **ъ** separa. Nenhum dos dois tem som.
+- **я, ё, ю, е** começam com som de "i".
+- **о** fora da sílaba forte soa quase como "a".
 
 # Exercícios
 

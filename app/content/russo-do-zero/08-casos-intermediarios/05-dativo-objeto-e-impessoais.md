@@ -5,60 +5,72 @@ titulo: Dativo: objeto indireto, gosto e necessidade
 
 # Dativo: objeto indireto, gosto e necessidade
 
-O **Dativo** marca o **objeto indireto** (para quem) e aparece em construções de gosto, necessidade e idade.
+Veja a palavra "irmã" em duas frases:
 
-## Terminações no Dativo (singular)
+- Это **сестра**. Esta é a irmã.
+- Я даю книгу **сестре**. Eu dou o livro para a irmã.
 
-| Gênero | Terminação | Exemplo |
+**Сестра** virou **сестре**. O final novo faz o trabalho do nosso "para a". A forma que responde "para quem?" se chama **Dativo**.
+
+> 💡 Quem recebe a coisa se chama **objeto indireto**. Na frase, é a irmã. Quem faz a ação, "eu", é o **sujeito**.
+
+## Escrever para alguém
+
+- **друг**: Он пишет **другу**. Ele escreve para o amigo.
+- **сестра**: Он пишет **сестре**. Ele escreve para a irmã.
+
+O amigo ganhou um **у**. Na irmã, o **а** deu lugar a **е**.
+
+## Gostar
+
+Em russo, você não diz "eu gosto". Diz algo como "a música me agrada":
+
+- **Мне нравится** музыка. Eu gosto de música.
+- **Мне нравятся** книги. Eu gosto de livros.
+
+**Мне** é "para mim". É por isso que não aparece **я**. E repare: com livros, que são mais de um, **нравится** vira **нравятся**, como "agrada" e "agradam".
+
+## Precisar
+
+- **Мне нужно** время. Eu preciso de tempo.
+
+É como "o tempo me é necessário". A palavra "necessário" combina com a coisa:
+
+- Мне **нужен** билет. Eu preciso de um bilhete. (ele)
+- Мне **нужна** книга. Eu preciso de um livro. (ela)
+- Мне **нужны** деньги. Eu preciso de dinheiro. (mais de um, em russo)
+
+## Dizer a idade
+
+- **Ей** двадцать лет. Ela tem vinte anos.
+
+## Duas palavrinhas de ligação (preposições): к e по
+
+- **к** (em direção a): Я иду **к врачу**. Eu vou ao médico.
+- **по** (por): Он говорит **по телефону**. Ele fala por telefone.
+
+> ⚠️ Para ir até uma pessoa, use **к**, nunca **в**.
+
+## Para consultar
+
+| Quem | Para quem | Português |
 |---|---|---|
-| Masculino/Neutro | -у/-ю | стол -> столу, окно -> окну |
-| Feminino (-а) | -е | сестра -> сестре |
+| я | мне | para mim |
+| ты | тебе | para você |
+| он, оно | ему | para ele |
+| она | ей | para ela |
+| мы | нам | para nós |
+| вы | вам | para vocês |
+| они | им | para eles |
 
-## Objeto indireto
+Com coisas é igual: **стол, столу** (mesa) e **окно, окну** (janela).
 
-```
-Я даю книгу сестре.      Eu dou o livro para a irmã. (сестре = Dativo)
-Он пишет другу.          Ele escreve para o amigo.
-```
+## Para lembrar
 
-## Construções com Dativo: нравится, нужно e idade
-
-```
-Мне нравится музыка.       Eu gosto de música.
-Мне нужно время.           Eu preciso de tempo.
-Ей двадцать лет.           Ela tem vinte anos.
-```
-
-## Preposições к (em direção a) e по (por/ao longo de)
-
-```
-Я иду к врачу.             Eu vou ao médico.
-Он говорит по телефону.    Ele fala por telefone.
-```
-
-## Pronomes no Dativo
-
-я -> мне, ты -> тебе, он/оно -> ему, она -> ей, мы -> нам, вы -> вам, они -> им
-
-## Explicação consolidada
-
-O Dativo singular usa com frequência -у/-ю no masculino e neutro e -е no feminino em -а. Além de destinatário, aparece com gostar, precisar, idade e movimento em direção a alguém ou lugar. Atenção: нужен/нужна/нужно/нужны concordam com a coisa necessária (мне нужен билет, мне нужна книга, мне нужно время, мне нужны деньги).
-
-## Exemplos guiados
-
-Я даю книгу сестре. — Eu dou o livro para a irmã.
-Мне нужно время. — Eu preciso de tempo.
-Я иду к врачу. — Eu vou ao médico.
-
-## Erros comuns
-
-- Usar сестра depois de даю; o destinatário é сестре.
-- Confundir к врачу, direção a uma pessoa, com в врача, uma combinação inadequada.
-- Fazer нравится concordar com "eu": o verbo concorda com aquilo de que se gosta, que é o sujeito (мне нравится музыка, мне нравятся книги).
-
-## Resumo prático
-
-Pergunte para quem, reconheça as construções com нравится, нужно e idade e observe к + Dativo. Memorize as terminações por gênero.
+- Eu dou o livro para a irmã. **Я даю книгу сестре.**
+- Eu gosto de música. **Мне нравится музыка.**
+- Eu preciso de tempo. **Мне нужно время.**
+- Eu vou ao médico. **Я иду к врачу.**
 
 # Exercícios
 

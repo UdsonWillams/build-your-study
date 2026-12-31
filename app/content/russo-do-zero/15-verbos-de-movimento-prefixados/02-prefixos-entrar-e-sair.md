@@ -5,47 +5,61 @@ titulo: Prefixos в- (entrar) e вы- (sair de dentro)
 
 # Prefixos в- (entrar) e вы- (sair de dentro)
 
-| Prefixo | Sentido | A pé | De veículo |
+Imagine a porta de uma sala:
+
+- Он **вошёл** в комнату. Ele entrou na sala.
+- Она **вышла** из комнаты. Ela saiu da sala.
+
+O pedacinho no começo da palavra (**prefixo**) mostra a direção: **в** é para dentro, **вы** é para fora.
+
+## A pé ou de veículo
+
+| Sentido | A pé | De veículo |
+|---|---|---|
+| entrar | войти | въехать |
+| sair de dentro | выйти | выехать |
+
+- Она **вышла** из магазина. Ela saiu da loja.
+- Мы **вышли** из здания. Saímos do prédio.
+- Машина **въехала** в гараж. O carro entrou na garagem.
+- Машина **выехала** из города. O carro saiu da cidade.
+
+> 💡 O prefixo **в** às vezes ganha um **о** para ficar mais fácil de falar: **войти, вошёл**. Por isso os exercícios escrevem **в(о)-**.
+
+## Entrou onde, saiu de onde
+
+Veja a palavra **комната** (sala, cômodo) mudar:
+
+- вошёл **в комнату**: entrou na sala. É para onde ele foi (**Acusativo**).
+- вышла **из комнаты**: saiu da sala. É de onde ela veio, a origem (**Genitivo**).
+
+> ⚠️ "Entrou na sala" não é "в комнате". Essa forma (**Preposicional**) é para quem já está lá dentro: Он **в комнате**. Ele está na sala.
+
+## Ele saiu: ушёл ou вышел?
+
+- Он **ушёл**. Ele foi embora.
+- Он **вышел** из магазина. Ele saiu da loja, passou de dentro para fora.
+
+## Uma vez ou sempre
+
+As palavras acima são de algo que aconteceu e terminou (perfectivo). Para o que se repete ou está acontecendo (imperfectivo), há outras:
+
+- entrar: **входить** (a pé), **въезжать** (de veículo)
+- sair: **выходить** (a pé), **выезжать** (de veículo)
+
+## Para consultar
+
+| Ação | Ele | Ela | Eles |
 |---|---|---|---|
-| в(о)- | entrar | войти | въехать |
-| вы- | sair de dentro | выйти | выехать |
+| entrar a pé | вошёл | вошла | вошли |
+| sair a pé | вышел | вышла | вышли |
+| entrar de veículo | въехал | въехала | въехали |
+| sair de veículo | выехал | выехала | выехали |
 
-```
-Он вошёл в комнату.        Ele entrou na sala. (в + комнату = Acusativo de direção)
-Она вышла из комнаты.      Ela saiu da sala. (из + комнаты = Genitivo de origem, M8)
-Машина выехала из города.  O carro saiu da cidade.
-```
+## Para lembrar
 
-> 🎯 Contraste clássico da espiral: **в + Acusativo** (para onde entrou) vs **из + Genitivo** (de onde saiu). Os dois casos de movimento de M8 em ação.
-
-## Aprofundamento guiado
-
-Войти/въехать focalizam entrada em um espaço; выйти/выехать focalizam saída de dentro. O par de casos é muito produtivo: в + Acusativo indica para dentro, из + Genitivo indica de dentro. O prefixo e a preposição formam uma unidade de sentido.
-
-### Quadro de decisão
-
-| Evento | A pé | De veículo | Complemento |
-|---|---|---|---|
-| entrar | войти | въехать | в комнату |
-| sair | выйти | выехать | из комнаты |
-| entrar repetidamente | входить | въезжать | em desenvolvimento |
-| sair repetidamente | выходить | выезжать | em desenvolvimento |
-
-### Exemplos em contexto
-
-```text
-Он вошёл в комнату. — Ele entrou na sala.
-Она вышла из магазина. — Ela saiu da loja.
-Машина въехала в гараж. — O carro entrou na garagem.
-```
-
-### Erro comum
-
-Não use в комнате para “entrou na sala”: essa forma é localização. Para o evento de entrada, в комнату exige Acusativo; para sair de dentro, из комнаты exige Genitivo.
-
-### Resumo
-
-Pergunte para onde ou de onde, escolha a preposição correspondente e só então flexione o lugar.
+- Ele entrou na sala. **Он вошёл в комнату.**
+- Ela saiu da sala. **Она вышла из комнаты.**
 
 # Exercícios
 

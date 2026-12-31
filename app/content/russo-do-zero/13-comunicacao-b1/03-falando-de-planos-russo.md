@@ -5,45 +5,58 @@ titulo: Falando de planos
 
 # Falando de planos
 
-Para falar do futuro (Módulo 10), escolha entre futuro composto (processo) e simples (resultado):
+Três jeitos de contar um plano:
 
-```
-Я буду работать в Москве.      Eu vou trabalhar em Moscou. (futuro composto, imperfectivo)
-Я куплю машину.                Eu vou comprar um carro. (futuro simples, perfectivo, resultado)
-Я хочу поехать в Россию.       Eu quero viajar para a Rússia. (хочу + perfectivo infinitivo)
-```
+- Я **буду работать** в Москве. Eu vou trabalhar em Moscou.
+- Я **куплю** машину. Eu vou comprar um carro.
+- Я **хочу поехать** в Россию. Eu quero viajar para a Rússia.
 
-> 🎯 Atenção ao caso: "работать в Москве" (Preposicional), "поехать в Россию" (Acusativo de direção). Planos = futuro + casos.
+Vamos ver um de cada vez.
 
-## Aprofundamento guiado
+## Uma atividade: буду + ação
 
-Planos combinam intenção, futuro e destino. Буду работать apresenta uma atividade futura; куплю ou поеду apresenta um resultado/viagem planejada como evento. O infinitivo perfectivo depois de хочу costuma projetar uma ação concluída ou uma ida específica.
+- Я **буду работать** в Москве. Eu vou trabalhar em Moscou.
+- Мы **будем изучать** русский. Nós vamos estudar russo.
 
-### Quadro de decisão
+É parecido com o nosso "vou trabalhar". Fala da atividade, sem dizer que ela vai ficar pronta (imperfectivo). Como são duas palavras, o nome é **futuro composto**.
 
-| Intenção | Forma | Exemplo |
-|---|---|---|
-| atividade futura | буду + imperfectivo | буду работать |
-| resultado pontual | perfectivo futuro | куплю машину |
-| viagem pretendida | perfectivo infinitivo | хочу поехать |
-| destino | в + Acusativo | в Россию |
-| local de trabalho | в + Preposicional | в Москве |
+**Буду** muda conforme quem faz: **я буду**, **ты будешь**, **он будет**, **мы будем**, **вы будете**, **они будут**.
 
-### Exemplos em contexto
+## Um resultado: uma palavra só
 
-```text
-Я буду работать в Москве. — Vou trabalhar em Moscou.
-Я хочу поехать в Россию. — Quero viajar para a Rússia.
-Я куплю билет завтра. — Comprarei a passagem amanhã.
-```
+- Я **куплю** билет завтра. Vou comprar a passagem amanhã.
+- Я **поеду** в Петербург летом. Vou viajar para São Petersburgo no verão.
 
-### Erro comum
+A compra vai ficar feita. A palavra é da ação completa (perfectivo) e já é futuro sozinha: **futuro simples**.
 
-Não use o mesmo caso em в Москве e в Россию: permanência pede Preposicional, destino pede Acusativo. Também evite *буду купить; o futuro composto só aceita imperfectivo.
+> ⚠️ Não junte **буду** com uma ação completa. "Буду купить" não existe. Diga **куплю**.
 
-### Resumo
+## Uma vontade: хочу + ação
 
-Separe local e destino, identifique atividade versus resultado e escolha o aspecto antes de formar o futuro.
+- Я **хочу поехать** в Россию. Quero viajar para a Rússia.
+
+Depois de **хочу** (quero), a ação vem como no dicionário (infinitivo). Para uma viagem específica, use **поехать**.
+
+## Em Moscou ou para Moscou?
+
+- **Onde?** Я буду работать **в Москве**. Vou trabalhar em Moscou.
+- **Para onde?** Я поеду **в Москву**. Vou viajar para Moscou.
+
+A primeira forma, de estar no lugar, é o **Preposicional**. A segunda, de ir até o lugar, é o **Acusativo**. "Rússia" faz igual: я хочу поехать **в Россию**.
+
+## Quando
+
+- **завтра**: amanhã
+- **летом**: no verão
+- **в следующем году**: no ano que vem
+
+В следующем году я **буду работать** в Москве. No ano que vem, vou trabalhar em Moscou.
+
+## Para lembrar
+
+- Atividade: **Я буду работать в Москве.**
+- Resultado: **Я куплю машину.**
+- Vontade: **Я хочу поехать в Россию.**
 
 # Exercícios
 

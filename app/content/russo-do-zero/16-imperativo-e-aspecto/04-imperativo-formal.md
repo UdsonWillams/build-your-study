@@ -5,51 +5,54 @@ titulo: Imperativo formal (вы) e polidez
 
 # Imperativo formal (вы) e polidez
 
-Para ser educado, use a forma **вы** (-те) e acrescente "пожалуйста":
+Você está na rua e quer perguntar a um desconhecido:
 
-| Informal | Formal (вы) | Sentido |
+- **Скажите, пожалуйста**, где вокзал? Diga-me, por favor, onde fica a estação?
+
+Há duas coisas educadas aí: **скажите** acaba em **-те**, e **пожалуйста** é "por favor".
+
+> 💡 A forma de pedir ou dar ordem se chama **imperativo**. A forma com **-те** é a de **вы**. Serve para tratar uma pessoa com respeito e também para falar com várias.
+
+## Do informal para o formal
+
+| Para um amigo | Formal | Português |
 |---|---|---|
 | Скажи! | Скажите! | Diga! |
 | Подожди! | Подождите! | Espere! |
 | Помоги! | Помогите! | Ajude! |
 | Скажи, пожалуйста! | Скажите, пожалуйста! | Diga, por favor! |
 
-```
-Скажите, пожалуйста, где вокзал?     Diga-me, por favor, onde fica a estação?
-Подождите, пожалуйста!               Espere, por favor!
-Помогите мне, пожалуйста!            Ajude-me, por favor! (мне = Dativo, M8)
-```
+**Пожалуйста** suaviza, mas não troca uma forma pela outra. Com um desconhecido, diga **подождите**, mesmo que já tenha dito "por favor".
 
-> 🎯 Atenção ao caso: "Помогите ___" (мне) e "Скажите ___" (мне) exigem o **Dativo** — a espiral dos casos em pedidos educados.
+## A quem você pede: мне
 
-## Aprofundamento guiado
+- **Помогите мне**, пожалуйста! Ajude-me, por favor!
+- **Скажите мне**. Diga-me.
+- **Дайте мне** воды. Dê-me água.
 
-Вы no imperativo serve tanto ao plural quanto à distância/polidez com uma pessoa. Пожалуйста suaviza, mas não substitui a concordância. Verbos de ajuda, dizer e dar também recuperam os casos do curso: помочь мне, сказать мне, дать мне воды.
+Nos três, "me" é **мне**. É a forma de "para mim", que responde "para quem?" (**Dativo**).
 
-### Quadro de decisão
+> ⚠️ Em português, "me" é igual em "me ajude" e "me viu". Em russo, não: **Помогите мне**, mas **он видит меня** (ele me vê). Com ajudar, dizer e dar, use **мне**.
 
-| Pedido | Forma-alvo | Caso importante |
-|---|---|---|
-| diga-me | Скажите мне | мне = Dativo |
-| ajude-me | Помогите мне | мне = Dativo |
-| dê-me água | Дайте мне воды | воды = Genitivo de quantidade |
-| espere | Подождите | вы formal/plural |
+## Um pouco de água: воды
 
-### Exemplos em contexto
+Água é **вода**. Mas para pedir água, sem dizer quanto, a palavra vira **воды**:
 
-```text
-Подождите, пожалуйста. — Aguarde, por favor.
-Помогите мне, пожалуйста. — Ajude-me, por favor.
-Скажите, пожалуйста, ещё раз. — Diga, por favor, mais uma vez.
-```
+- Дайте мне **воды**. Dê-me (um pouco de) água.
 
-### Erro comum
+É a forma do **Genitivo**. Aqui, ela se chama **Genitivo de quantidade**, porque quer dizer "um pouco de".
 
-Não use меня para o beneficiário de ajudar nem água no Nominativo quando a quantidade é indefinida. A polidez não elimina a regência do verbo.
+## Frases para usar já
 
-### Resumo
+- Подождите, пожалуйста. Aguarde, por favor.
+- Помогите мне, пожалуйста. Ajude-me, por favor.
+- Скажите, пожалуйста, ещё раз. Diga, por favor, mais uma vez.
 
-Use o imperativo de вы em situações formais, acrescente пожалуйста conforme o tom e revise cada complemento pelo caso que o verbo exige.
+## Para lembrar
+
+- Onde fica a estação? **Скажите, пожалуйста, где вокзал?**
+- Ajude-me, por favor! **Помогите мне, пожалуйста!**
+- Dê-me água. **Дайте мне воды.**
 
 # Exercícios
 

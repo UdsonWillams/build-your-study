@@ -5,50 +5,58 @@ titulo: Plural básico
 
 # Plural básico
 
-A regra geral: substantivos masculinos e femininos terminados em consoante, -й, -ь ou -а/-я trocam para **-ы** ou **-и** no plural:
+**Plural** é só falar de mais de um: uma mesa, duas mesas.
 
-| Singular | Plural | Regra |
-|---|---|---|
-| стол (mesa) | столы | consoante -> +ы |
-| студент (estudante) | студенты | consoante -> +ы |
-| мама (mãe) | мамы | -а -> -ы |
-| книга (livro) | книги | -а -> -и (depois de г, к, х, ш, ж, ч, щ sempre -и) |
-| неделя (semana) | недели | -я -> -и |
-| словарь (dicionário) | словари | -ь -> -и |
-| музей (museu) | музеи | -й -> -и |
+Em português, a gente põe um "s" no fim. Em russo não existe esse "s". O que muda é o som do final da palavra.
 
-Substantivos neutros (-о/-е) trocam para **-а/-я**:
+Vamos por partes, um tipo de palavra de cada vez.
 
-| Singular | Plural |
-|---|---|
-| окно (janela) | окна |
-| море (mar) | моря |
+## 1. O mais comum: termina em "y"
 
-## Por que às vezes é -ы e às vezes é -и
+Leia em voz alta e repare no final:
 
-A troca por **-и** em vez de **-ы** acontece depois de sete consoantes específicas (г, к, х, ш, ж, ч, щ) — regra de ortografia do russo que vale para vários outros sufixos, não só o plural. Vale memorizar essas sete letras como um grupo.
+- **стол** (stol): mesa. **столы** (stoly): mesas
+- **студент** (student): estudante. **студенты** (studenty): estudantes
+- **мама** (mama): mãe. **мамы** (mamy): mães
 
-> 💡 Assim como em português, existem exceções (друг -> друзья, "amigo -> amigos") — mas essa regra cobre a maioria dos casos no início.
+Percebeu? No plural, todas terminam com o mesmo som: **ы**.
 
-## Explicação consolidada
+> 💡 Em "мама", o "a" do final sai e o **ы** entra no lugar. Em "стол", é só acrescentar.
 
-O plural depende da terminação e da ortografia da consoante anterior. Masculinos e femininos costumam formar -ы/-и; neutros em -о/-е costumam formar -а/-я. A escolha entre -ы e -и não é livre.
+## 2. Às vezes, termina em "i"
 
-## Exemplos guiados
+Algumas palavras usam **и** no lugar de **ы**. É o nosso "i" de "vida":
 
-Столы. (Stoly.) — Mesas.
-Книги. (Knigi.) — Livros.
-Окна. (Okna.) — Janelas.
+- **книга** (kniga): livro. **книги** (knigi): livros
+- **неделя** (nedelya): semana. **недели** (nedeli): semanas
+- **словарь** (slovar'): dicionário. **словари** (slovari): dicionários
 
-## Erros comuns
+Por enquanto, aprenda cada uma com o seu plural, como um par.
 
-- Escrever -ы depois de г, к, х, ш, ж, ч ou щ; a ortografia exige -и.
-- Usar -ы em substantivos neutros como окно, que forma окна.
-- Tratar toda forma plural como previsível; palavras frequentes como друг têm plural irregular.
+## 3. Janela e mar: termina em "a"
 
-## Resumo prático
+As palavras que terminam em **о** ou **е** fazem o plural com som de "a":
 
-Identifique a terminação do singular, aplique a regra de gênero e confira a consoante anterior. Depois, leia o plural em voz alta.
+- **окно** (okno): janela. **окна** (okna): janelas
+- **море** (more): mar. **моря** (morya): mares
+
+## Uma regrinha que ajuda a escrever
+
+Por que é "книги" e não "книгы"? Porque o russo nunca escreve **ы** depois destas sete letras:
+
+**г, к, х, ш, ж, ч, щ**
+
+Depois delas, vem sempre **и**. Não precisa decorar hoje. Volte aqui quando tiver dúvida.
+
+> ⚠️ Algumas palavras fogem da regra, como em qualquer língua: **друг** (drug), amigo, vira **друзья** (druz'ya), amigos.
+
+## Para lembrar
+
+- mesa, mesas: **стол, столы**
+- livro, livros: **книга, книги**
+- janela, janelas: **окно, окна**
+
+Sabendo estes três pares, você já tem o modelo para quase todas as outras palavras.
 
 # Exercícios
 

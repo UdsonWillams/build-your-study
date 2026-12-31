@@ -5,29 +5,58 @@ titulo: Entrevistas de emprego
 
 # Entrevistas de emprego
 
-Frases para entrevista em russo:
+A entrevista quase sempre começa com este pedido:
 
-```
-Расскажите о себе.            Conte sobre você. (о + себе = Preposicional)
-Мой опыт работы — пять лет.   Minha experiência de trabalho é de cinco anos.
-Я умею работать в команде.    Eu sei trabalhar em equipe. (в + команде = Preposicional)
-Меня интересует эта должность.  Estou interessado nesta posição. (меня = Acusativo)
+- **Расскажите о себе.** Conte sobre você.
 
-Мой главный навык — программирование.
-Minha principal habilidade é a programação.
-```
+E você pode responder com frases como estas:
 
-> 🎯 Atenção ao caso: "о себе" (Preposicional), "в команде" (Preposicional), "меня интересует" (Acusativo: a vaga é o sujeito e меня, o objeto). A entrevista é um teste de casos!
+- **Мой опыт работы — пять лет.** Minha experiência de trabalho é de cinco anos.
+- **Мой главный навык — программирование.** Minha principal habilidade é a programação.
+- **Я умею работать в команде.** Eu sei trabalhar em equipe.
+- **Я хотел бы работать в вашей компании.** Gostaria de trabalhar na sua empresa. Mulher diz **хотела бы**.
 
-## Aprofundando
+**О себе** (sobre você) e **в команде** (em equipe) estão na forma de "sobre o quê" e "onde" (Preposicional).
 
-Depois de números, "ano" muda de forma: **один год**, **два, три, четыре года**, **пять лет** (também de onze a catorze: **двенадцать лет**). O cargo que você ocupa ou quer ocupar vai para o **Instrumental**, sem preposição. Já em "меня интересует", o verbo concorda com aquilo que desperta o interesse.
+## Quantos anos
 
-- Я работаю **программистом**. — Trabalho como programador.
-- Я хочу стать **руководителем**. — Quero me tornar líder.
-- Меня интересуют **ваши задачи**. — Tenho interesse nas suas tarefas.
+A palavra "ano" muda conforme o número:
 
-**Erro comum:** "Мой опыт — пять года" está errado; o certo é "Мой опыт — пять лет", porque a partir de cinco usa-se o Genitivo plural, e "год" usa a forma "лет".
+- 1: **один год**, um ano
+- 2, 3, 4: **два, три, четыре года**, dois, três, quatro anos
+- 5 em diante: **пять лет**, cinco anos
+
+De 11 a 14, é sempre **лет**: **двенадцать лет**, doze anos.
+
+> ⚠️ "Пять года" está errado. O certo é **пять лет**.
+
+De 5 a 20, a palavra fica na forma de "de quantos" (Genitivo plural), e a de "ano" é especial: **лет**. Em 21, volta a **год**; de 22 a 24, a **года**.
+
+## Sua profissão
+
+- программист, programador: Я работаю **программистом**. Trabalho como programador.
+- руководитель, gestor: Я хочу стать **руководителем**. Quero me tornar gestor.
+
+O cargo que você tem ou quer ter vai para o Instrumental. O "como" do português não aparece.
+
+- Я два года работал **программистом**. Trabalhei dois anos como programador.
+
+## O que interessa você
+
+**Меня интересует эта должность** é como "esta vaga me interessa". A vaga é quem faz a ação. **Меня** é "me", a forma de quem recebe a ação (Acusativo).
+
+Com uma coisa, **интересует**. Com várias, **интересуют**:
+
+- Меня **интересует** эта должность. Tenho interesse nesta vaga.
+- Меня **интересуют** ваши задачи. Tenho interesse nas suas tarefas.
+- Меня **интересуют** проекты вашей компании. Tenho interesse nos projetos da sua empresa.
+
+## Para lembrar
+
+- Conte sobre você. **Расскажите о себе.**
+- Um ano, três anos, cinco anos: **один год, три года, пять лет**
+- Trabalho como programador. **Я работаю программистом.**
+- Tenho interesse nesta vaga. **Меня интересует эта должность.**
 
 # Exercícios
 

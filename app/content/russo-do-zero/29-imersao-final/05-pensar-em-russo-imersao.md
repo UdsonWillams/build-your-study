@@ -5,29 +5,40 @@ titulo: Pensar em russo (imersão)
 
 # Pensar em russo (imersão)
 
-Pensar em russo é o **sinal máximo** de fluência consolidada.
+- **Я стараюсь думать по-русски.** Eu me esforço para pensar em russo.
+
+Quando isso sai sem esforço, o russo já está firme em você. É o maior sinal de fluência.
 
 ## Como chegar lá
 
-- **Narre sua rotina** em russo (em pensamento ou voz baixa).
+- Narre sua rotina em russo, em pensamento ou em voz baixa.
 - Responda a si mesmo em russo.
-- Aos poucos, os sonhos também migram para o russo — um grande marco!
+- Aos poucos, até os sonhos podem vir em russo. É um grande marco.
 
-> 💡 Quando você **sonha** em russo, a imersão virou parte de você. Parabéns: este é o fim do curso, e o começo da autonomia.
+## Falar de sonhos
 
-## Aprofundando
+Em russo, o sonho "aparece para" você:
 
-Para falar de sonhos, o russo usa **сниться / присниться**: o sonho é o sujeito e quem sonha fica no Dativo. Quanto ao idioma, diz-se **говорить по-русски** ou **на русском языке**, mas **учить русский язык**, com objeto direto.
+- Мне часто **снится** море. Sonho muitas vezes com o mar.
+- Ему **приснилась** Москва. Ele sonhou com Moscou.
+- Вчера мне **приснился** странный сон. Ontem tive um sonho estranho.
+- Иногда мне даже **снятся** сны на русском. Às vezes até sonho em russo.
 
-- Мне часто **снится** море. — Sonho muitas vezes com o mar.
-- Ему **приснилась** Москва. — Ele sonhou com Moscou.
-- Я читаю **на русском**. — Leio em russo.
+No dicionário, são **сниться** (costuma aparecer) e **присниться** (apareceu uma vez). Quem sonha fica na forma do "para quem" (dativo): **мне, ему**. A palavra da ação combina com o sonho: **сон** é "ele", então **приснился**. **Москва** é "ela", então **приснилась**.
 
-**Erro comum:** "Я учу по-русски" está errado para dizer "estudo russo"; o certo é "Я учу русский язык". "По-русски" é um advérbio de modo e não funciona como objeto do verbo.
+## Quando usar cada "russo"
 
-## Na prática
+- Попробуй думать **по-русски**. Tente pensar em russo. (de que jeito)
+- Говорить **по-русски**. Falar russo. (de que jeito)
+- Я веду дневник **на русском языке**. Escrevo um diário em russo. (em que língua)
+- Я читаю **на русском**. Leio em russo. (o mesmo, mais curto)
+- Я уже пять лет учу **русский язык**. Estudo russo há cinco anos. (o que eu estudo)
 
-Uma conversa consigo mesmo para decidir algo. Pensar em russo é isto, e não recitar frases:
+> ⚠️ "Я учу по-русски" está errado para "estudo russo". O certo é **Я учу русский язык**.
+
+## Uma conversa consigo mesmo
+
+Pensar em russo é isto, e não recitar frases:
 
 | Em russo | Em português |
 |---|---|
@@ -37,7 +48,9 @@ Uma conversa consigo mesmo para decidir algo. Pensar em russo é isto, e não re
 | Если дождь начнётся, зайду в кафе. | Se começar a chover, entro num café. |
 | Решено: иду гулять! | Decidido: vou passear! |
 
-E, para fechar o curso, a frase-motivo do começo com novas peças. Se elas saem sem você parar para pensar no caso, a espiral funcionou:
+## A frase do começo do curso
+
+Ela volta aqui com peças novas. Se sair sem você parar para pensar nos finais, o curso funcionou:
 
 | Em russo | Em português |
 |---|---|
@@ -48,7 +61,19 @@ E, para fechar o curso, a frase-motivo do começo com novas peças. Se elas saem
 
 ## Treine agora
 
-Responda em pensamento, em russo: **Почему я начал учить русский? Что я уже умею? Что я хочу сделать дальше?** Volte a estas três perguntas daqui a um mês e compare as respostas.
+Responda em pensamento, em russo:
+
+- **Почему я начал учить русский?** Por que comecei a estudar russo?
+- **Что я уже умею?** O que já sei fazer?
+- **Что я хочу сделать дальше?** O que quero fazer a seguir?
+
+> 🎯 Volte a estas três perguntas daqui a um mês e compare as respostas. O curso termina aqui, e agora você segue por conta própria.
+
+## Para lembrar
+
+- Eu me esforço para pensar em russo. **Я стараюсь думать по-русски.**
+- Estudo russo. **Я учу русский язык.**
+- Tive um sonho estranho. **Мне приснился странный сон.**
 
 # Exercícios
 

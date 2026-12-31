@@ -5,36 +5,44 @@ titulo: Entendendo nuance
 
 # Entendendo nuance
 
-**Nuance** é a sutileza de significado — a diferença entre "нравится" e "обожать", ou entre "хорошо" e "отлично".
+Compare a força destas três frases:
 
-## Exemplos de nuance
+- **Мне нравится.** Eu gosto. (neutro)
+- **Я люблю это.** Eu amo isso. (forte)
+- **Я обожаю это.** Eu adoro isso. (muito forte)
 
-```
-Мне нравится.       Eu gosto. (neutro)
-Я люблю это.        Eu amo isso. (forte)
-Я обожаю это.       Eu adoro isso. (muito forte)
-```
+Essa diferença fina de sentido se chama **nuance**. Outro exemplo:
 
-```
-Всё хорошо.         Está tudo bem. (neutro)
-Всё отлично!        Está tudo ótimo! (entusiasmado)
-```
+- **Всё хорошо.** Está tudo bem. (neutro)
+- **Всё отлично!** Está tudo ótimo! (entusiasmado)
 
-> 💡 Captar nuance exige atenção ao **tom e ao contexto** — não só ao dicionário.
+> 💡 Para perceber a nuance, preste atenção ao tom de voz e ao contexto (a situação). O dicionário sozinho não basta.
 
-## Aprofundando
+## Elogio fraco e elogio forte
 
-Entre o elogio e a rejeição há muitos graus. **Неплохо** é um elogio contido; **замечательно** e **великолепно** são bem fortes. No lado negativo, **мне не очень нравится** é delicado, enquanto **терпеть не могу** é uma rejeição intensa.
+- Суп **неплохой**. A sopa não está ruim.
+- **Неплохо.** Nada mau. (contido)
+- **Замечательно!** Maravilhoso! (bem forte)
+- **Великолепно!** Magnífico! (bem forte)
+- Это было **не просто хорошо, а великолепно**. Não foi só bom, foi magnífico.
 
-- Суп **неплохой**. — A sopa não está ruim.
-- Мне **не очень понравился** концерт. — Não gostei muito do show.
-- Я **терпеть не могу** очереди. — Não suporto filas.
+## Não gostar um pouco ou muito
 
-**Erro comum:** usar "Я люблю" para uma primeira impressão, como em "Я люблю этот фильм, который посмотрел вчера". O natural é "Мне понравился этот фильм", pois "любить" expressa um afeto duradouro, e "понравиться", uma impressão.
+- Мне **не очень понравился** концерт. Não gostei muito do show. (delicado)
+- Я **терпеть не могу** очереди. Não suporto filas. (muito forte)
 
-## Na prática
+## Gostei ou amo
 
-As frases abaixo vão da rejeição ao entusiasmo. Todas respondem a **Как тебе фильм?** (O que achou do filme?):
+- Мне **понравился** этот фильм. Gostei deste filme. (impressão de agora)
+- Я **люблю** этот фильм. Amo este filme. (carinho que dura)
+
+No dicionário: **понравиться** (gostar, causar boa impressão), **любить** (amar) e **обожать** (adorar).
+
+> ⚠️ Para um filme que você viu ontem pela primeira vez, diga **мне понравился**. **Я люблю** soa estranho para uma primeira impressão.
+
+## Da rejeição ao entusiasmo
+
+Todas respondem a **Как тебе фильм?** (O que achou do filme?):
 
 | Em russo | Em português |
 |---|---|
@@ -44,7 +52,9 @@ As frases abaixo vão da rejeição ao entusiasmo. Todas respondem a **Как т
 | Хороший фильм, мне понравился. | Bom filme, gostei. |
 | Потрясающе! Обязательно посмотри! | Incrível! Você tem que ver! |
 
-Atenção a **ничего**: além de "nada", na fala significa "nada mau". Palavras pequenas também mudam bastante o tom de uma frase:
+**Ничего** é "nada", mas na fala também quer dizer "nada mau".
+
+## Palavrinhas que mudam o tom
 
 | Em russo | Em português |
 |---|---|
@@ -55,7 +65,13 @@ Atenção a **ничего**: além de "nada", na fala significa "nada mau". Pal
 
 ## Treine agora
 
-Pense na última refeição que você fez e avalie com três frases: uma neutra, uma contida e uma entusiasmada. Depois compare a força de cada palavra.
+Avalie sua última refeição com três frases: uma neutra, uma contida e uma entusiasmada. Depois compare a força de cada palavra.
+
+## Para lembrar
+
+- Eu gosto. **Мне нравится.** Eu adoro isso. **Я обожаю это.**
+- Não gostei muito. **Мне не очень понравилось.**
+- Não suporto filas. **Я терпеть не могу очереди.**
 
 # Exercícios
 

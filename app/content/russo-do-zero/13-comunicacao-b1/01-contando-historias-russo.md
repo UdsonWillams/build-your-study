@@ -5,48 +5,53 @@ titulo: Contando histórias
 
 # Contando histórias
 
-Para narrar, combine o **passado** com a escolha de **aspecto** (Módulo 9) e os casos:
+Veja uma história bem curta:
 
-```
-Вчера я читал книгу, а потом я прочитал её.
-Ontem eu estava lendo o livro e depois o terminei.
-(читал = processo; прочитал = resultado)
+- Он **шёл** домой и вдруг **увидел** друга. Ele ia para casa e de repente viu um amigo.
 
-Он шёл домой и вдруг увидел друга.
-Ele ia para casa e de repente viu um amigo.
-(шёл = imperfectivo, ação em andamento; увидел = perfectivo, evento pontual)
-```
+Ela tem duas partes. **Шёл** (ia) é o que já estava acontecendo. **Увидел** (viu) é o que aconteceu no meio disso.
 
-> 🎯 O padrão da narrativa russa: **imperfectivo para o cenário/processo** + **perfectivo para o evento que aconteceu**. É a combinação mais natural ao contar histórias.
+## O cenário e o acontecimento
 
-## Aprofundamento guiado
+Em português, a gente também separa: "ele **ia**" e "ele **viu**".
 
-Uma narrativa natural alterna planos. O imperfectivo abre o cenário, descreve o que estava acontecendo ou cria uma rotina; o perfectivo introduz eventos delimitados e mudanças. A conjunção quando não determina sozinha o aspecto: a relação temporal e o foco determinam.
+- **Cenário:** o que estava acontecendo ou se repetia. O nome dessa forma é **imperfectivo**.
+- **Acontecimento:** o que aconteceu e ficou completo, o "evento pontual" dos exercícios. O nome dessa forma é **perfectivo**.
 
-### Quadro de decisão
+> 🎯 Antes de escolher a palavra, pergunte: o que já estava acontecendo? Isso é o cenário.
 
-| Camada narrativa | Aspecto | Exemplo |
-|---|---|---|
-| pano de fundo | imperfectivo | Я шёл домой |
-| evento súbito | perfectivo | начался дождь |
-| sequência concluída | perfectivo | он пришёл и сел |
-| hábito | imperfectivo | она часто готовила |
+## Quando e enquanto
 
-### Exemplos em contexto
+- Я **шёл** домой, когда **начался** дождь. Eu ia para casa quando começou a chover.
+- Я **читал**, когда **позвонил** друг. Eu estava lendo quando um amigo ligou.
+- Пока она **готовила**, он **пришёл**. Enquanto ela cozinhava, ele chegou.
 
-```text
-Я шёл домой, когда начался дождь. — Eu ia para casa quando começou a chover.
-Сначала он работал, потом отдохнул. — Primeiro trabalhou, depois descansou.
-Пока она готовила, он пришёл. — Enquanto ela cozinhava, ele chegou.
-```
+**Когда** é "quando" e **пока** é "enquanto".
 
-### Erro comum
+## Uma coisa depois da outra
 
-Usar perfectivo nos dois verbos pode apagar o pano de fundo; usar imperfectivo nos dois pode não marcar a mudança. Faça a pergunta “o que já estava em curso?” antes de conjugar.
+- Он **пришёл** и **сел**. Ele chegou e se sentou.
+- Сначала он **работал**, потом **отдохнул**. Primeiro ele trabalhou, depois descansou.
 
-### Resumo
+**Сначала** é "primeiro" e **потом** é "depois".
 
-Monte a história em duas camadas: cenário imperfectivo + evento perfectivo, sem esquecer gênero do passado e casos dos objetos.
+Na primeira frase, as duas ações estão prontas. Na segunda, **работал** mostra o trabalho durando, e **отдохнул** fecha a história.
+
+## Terminou ou não
+
+- Вчера я **читал** книгу. Ontem eu estava lendo o livro. (não diz se terminou)
+- Вчера я **прочитал** книгу. Ontem eu li o livro até o fim.
+- Вчера я **написал** письмо другу. Ontem escrevi uma carta para um amigo. (ficou pronta)
+
+Para um costume no passado, volte ao cenário: Она часто **готовила**. Ela cozinhava com frequência.
+
+> 💡 No passado, a palavra combina com quem faz: **он читал**, **она читала**. Uma mulher diz: Я **прочитала** книгу.
+
+## Para lembrar
+
+- Cenário e acontecimento: **Он шёл домой и увидел друга.**
+- Com "quando": **Я шёл домой, когда начался дождь.**
+- Com "enquanto": **Пока она готовила, он пришёл.**
 
 # Exercícios
 

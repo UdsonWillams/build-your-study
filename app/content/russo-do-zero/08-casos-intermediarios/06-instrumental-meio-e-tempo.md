@@ -5,64 +5,70 @@ titulo: Instrumental: meio, companhia e tempo
 
 # Instrumental: meio, companhia e tempo
 
-O **Instrumental** indica **com o quê** (meio/instrumento), **com quem** (companhia) e certas **expressões de tempo**.
+Veja a palavra "caneta" em duas frases:
 
-## Terminações no Instrumental (singular)
+- Это **ручка**. Isto é uma caneta.
+- Я пишу **ручкой**. Eu escrevo com uma caneta.
 
-| Gênero | Terminação | Exemplo |
+**Ручка** virou **ручкой**. O final novo já diz "com". Essa forma se chama **Instrumental**, porque mostra o **instrumento**: a coisa que você usa para fazer algo.
+
+## Com o quê?
+
+- **вилка**: Он ест **вилкой**. Ele come com um garfo.
+- **карандаш**: Он пишет **карандашом**. Ele escreve com um lápis.
+
+O lápis terminou diferente do garfo porque é do grupo "ele".
+
+## Com quem?
+
+Para companhia, a mesma forma vem com a palavrinha **с** (com):
+
+- **друг**: Я иду **с другом**. Eu vou com um amigo.
+- **мама**: Она говорит **с мамой**. Ela fala com a mãe.
+
+> ⚠️ Com gente, use **с**. Com a ferramenta, não: é só **ручкой**, e nunca "с ручкой" para dizer que escreveu usando a caneta.
+
+## Quando?
+
+Algumas palavras de tempo usam essa forma. Aprenda como estão:
+
+- **зимой**: no inverno
+- **летом**: no verão
+- **утром**: de manhã
+- **вечером**: à noite
+
+Na frase:
+
+- **Зимой** мы отдыхаем. No inverno, descansamos.
+- **Утром** я пью кофе. De manhã eu tomo café.
+
+## Mais de um
+
+Agora a parte fácil. No plural (mais de um), não importa o grupo da palavra:
+
+- mesas: **столы**. Com as mesas: **столами**
+- livros: **книги**. Com os livros: **книгами**
+- amigos: **друзья**. Com os amigos: **друзьями**
+
+Todas acabam em **ами** ou **ями**. Nos exercícios, isso aparece escrito assim: -ами/-ями.
+
+## Para consultar
+
+Não precisa decorar:
+
+| No dicionário | Com | Português |
 |---|---|---|
-| Masculino/Neutro | -ом/-ем | стол -> столом, окно -> окном |
-| Feminino (-а) | -ой/-ей | ручка -> ручкой |
+| стол | столом | com a mesa |
+| окно | окном | com a janela |
+| друг | другом | com o amigo |
+| ручка | ручкой | com a caneta |
+| мама | мамой | com a mãe |
 
-## Meio/instrumento
+## Para lembrar
 
-```
-Я пишу ручкой.          Eu escrevo com uma caneta.
-Он ест вилкой.          Ele come com um garfo.
-```
-
-## Companhia: с + Instrumental
-
-```
-Я иду с другом.          Eu vou com um amigo.
-Она говорит с мамой.     Ela fala com a mãe.
-```
-
-## Expressões de tempo
-
-```
-зимой (no inverno)      летом (no verão)
-утром (de manhã)        вечером (à noite)
-```
-
-## Instrumental no plural: -ами/-ями (para todos os gêneros)
-
-```
-столы -> столами        (com as mesas)
-книги -> книгами        (com os livros)
-```
-
-> 💡 Essa uniformidade no plural (todo mundo vira -ами/-ями, não importa o gênero) é uma boa notícia: o Instrumental plural é mais fácil que o singular.
-
-## Explicação consolidada
-
-O Instrumental responde com quem? ou com o quê? e também aparece em expressões de tempo. No singular, masculinos e neutros tendem a -ом/-ем; femininos em -а tendem a -ой/-ей.
-
-## Exemplos guiados
-
-Она говорит с мамой. — Ela fala com a mãe.
-Он пишет карандашом. — Ele escreve com um lápis.
-Зимой мы отдыхаем. — No inverno, descansamos.
-
-## Erros comuns
-
-- Usar мама depois de с; companhia exige мамой.
-- Confundir карандашом, instrumento, com карандаш no Nominativo.
-- Tratar зимой como uma forma de direção; é uma expressão fixa de tempo.
-
-## Resumo prático
-
-Identifique companhia, instrumento ou tempo e escolha a forma do Instrumental. No plural, procure -ами/-ями.
+- Eu escrevo com uma caneta. **Я пишу ручкой.**
+- Eu vou com um amigo. **Я иду с другом.**
+- De manhã eu tomo café. **Утром я пью кофе.**
 
 # Exercícios
 

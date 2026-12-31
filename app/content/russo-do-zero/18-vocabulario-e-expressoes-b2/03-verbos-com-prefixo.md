@@ -5,52 +5,61 @@ titulo: Verbos com prefixo (coloquial)
 
 # Verbos com prefixo (coloquial)
 
-Além dos de movimento (Módulo 15), muitos verbos comuns usam prefixos para criar novos sentidos:
+Veja a palavra "ligar" (telefonar) em duas frases:
 
-| Verbo | Prefixo | Sentido |
+- Он **звонил** вчера. Ele ligou ontem. (conta que houve ligação, sem falar do resultado)
+- Он **позвонил** вчера. Ele ligou ontem. (uma vez, e pronto)
+
+O que mudou foi o pedacinho **по** no começo. Um pedacinho colado no começo da palavra se chama **prefixo**. O português também tem: fazer, **re**fazer, **des**fazer.
+
+> 💡 A palavra da ação (**verbo**) que mostra algo acontecendo ou se repetindo é **imperfectiva**. A que mostra a ação completa é **perfectiva**. Essa diferença é o **aspecto**.
+
+## Quando o prefixo indica "completo"
+
+- **звонить**: ligar. **позвонить**: ligar uma vez
+- **читать**: ler. **прочитать**: ler até o fim
+- **делать**: fazer. **сделать**: fazer e concluir
+
+Nas frases:
+
+- Он **прочитал** письмо. Ele leu a carta até o fim.
+- Я **сделаю** это сегодня. Eu farei isso hoje.
+
+Repare que o prefixo não é sempre o mesmo: **по**, **про**, **с**. Aprenda as duas palavras juntas, como um par.
+
+## Pares que não seguem isso
+
+**Entender.** As duas já começam com **по**. O que muda é o resto:
+
+- **понимать**: entender, ir entendendo
+- **понять**: entender de uma vez
+- Я **понял**! Eu entendi!
+- Я сразу **понял**. Entendi imediatamente.
+
+Mulher diz **поняла**. E **сразу** (imediatamente) é uma palavra que diz quando ou como algo acontece (**advérbio**). Aqui, ela vem antes da ação.
+
+**Falar e dizer.** São duas palavras bem diferentes:
+
+- **говорить**: falar
+- **сказать**: dizer (uma vez)
+
+> ⚠️ Prefixo não garante ação completa: **понимать** começa com **по** e mostra ação em andamento. E o prefixo também pode mudar o sentido, como nos verbos de movimento do Módulo 15.
+
+## Para consultar
+
+| Acontecendo ou se repetindo | Completo | Português |
 |---|---|---|
-| звонить -> позвонить | по- | ligar (ação única) |
-| читать -> прочитать | про- | ler até o fim |
-| делать -> сделать | с- | fazer (concluído) |
-| говорить -> сказать | (outra raiz) | dizer (uma vez) — par supletivo, sem prefixo |
-| понимать -> понять | (troca de radical; os dois já têm по-) | entender (captar de uma vez) |
+| звонить | позвонить | ligar |
+| читать | прочитать | ler |
+| делать | сделать | fazer |
+| понимать | понять | entender |
+| говорить | сказать | falar, dizer |
 
-```
-Я понял!                  Eu entendi! (perfectivo, de repente)
-Он позвонил вчера.        Ele ligou ontem. (perfectivo, uma vez)
-```
+## Para lembrar
 
-> 🎯 Um prefixo frequentemente cria um perfectivo, mas também pode acrescentar uma nuance lexical; confirme sempre o par. "Звонил" (processo) contrasta com "позвонил" (ligou uma vez), enquanto outros verbos prefixados precisam ser aprendidos como unidades.
-
-## Aprofundamento guiado
-
-Prefixos criam sentidos lexicais e frequentemente perfectivos, mas não são sinônimo automático de perfectividade. Позвонить, прочитать, сделать e понять precisam ser comparados aos pares imperfectivos звонить, читать, делать e понимать; o prefixo também pode acrescentar direção, início ou completude.
-
-### Quadro de decisão
-
-| Imperfectivo | Perfectivo | Nuance |
-|---|---|---|
-| звонить | позвонить | ligar repetidamente / uma vez |
-| читать | прочитать | ler / ler até o fim |
-| делать | сделать | fazer / concluir |
-| понимать | понять | entender gradualmente / captar |
-| говорить | сказать | falar / dizer |
-
-### Exemplos em contexto
-
-```text
-Я сразу понял. — Entendi imediatamente.
-Он позвонил вчера. — Ele ligou ontem, uma vez.
-Он прочитал письмо. — Ele leu a carta até o fim.
-```
-
-### Erro comum
-
-Não presuma que basta remover o prefixo para achar o imperfectivo (понять → понимать) nem conclua que qualquer verbo prefixado é perfectivo em todas as suas formas. O par e o sentido precisam ser aprendidos juntos.
-
-### Resumo
-
-Compare os dois verbos em uma situação de processo e outra de resultado; depois flexione o aspecto escolhido no tempo necessário.
+- Ele ligou ontem. **Он позвонил вчера.**
+- Eu entendi! **Я понял!**
+- Ele leu a carta até o fim. **Он прочитал письмо.**
 
 # Exercícios
 

@@ -5,49 +5,58 @@ titulo: Prefixo пере- (atravessar) e outros
 
 # Prefixo пере- (atravessar) e outros
 
-| Prefixo | Sentido | Exemplo (a pé) |
-|---|---|---|
-| пере- | atravessar / mudar de lugar | перейти (atravessar) |
-| под- | aproximar-se (até bem perto) | подойти (chegar perto) |
-| от- | afastar-se | отойти (afastar-se) |
-| за- | passar rápido / de passagem | зайти (entrar de passagem) |
+Mais quatro pedacinhos que entram no começo da palavra (**prefixos**). Pense em cada um como uma imagem:
 
-```
-Мы перешли улицу.          Nós atravessamos a rua.
-Он подошёл к окну.         Ele se aproximou da janela. (к + окну = Dativo, M8)
-Он зашёл к другу.          Ele passou na casa de um amigo. (к + другу = Dativo)
-```
+- Мы **перешли** улицу. Nós atravessamos a rua.
+- Он **подошёл** к окну. Ele se aproximou da janela.
+- Он **отошёл** от окна. Ele se afastou da janela.
+- Он **зашёл** к другу. Ele passou na casa de um amigo.
 
-> 🎯 Atenção ao caso: "подошёл к окну" e "зашёл к другу" usam **к + Dativo** (M8) — movimento até uma pessoa/coisa. O prefixo + caso trabalham juntos.
+## пере: de um lado para o outro
 
-## Aprofundamento guiado
+- Она **перешла** улицу. Ela atravessou a rua.
 
-Пере- atravessa uma fronteira ou muda de um lado para outro; под- aproxima; от- afasta; за- pode indicar uma entrada breve, uma parada no caminho ou “passar por”. Esses sentidos são composicionais, mas o uso lexical precisa ser aprendido em frases.
+A palavra do dicionário é **перейти**. Também serve para mudar de um lugar para outro.
 
-### Quadro de decisão
+A rua é **улица**. Aqui ela é o que foi atravessado, e vira **улицу** (Acusativo). Não precisa de palavrinha de ligação.
 
-| Prefixo | Núcleo de sentido | Regência frequente | Exemplo |
+## под: até bem perto
+
+- Он **подошёл** к окну. Ele se aproximou da janela.
+
+A palavra do dicionário é **подойти**. Ela pede **к**, "até, em direção a". A janela é **окно**, e depois de **к** vira **окну** (Dativo).
+
+> ⚠️ **Подойти** não é entrar. A pessoa só chega perto.
+
+## от: para longe
+
+- Он **отошёл** от окна. Ele se afastou da janela.
+
+A palavra do dicionário é **отойти**. Ela pede **от**, "de perto de". Agora a janela vira **окна** (Genitivo).
+
+> 💡 Repare que o começo da palavra e a ligação são iguais: **отошёл от**.
+
+## за: uma passada rápida
+
+- Я **зайду** к другу вечером. Vou passar na casa do meu amigo à noite.
+
+A palavra do dicionário é **зайти**: entrar de passagem, dar uma passada. Para a casa de alguém, use **к**: **друг** (amigo) vira **к другу**, também no Dativo.
+
+## Para consultar
+
+| Prefixo | Sentido | Palavra | Exemplo |
 |---|---|---|---|
-| пере- | atravessar | Acusativo | перейти улицу |
-| под- | aproximar-se | к + Dativo | подойти к окну |
-| от- | afastar-se | от + Genitivo | отойти от окна |
-| за- | passar/entrar de passagem | к + Dativo | зайти к другу |
+| пере- | atravessar | перейти | перейти улицу |
+| под- | chegar perto | подойти | подойти к окну |
+| от- | afastar-se | отойти | отойти от окна |
+| за- | dar uma passada | зайти | зайти к другу |
 
-### Exemplos em contexto
+## Para lembrar
 
-```text
-Она перешла улицу. — Ela atravessou a rua.
-Он подошёл к окну. — Ele se aproximou da janela.
-Я зайду к другу вечером. — Passarei na casa do meu amigo à noite.
-```
-
-### Erro comum
-
-Não memorize подойти como “entrar”: o verbo significa aproximar-se e к puxa Dativo. Do mesmo modo, переходить улицу e идти к окну selecionam complementos diferentes.
-
-### Resumo
-
-Aprenda cada prefixo com uma imagem espacial, a preposição e o caso: a tríade evita escolher apenas pela tradução portuguesa.
+- Atravessamos a rua. **Мы перешли улицу.**
+- Ele chegou perto da janela. **Он подошёл к окну.**
+- Ele se afastou da janela. **Он отошёл от окна.**
+- Vou passar na casa do amigo. **Я зайду к другу.**
 
 # Exercícios
 

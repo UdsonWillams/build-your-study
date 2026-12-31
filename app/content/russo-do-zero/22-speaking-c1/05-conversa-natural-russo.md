@@ -5,33 +5,64 @@ titulo: Conversa natural
 
 # Conversa natural
 
-Reações e marcadores para conversa espontânea:
+Numa conversa, quem escuta também fala. São reações curtas, como o nosso "sério?" e "nossa!":
 
-```
-Правда?!                  Sério?!
-Вот это да!               Nossa!
-Здорово!                  Legal!
-Понятно.                  Entendido.
-Ну и что?                 E daí?
-Кстати, ...               Aliás, ...
-```
+- **Я выиграл в лотерею!** Eu ganhei na loteria!
+- **Правда?! Вот это да!** Sério?! Nossa!
 
-```
-— Я выиграл в лотерею!     — Eu ganhei na loteria!
-— Правда?! Вот это да!    — Sério?! Nossa!
-```
+Uma mulher diz **Я выиграла в лотерею!**
 
-> 🎯 A conversa natural usa reações curtas e marcadores (como кстати, visto no Módulo 18), além da espiral dos casos nas perguntas e respostas rápidas.
+## As reações
 
-## Aprofundando
+- **Правда?!** Sério?!
+- **Вот это да!** Nossa!
+- **Здорово!** Legal!
+- **Понятно.** Entendido.
+- **Ну и что?** E daí?
+- **Кстати, ...** Aliás, ...
 
-A entonação decide muito: **Правда?** pede confirmação, e **Правда.** concorda ("é verdade"). Atenção também ao acento: здо́рово é "legal", enquanto здоро́во é um "e aí" bem informal. **Кстати** abre um assunto ligado ao anterior.
+## O tom de voz muda o sentido
 
-- — Он уже в Москве. — Правда? Здорово! (— Ele já está em Moscou. — Sério? Que legal!)
-- Кстати, ты читал эту книгу? (Aliás, você leu esse livro?)
-- Ну и что? Это не проблема. (E daí? Isso não é problema.)
+- **Правда?** É verdade? (a voz sobe: você quer confirmar)
+- **Правда.** É verdade. (a voz desce: você concorda)
 
-**Erro comum:** responder "Понятно!" a uma ótima notícia soa frio; o natural é "Здорово!", porque понятно só registra que você entendeu.
+A palavra é a mesma. Só a melodia da voz muda.
+
+Outra que engana é **здорово**. O que muda é a parte forte da palavra:
+
+- **здо́рово**: legal, que ótimo
+- **здоро́во**: e aí (cumprimento bem informal)
+
+## Numa conversa
+
+- **Он уже в Москве.** Ele já está em Moscou.
+- **Правда? Здорово!** Sério? Que legal!
+
+E para puxar outro assunto ligado ao que se falava, use **кстати**:
+
+- **Кстати**, ты читал эту книгу? Aliás, você leu esse livro?
+
+## E daí?
+
+- **Ну и что?** Это не проблема. E daí? Isso não é problema.
+
+> 💡 Como o nosso "e daí?", **Ну и что?** pode soar grosseiro se a pessoa contou algo importante para ela.
+
+## Escolha a reação certa
+
+Um amigo conta que conseguiu trabalho:
+
+- **Я нашёл работу!** Encontrei trabalho!
+- **Вот это да! Здорово!** Nossa! Que legal!
+
+> ⚠️ Para uma ótima notícia, **Понятно** soa frio. Só diz que você entendeu. Para comemorar, diga **Здорово!**
+
+## Para lembrar
+
+- Surpresa: **Правда?! Вот это да!**
+- Alegria: **Здорово!**
+- Entendi: **Понятно.**
+- Mudar de assunto: **Кстати, ...**
 
 # Exercícios
 

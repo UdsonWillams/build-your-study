@@ -5,57 +5,68 @@ titulo: Circunlocução
 
 # Circunlocução
 
-**Circunlocução** é descrever uma palavra que você não lembra — mantém a conversa fluindo.
+Você esqueceu a palavra "caneta". Em vez de travar com **Я не знаю это слово** (não sei essa palavra), diga:
 
-## Como descrever sem a palavra
+- **Вещь, которой пишут.** A coisa com que se escreve.
 
-```
-"Вещь, которой пишут."        "A coisa com que se escreve." (caneta)
-"Место, где покупают еду."    "O lugar onde se compra comida." (loja)
-```
+Isso é **circunlocução**: descrever a palavra que você não lembra. A conversa continua, e a outra pessoa ajuda.
 
-## Por que importa
+## Uma conversa assim
 
-Em vez de travar ("Я не знаю это слово"), você **descreve** — e o nativo te ajuda ou você se faz entender.
-
-> 💡 Circunlocução = falar ao redor da palavra. Treine descrevendo objetos do dia a dia sem dizer o nome.
-
-## Aprofundando
-
-A palavra **который** toma o gênero e o número do substantivo que retoma, mas o caso depende da função dentro da oração descritiva. Assim você monta descrições com sujeito, instrumento ou lugar.
-
-- Это человек, **который** учит детей. — É a pessoa que ensina crianças.
-- Это инструмент, **которым** режут бумагу. — É o instrumento com que se corta papel.
-- Это вещь, **на которой** спят. — É a coisa em que se dorme.
-
-**Erro comum:** "вещь, который пишут" está errado; o certo é "вещь, которой пишут". "Вещь" é feminino, e o pronome precisa ir para o Instrumental porque indica o meio com que se escreve.
-
-## Na prática
-
-Uma conversa em que falta a palavra **зонт** (guarda-chuva):
+Falta a palavra **зонт** (guarda-chuva):
 
 | Em russo | Em português |
 |---|---|
-| — Мне нужна одна вещь... Забыл, как она называется. | — Preciso de uma coisa... Esqueci como se chama. |
-| — Какая вещь? | — Que coisa? |
-| — Её берут с собой, когда идёт дождь. | — É o que se leva quando chove. |
-| — А, зонт! | — Ah, guarda-chuva! |
-| — Точно, зонт! Спасибо. | — Isso, guarda-chuva! Obrigado. |
+| — Мне нужна одна вещь... Забыл, как она называется. | Preciso de uma coisa... Esqueci como se chama. |
+| — Какая вещь? | Que coisa? |
+| — Её берут с собой, когда идёт дождь. | É o que se leva quando chove. |
+| — А, зонт! | Ah, guarda-chuva! |
+| — Точно, зонт! Спасибо. | Isso, guarda-chuva! Obrigado. |
 
-Com estas peças você descreve quase qualquer coisa. Repare na 3ª pessoa do plural sem sujeito (**берут, пользуются**), que equivale ao nosso "se usa":
+## Dizer "que", "com que", "em que"
+
+A palavra **который** liga a coisa à descrição:
+
+- Врач — это человек, **который** лечит людей. O médico é a pessoa **que** trata pessoas.
+- Это инструмент, **которым** режут бумагу. É o instrumento **com que** se corta papel.
+- Это вещь, **которой** открывают дверь. É a coisa **com que** se abre a porta.
+- Стул — это предмет, на **котором** сидят. A cadeira é um objeto **em que** se senta.
+- Это вещь, на **которой** спят. É a coisa **em que** se dorme.
+
+São duas perguntas. A coisa é "ele" ou "ela"? **Предмет** é "ele", **вещь** é "ela". E ela faz a ação, é usada para fazer ou é o lugar? É por isso que o final de **который** muda.
+
+> ⚠️ "Вещь, который пишут" está errado. **Вещь** é "ela", e a caneta é o "com quê" (instrumental): **вещь, которой пишут**.
+
+## Dizer "o lugar onde"
+
+- **Место, где** покупают еду. O lugar onde se compra comida. (loja)
+- Это **место, где** лечат людей. É um lugar onde se tratam pessoas.
+
+## Dizer "se usa", "se compra"
+
+Em **пишут, берут, покупают**, a palavra está na forma de "eles", mas ninguém diz quem são. É o nosso "se escreve", "se leva", "se compra".
+
+## Peças para descrever quase tudo
 
 | Em russo | Em português |
 |---|---|
 | Это такая вещь, которой пользуются на кухне. | É uma coisa que se usa na cozinha. |
-| Это место, где лечат людей. | É um lugar onde se tratam pessoas. |
 | Это человек, который водит автобус. | É a pessoa que dirige o ônibus. |
+| Это человек, который учит детей. | É a pessoa que ensina crianças. |
+| Это шкаф, в котором хранят продукты. | É um armário em que se guardam alimentos. |
 | Это похоже на стул, но больше и мягче. | Parece uma cadeira, mas é maior e mais macio. |
 | Это сделано из стекла. | É feito de vidro. |
 | Как это называется? | Como se chama isso? |
 
 ## Treine agora
 
-Olhe em volta, escolha três objetos e descreva cada um sem dizer o nome. Diga para que serve, onde fica e com o que se parece.
+Descreva três objetos ao seu redor sem dizer o nome: para que servem, onde ficam e com o que se parecem.
+
+## Para lembrar
+
+- A coisa com que se escreve. **Вещь, которой пишут.**
+- O lugar onde se compra comida. **Место, где покупают еду.**
+- Como se chama isso? **Как это называется?**
 
 # Exercícios
 

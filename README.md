@@ -29,6 +29,7 @@ tópico e navegação sequencial (anterior/próximo).
 
 | Versão     | O que trouxe |
 | ---------- | ------------ |
+| **v4.2.0** | Explicações de russo e inglês reescritas em linguagem simples, sem supor que a pessoa conhece termos de gramática. Exercícios que recusavam resposta certa foram corrigidos |
 | **v4.1.0** | Vídeos também em inglês e russo: agora todo módulo de todo curso tem o seu. Os que são falados em inglês levam a bandeira |
 | **v4.0.0** | Um vídeo do YouTube por módulo em xadrez, Python, SQL e lógica, como complemento da lição. Só carrega quando a pessoa toca |
 | **v3.0.0** | Curso de xadrez com tabuleiro interativo: 9 módulos, das regras às combinações, mais dois de extras com 24 partidas marcantes. Lições de todos os cursos com título e partes em blocos separados |

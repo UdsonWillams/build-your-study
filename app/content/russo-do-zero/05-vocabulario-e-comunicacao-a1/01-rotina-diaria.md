@@ -5,6 +5,8 @@ titulo: Rotina diária
 
 # Rotina diária
 
+Estas frases já vêm prontas para falar do seu dia:
+
 | Russo | Português |
 |---|---|
 | я встаю | eu me levanto |
@@ -14,35 +16,39 @@ titulo: Rotina diária
 | я отдыхаю | eu descanso |
 | я сплю | eu durmo |
 
-## Exemplos
+Cada frase tem só duas palavras: **я** (eu) e a ação.
 
-```
-Я встаю в семь часов.       Eu me levanto às sete horas.
-Я работаю в офисе.          Eu trabalho no escritório. (в + офисе = Preposicional, M4)
-Я учусь в школе.            Eu estudo na escola.
-```
+> ⚠️ Em português dizemos "eu **estou** trabalhando". Em russo não entra nada no lugar do "estou". **Я работаю** serve para "eu trabalho" e para "eu estou trabalhando".
 
-> 🎯 Repare na espiral: "в офисе", "в школе" já usam o Preposicional visto no Módulo 4. A rotina é um ótimo lugar para praticar o caso fixo "в + lugar".
+## Dizendo a hora
 
-## Explicação consolidada
+- Я встаю **в семь часов**. Eu me levanto às sete horas.
 
-Verbos da rotina permitem praticar presente e lugar na mesma frase. Quando a ação ocorre em um local, в/на + forma de lugar descreve onde a pessoa está trabalhando ou estudando, sem verbo estar no presente.
+**Семь** é sete e **часов** é "horas".
 
-## Exemplos guiados
+## Dizendo onde
 
-Я завтракаю. — Eu tomo café da manhã.
-Я работаю в офисе. — Eu trabalho no escritório.
-Я сплю. — Eu durmo.
+Junte o lugar no fim da frase:
 
-## Erros comuns
+- Я работаю **в офисе**. Eu trabalho no escritório.
+- Я учусь **в школе**. Eu estudo na escola.
 
-- Usar Я есть antes de uma atividade; o presente continua sem o verbo ser/estar.
-- Usar в офис em localização, em vez de в офисе.
-- Confundir учусь, estudo, com работаю, trabalho.
+Escritório é **офис** e escola é **школа**. Quando você diz onde algo acontece, o final muda: **в офисе, в школе**. É o papel de "onde?" que você viu no Módulo 4 (**preposicional**).
 
-## Resumo prático
+> 💡 Compare: **в офисе** é "no escritório", onde estou. **В офис** é "para o escritório", para onde vou.
 
-Conjugue o verbo para я e acrescente a rotina. Para dizer onde, use в/на + a forma de lugar já reconhecida.
+## Duas ações para não confundir
+
+- Я **работаю**. Eu trabalho.
+- Я **учусь**. Eu estudo.
+
+Use **учусь** para dizer que você é aluno em algum lugar.
+
+## Para lembrar
+
+- Я **встаю** в семь часов. Eu me levanto às sete horas.
+- Я **работаю** в офисе. Eu trabalho no escritório.
+- Я **учусь** в школе. Eu estudo na escola.
 
 # Exercícios
 

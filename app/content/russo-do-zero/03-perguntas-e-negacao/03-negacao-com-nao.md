@@ -5,45 +5,46 @@ titulo: Negação com "не"
 
 # Negação com "не"
 
-Para negar uma frase, basta colocar **не** antes da palavra que se quer negar (geralmente o verbo):
+Veja como a frase vira negativa:
 
-```
-Я студент.             Eu sou estudante.
-Я не студент.          Eu não sou estudante.
+- **Я читаю.** Eu leio.
+- **Я не читаю.** Eu não leio.
 
-Он говорит по-русски.       Ele fala russo.
-Он не говорит по-русски.    Ele não fala russo.
-```
+Só entrou uma palavra: **не**. Ela é o nosso "não" e fica no mesmo lugar que em português, antes da ação. O resto da frase não mudou.
 
-## Negando outras partes da frase
+Mais exemplos:
 
-"не" sempre nega a palavra logo depois dele, não a frase inteira — então também dá para negar só um pedaço:
+- **Он говорит по-русски.** Ele fala russo.
+- **Он не говорит по-русски.** Ele não fala russo.
+- **Она не говорит по-русски.** Ela não fala russo.
+- **Я не понимаю.** Eu não entendo.
 
-```
-Это не моя книга.      Isso não é o meu livro. (nega "моя", "meu", não o fato de ser um livro)
-```
+> 💡 Nos exercícios, a palavra da ação (ler, falar, entender) é chamada de **verbo**.
 
-> 💡 "не" é uma palavra curtinha e sempre vem **antes** da palavra negada — bem mais simples que o "do/does not" do inglês!
+## Quando não há "sou" na frase
 
-## Explicação consolidada
+Em russo, o "sou" e o "é" não aparecem no presente. Então o **не** fica logo antes do que você quer negar:
 
-Не vem antes do elemento negado, normalmente o verbo. A posição pode mudar o foco: em Это не моя книга, a negação recai sobre a posse; em Я не читаю, recai sobre a ação.
+- **Я студент.** Eu sou estudante.
+- **Я не студент.** Eu não sou estudante.
 
-## Exemplos guiados
+## O "не" nega a palavra que vem depois
 
-Я читаю. — Eu leio.
-Я не читаю. — Eu não leio / não estou lendo.
-Это не мой дом. — Esta não é a minha casa.
+Olhe sempre a palavra logo depois do **не**. É ela que está sendo negada:
 
-## Erros comuns
+- **Я не читаю.** Eu não leio. Nega a ação de ler.
+- **Это не моя книга.** Este não é o meu livro. Nega o "meu": é um livro, mas não é meu.
+- **Это не мой дом.** Esta não é a minha casa. É uma casa, mas não é minha.
 
-- Colocar не depois do verbo por influência do português ou do inglês.
-- Confundir не, que nega uma palavra ou ação, com нет, que também responde não e indica inexistência.
-- Achar que a negação elimina a flexão ou altera automaticamente a ordem inteira da frase.
+Então, antes de montar a frase, pergunte: o que eu quero negar? Ponha o **не** bem antes dessa palavra.
 
-## Resumo prático
+> ⚠️ Não confunda **не** com **нет**. **Не** vai dentro da frase, antes de outra palavra. **Нет** é o "não" que você responde sozinho e também quer dizer "não há". A próxima lição fala dele.
 
-Coloque не imediatamente antes do elemento que quer negar. Leia a frase e pergunte qual parte está sendo contrastada.
+## Para lembrar
+
+- **Я не студент.** Eu não sou estudante.
+- **Он не говорит по-русски.** Ele não fala russo.
+- **Это не моя книга.** Este não é o meu livro.
 
 # Exercícios
 

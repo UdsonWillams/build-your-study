@@ -5,53 +5,52 @@ titulo: Imperativo negativo e o aspecto no imperativo
 
 # Imperativo negativo e o aspecto no imperativo
 
-## Negando uma ordem: не + imperativo
+Para pedir que alguém **não** faça algo, ponha **не** na frente:
 
-Basta colocar **не** antes do imperativo, exatamente como na negação comum (Módulo 3):
+- **Не читай** эту книгу! Não leia esse livro!
+- **Не говорите** так! Não fale assim! (formal)
 
-```
-Не читай эту книгу!       Não leia esse livro!
-Не говорите так!          Não fale assim! (formal)
-```
+É o mesmo **не** de "eu não falo". A forma de pedir ou dar ordem se chama **imperativo**.
 
-## Qual aspecto usar no imperativo
+## Qual das duas palavras usar?
 
-A escolha entre imperfectivo e perfectivo (Módulo 9) também vale para ordens, e muda o tom:
+Você já viu que quase toda ação tem duas palavras em russo: uma para "estar fazendo ou repetir" (imperfectivo) e outra para "terminar" (perfectivo). Essa diferença é o **aspecto**, e ela também vale nos pedidos.
 
-- **Perfectivo**: um pedido pontual, focado no resultado — "Прочитай это!" (Leia isso [até o fim]!).
-- **Imperfectivo**: um convite mais neutro, uma instrução geral, ou justamente para **proibir/pedir para não continuar** algo — "Не читай!" (Não leia! / Pare de ler!).
-- **Perfectivo negativo**: também é natural quando se evita um evento ou resultado pontual — "Не забудь!" (Não esqueça!), "Не опоздай!" (Não se atrase!).
+**Pedido de fazer uma vez, até o fim.** Use a de terminar:
 
-> ⚠️ Esse é um padrão curioso: o imperativo negativo prefere o imperfectivo mesmo quando a versão afirmativa da mesma ideia usaria o perfectivo — vale notar como exceção à intuição.
+- **Прочитай** это! Leia isto! (até o fim)
 
-## Aprofundamento guiado
+**Convite, instrução geral.** Use a outra:
 
-A negação usa не + imperativo, mas o aspecto depende do efeito pretendido. Imperfectivo é muito comum para proibição geral ou para interromper uma atividade; perfectivo aparece em avisos sobre um resultado pontual, como Не забудь! e Не опоздай!.
+- **Читай!** Leia! Pode ir lendo!
 
-### Quadro de decisão
+## Proibir ou mandar parar
 
-| Intenção | Forma | Exemplo |
-|---|---|---|
-| não faça/continue | не + imperfectivo | Не читай это! |
-| evitar um evento/resultado pontual | не + perfectivo | Не забудь паспорт! |
-| proibição formal | не + imperativo вы | Не открывайте дверь! |
-| interrupção | imperfectivo | Не говори! |
+Aqui o normal é a palavra de "estar fazendo", a imperfectiva:
 
-### Exemplos em contexto
+- Не **читай** это! Não leia isso! Ou: pare de ler isso!
+- Не **говори**! Não fale!
+- Не **открывайте** дверь! Não abra a porta! (formal)
 
-```text
-Не читай эту книгу! — Não leia esse livro!
-Не забудь паспорт! — Não esqueça o passaporte!
-Не открывайте дверь! — Não abram/abra a porta!
-```
+> ⚠️ Repare como ela troca. Para pedir, você diz **Откройте дверь!** (Abra a porta!). Para proibir, diz **Не открывайте дверь!** Com **не**, a palavra costuma ser a outra.
 
-### Erro comum
+## Avisar para algo não acontecer
 
-Dizer que todo imperativo negativo é imperfectivo é uma simplificação perigosa: не забудь, не опоздай e не потеряй usam perfectivo quando o foco é evitar um resultado pontual.
+Existe um caso em que o **не** vai com a palavra de terminar. É quando você avisa a pessoa para evitar um acidente ou descuido, uma vez só:
 
-### Resumo
+- Не **забудь** паспорт! Não esqueça o passaporte!
+- Не **опоздай**! Não se atrase!
+- Не **потеряй**! Não perca! (um objeto)
 
-Para proibição de atividade, prefira imperfectivo; para evitar um evento/resultado único, aceite o perfectivo. A situação decide.
+Ninguém esquece de propósito. Você não está proibindo, está lembrando a pessoa.
+
+> 🎯 Pergunte: estou proibindo ou avisando? Proibindo: **Не читай!** Avisando: **Не забудь!**
+
+## Para lembrar
+
+- Não leia esse livro! **Не читай эту книгу!**
+- Não abra a porta! **Не открывайте дверь!**
+- Não esqueça o passaporte! **Не забудь паспорт!**
 
 # Exercícios
 

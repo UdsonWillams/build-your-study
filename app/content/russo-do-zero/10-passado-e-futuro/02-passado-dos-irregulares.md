@@ -5,51 +5,74 @@ titulo: Passado dos verbos irregulares
 
 # Passado dos verbos irregulares
 
-Alguns verbos comuns têm passado irregular — o -л pode sumir no masculino. O жить entra na tabela como contraste: o presente dele é irregular (живу, живёшь), mas o passado é regular:
+Você já viu o passado que segue o modelo: он **читал**, она **читала**. Agora veja "ir a pé", que é **идти**:
 
-| Infinitivo | Masculino | Feminino | Plural |
+- Он **шёл** домой. Ele ia para casa.
+- Она **шла** домой. Ela ia para casa.
+
+**Шёл** e **шла** não se parecem nada com **идти**. São palavras da ação (**verbos**) que fogem do modelo, por isso se chamam **irregulares**. O português também tem isso: "ir" vira "fui".
+
+## Ir: идти
+
+- ele: **шёл**
+- ela: **шла**
+- eles: **шли**
+
+O **ё** só aparece no masculino, a forma de "ele". Nas outras, ele some.
+
+## Comer: есть
+
+- ele: **ел**
+- ela: **ела**
+- eles: **ели**
+
+Nas frases:
+
+- Она **ела** суп. Ela comeu sopa.
+- Мы **ели** суп. Nós comemos sopa.
+
+## Poder: мочь
+
+- ele: **мог**
+- ela: **могла**
+- eles: **могли**
+
+Repare que **мог** nem tem o **л** no final. Ele volta nas outras.
+
+- Он **мог** помочь. Ele podia ajudar.
+- Они **могли** прийти раньше. Eles podiam vir mais cedo.
+
+> ⚠️ **Мог** quer dizer que a pessoa tinha como fazer. Para "conseguiu fazer", existe outra palavra: **смог**.
+
+## Morar: жить
+
+Este é estranho só no presente: я **живу**, ты **живёшь**. No passado, ele segue o modelo normal:
+
+- ele: **жил**
+- ela: **жила**
+- eles: **жили**
+
+Na frase:
+
+- Мы **жили** в Москве. Nós morávamos em Moscou.
+
+**Москва** virou **в Москве** porque responde "onde?". É a forma do Preposicional, que você viu no Módulo 8.
+
+## Para consultar
+
+| No dicionário | ele | ela | eles |
 |---|---|---|---|
-| идти (ir) | шёл | шла | шли |
+| идти (ir a pé) | шёл | шла | шли |
 | есть (comer) | ел | ела | ели |
 | мочь (poder) | мог | могла | могли |
 | жить (morar) | жил | жила | жили |
 
-```
-Он шёл домой.          Ele ia para casa.
-Она шла домой.         Ela ia para casa.
-Мы жили в Москве.      Nós morávamos em Moscou. (в + Москве = Preposicional, M8)
-```
+## Para lembrar
 
-> 🎯 Repare em "шёл" (masculino) vs "шла" (feminino): o "ё" do masculino some nas outras formas. E a espiral: "в Москве" é o Preposicional do Módulo 8.
-
-## Aprofundamento guiado
-
-Os verbos идти, есть e мочь conservam formas históricas no passado. A irregularidade é mais visível no masculino singular (шёл, ел, мог), enquanto o feminino e o plural seguem padrões próprios. O caso do destino continua separado da forma verbal: идти домой não flexiona домой como um substantivo comum.
-
-### Quadro de decisão
-
-| Infinitivo | Masc. | Fem. | Plural |
-|---|---|---|---|
-| идти | шёл | шла | шли |
-| есть | ел | ела | ели |
-| мочь | мог | могла | могли |
-| жить | жил | жила | жили |
-
-### Exemplos em contexto
-
-```text
-Она шла домой. — Ela ia para casa.
-Мы ели суп. — Nós comemos sopa.
-Он мог помочь. — Ele podia ajudar (tinha como ajudar).
-```
-
-### Erro comum
-
-Não acrescente -л mecanicamente a идти (*идл). Também não confunda мог, capacidade/possibilidade passada, com смог, resultado de conseguir fazer algo em uma situação específica.
-
-### Resumo
-
-Memorize o trio masculino/feminino/plural dos verbos frequentes e use o contexto para distinguir мочь de смочь.
+- Ele ia para casa. **Он шёл домой.**
+- Ela ia para casa. **Она шла домой.**
+- Ele podia ajudar. **Он мог помочь.**
+- Eles moravam em Moscou. **Они жили в Москве.**
 
 # Exercícios
 
@@ -85,7 +108,7 @@ P: Complete: "Они ___ в Москве." (moravam — жить, plural)
 - [ ] жила
 
 ## text
-P: Complete: "Они ___ прийти раньше." (puderam — мочь)
+P: Complete: "Они ___ прийти раньше." (podiam; мочь no passado)
 R: могли
 
 ## quiz

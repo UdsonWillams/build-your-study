@@ -5,51 +5,57 @@ titulo: Primeiras palavras e saudações
 
 # Primeiras palavras e saudações
 
-| Cirílico | Romanização | Português |
+Uma conversa curtinha entre amigos:
+
+- **Привет! Как дела?** (Privet! Kak dela?) Oi! Como vai?
+- **Хорошо!** (Khorosho!) Bem!
+
+Guarde cada frase inteira, pelo som. Não precisa entender palavra por palavra.
+
+## Palavras para todo dia
+
+| Cirílico | Leitura | Português |
 |---|---|---|
 | Привет | Privet | Oi (informal) |
 | Здравствуйте | Zdravstvuyte | Olá (formal) |
 | Пока | Poka | Tchau (informal) |
 | До свидания | Do svidaniya | Até logo (formal) |
-| Спасибо | Spasibo | Obrigado(a) |
+| Спасибо | Spasibo | Obrigado, obrigada |
 | Пожалуйста | Pozhaluysta | Por favor / De nada |
 | Да | Da | Sim |
 | Нет | Net | Não |
 | Извините | Izvinite | Desculpe / Com licença |
 
-## Perguntando e respondendo "como vai"
+> ⚠️ Em **Здравствуйте**, o primeiro **в** não se pronuncia. A palavra soa como "zdrástvuite". É a mais difícil da lista, então ouça o áudio algumas vezes.
 
-| Cirílico | Português |
-|---|---|
-| Как дела? | Como vai? (informal) |
-| Хорошо! | Bem! |
-| Так себе | Mais ou menos |
-| Как тебя зовут? | Qual é o seu nome? (informal) |
-| Меня зовут... | Meu nome é... |
+## Com quem usar cada uma
 
-> ⚠️ Em **Здравствуйте** o primeiro **в** não se pronuncia: a palavra soa como "zdrástvuite". É a mais difícil da lista — ouça o áudio algumas vezes.
+**Informal** é para amigos e família. **Formal** é para quem você não conhece, para o chefe ou para uma autoridade.
 
-> 💡 "Пожалуйста" serve tanto para "por favor" quanto para responder "de nada" — repare pelo contexto.
+| | Chegando | Indo embora |
+|---|---|---|
+| Informal | Привет | Пока |
+| Formal | Здравствуйте | До свидания |
 
-## Explicação consolidada
+## Uma palavra, dois sentidos
 
-Saudações russas codificam relação e situação. Привет e Пока são informais; Здравствуйте e До свидания são formas seguras em contexto formal. Пожалуйста muda de tradução conforme seja pedido ou resposta a um agradecimento.
+**Пожалуйста** serve para pedir ("por favor") e para responder a um "obrigado" ("de nada"). A situação mostra qual é. Se alguém disser **Спасибо**, você responde **Пожалуйста**.
 
-## Exemplos guiados
+## Perguntando e respondendo
 
-Привет! (Privet!) — Oi!
-Как дела? (Kak dela?) — Como vai?
-Хорошо! (Khorosho!) — Bem!
+| Cirílico | Leitura | Português |
+|---|---|---|
+| Как дела? | Kak dela? | Como vai? (informal) |
+| Хорошо! | Khorosho! | Bem! |
+| Так себе | Tak sebe | Mais ou menos |
+| Как тебя зовут? | Kak tebya zovut? | Qual é o seu nome? (informal) |
+| Меня зовут... | Menya zovut... | Meu nome é... |
 
-## Erros comuns
+## Para lembrar
 
-- Usar Привет com uma autoridade ou desconhecido sem observar o registro.
-- Traduzir Пожалуйста sempre como por favor e perder o sentido de de nada.
-- Confundir До свидания, despedida formal, com Пока, despedida informal.
-
-## Resumo prático
-
-Escolha a saudação pelo grau de formalidade, memorize pares de pergunta e resposta e pratique as frases como blocos sonoros.
+- Com amigos: **Привет** e **Пока**.
+- Com quem você não conhece: **Здравствуйте** e **До свидания**.
+- **Спасибо** é "obrigado". **Пожалуйста** é "por favor" e "de nada".
 
 # Exercícios
 

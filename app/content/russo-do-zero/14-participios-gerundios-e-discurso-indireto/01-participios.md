@@ -5,52 +5,60 @@ titulo: Particípios (причастия)
 
 # Particípios (причастия)
 
-Os **particípios** são formas do verbo que funcionam como adjetivos — podem corresponder a "que está lendo" ou "que foi lido" em português, mas concordam em gênero/caso/número como qualquer adjetivo.
+Compare:
 
-## Particípio ativo (quem pratica a ação)
+- человек, **который читает** книгу: a pessoa que lê o livro
+- человек, **читающий** книгу: a pessoa que lê o livro
 
-```
-читать -> читающий        (o que está lendo)
-человек, читающий книгу    a pessoa que está lendo o livro
-```
+O sentido é o mesmo. Em russo, "que lê" pode virar uma palavra só: **читающий**. Essa palavra vem de uma ação (ler), mas descreve alguém, como "novo" ou "bonito". O nome dela é **particípio**.
 
-## Particípio passivo (quem sofre a ação)
+> 🎯 Na fala do dia a dia, prefira **который** (que). O particípio é mais comum em livros, jornais e documentos.
 
-```
-читать -> читаемый        (o que é lido)
-книга, читаемая всеми     o livro que está sendo lido por todos
-```
+## Quem faz a ação
 
-> 🎯 Particípios são muito comuns na escrita formal/literária russa, mas raros na fala cotidiana — no dia a dia, russos preferem orações com "который" (Módulo 11): "человек, который читает книгу" em vez de "человек, читающий книгу".
+- Студент, **читающий** книгу, сидит у окна. O estudante que está lendo o livro está sentado perto da janela.
 
-## Aprofundamento guiado
+O estudante lê: é ele quem faz. Este é o **particípio ativo**. Para o presente, parta da forma de "eles":
 
-Particípios condensam uma oração relativa em uma forma adjetival. A forma ativa descreve quem faz a ação; a passiva descreve quem a recebe. É importante distinguir o presente (читающий, читаемый) do resultado perfectivo (прочитанный): “lido até o fim” normalmente pede прочитанный, não читаемый.
+- они **читают**, eles leem: **читающий**, que lê
+- они **работают**, eles trabalham: **работающий**, que trabalha
 
-### Quadro de decisão
+Para o passado, há **читавший**: que lia, que leu.
 
-| Tipo | Formação/exemplo | Valor |
-|---|---|---|
-| ativo presente | читающий | que está lendo |
-| passivo presente | читаемый | que é/está sendo lido |
-| ativo passado | читавший | que leu/lia |
-| passivo perfectivo | прочитанный | que foi lido até o fim |
+## Quem recebe a ação
 
-### Exemplos em contexto
+- книга, **читаемая** всеми: o livro que é lido por todos
 
-```text
-Студент, читающий книгу, сидит у окна. — O estudante que lê o livro está sentado perto da janela.
-Документ, подписанный директором, на столе. — O documento assinado pelo diretor está na mesa.
-Прочитанная книга лежит здесь. — O livro lido até o fim está aqui.
-```
+O livro não lê, ele é lido. Este é o **particípio passivo**. No masculino, é **читаемый**.
 
-### Erro comum
+## Já ficou pronto
 
-Usar читаемый para qualquer “lido” pode sugerir uma ação em curso ou uma propriedade (“legível”). Para resultado concluído, prefira o particípio perfectivo прочитанный; e faça a forma concordar com o substantivo.
+O português tem palavras parecidas: "lido", "assinado", "escrito".
 
-### Resumo
+- **Прочитанная** книга лежит здесь. O livro lido está aqui.
+- Документ, **подписанный** директором, на столе. O documento assinado pelo diretor está na mesa.
+- Письмо, **написанное** вчера, лежит на столе. A carta escrita ontem está na mesa.
 
-Pergunte quem pratica ou sofre a ação, escolha o tempo/aspecto do particípio e decline-o como adjetivo em gênero, número e caso.
+Elas vêm da ação completa (perfectivo): **прочитать**, ler até o fim, dá **прочитанный**.
+
+> ⚠️ Livro lido até o fim é **прочитанная книга**. **Читаемая** é o livro que as pessoas leem, ou que é legível.
+
+## Combina com a coisa
+
+O particípio muda como "novo" muda:
+
+- **прочитанный** документ (ele)
+- **прочитанная** книга (ela)
+- **прочитанное** письмо (terceiro grupo)
+
+E quem fez a ação ganha outra forma: "o diretor" é **директор**, "pelo diretor" é **директором** (Instrumental). "Por todos" é **всеми**.
+
+## Para lembrar
+
+- Que lê: **читающий**
+- Que é lido: **читаемый**
+- Lido até o fim: **прочитанный**
+- Na conversa: **человек, который читает книгу**
 
 # Exercícios
 

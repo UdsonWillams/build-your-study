@@ -15,35 +15,45 @@ titulo: Comida e bebida
 | яблоко | maçã |
 | еда | comida |
 
-## Exemplos
+## Beber e comer
 
-```
-Я пью чай.          Eu bebo chá. (чай = Acusativo, M4)
-Я люблю кофе.       Eu gosto de café.
-Мне нравится хлеб.  Eu gosto de pão. (мне = Dativo, M4)
-```
+- Я **пью** чай. Eu bebo chá.
+- Я **пью** воду. Eu bebo água.
+- Я **ем** хлеб. Eu como pão.
 
-> 🎯 Repare: "я пью чай" (objeto direto no Acusativo) e "мне нравится хлеб" (мне no Dativo) — dois casos do Módulo 4 em frases de comida.
+A bebida ou a comida é o que recebe a ação: eu bebo o quê? Chá. O que recebe a ação é o **objeto**, e esse papel se chama **acusativo**.
 
-## Explicação consolidada
+Repare na água: ela é **вода**, mas aqui virou **воду**. O chá e o pão não mudaram.
 
-Comida e bebida mostram duas estruturas: verbos como пить e любить recebem um objeto direto; em Мне нравится, a pessoa fica no Dativo e o que agrada é o sujeito, no Nominativo.
+## Dois jeitos de dizer que gosta
 
-## Exemplos guiados
+O primeiro funciona como em português:
 
-Я пью воду. — Eu bebo água.
-Я люблю молоко. — Eu gosto muito de leite.
-Мне нравится кофе. — Eu gosto de café.
+- Я **люблю** кофе. Eu gosto de café.
+- Я **люблю** молоко. Eu gosto muito de leite.
 
-## Erros comuns
+O segundo é ao contrário, "para mim agrada":
 
-- Usar Мне нравится com o pronome da pessoa como se fosse sujeito de gostar.
-- Esquecer a forma вода → воду depois de пить.
-- Supor que кофе muda de terminação como palavras comuns; ele é indeclinável: nunca muda de terminação, em nenhum nível.
+- **Мне нравится** хлеб. Eu gosto de pão.
+- **Мне нравится** кофе. Eu gosto de café.
 
-## Resumo prático
+> 💡 **Люблю** costuma ser mais forte. É a mesma palavra de "eu amo".
 
-Use Я + verbo + alimento para ação direta. Use Мне нравится + aquilo que agrada (sujeito) para falar de gosto.
+Em **мне нравится**, o **мне** quer dizer "para mim". É o papel de "para quem?" (**dativo**).
+
+E quem agrada? O café. Por isso o café é o **sujeito** da frase, ou seja, quem faz a ação de agradar. Ele fica na forma do dicionário (**nominativo**).
+
+> ⚠️ Não misture os dois. Diga **я люблю** ou **мне нравится**, nunca "я нравится" para "eu gosto".
+
+## O café nunca muda
+
+**Кофе** tem sempre a mesma forma, em qualquer frase. É uma palavra que veio de outra língua, e várias delas são assim.
+
+## Para lembrar
+
+- Я пью **воду**. Eu bebo água.
+- Я **люблю** кофе. Eu gosto de café.
+- **Мне нравится** хлеб. Eu gosto de pão.
 
 # Exercícios
 

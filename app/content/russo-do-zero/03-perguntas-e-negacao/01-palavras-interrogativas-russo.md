@@ -5,47 +5,50 @@ titulo: Palavras interrogativas
 
 # Palavras interrogativas
 
-| Russo | Português |
-|---|---|
-| кто? | quem? |
-| что? | o quê? |
-| где? | onde? |
-| куда? | para onde? |
-| когда? | quando? |
-| как? | como? |
-| почему? | por quê? |
-| сколько? | quanto(s)? |
+Veja três perguntas bem comuns:
 
-## Exemplos
+- **Кто это?** Quem é?
+- **Что это?** O que é isso?
+- **Где ты?** Onde você está?
 
-```
-Кто это?          Quem é esse/essa?
-Что это?          O que é isso?
-Где ты?           Onde você está?
-Как дела?         Como vai? (literalmente "como [vão] as coisas?")
-```
+A primeira palavra já diz o que você quer saber: uma pessoa, uma coisa, um lugar. Palavras assim se chamam **interrogativas**, ou seja, palavras de fazer pergunta.
 
-> 💡 Frases com palavra interrogativa não precisam de nenhuma partícula extra — a entonação e a palavra já deixam claro que é uma pergunta.
+## A lista
 
-## Explicação consolidada
+| Russo | Português | Você quer saber |
+|---|---|---|
+| кто? | quem? | a pessoa |
+| что? | o quê? | a coisa ou o fato |
+| где? | onde? | o lugar |
+| куда? | para onde? | o destino |
+| когда? | quando? | o tempo |
+| как? | como? | o jeito |
+| почему? | por quê? | o motivo |
+| сколько? | quanto? quantos? | a quantidade |
 
-A palavra interrogativa ocupa o lugar da informação desconhecida; não exige um auxiliar. A entonação ajuda, mas a própria palavra já orienta o sentido da pergunta.
+> ⚠️ **Где** e **куда** parecem a mesma coisa, mas não são. **Где** é o lugar onde alguém está. **Куда** é para onde alguém vai. A próxima lição é só sobre isso.
 
-## Exemplos guiados
+## Como montar a pergunta
 
-Кто это? — Quem é?
-Когда ты работаешь? — Quando você trabalha?
-Сколько это стоит? — Quanto isso custa?
+Ponha a palavra da pergunta no começo e siga com a frase, como em português:
 
-## Erros comuns
+- **Когда ты работаешь?** Quando você trabalha?
+- **Сколько это стоит?** Quanto isso custa?
 
-- Confundir кто, para pessoas, com что, para coisas ou fatos.
-- Usar где quando a pergunta é direção; куда pergunta para onde.
-- Adicionar uma palavra equivalente a do/does do inglês; o verbo russo não precisa dela.
+Não falta nada nessas frases. Se você estuda inglês, deve lembrar do "do" e do "does" das perguntas. Em russo, não existe essa palavrinha extra.
 
-## Resumo prático
+## Uma frase para guardar inteira
 
-Escolha a interrogativa pelo tipo de informação: pessoa, coisa, lugar, direção, tempo, motivo ou quantidade. Mantenha a ordem natural da frase.
+- **Как дела?** Como vai?
+
+Ao pé da letra, é algo como "como vão as coisas?". Você já usou essa frase nas saudações.
+
+## Para lembrar
+
+- Pessoa: **Кто это?** Quem é?
+- Coisa: **Что это?** O que é isso?
+- Tempo: **Когда ты работаешь?** Quando você trabalha?
+- Preço: **Сколько это стоит?** Quanto isso custa?
 
 # Exercícios
 

@@ -5,52 +5,63 @@ titulo: Expressões idiomáticas
 
 # Expressões idiomáticas
 
-Expressões idiomáticas russas — sentido figurado, caso embutido:
+Em português, "pagar o pato" não tem nada a ver com pato. Uma frase assim, em que o sentido não está nas palavras, é uma **expressão idiomática**.
 
-| Expressão | Tradução literal | Sentido |
-|---|---|---|
-| бить баклуши | rachar tocos de madeira | não fazer nada, vadiar |
-| витать в облаках | flutuar nas nuvens | sonhar acordado |
-| сломя голову | quebrando a cabeça | a toda velocidade |
-| зарубить на носу | marcar no nariz | gravar na memória |
-| медведь на ухо наступил | o urso pisou na orelha | não ter ouvido musical |
+Em russo também há muitas. A imagem ajuda a lembrar, mas aprenda o sentido.
 
-```
-Не бей баклуши!                   Não fique aí à toa!
-Он витает в облаках на уроке.     Ele está nas nuvens na aula. (в + облаках = Preposicional plural)
-```
+## Cinco expressões
 
-> 🎯 As expressões fixam o caso: "в облаках" (Preposicional plural, M8), "на носу" (Preposicional). Expressão + caso andam juntos.
+**витать в облаках**
 
-## Aprofundamento guiado
+- Ao pé da letra: flutuar nas nuvens
+- Sentido: sonhar acordado
+- Он **витает в облаках** на уроке. Ele está nas nuvens na aula.
+- Она **витает в облаках**. Ela está nas nuvens.
 
-Idiomas não devem ser traduzidos palavra por palavra. A imagem ajuda a lembrar, mas o sentido vem do conjunto e os casos fazem parte da expressão: в облаках e на носу são Preposicionais; сломя голову é uma construção adverbial cristalizada.
+**бить баклуши**
 
-### Quadro de decisão
+- Ao pé da letra: rachar tocos de madeira
+- Sentido: não fazer nada, vadiar
+- **Не бей баклуши!** Não fique aí à toa!
+- **Хватит бить баклуши!** Chega de ficar à toa!
 
-| Expressão | Sentido natural | Caso/observação |
-|---|---|---|
-| бить баклуши | ficar à toa | infinitivo/imperativo |
-| витать в облаках | viver nas nuvens | в облаках = Prep. |
-| сломя голову | a toda velocidade | expressão adverbial |
-| зарубить на носу | guardar bem | на носу = Prep. |
-| медведь на ухо наступил | não ter ouvido musical | на ухо = Acusativo |
+**сломя голову**
 
-### Exemplos em contexto
+- Ao pé da letra: quebrando a cabeça
+- Sentido: a toda velocidade
+- Он бежит домой **сломя голову**. Ele corre para casa a toda velocidade.
 
-```text
-Она витает в облаках. — Ela está nas nuvens.
-Не бей баклуши! — Não fique à toa!
-Он бежит домой сломя голову. — Ele corre para casa a toda velocidade.
-```
+**зарубить на носу**
 
-### Erro comum
+- Ao pé da letra: marcar no nariz
+- Sentido: guardar bem na memória
 
-Não invente uma tradução literal como se fosse o significado e não confunda a expressão com uma frase malformada: Хватит бить баклуши ou Не бей баклуши é natural; *Не сиди, бить баклуши não é.
+**медведь на ухо наступил**
 
-### Resumo
+- Ao pé da letra: o urso pisou na orelha
+- Sentido: não ter ouvido musical
 
-Aprenda expressão, sentido e exemplo juntos; depois identifique os casos internos sem perder o valor idiomático.
+> 🎯 A primeira é fácil: em português, também se diz "estar nas nuvens".
+
+## O que muda e o que não muda
+
+Só a palavra da ação muda, conforme quem faz: **витать** (no dicionário), он **витает** (ele). O resto fica sempre igual. **Сломя голову** não muda nunca.
+
+## Por que "в облаках"
+
+"Nuvens" é **облака**. Para dizer **onde**, "nas nuvens", a palavra vira **облаках**. É a forma do **Preposicional**, e está no **plural**, porque são várias. Nos exercícios, a pergunta sobre o **número** do substantivo (a palavra que dá nome à coisa) é só isto: é uma ou são várias?
+
+**На носу** também é "onde": "nariz" é **нос**, e "no nariz" é **на носу**.
+
+Já em **на ухо наступил**, o urso põe a pata **sobre** a orelha. É um movimento, então a forma é a de "para onde" (**Acusativo**).
+
+> ⚠️ Não troque os finais. A expressão só funciona inteira.
+
+## Para lembrar
+
+- Ele está nas nuvens. **Он витает в облаках.**
+- Não fique à toa! **Не бей баклуши!**
+- Guardar bem na memória: **зарубить на носу**
 
 # Exercícios
 

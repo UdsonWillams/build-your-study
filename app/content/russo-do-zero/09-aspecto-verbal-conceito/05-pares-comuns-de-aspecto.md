@@ -5,54 +5,55 @@ titulo: Pares comuns de aspecto
 
 # Pares comuns de aspecto
 
-Os pares mais usados do dia a dia — memorize como "vocabulário duplo":
+Compare:
 
-| Imperfectivo (processo) | Perfectivo (resultado) |
+- Что ты **делаешь**? O que você está fazendo?
+- Я **сделал** домашнее задание. Eu fiz o dever de casa.
+
+**Делать** é a ação acontecendo (**imperfectivo**). **Сделать** é a ação pronta (**perfectivo**). As duas formam um par.
+
+## Os pares mais usados
+
+Aprenda as duas palavras juntas:
+
+| Acontecendo ou se repetindo (imperfectivo) | Pronto (perfectivo) |
 |---|---|
-| читать | прочитать (ler até o fim) |
-| делать | сделать (terminar de fazer) |
-| писать | написать (terminar de escrever) |
-| покупать | купить (comprar, concluído) |
-| решать | решить (resolver, concluído) |
-| говорить | сказать (dizer, uma vez) |
+| **читать**: ler | **прочитать**: ler até o fim |
+| **делать**: fazer | **сделать**: terminar de fazer |
+| **писать**: escrever | **написать**: terminar de escrever |
+| **покупать**: comprar, estar comprando | **купить**: comprar, compra feita |
+| **решать**: resolver, ainda tentando | **решить**: resolver, solução encontrada |
+| **говорить**: falar | **сказать**: dizer, uma vez |
 
-```
-Что ты делаешь?        O que você está fazendo? (imperfectivo)
-Я сделал домашнее задание.  Eu fiz o dever de casa. (perfectivo, concluído)
-Я обычно читаю перед сном.  Eu normalmente leio antes de dormir. (hábito: imperfectivo)
-```
+## O par que não se parece
 
-> 💡 "говорить" (falar, processo) e "сказать" (dizer, pontual) é um dos pares mais comuns — vale fixar bem.
+**Говорить** e **сказать** são duas palavras bem diferentes, mas formam um par:
 
-## Aprofundamento guiado
+- Она **говорит** с мамой. Ela está falando com a mãe.
+- Она **сказала** правду. Ela disse a verdade.
 
-Pares de aspecto funcionam como vocabulário de alta frequência, e alguns são supletivos: говорить/сказать não compartilha uma raiz transparente. A melhor prática é associar cada par a um contraste de contexto, não a uma tradução isolada.
+Falar é algo que dura. Dizer acontece uma vez e pronto. Nos exercícios, o que acontece uma vez só é chamado de **pontual**.
 
-### Quadro de decisão
+> 💡 O português ajuda: "falar" e "dizer" também são duas palavras diferentes.
 
-| Imperfectivo | Perfectivo | Contraste |
-|---|---|---|
-| читать | прочитать | ler / ler até o fim |
-| делать | сделать | fazer / concluir |
-| писать | написать | escrever / terminar de escrever |
-| говорить | сказать | falar / dizer uma vez |
-| решать | решить | resolver em processo / chegar à solução |
+## Hábito é imperfectivo
 
-### Exemplos em contexto
+- Я обычно **читаю** перед сном. Eu normalmente leio antes de dormir.
 
-```text
-Что ты делаешь? — O que você está fazendo?
-Я сделал домашнее задание. — Fiz o dever de casa.
-Она сказала правду. — Ela disse a verdade, como ato pontual.
-```
+**Обычно** (normalmente) mostra que a ação se repete. Por isso, **читаю**.
 
-### Erro comum
+## Cuidado com "resolve" e "resolveu"
 
-Usar a forma presente de um par como se fosse o perfectivo (“решает” para “resolveu”) mistura tempo, pessoa e aspecto. Compare infinitivos primeiro e só então flexione.
+- Он **решает** задачу. Ele está resolvendo o problema.
+- Он **решил** задачу. Ele resolveu o problema.
 
-### Resumo
+Para dizer que ficou pronto, comece pela palavra certa do par, **решить**, e só depois mude o final.
 
-Construa um pequeno parágrafo por contraste: processo com imperfectivo, resultado com perfectivo. Releia até a escolha soar ligada ao contexto, não à tradução literal.
+## Para lembrar
+
+- Eu fiz o dever de casa. **Я сделал домашнее задание.** (mulher: **я сделала**)
+- Eu resolvi o problema. **Я решил задачу.**
+- Ela disse a verdade. **Она сказала правду.**
 
 # Exercícios
 

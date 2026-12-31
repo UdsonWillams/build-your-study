@@ -5,33 +5,59 @@ titulo: Opiniões sutis
 
 # Opiniões sutis
 
-O C1 expressa opinião com nuance, não com certeza absoluta:
+Compare:
 
-```
-Мне кажется, что...        Parece-me que...
-Возможно, ты прав.         Talvez você tenha razão.
-Не совсем согласен.        Não concordo totalmente.
-Отчасти да.                Em parte, sim.
-```
+- **Это сложно.** Isso é difícil.
+- **Мне кажется, что это сложно.** Parece-me que isso é difícil.
 
-```
-Мне кажется, что это сложно.        Parece-me que isso é difícil.
-Я не совсем согласен с этим.        Não concordo totalmente com isso.
-```
+A primeira soa como certeza. A segunda é mais suave: é só a sua impressão. Falar assim deixa espaço para o outro discordar.
 
-> 🎯 A sutileza usa o **Dativo impessoal** ("мне кажется" = "parece-me") e palavras de incerteza (возможно, отчасти) — a forma russa de suavizar uma opinião.
+## Blocos para suavizar
 
-## Aprofundando
+- **Мне кажется, что...** Parece-me que...
+- **Возможно, ты прав.** Talvez você tenha razão.
+- **Не совсем согласен.** Não concordo totalmente.
+- **Отчасти да.** Em parte, sim.
 
-Em **мне кажется**, só muda o Dativo conforme quem tem a impressão: тебе, ему, ей, нам, вам, им. O verbo fica na 3ª pessoa do singular quando vem seguido de что; no passado, usa-se казалось.
+Nas frases:
 
-- Нам кажется, что вы правы. (Parece-nos que o senhor tem razão.)
-- Ей казалось, что это просто. (Parecia-lhe que isso era fácil.)
-- Возможно, мы не совсем правы. (Talvez não tenhamos toda a razão.)
+- Я **не совсем согласен** с этим. Não concordo totalmente com isso.
+- **Возможно**, мы не совсем правы. Talvez não tenhamos toda a razão.
+- **Возможно**, вы **отчасти** правы. Talvez o senhor tenha razão em parte.
 
-Repare que o russo mantém o presente (просто, sem verbo) mesmo depois de казалось.
+**Не совсем** é "não totalmente". Discorda sem brigar.
 
-**Erro comum:** "Я кажется, что это сложно" está errado; o certo é "Мне кажется", porque quem percebe vai para o Dativo.
+## Parece a quem?
+
+Em português, "parece-**me**". Em russo também, a pessoa fica na forma de "para quem" (Dativo). Só ela muda. **Кажется, что** fica igual:
+
+| Russo | Português |
+|---|---|
+| мне кажется | parece-me |
+| тебе кажется | parece a você |
+| ему кажется | parece a ele |
+| ей кажется | parece a ela |
+| нам кажется | parece-nos |
+| вам кажется | parece ao senhor, a vocês |
+| им кажется | parece a eles |
+
+- **Нам** кажется, что вы правы. Parece-nos que o senhor tem razão.
+
+> ⚠️ "Я кажется, что это сложно" está errado. A impressão chega **a** mim: **Мне кажется, что это сложно**.
+
+## No passado
+
+**Кажется** (parece) vira **казалось** (parecia), para qualquer pessoa:
+
+- Ей **казалось**, что это просто. Parecia a ela que isso era fácil.
+
+> 💡 O português diz "parecia que **era** fácil". O russo diz só **это просто**, sem verbo, como no presente.
+
+## Para lembrar
+
+- Parece-me que isso é difícil. **Мне кажется, что это сложно.**
+- Talvez você tenha razão. **Возможно, ты прав.**
+- Não concordo totalmente com isso. **Я не совсем согласен с этим.**
 
 # Exercícios
 

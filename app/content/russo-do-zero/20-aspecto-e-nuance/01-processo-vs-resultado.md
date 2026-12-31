@@ -5,27 +5,50 @@ titulo: Processo vs resultado
 
 # Processo vs resultado
 
-A escolha do aspecto (Módulo 9) carrega nuance sutil no C1:
+Compare:
 
-```
-Я читал статью, но не закончил.      Eu lia o artigo, mas não terminei. (imperfectivo, processo)
-Я прочитал статью.                  Eu li o artigo até o fim. (perfectivo, resultado)
+- Я **читал** статью, но не закончил. Eu estava lendo o artigo, mas não terminei.
+- Я **прочитал** статью. Eu li o artigo até o fim.
 
-Он писал письмо час.                Ele escreveu a carta por uma hora. (imperfectivo, duração)
-Он написал письмо.                  Ele escreveu a carta. (perfectivo, concluída)
-```
+Na primeira, só sabemos que a leitura acontecia. Na segunda, ela ficou pronta.
 
-> 🎯 O imperfectivo destaca o **processo/duração**; o perfectivo o **resultado**. No C1, essa escolha é tão natural que muda a história que você conta.
+Essa escolha se chama **aspecto**:
 
-## Aprofundando
+- **читал** mostra o processo, a ação acontecendo (imperfectivo).
+- **прочитал** mostra o resultado, a ação pronta (perfectivo).
 
-Uma pista prática está nas expressões de tempo. A duração no Acusativo sem preposição (два часа, весь день) pede o imperfectivo; já **за** + Acusativo mede o prazo em que o resultado foi alcançado e pede o perfectivo.
+## O tempo gasto ou a carta pronta
 
-- Она писала статью весь день. (Ela passou o dia inteiro escrevendo o artigo.)
-- Она написала статью за один день. (Ela escreveu o artigo em um dia.)
-- Я долго читал эту книгу и наконец прочитал её. (Li esse livro por muito tempo e finalmente o terminei.)
+- Он **писал** письмо час. Ele passou uma hora escrevendo a carta.
+- Он **написал** письмо. Ele escreveu a carta.
 
-**Erro comum:** "Он прочитал книгу два часа" para "leu o livro em duas horas". O certo é "прочитал книгу за два часа"; sem за, a duração combina com читал.
+A primeira fala da duração: uma hora escrevendo. Não diz se a carta ficou pronta. A segunda diz que ficou.
+
+## A pista do за
+
+Veja o que muda com o tempo:
+
+- Она **писала** статью **весь день**. Ela passou o dia inteiro escrevendo o artigo.
+- Она **написала** статью **за один день**. Ela escreveu o artigo em um dia.
+
+Tempo sozinho, sem palavrinha antes, diz quanto a ação durou: **час** (uma hora), **два часа** (duas horas), **весь день** (o dia inteiro), **весь вечер** (a noite toda). Vai com o processo.
+
+Com **за**, o tempo diz em quanto você terminou: **за два часа** (em duas horas), **за десять минут** (em dez minutos). Vai com o resultado.
+
+> ⚠️ "Leu o livro em duas horas" não é "Он прочитал книгу два часа". O certo é **Он прочитал книгу за два часа**. Sem **за**, use **читал**: **Он читал книгу два часа**.
+
+## Os dois na mesma frase
+
+- Я долго **читал** эту книгу и наконец **прочитал** её. Li esse livro por muito tempo e finalmente terminei.
+- Он долго **писал** письмо, но не **написал**. Ele ficou muito tempo escrevendo a carta, mas não terminou.
+
+**Долго** (por muito tempo) combina com o processo. **До конца** (até o fim) combina com o resultado.
+
+## Para lembrar
+
+- Ficou lendo por duas horas: **читал два часа**
+- Leu tudo em duas horas: **прочитал за два часа**
+- Eu lia, mas não terminei. **Я читал, но не закончил.**
 
 # Exercícios
 

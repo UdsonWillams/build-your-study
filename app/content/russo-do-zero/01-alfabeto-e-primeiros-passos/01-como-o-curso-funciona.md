@@ -5,78 +5,57 @@ titulo: Como este curso funciona: CEFR e currículo em espiral
 
 # Como este curso funciona: CEFR e currículo em espiral
 
-Este curso segue o **CEFR** (Common European Framework of Reference for Languages) — a mesma escala usada no curso de inglês:
+Aqui não há nada para decorar. É só para você saber o que esperar.
+
+## Os níveis
+
+O curso usa o **CEFR**, a mesma escala de níveis do curso de inglês:
 
 | Nível | Nome | Você já consegue... |
 |---|---|---|
-| **A1** | Iniciante | Ler o alfabeto, frases simples, se apresentar |
-| **A2** | Básico | Declinar os casos mais comuns, falar da rotina |
-| **B1** | Intermediário | Usar os 6 casos com segurança, escolher o aspecto verbal |
-| **B2** | Intermediário avançado | Verbos de movimento com prefixo, particípios e gerúndios |
-| **C1** | Avançado | Nuance, registro, fluência real |
+| **A1** | Iniciante | Ler o alfabeto e frases simples, se apresentar |
+| **A2** | Básico | Falar da rotina com os casos mais comuns |
+| **B1** | Intermediário | Usar os 6 casos e mostrar se uma ação terminou |
+| **B2** | Intermediário avançado | Falar de ir, sair e chegar, usar formas como "feito" e "fazendo" |
+| **C1** | Avançado | Falar com fluência e no tom certo para a situação |
+
+A1 não é dominar a gramática. É se virar com mensagens simples.
+
+## O que o russo tem de diferente
+
+O russo é mais distante do português do que o inglês:
+
+- **Alfabeto novo**, chamado cirílico. São só 33 letras.
+- **6 casos**: o final da palavra muda conforme o papel dela na frase. Pense em "eu" e "me": a mesma pessoa, em dois papéis.
+- **Gênero**: cada coisa é "ele", "ela" ou de um terceiro grupo, o neutro.
+- **Aspecto verbal**: quase toda ação tem duas palavras, uma para "estava fazendo" ou "faz sempre" e outra para "terminou".
 
 ## O currículo em espiral
 
-Os três temas mais difíceis do russo — os **6 casos gramaticais**, o
-**aspecto verbal** e os **verbos de movimento** — não são aprendidos uma vez
-só. Eles aparecem **cedo** (os casos já no Módulo 4, ainda no A1) e são
-**revisitados em vários níveis** até o C1. A cada volta, você aprofunda um
-pouco mais.
+Os casos, o aspecto e os verbos de movimento (como "ir" e "vir") são os temas mais difíceis. Por isso, voltam em vários níveis, cada vez com um pouco mais. Isso é o **currículo em espiral**.
 
-**O objetivo do curso** é você conseguir falar uma frase como:
+Os casos, por exemplo, aparecem no Módulo 4, só para reconhecer. Os finais das palavras vêm no Módulo 8.
 
-> **Я хотел бы поговорить с тобой о том, что произошло вчера.**
-> ("Eu gostaria de conversar com você sobre o que aconteceu ontem.")
+## Aonde você quer chegar
 
-...no B1/B2, **sem travar pensando em qual caso é qual**. Cada pedaço dessa
-frase exige a espiral: "с тобой" (Instrumental), "о том" (Preposicional),
-"что произошло" (aspecto perfectivo no passado). Quando essa frase sair de
-cabeça erguida, o curso cumpriu seu papel.
+No B1 ou B2, a ideia é você falar esta frase sem travar:
 
-## Um aviso importante sobre o russo
+- **Я хотел бы поговорить с тобой о том, что произошло вчера.** (Ya khotel by pogovorit' s toboy o tom, chto proizoshlo vchera.) Eu gostaria de conversar com você sobre o que aconteceu ontem.
 
-Russo é uma língua **muito mais distante do português** do que o inglês:
+Nela, **с тобой** (s toboy) é "com você". Responde a "com quem?", e esse caso se chama **Instrumental**. Já **о том** (o tom) responde a "sobre o quê?", e o caso se chama **Preposicional**.
 
-- Um **alfabeto novo** (cirílico) — calma, são só 33 letras.
-- **6 casos gramaticais**: substantivos e adjetivos mudam de terminação
-  conforme a função na frase (sujeito, objeto, posse...). É o coração da
-  gramática russa.
-- **Gênero gramatical** (masculino/feminino/neutro), afetando muito mais
-  coisas que no português.
-- **Aspecto verbal**: a maioria das ações tem dois verbos — um para "ação completa" e
-  outro para "ação em andamento/repetida".
+## Como estudar
 
-> 💡 Nos **dois primeiros módulos** vamos usar **cirílico + romanização** (a
-> pronúncia escrita em letras latinas, tipo "privet"). A partir do Módulo 3,
-> o curso passa a ser 100% em cirílico — é assim que se aprende a ler russo
-> de verdade.
+- Clique nas palavras em russo. Primeiro ouça, depois escreva ou fale.
+- Use o teclado cirílico da tela nos exercícios de digitação.
+- Não pule os exercícios de escuta e fala. Só assim você pega os sons que o português não tem.
 
-## Como aproveitar bem este curso
+> 💡 Nos Módulos 1 e 2, o russo vem com a leitura em letras do nosso alfabeto, como "privet". Isso se chama **romanização**. Do Módulo 3 em diante, é tudo em cirílico.
 
-- **Clique nas palavras em russo** ao longo das lições para ouvir a
-  pronúncia — todo texto em cirílico do curso é clicável.
-- Use o **teclado cirílico virtual** nos exercícios de digitação.
-- Não pule os exercícios de escuta e fala — russo tem sons que não existem
-  em português, e só treinar o ouvido resolve isso.
+## Para lembrar
 
-## Explicação consolidada
-
-O curso alterna compreensão e produção: primeiro você identifica a forma, depois a digita ou fala. O CEFR descreve a autonomia esperada; o currículo em espiral retoma casos, aspecto e movimento em níveis diferentes, sem fingir que uma explicação inicial basta.
-
-## Exemplos guiados
-
-Я учу русский. (Ya uchu russkiy.) — Eu estudo russo.
-Я возвращаюсь к теме. (Ya vozvrashchayus' k teme.) — Eu volto ao tema.
-
-## Erros comuns
-
-- Confundir o nível A1 com domínio da gramática: A1 significa conseguir lidar com mensagens simples.
-- Pular o áudio porque a tradução parece óbvia; reconhecimento visual não substitui compreensão oral.
-- Esperar aprender os seis casos em uma única tabela, em vez de reconhecer os blocos primeiro.
-
-## Resumo prático
-
-Use a sequência ouvir → reconhecer → produzir. M4 apresenta os casos; M8 ensina as declinações; as revisões posteriores refinam escolha e naturalidade.
+- **Я учу русский.** (Ya uchu russkiy.) Eu estudo russo.
+- **Я возвращаюсь к теме.** (Ya vozvrashchayus' k teme.) Eu volto ao tema.
 
 # Exercícios
 

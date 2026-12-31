@@ -5,54 +5,64 @@ titulo: Pares imperfectivos dos prefixados
 
 # Pares imperfectivos dos prefixados
 
-Muitos verbos de movimento prefixados são **perfectivos**, mas não todos: **войти** é perfectivo, enquanto **входить** é imperfectivo. Para formar o par imperfectivo, costuma-se trocar a raiz -йти/-ехать por -ходить/-езжать:
+Compare:
 
-| Perfectivo | Imperfectivo | Sentido |
+- Он **пришёл** в девять. Ele chegou às nove. (uma vez)
+- Он **приходит** в девять. Ele chega às nove. (sempre)
+
+São duas palavras diferentes: **прийти** e **приходить**. As duas querem dizer "chegar a pé".
+
+> 💡 **Prefixados** são as palavras com um pedacinho colado no começo, como o **при** de **прийти**.
+
+## Uma vez ou sempre
+
+- **Aconteceu e terminou** (perfectivo): Он **пришёл**. Ele chegou.
+- **Se repete, é costume** (imperfectivo): Он часто **приходит**. Ele vem com frequência.
+
+Palavras como **часто** (com frequência) e **обычно** (normalmente) são boas pistas da segunda:
+
+- Она **часто приходит** в девять. Ela chega frequentemente às nove.
+- Он **обычно приезжает** рано. Ele normalmente chega cedo. (de veículo)
+
+## O que muda na palavra
+
+O começo fica. A parte da frente continua dizendo "chegar", "entrar" ou "sair". O que muda é o resto:
+
+- **a pé:** прийти, **приходить**. Você já conhece **ходить**, de quem vai sempre.
+- **de veículo:** приехать, **приезжать**.
+
+> ⚠️ Não tire o começo da palavra. Sem o **при**, ela deixa de ser "chegar".
+
+## Os pares
+
+| Uma vez | Sempre | Português |
 |---|---|---|
 | прийти | приходить | chegar (a pé) |
-| уйти | уходить | sair (a pé) |
+| уйти | уходить | ir embora (a pé) |
 | войти | входить | entrar |
 | выйти | выходить | sair de dentro |
 | перейти | переходить | atravessar |
 | приехать | приезжать | chegar (de veículo) |
 
-```
-Он пришёл.              Ele chegou. (perfectivo, uma vez)
-Он часто приходит.      Ele chega/vem com frequência. (imperfectivo, repetição)
-Он приходит в 9 часов.  Ele chega às 9. (imperfectivo, rotina)
-```
+## Nas frases
 
-> 🎯 A escolha perfectivo/imperfectivo é a espiral do Módulo 9 aplicado ao movimento: perfectivo = uma vez/resultado; imperfectivo = repetição/rotina.
+- Она рано **уходит**. Ela vai embora cedo.
+- Люди **входят** в зал. As pessoas entram no salão.
+- Он **выходит** из дома. Ele sai de casa.
+- Мы часто **переходим** эту улицу. Atravessamos esta rua com frequência.
 
-## Aprofundamento guiado
+O lugar continua com a mesma forma de antes: **в зал**, **из дома**, **эту улицу**.
 
-Um verbo de movimento prefixado perfectivo costuma ganhar um par imperfectivo com -ходить ou -езжать: прийти/приходить, приехать/приезжать. O imperfectivo não significa necessariamente “estar agora”; também cobre rotina, repetição e característica regular.
+## A hora
 
-### Quadro de decisão
+- Он приходит **в 9 часов**. Ele chega às 9 horas.
+- Он приходит **в девять**. Ele chega às nove.
 
-| Perfectivo | Imperfectivo | Exemplo de repetição |
-|---|---|---|
-| прийти | приходить | Он часто приходит |
-| уйти | уходить | Она рано уходит |
-| войти | входить | Люди входят в зал |
-| выйти | выходить | Он выходит из дома |
-| приехать | приезжать | Она приезжает рано |
+## Para lembrar
 
-### Exemplos em contexto
-
-```text
-Он пришёл в девять. — Ele chegou às nove, uma ocorrência.
-Он приходит в девять. — Ele chega às nove, rotina.
-Мы часто переходим эту улицу. — Atravessamos esta rua com frequência.
-```
-
-### Erro comum
-
-Não forme o imperfectivo apenas removendo o prefixo: *йти não é o par de прийти. O prefixo permanece e a raiz do movimento muda conforme o meio.
-
-### Resumo
-
-Compare evento único e padrão recorrente, memorize o par completo e conserve os casos do destino/origem.
+- Uma vez: **Он пришёл.**
+- Sempre: **Он часто приходит.**
+- De veículo, sempre: **Он обычно приезжает рано.**
 
 # Exercícios
 

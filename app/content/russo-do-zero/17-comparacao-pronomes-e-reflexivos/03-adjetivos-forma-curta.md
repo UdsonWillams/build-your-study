@@ -5,58 +5,64 @@ titulo: A forma curta dos adjetivos
 
 # A forma curta dos adjetivos
 
-Além da forma "longa" que você já viu (новый, новая...), muitos adjetivos têm uma **forma curta**, usada como predicado (depois de "ser", que lembra: some no presente) — nunca antes do substantivo.
+Veja a palavra "livre" em dois lugares:
 
-## Formação: tira a terminação
+- **свободное** место: um lugar livre
+- Место **свободно**. O lugar está livre.
 
-```
-он рад            (curta, masc.) ele está feliz
-она рада          (curta, fem.)  ela está feliz
-они рады          (curta, plural) eles estão felizes
+Na segunda frase, a palavra ficou mais curta. É isso que vamos ver.
 
-он счастлив       ele é feliz/afortunado
-она свободна      ela está livre
-```
+> 💡 A palavra que diz como alguém ou algo é se chama **adjetivo**. As formas que você já conhecia, como **новый** e **новая**, são a **forma longa**. Esta é a **forma curta**.
 
-## Longa x curta: qual usar
+## Onde a forma curta aparece
 
-A forma **longa** descreve uma característica mais permanente ou vem antes do substantivo ("красивая девушка", uma moça bonita). A forma **curta** é usada como predicado e costuma soar mais formal ou descrever um estado momentâneo:
+Ela vem depois da pessoa ou da coisa, onde o português usa "é" ou "está":
 
-```
-Девушка красивая.     A moça é bonita. (característica, forma longa)
-Он рад.               Ele está feliz. (estado, só existe em forma curta para vários adjetivos)
-```
+- Он **рад**. Ele está feliz.
+- Она **рада**. Ela está feliz.
+- Они **рады**. Eles estão felizes.
 
-> ⚠️ Nem todo adjetivo tem forma curta de uso comum — "рад" (feliz/contente), por exemplo, praticamente só existe na forma curta.
+O "está" não aparece em russo no presente. Você diz, ao pé da letra, "ele feliz".
 
-## Aprofundamento guiado
+De quem se fala é o **sujeito** (ele). O que se conta dele é o **predicado** (está feliz). Por isso as aulas dizem que a forma curta é usada "como predicado, depois do sujeito".
 
-A forma curta é sobretudo predicativa: vem depois do sujeito e descreve estado ou avaliação, enquanto a forma longa modifica um substantivo. Ela tem gênero e número, mas não funciona como um adjetivo longo em todos os contextos e nem todo adjetivo tem uso curto frequente.
+## Ela também combina
 
-### Quadro de decisão
+Muda para "ele", "ela", terceiro grupo (neutro) e mais de um:
 
-| Função | Forma longa | Forma curta |
-|---|---|---|
-| antes do substantivo | красивая девушка | — |
-| predicado feminino | девушка красивая | она рада |
-| predicado neutro | — | окно открыто |
-| plural | красивые дома | они готовы |
+| Ele | Ela | Neutro | Mais de um | Português |
+|---|---|---|---|---|
+| рад | рада | радо | рады | feliz, contente |
+| готов | готова | готово | готовы | pronto |
+| свободен | свободна | свободно | свободны | livre |
+| открыт | открыта | открыто | открыты | aberto |
 
-### Exemplos em contexto
+Não precisa decorar. **Открыт** vem da ação de abrir, mas combina do mesmo jeito. Veja nas frases:
 
-```text
-Они готовы начать. — Eles estão prontos para começar.
-Она уверена в ответе. — Ela está segura da resposta.
-Окно открыто. — A janela está aberta.
-```
+- Они **готовы** начать. Eles estão prontos para começar.
+- Она **свободна**. Ela está livre.
+- Она **уверена** в ответе. Ela está segura da resposta.
+- Окно **открыто**. A janela está aberta.
+- Он **счастлив**. Ele é feliz, afortunado.
 
-### Erro comum
+## Longa ou curta?
 
-Não trate toda forma terminada em -ый como predicado curto nem coloque рада antes do substantivo sem contexto. A posição e o sentido distinguem as duas séries.
+Antes da palavra que dá nome à coisa ou pessoa (**substantivo**), só a longa: **красивая девушка** (uma moça bonita), **красивые дома** (casas bonitas).
 
-### Resumo
+Depois da pessoa, as duas podem aparecer:
 
-Use a forma longa como modificador e a curta como predicado/estado quando ela for usual; faça a concordância de gênero e número.
+- Девушка **красивая**. A moça é bonita. (como ela é: longa)
+- Она **рада**. Ela está feliz. (como ela está agora: curta)
+
+A curta costuma falar do momento e, com algumas palavras, soa mais formal.
+
+> ⚠️ Nem toda palavra tem uma forma curta comum. E **рад** é o contrário: na prática, só tem a curta.
+
+## Para lembrar
+
+- Ele está feliz. **Он рад.** Ela está feliz. **Она рада.**
+- Ela está livre. **Она свободна.**
+- Eles estão prontos. **Они готовы.**
 
 # Exercícios
 
@@ -95,7 +101,7 @@ P: Traduza: Eles estão prontos.
 R: они готовы
 
 ## quiz
-P: Complete no neutro: "Окно ___, можно войти." (aberto)
+P: Complete no neutro: "Окно ___, в комнате холодно." (A janela está aberta, faz frio no quarto.)
 - [x] открыто
 - [ ] открыт
 - [ ] открыта

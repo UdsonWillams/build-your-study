@@ -5,29 +5,37 @@ titulo: Evitando a tradução mental
 
 # Evitando a tradução mental
 
-A tradução palavra a palavra **atrasa** e gera erros. Aprenda em **blocos**.
+Para dizer "eu gosto de música", o russo diz **мне нравится музыка**. Se você traduzir "eu", "gosto" e "de", uma por uma, a frase sai errada e demora.
+
+A saída é aprender **blocos prontos** (em inglês, chunks): pedaços de frase que você guarda inteiros.
 
 ## O que fazer
 
-- Aprenda **blocos prontos**: "мне нравится", "у меня есть".
-- Associe a palavra à **imagem/ideia**, não ao português.
-- Não abra o dicionário a cada palavra — use o contexto.
+- Aprenda o bloco como um todo: **мне нравится** (eu gosto), **у меня есть** (eu tenho).
+- Ligue a palavra à imagem ou à ideia, não ao português.
+- Não abra o dicionário a cada palavra. Use o contexto, isto é, o resto da frase e a situação.
 
-> 💡 Blocos prontos como "мне нравится" são aprendidos **como um todo** — não traduzidos palavra por palavra.
+## Eu gosto
 
-## Aprofundando
+- Мне **нравится** музыка. Gosto de música.
+- Мне **нравится** гулять. Gosto de passear.
+- Мне **нравится** читать. Gosto de ler.
+- Мне **нравятся** эти песни. Gosto destas músicas.
 
-Um bloco fica mais útil quando você aprende também as suas variações. **Мне нравится** vira **нравятся** quando a coisa apreciada está no plural. E **у меня есть** vira **у меня нет** + Genitivo na negação.
+Com uma coisa só, ou com uma ação, é **нравится**. Com mais de uma coisa, é **нравятся**.
 
-- Мне **нравятся** эти песни. — Gosto destas músicas.
-- У меня **нет машины**. — Não tenho carro.
-- Мне **нравится** гулять. — Gosto de passear.
+## Tenho e não tenho
 
-**Erro comum:** "У меня нет машина" está errado; o certo é "У меня нет машины". Aprenda o par inteiro como dois blocos ligados: "есть" com Nominativo e "нет" com Genitivo. Assim você não precisa pensar na regra no meio da conversa.
+- У меня **есть** машина. Tenho carro.
+- У меня **нет** машины. Não tenho carro.
+- У него **есть** хорошая идея. Ele tem uma boa ideia.
+- У меня **нет** свободного времени. Não tenho tempo livre.
 
-## Na prática
+Depois de **есть**, a palavra fica como no dicionário (nominativo). Depois de **нет**, vai para a forma do "não tem" (genitivo): **свободное время** vira **свободного времени**.
 
-Quando a tradução palavra a palavra falha, o bloco inteiro resolve. Compare a ideia em português com o jeito russo de dizer:
+> ⚠️ "У меня нет машина" está errado. Guarde os dois blocos juntos: **есть машина, нет машины**.
+
+## Blocos que não se traduzem ao pé da letra
 
 | Em russo | Em português |
 |---|---|
@@ -38,7 +46,9 @@ Quando a tradução palavra a palavra falha, o bloco inteiro resolve. Compare a 
 | Мне надо идти. | Preciso ir. |
 | Я по тебе скучаю. | Estou com saudade de você. |
 
-Repare no padrão: o que em português é "eu tenho" ou "eu estou" muitas vezes vira **мне** (Dativo) ou **у меня** (Genitivo) em russo. Troque só uma peça e o bloco continua funcionando:
+Muitas vezes, nosso "eu tenho" ou "eu estou" vira **мне** (para mim, dativo) ou **у меня** (comigo, genitivo).
+
+## Troque só a pessoa
 
 | Em russo | Em português |
 |---|---|
@@ -49,7 +59,15 @@ Repare no padrão: o que em português é "eu tenho" ou "eu estou" muitas vezes 
 
 ## Treine agora
 
-Escolha três blocos da primeira tabela e diga cada um para я, ты, он e мы. O objetivo é a forma sair sem você montar a frase.
+Escolha três blocos da tabela "Blocos que não se traduzem ao pé da letra" e diga cada um para **я, ты, он** e **мы**. O objetivo é a frase sair sem você montar.
+
+> 🎯 Para "estou com frio": **мне холодно, тебе холодно, ему холодно, нам холодно**.
+
+## Para lembrar
+
+- Gosto de música. **Мне нравится музыка.**
+- Tenho um livro. **У меня есть книга.**
+- Não tenho carro. **У меня нет машины.**
 
 # Exercícios
 

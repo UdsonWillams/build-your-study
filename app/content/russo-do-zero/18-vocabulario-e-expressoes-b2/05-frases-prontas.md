@@ -5,54 +5,53 @@ titulo: Frases prontas do cotidiano
 
 # Frases prontas do cotidiano
 
-Expressões fixas que você usa toda hora — cada uma com seu caso:
+Estas frases não se montam palavra por palavra. Aprenda cada uma como um bloco.
 
-```
-Как дела?                  Como vai?
-Всё хорошо!                Está tudo bem!
-Ничего страшного!          Não tem problema!
-Кстати, ...                Aliás, ...
-К сожалению, ...           Infelizmente, ...
-По-моему, ...              Na minha opinião, ...
-На здоровье!               De nada! (ao agradecerem por comida ou bebida; o "de nada" geral é пожалуйста / не за что; literalmente "à saúde")
-```
+## Para responder e tranquilizar
 
-```
-Кстати, я видел его вчера.       Aliás, eu o vi ontem.
-К сожалению, я не могу прийти.   Infelizmente, não posso vir.
-```
+- **Как дела?** Como vai?
+- **Всё хорошо!** Está tudo bem!
+- **Ничего страшного!** Não tem problema!
+- **На здоровье!** De nada!
 
-> 🎯 "На здоровье" usa o Acusativo de finalidade (на + здоровье, "para a saúde"). "К сожалению" é fixo. Aprenda frases prontas como blocos — o caso vem embutido.
+**На здоровье** é a resposta quando alguém agradece por comida ou bebida:
 
-## Aprofundamento guiado
+- **Спасибо!** Obrigado!
+- **На здоровье!** De nada!
 
-Frases prontas funcionam como marcadores de conversa e devem ser aprendidas com pontuação e registro. Кстати abre um comentário lateral; к сожалению marca pesar; по-моему atribui opinião; на здоровье tem usos convencionais em respostas sociais, não apenas uma tradução literal.
+> ⚠️ Para o "de nada" de qualquer situação, diga **пожалуйста** ou **не за что**.
 
-### Quadro de decisão
+## Para começar uma frase
 
-| Expressão | Função | Exemplo |
-|---|---|---|
-| Кстати | comentário lateral | Кстати, я видел его |
-| К сожалению | pesar/limitação | К сожалению, не могу |
-| По-моему | opinião | По-моему, это важно |
-| Ничего страшного | tranquilizar | Ничего страшного! |
-| На здоровье | resposta/saúde | Спасибо! — На здоровье! |
+**Кстати** (aliás) puxa um assunto que você acabou de lembrar:
 
-### Exemplos em contexto
+- **Кстати**, я видел его вчера. Aliás, eu o vi ontem.
 
-```text
-К сожалению, я не могу прийти. — Infelizmente, não posso ir.
-Кстати, я видел его вчера. — Aliás, eu o vi ontem.
-Всё хорошо. — Está tudo bem.
-```
+**К сожалению** (infelizmente) avisa que vem algo ruim:
 
-### Erro comum
+- **К сожалению**, я не могу прийти. Infelizmente, não posso ir.
 
-Não trate кстати e к сожалению como conjunções que mudam a flexão da oração. São marcadores discursivos; a frase interna continua obedecendo a seus próprios casos e tempos.
+**По-моему** (na minha opinião) mostra o que você acha:
 
-### Resumo
+- **По-моему**, это важно. Na minha opinião, isso é importante.
 
-Memorize o bloco, identifique sua função conversacional e depois analise separadamente a gramática da oração que ele introduz.
+As três vêm com vírgula depois. Elas não mudam o resto da frase: é só pôr na frente.
+
+> 💡 O verbo **прийти** é "vir" ou "chegar" a um lugar. Por isso, conforme a conversa, traduzimos por "ir" ou "vir": "não posso ir à sua festa", "não posso vir amanhã".
+
+## Por que "на здоровье"
+
+Ao pé da letra, é "para a saúde". **Здоровье** é saúde.
+
+**На** aqui indica para que serve, a finalidade. Por isso a palavra está na forma do **Acusativo**, a mesma de "para onde" em **на работу** (para o trabalho). Se fosse "onde", seria outra forma (**Preposicional**), como em **на работе** (no trabalho).
+
+Você não precisa pensar nisso para falar.
+
+## Para lembrar
+
+- Não tem problema! **Ничего страшного!**
+- Infelizmente, não posso ir. **К сожалению, я не могу прийти.**
+- Aliás, eu o vi ontem. **Кстати, я видел его вчера.**
 
 # Exercícios
 

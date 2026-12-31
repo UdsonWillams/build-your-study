@@ -5,31 +5,38 @@ titulo: Recall de vocabulário
 
 # Recall de vocabulário
 
-**Recall ativo** é lembrar a palavra **sem ajuda** — muito mais forte que só reconhecer.
+Tape a palavra russa e olhe só para "livro". Conseguiu dizer **книга**? Isso é **recall ativo**: lembrar a palavra sem ajuda. É bem mais forte do que só reconhecer quando ela aparece.
 
 ## Como treinar
 
-- **Teste-se**: veja a tradução e diga a palavra em russo.
-- Use **repetição espaçada** (revisar em intervalos).
-- Antes de conferir, tente **recordar**.
+- **Teste-se:** veja a tradução e diga a palavra em russo.
+- **Tente lembrar antes de conferir:** Вспомни слово перед проверкой. Lembre a palavra antes de conferir.
+- **Repita em intervalos** (repetição espaçada): Я повторяю новые слова через несколько дней. Repasso as palavras novas depois de alguns dias. Isso fixa na memória de longo prazo.
 
-> 💡 Reler a lista não é recall — **testar-se** é. Quem se testa lembra muito mais.
+> 💡 Reler a lista não é recall. Quem se testa lembra muito mais.
 
-## Aprofundando
+## Teste também as formas difíceis
 
-Teste não só a forma de dicionário, mas também as formas que costumam escapar: alguns plurais são totalmente diferentes do singular, e depois de números a partir de cinco vem o Genitivo plural.
+Algumas palavras mudam por completo quando é mais de um (plural):
 
-- **человек → люди** — pessoa, pessoas
-- **ребёнок → дети** — criança, crianças
-- **пять слов** — cinco palavras
+- **человек**, pessoa. **люди**, pessoas
+- **ребёнок**, criança. **дети**, crianças
 
-Monte seus cartões com uma frase curta, por exemplo: "В парке играют **дети**" (No parque brincam crianças). Assim você recorda palavra e uso ao mesmo tempo.
+E, depois de número, a palavra muda também:
 
-**Erro comum:** "десять слова" está errado; o certo é "десять слов". A forma "слова" aparece como plural comum ou depois de dois, três e quatro ("три слова"), mas não depois de dez.
+- **три слова**, três palavras
+- **пять слов**, cinco palavras
+- **десять новых слов**, dez palavras novas
 
-## Na prática
+Com dois, três e quatro, é **слова**. De cinco a vinte, é **слов**, a forma do "de quem" para mais de um (genitivo plural). É como dizer "cinco **de** palavras".
 
-Um cartão bom pede uma frase, não só uma palavra solta. Cubra a coluna em russo e tente dizer cada frase antes de conferir:
+> ⚠️ "Десять слова" está errado. O certo é **десять слов**.
+
+## Faça cartões com frases
+
+Uma frase curta faz você lembrar a palavra e o uso: **В парке играют дети.** No parque brincam crianças.
+
+Cubra a coluna em russo e tente dizer cada frase:
 
 | Em russo | Em português |
 |---|---|
@@ -39,18 +46,26 @@ Um cartão bom pede uma frase, não só uma palavra solta. Cubra a coluna em rus
 | Эти люди живут рядом с нами. | Essas pessoas moram perto de nós. |
 | Мы не виделись два года. | Não nos vemos há dois anos. |
 
-Guarde a palavra junto com a forma que costuma dar trabalho:
+## Guarde a palavra com a forma que dá trabalho
 
-| Em russo | Em português |
+Esta tabela é para consulta:
+
+| Palavra | Forma que dá trabalho |
 |---|---|
-| друг → друзья, много друзей | amigo → amigos, muitos amigos |
-| время → времени, нет времени | tempo → sem tempo |
-| год → два года, пять лет | ano → dois anos, cinco anos |
-| брат → братья, у братьев | irmão → irmãos, na casa dos irmãos |
+| друг (amigo) | друзья (amigos), много друзей (muitos amigos) |
+| время (tempo) | нет времени (não há tempo) |
+| год (ano) | два года (dois anos), пять лет (cinco anos) |
+| брат (irmão) | братья (irmãos), у братьев (na casa dos irmãos) |
 
 ## Treine agora
 
-Faça a revisão em intervalos: hoje, amanhã, em três dias e em uma semana. O que você acertar sem esforço passa para o intervalo seguinte, e o que errar volta para o primeiro dia.
+Revise hoje, amanhã, em três dias e em uma semana. O que você acertar sem esforço passa para o intervalo seguinte. O que errar volta para o primeiro dia.
+
+## Para lembrar
+
+- Pessoa, pessoas: **человек, люди**
+- Criança, crianças: **ребёнок, дети**
+- Três palavras, cinco palavras: **три слова, пять слов**
 
 # Exercícios
 

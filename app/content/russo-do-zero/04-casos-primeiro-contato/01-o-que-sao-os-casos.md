@@ -5,40 +5,49 @@ titulo: O que são os casos gramaticais?
 
 # O que são os casos gramaticais?
 
-O russo tem **6 casos gramaticais**. Cada um muda a terminação de substantivos, adjetivos e pronomes conforme a **função** deles na frase. É o coração da gramática russa.
+Em russo, o final da palavra muda conforme o papel dela na frase. Veja a palavra "livro":
 
-## O mapa dos 6 casos
+- Это **книга**. Isto é um livro.
+- Я читаю **книгу**. Eu leio um livro.
+- У меня нет **книги**. Eu não tenho livro.
 
-| Caso | Função principal | Exemplo fixo |
+O livro é o mesmo. Só o final mudou: **книга, книгу, книги**. Cada um desses papéis na frase tem um nome, e as aulas chamam isso de **caso**.
+
+## O português também faz isso
+
+Você diz "**eu** vi a Ana", mas "a Ana **me** viu". "Eu" e "me" são a mesma pessoa, só que em papéis diferentes.
+
+Em português, isso acontece com poucas palavras. Em russo, acontece com quase todas.
+
+## Os 6 papéis
+
+Cada papel responde a uma pergunta:
+
+| Pergunta | Exemplo | Nome nas aulas |
 |---|---|---|
-| Nominativo | sujeito | Студент читает. (O estudante lê.) |
-| Acusativo | objeto direto / direção | Меня зовут Анна. (Me chamam Anna.) |
-| Genitivo | posse / "de" | У меня есть книга. (Tenho um livro.) |
-| Dativo | objeto indireto / sensação | Мне нравится музыка. (Gosto de música.) |
-| Instrumental | meio / companhia | Я иду с другом. (Vou com um amigo.) |
-| Preposicional | lugar / assunto | Я в школе. (Estou na escola.) |
+| Quem faz? | **Студент** читает. (O estudante lê.) | Nominativo |
+| O quê? | Я читаю **книгу**. (Eu leio um livro.) | Acusativo |
+| De quem? | Это книга **Анны**. (É o livro da Anna.) | Genitivo |
+| Para quem? | Я пишу **другу**. (Escrevo para um amigo.) | Dativo |
+| Com quem? Com o quê? | Я иду с **другом**. (Vou com um amigo.) | Instrumental |
+| Onde? Sobre o quê? | Я в **школе**. (Estou na escola.) | Preposicional |
 
-> ⚠️ **Nota de calibragem**: neste módulo (A1) os casos são só **reconhecimento + frases fixas** — sem tabela de declinação completa. Você vai declinar de verdade no **Módulo 8 (A2)** e aprofundar no **Módulo 11 (B1)**. Por enquanto, memorize as frases como blocos.
+Nos exercícios aparecem dois nomes. Em "o estudante lê um livro", quem faz é o estudante (**sujeito**). O que ele lê é o livro (**objeto direto**).
 
-## Explicação consolidada
+> 🎯 Olhe primeiro a pergunta. O nome do caso você pega com o tempo.
 
-Caso é a forma que sinaliza a função de um grupo nominal. Neste primeiro contato, o objetivo é reconhecer blocos e funções, não decorar paradigmas: sujeito, objeto, posse, destinatário, companhia e lugar são pistas suficientes por enquanto.
+## Duas frases para guardar inteiras
 
-## Exemplos guiados
+Estas são muito usadas e não seguem a lógica do português:
 
-Студент читает. — O estudante lê. (sujeito)
-Мне нравится музыка. — Eu gosto de música. (para mim agrada música)
-Я иду с другом. — Eu vou com um amigo. (companhia)
+- **У меня** есть книга. Eu tenho um livro.
+- **Мне** нравится музыка. Eu gosto de música.
 
-## Erros comuns
+> ⚠️ Não tente decorar os finais agora. Neste módulo, basta reconhecer as frases. As tabelas vêm no Módulo 8.
 
-- Tentar declinar toda palavra nova neste módulo; as tabelas completas ficam no Módulo 8.
-- Confundir a tradução portuguesa com o nome do caso, especialmente em construções impessoais.
-- Supor que uma preposição sempre escolhe o mesmo caso sem considerar o sentido de lugar, direção ou companhia.
+## Para lembrar
 
-## Resumo prático
-
-Reconheça a função e memorize a frase fixa. Adie a pergunta sobre todas as terminações para o Módulo 8.
+O final da palavra mostra o papel dela na frase. São 6 papéis, e cada um tem um nome.
 
 # Exercícios
 

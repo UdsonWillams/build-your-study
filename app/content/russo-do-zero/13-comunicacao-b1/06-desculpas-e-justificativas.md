@@ -5,54 +5,62 @@ titulo: Desculpas e justificativas
 
 # Desculpas e justificativas
 
-Para se desculpar e explicar o porquê:
+Uma desculpa completa tem três partes: pedir desculpa, dizer o que aconteceu e explicar.
 
-```
-Извините!                 Desculpe!
-К сожалению, ...          Infelizmente, ...
-Потому что...             Porque...
-Я не смог...              Eu não consegui... (perfectivo no passado)
-```
+- **Извините** за опоздание! Desculpe o atraso!
+- **Я не смог** прийти, **потому что** был занят. Não consegui vir porque estava ocupado.
 
-## Exemplos
+## Pedir desculpa
 
-```
-Извините за опоздание!          Desculpe o atraso!
-Я не смог прийти, потому что был занят.   Não consegui vir porque estava ocupado.
-К сожалению, я не успел.        Infelizmente, não consegui a tempo.
-```
+- **Извините!** Desculpe!
+- **Извините за опоздание!** Desculpe o atraso!
+- **Простите за опоздание!** Quer dizer o mesmo.
 
-> 🎯 Atenção ao aspecto: "Я не смог прийти" (perfectivo — evento que não aconteceu) vs "Я не мог прийти" (imperfectivo — não tinha como, processo). A escolha muda o sentido!
+**За** é o "por" de "desculpe por". Guarde a frase inteira.
 
-## Aprofundamento guiado
+## Infelizmente
 
-Desculpas naturais combinam uma fórmula fixa com a causa e uma escolha aspectual cuidadosa. Не смог прийти apresenta uma tentativa que não se concretizou; не мог прийти descreve falta de possibilidade/capacidade. Потому что introduz a justificativa.
+- **К сожалению**, я опоздал. Infelizmente, me atrasei.
+- **К сожалению**, я не успел. Infelizmente, não deu tempo.
 
-### Quadro de decisão
+**Я не успел** quer dizer que não consegui a tempo.
 
-| Situação | Forma | Sentido |
+## Explicar o porquê
+
+**Потому что** é "porque":
+
+- Я не смог прийти, **потому что** был занят. Não consegui vir porque estava ocupado.
+
+> 💡 Não confunda com **поэтому**, que é "por isso".
+
+## Não consegui ou não podia
+
+- Я не **смог** прийти. Não consegui vir.
+- Я не **мог** прийти. Eu não podia vir.
+
+**Смог** fala do resultado: naquele dia, não deu certo, e pronto. É a forma da ação completa (perfectivo).
+
+**Мог** fala da situação: eu não tinha como, não era possível. É a forma do que durava (imperfectivo).
+
+> 🎯 Pense no português: "não consegui" é **не смог**, "não podia" é **не мог**.
+
+## Homem ou mulher
+
+No passado, a palavra combina com quem fala:
+
+| Homem | Mulher | Português |
 |---|---|---|
-| desculpa | Извините | desculpe |
-| causa | потому что | porque |
-| tentativa falhou | не смог прийти | não consegui vir |
-| impossibilidade | не мог прийти | não podia vir |
-| atraso | за опоздание | pelo atraso |
+| я не смог | я не смогла | não consegui |
+| я не мог | я не могла | eu não podia |
+| я опоздал | я опоздала | me atrasei |
+| я не успел | я не успела | não deu tempo |
+| я был занят | я была занята | eu estava ocupado, ocupada |
 
-### Exemplos em contexto
+## Para lembrar
 
-```text
-Извините за опоздание. — Desculpe o atraso.
-Я не смог прийти, потому что был занят. — Não consegui vir porque estava ocupado.
-К сожалению, я опоздал. — Infelizmente, me atrasei.
-```
-
-### Erro comum
-
-Não trate мог e смог como simples variantes de estilo. O perfectivo смог fecha o episódio de tentativa malsucedida; мог enquadra a possibilidade ou incapacidade.
-
-### Resumo
-
-Use a expressão fixa da desculpa, escolha o aspecto conforme possibilidade versus resultado e ligue a causa com потому что.
+- Desculpe o atraso! **Извините за опоздание!**
+- Desculpe, não consegui vir. **Извините, я не смог прийти.**
+- Infelizmente, me atrasei. **К сожалению, я опоздал.**
 
 # Exercícios
 
@@ -68,7 +76,7 @@ P: Complete com o perfectivo: "Я не ___ прийти." (consegui — смоч
 - [ ] могу
 
 ## quiz
-P: Qual frase indica que o evento NÃO aconteceu (não consegui vir)?
+P: Qual frase quer dizer "não consegui vir"?
 - [x] Я не смог прийти.
 - [ ] Я не мог прийти.
 - [ ] Я могу прийти.

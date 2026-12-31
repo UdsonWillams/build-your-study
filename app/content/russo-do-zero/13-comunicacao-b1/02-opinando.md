@@ -5,52 +5,56 @@ titulo: Opiniões
 
 # Opiniões
 
-Para dar opinião em russo:
+Três jeitos de dizer o que você pensa:
 
-```
-Я думаю, что...          Eu acho que...
-По-моему, ...            Na minha opinião...
-Я считаю, что...         Eu considero que...
-```
+- **Я думаю, что** это хорошая идея. Eu acho que é uma boa ideia.
+- **По-моему**, этот фильм скучный. Na minha opinião, este filme é chato.
+- **Я считаю, что** он прав. Eu considero que ele tem razão.
 
-## Exemplos
+Depois do começo, vem uma frase normal.
 
-```
-Я думаю, что это хорошая идея.     Eu acho que é uma boa ideia.
-По-моему, этот фильм скучный.      Na minha opinião, este filme é chato.
-Я считаю, что он прав.             Eu acho que ele tem razão.
-```
+## Com "que" ou sem "que"
 
-> 🎯 Atenção ao caso: "этот фильм" (Nominativo), "о нём" (Preposicional). Ao opinar sobre alguém: "Я думаю о нём хорошо" (о + нём = Preposicional, M8).
+**Я думаю** e **Я считаю** pedem **что**, que é o nosso "que":
 
-## Aprofundamento guiado
+- Я думаю, **что** это важно. Acho que isso é importante.
+- Я считаю, **что** это хорошая идея. Considero que é uma boa ideia.
 
-Opiniões podem ser apresentadas como pensamento, avaliação ou comentário. Я думаю о + Preposicional significa pensar sobre alguém/algo; Я думаю, что introduz uma proposição. Essa diferença evita escolher о нём quando o que vem depois é uma oração inteira.
+**По-моему** não usa "que". A frase vem direto:
 
-### Quadro de decisão
+- По-моему, план хороший. Na minha opinião, o plano é bom.
+- По-моему, этот план лучше. Na minha opinião, este plano é melhor.
+- По-моему, это важное решение. Na minha opinião, esta é uma decisão importante.
 
-| Estrutura | Uso | Exemplo |
-|---|---|---|
-| Я думаю, что... | opinião proposicional | Я думаю, что это важно |
-| По-моему,... | opinião marcada | По-моему, план хороший |
-| Я считаю, что... | avaliação | Я считаю, что он прав |
-| думать о + Prep. | pensar sobre | Я думаю о нём |
+> 💡 Na escrita, há vírgula antes de **что** e depois de **По-моему**.
 
-### Exemplos em contexto
+## Bom, boa: a palavra combina
 
-```text
-По-моему, этот план лучше. — Na minha opinião, este plano é melhor.
-Я думаю о нём хорошо. — Penso bem dele.
-Я считаю, что это хорошая идея. — Considero que é uma boa ideia.
-```
+A palavra que diz como a coisa é muda junto com a coisa:
 
-### Erro comum
+- **хороший** план: um bom plano
+- **хорошая** идея: uma boa ideia
+- **важное** решение: uma decisão importante
 
-Não use *о я ou *о он. Depois de о, o pronome muda para обо мне, о нём etc.; depois de что, mantenha uma oração com seu próprio sujeito e verbo.
+"Decisão" é **решение**, que é do terceiro grupo (neutro). Por isso, **важное**.
 
-### Resumo
+## Pensar em alguém
 
-Escolha primeiro entre uma opinião com что e um assunto com о + Preposicional; depois flexione adjetivos e pronomes dentro da oração.
+Aqui não há "que". Há a palavrinha **о** (sobre):
+
+- Я думаю **о нём**. Eu penso nele.
+- Я думаю **о нём** хорошо. Eu penso bem dele.
+
+"Ele" é **он**, uma palavrinha que fica no lugar do nome (pronome). Só que, depois de **о**, ela vira **нём**. Essa forma, usada para "sobre quem, sobre o quê", se chama **Preposicional**. "Sobre mim" é **обо мне**.
+
+> ⚠️ Não diga "о он" nem "о я". Diga **о нём** e **обо мне**. Já depois de **что**, a palavra volta ao normal: Я считаю, что **он** прав.
+
+## Para lembrar
+
+- Acho que é uma boa ideia. **Я думаю, что это хорошая идея.**
+- Na minha opinião, o filme é chato. **По-моему, этот фильм скучный.**
+- Considero que ele tem razão. **Я считаю, что он прав.**
+- Penso nele. **Я думаю о нём.**
 
 # Exercícios
 

@@ -5,37 +5,50 @@ titulo: Acusativo: objeto direto e "меня зовут"
 
 # Acusativo: objeto direto e "меня зовут"
 
-O **Acusativo** marca o **objeto direto** (quem recebe a ação) e aparece em frases fixas muito comuns.
+Compare a palavra "livro" nestas duas frases:
 
-## Frases fixas com Acusativo
+- **Книга** на столе. O livro está na mesa.
+- Я читаю **книгу**. Eu leio o livro.
 
-```
-Меня зовут Анна.      Me chamam Anna. / Meu nome é Anna. (меня = Acusativo de я)
-Я читаю книгу.        Eu leio o livro. (книгу = Acusativo de книга)
-Я вижу студента.      Eu vejo o estudante. (студента = Acusativo animado)
-```
+Na segunda, o livro é o que a pessoa lê. Por isso **книга** virou **книгу**. Quem lê, o sujeito, é **я** (eu).
 
-> 🎯 **Меня зовут...** ("meu nome é...") é a frase fixa mais importante do Acusativo — memorize como bloco. No Módulo 8 você vai aprender as terminações (feminino -а -> -у, etc.).
+Aquilo que recebe a ação se chama **objeto direto**. Para achar, pergunte "o quê?" ou "quem?" depois da ação: eu leio o quê? O livro. Esse papel na frase tem um nome em russo: **acusativo**.
 
-## Explicação consolidada
+## Mais frases com esse papel
 
-O Acusativo aparece quando algo ou alguém recebe diretamente a ação e em destinos após в/на. As frases Меня зовут... e Я читаю книгу são blocos úteis; a declinação completa de animados e inanimados virá no Módulo 8.
+- Я вижу **собаку**. Eu vejo o cachorro.
+- Я вижу **студента**. Eu vejo o estudante.
+- Я люблю **чай**. Eu gosto de chá.
 
-## Exemplos guiados
+O cachorro era **собака** e virou **собаку**. O estudante era **студент** e virou **студента**. Já o chá ficou igual: **чай**.
 
-Я читаю книгу. — Eu leio o livro.
-Я вижу собаку. — Eu vejo o cachorro.
-Я иду в парк. — Eu vou para o parque.
+> 💡 Em palavras do grupo "ele", gente e bicho mudam (студент, студента). Coisas ficam iguais (чай, чай). A explicação completa vem no Módulo 8.
 
-## Erros comuns
+## Para onde eu vou
 
-- Confundir objeto direto com sujeito porque a ordem da frase parece semelhante ao português.
-- Usar Preposicional em в парк; movimento para o destino pede Acusativo.
-- Tentar memorizar apenas a terminação -у sem considerar gênero e animacidade.
+O acusativo também aparece quando você vai para um lugar:
 
-## Resumo prático
+- Я иду **в парк**. Eu vou para o parque.
 
-Procure o alvo da ação ou o destino do movimento. Neste módulo, reconheça o bloco; no Módulo 8, escolha a forma pela regra.
+Aqui **в парк** mostra a direção: para onde.
+
+> ⚠️ Estar no parque é outra coisa e pede outra forma (**preposicional**), que você verá daqui a três lições. Aqui a pessoa está indo.
+
+## Como dizer seu nome
+
+- **Меня зовут** Анна. Meu nome é Anna.
+- **Меня зовут** Мария. Meu nome é Maria.
+
+Ao pé da letra, é "me chamam Anna". O **меня** é o "me": a forma de **я** (eu) quando a pessoa recebe a ação. Por isso não se diz "я зовут".
+
+> 🎯 Aprenda **Меня зовут...** como uma peça só. Você vai usar em toda apresentação.
+
+## Para lembrar
+
+- O quê? Я читаю **книгу**. Eu leio o livro.
+- Quem? Я вижу **студента**. Eu vejo o estudante.
+- Para onde? Я иду **в парк**. Eu vou para o parque.
+- **Меня зовут** Анна. Meu nome é Anna.
 
 # Exercícios
 

@@ -5,35 +5,63 @@ titulo: Notícias e artigos
 
 # Notícias e artigos
 
-Notícias em russo usam vocabulário formal e casos:
+Uma notícia típica em russo:
 
-| Vocabulário | Português |
+- **Правительство сообщает о новой программе.** O governo informa sobre um novo programa.
+- **Выборы пройдут в мае.** As eleições acontecerão em maio.
+
+As frases são curtas. O que pesa é o vocabulário, mais formal que o da conversa.
+
+## Palavras de jornal
+
+| Russo | Português |
 |---|---|
 | правительство | governo |
 | выборы | eleições |
 | экономика | economia |
 | заявление | declaração |
-| сообщает | informa (que) |
+| население | população |
+| сообщает | informa |
+| заявил | declarou |
 
-```
-Правительство сообщает о новой программе.
-O governo informa sobre um novo programa. (о + программе = Preposicional)
+## Sobre o quê?
 
-Выборы пройдут в мае.
-As eleições acontecerão em maio. (в + мае = Preposicional)
-```
+- новая программа: novo programa
+- о **новой программе**: sobre o novo programa
 
-> 🎯 Atenção ao caso: "о программе" (Preposicional), "в мае" (Preposicional), "для населения" (Genitivo). Notícias = vocabulário formal + casos.
+Depois de **о** (sobre), o final muda. É a forma de "sobre o quê" (Preposicional). Outros exemplos:
 
-## Aprofundando
+- В газете пишут **об экономике**. No jornal escrevem sobre a economia.
+- В заявлении говорится **о выборах**. Na declaração, fala-se sobre as eleições.
 
-Nas manchetes, **о** vira **об** antes de а, и, о, у, э (об экономике, mas о ёлке), e os meses no sentido de "em" vão para o Preposicional. Para atribuir a informação, use сообщает ou заявил, concordando com o sujeito: правительство é neutro, por isso o passado é сообщило.
+> 💡 **О** vira **об** antes do som de а, и, о, у, э: **об экономике**. Mas é **о ёлке** (sobre o pinheiro), porque **ё** começa com som de "i" bem curto.
 
-- Правительство сообщило о выборах. (O governo informou sobre as eleições.)
-- В газете пишут об экономике. (No jornal escrevem sobre a economia.)
-- Выборы прошли в апреле. (As eleições aconteceram em abril.)
+## Em que mês?
 
-**Erro comum:** "Правительство сообщил" está errado; o certo é "Правительство сообщило", porque a palavra termina em -о e é neutra.
+Com os meses, "em" é **в**, e a palavra usa essa mesma forma do Preposicional:
+
+- май, maio: **в мае**, em maio
+- апрель, abril: **в апреле**, em abril
+- сентябрь, setembro: **в сентябре**, em setembro
+
+Выборы прошли **в апреле**. As eleições aconteceram em abril.
+
+## Para quem?
+
+Depois de **для** (para), a forma é outra, a de "de quem" (Genitivo): население vira **для населения**, para a população.
+
+## Informou
+
+No passado, a ação combina com quem fez. **Правительство** termina em **о** e é do terceiro grupo (neutro):
+
+- Правительство **сообщило** о выборах. O governo informou sobre as eleições.
+
+> ⚠️ "Правительство сообщил" está errado. **Сообщил** combina com "ele"; com **правительство**, use **сообщило**.
+
+## Para lembrar
+
+- O governo informou sobre as eleições. **Правительство сообщило о выборах.**
+- As eleições acontecerão em maio. **Выборы пройдут в мае.**
 
 # Exercícios
 

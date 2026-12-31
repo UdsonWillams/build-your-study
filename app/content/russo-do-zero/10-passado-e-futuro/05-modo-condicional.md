@@ -5,48 +5,50 @@ titulo: O modo condicional (бы)
 
 # O modo condicional (бы)
 
-Para expressar algo hipotético ("eu faria", "se eu fizesse"), o russo usa o verbo no **passado** + a partícula **бы** — sem nenhuma conjugação especial extra:
+Veja o que uma palavrinha faz:
 
-```
-Я бы пошёл.              Eu iria. / Eu teria ido.
-Если бы у меня было время, я бы читал больше.
-   Se eu tivesse tempo, eu leria mais.
-```
+- Я **пошёл**. Eu fui.
+- Я **бы пошёл**. Eu iria.
 
-## O ponto interessante: uma forma só para tudo
+A palavra da ação continua no passado: **пошёл**. Foi o **бы** que transformou "fui" em "iria". Esse jeito de falar do que não é fato, só imaginação, se chama **condicional**.
 
-Diferente do português (que tem "eu faria" no futuro do pretérito, "se eu fizesse" no pretérito imperfeito do subjuntivo, "eu teria feito" no futuro do pretérito composto, etc.), o russo usa **sempre a mesma construção** — verbo no passado + бы — não importa se a condição é sobre presente, passado ou futuro. O contexto é que esclarece.
+## Eu faria: passado com бы
 
-> 💡 "бы" é uma partícula solta, não um sufixo — ela pode até mudar de posição na frase, geralmente ficando logo depois do verbo ou da palavra mais enfatizada.
+- Я **бы помог** тебе. Eu te ajudaria.
+- Мы **бы поехали** вместе. Nós iríamos juntos.
+- Я **хотел бы** поговорить. Eu gostaria de conversar.
 
-## Aprofundamento guiado
+O passado continua combinando com quem faz: um homem diz **я бы пошёл**, e uma mulher, **я бы пошла**. Já o **бы** nunca muda.
 
-O condicional combina uma forma passada com a partícula бы. A forma passada ainda concorda com gênero e número, mas não marca tempo hipotético por si só; a oração com если e o contexto informam a condição. бы é uma partícula móvel, embora algumas posições sejam mais naturais.
+> ⚠️ **Я помог** quer dizer que eu ajudei. Em **я бы помог**, a ajuda é só imaginada.
 
-### Quadro de decisão
+## Se eu tivesse: если бы
 
-| Elemento | Função | Exemplo |
-|---|---|---|
-| если бы | introduz condição | Если бы я знал |
-| passado | forma do verbo | я знал / она знала |
-| бы | consequência hipotética | я бы ответил |
-| у меня было | posse/estado | У меня было бы время |
+**Если** é "se". Com **бы**, vira o "se" das coisas imaginadas:
 
-### Exemplos em contexto
+- **Если бы** у меня было время, я **бы** читал больше. Se eu tivesse tempo, eu leria mais.
+- **Если бы** я знал ответ, я **бы** ответил. Se eu soubesse a resposta, eu responderia. (mulher: **я знала, я бы ответила**)
+- Она **бы** пришла, **если бы** могла. Ela viria se pudesse.
 
-```text
-Если бы я знал ответ, я бы ответил. — Se eu soubesse a resposta, responderia.
-Она бы пришла, если бы могла. — Ela viria se pudesse.
-Я хотел бы поговорить. — Eu gostaria de conversar.
-```
+Repare que há **бы** nas duas partes, e a ação fica no passado nas duas: **было, читал, знал, ответил**.
 
-### Erro comum
+"Eu tenho" é **у меня есть**. No passado, com tempo, fica **у меня было время**.
 
-Não conjugue бы como se fosse um verbo e não transforme automaticamente toda oração em passado factual. Em я бы помог a ajuda é hipotética, não uma afirmação de que já ajudei.
+## Uma forma para tudo
 
-### Resumo
+Em português, você diz "eu iria" ou "eu teria ido". Em russo, as duas são **я бы пошёл**. Não importa se a ideia é sobre ontem, hoje ou amanhã. O resto da conversa esclarece.
 
-Forme o verbo no passado, posicione бы junto da oração relevante e deixe a conjunção/contexto indicar a hipótese.
+## Onde fica o бы
+
+Ele é uma palavrinha solta (**partícula**), e não um pedaço grudado no fim da palavra (**sufixo**). Por isso pode mudar de lugar:
+
+- Я **бы** пошёл. Я пошёл **бы**. As duas querem dizer "eu iria".
+
+## Para lembrar
+
+- Eu iria. **Я бы пошёл.**
+- Eu gostaria de conversar. **Я хотел бы поговорить.**
+- Se eu tivesse tempo, eu leria. **Если бы у меня было время, я бы читал.**
 
 # Exercícios
 

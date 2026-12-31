@@ -5,54 +5,63 @@ titulo: Adjetivos nos casos oblíquos
 
 # Adjetivos nos casos oblíquos
 
-Os adjetivos mudam de terminação em cada caso — aqui vai o panorama com **новый** (novo):
+Você já sabe que "casa" muda conforme o papel dela na frase (**caso**). A palavra "novo" muda junto:
 
-| Caso | Masculino | Feminino |
+- Это **новый дом**. Esta é uma casa nova.
+- Он живёт в **новом доме**. Ele mora numa casa nova.
+
+**Дом** virou **доме**, e **новый** virou **новом**. As duas andam juntas.
+
+> 💡 "Novo" diz como a coisa é (**adjetivo**). **Casos oblíquos** são todos os papéis menos o Nominativo, que é a forma do dicionário.
+
+## Palavras "ele" (masculino)
+
+Um papel por vez:
+
+- **Onde, sobre o quê** (Preposicional): Мы живём в **старом городе**. Nós moramos na cidade velha.
+- **De quem, de quê** (Genitivo): Это ключ от **нового дома**. Esta é a chave da casa nova.
+- **Para quem, até onde** (Dativo): Я иду к **новому дому**. Eu vou até a casa nova.
+- **Com quem** (Instrumental): Я иду с **новым другом**. Eu vou com um amigo novo.
+- **O quê** (Acusativo), se for coisa: Я вижу **новый дом**. Eu vejo uma casa nova. Nada muda.
+- **O quê**, se for gente ou bicho: Я вижу **нового студента**. Eu vejo o estudante novo.
+
+**Около** (perto de) também pede o Genitivo: около **нового дома**, perto da casa nova.
+
+## Palavras "ela" (feminino)
+
+Aqui é mais fácil. Só o "o quê" é diferente:
+
+- **O quê:** Я вижу **новую книгу**. Eu vejo um livro novo.
+
+Em todos os outros, "novo" vira **новой**:
+
+- Это ключ от **новой квартиры**. Esta é a chave do apartamento novo.
+- Я иду к **новой школе**. Eu vou até a escola nova.
+- Я иду с **новой подругой**. Eu vou com uma amiga nova.
+- Я думаю о **новой работе**. Eu penso no trabalho novo.
+
+Nos exercícios, esse final aparece como -ой.
+
+> 🎯 Não escolha a forma de "novo" sozinha. Pense primeiro na coisa e no papel dela: **в доме**, então **в новом доме**.
+
+## Para consultar
+
+Não precisa decorar. O neutro fica igual ao masculino, menos no "o quê": вижу **новое окно**.
+
+| Caso | casa nova | livro novo |
 |---|---|---|
-| Nominativo | новый | новая |
-| Genitivo | нового | новой |
-| Dativo | новому | новой |
-| Acusativo | новый/нового | новую |
-| Instrumental | новым | новой |
-| Preposicional | новом | новой |
+| Nominativo | новый дом | новая книга |
+| Genitivo | нового дома | новой книги |
+| Dativo | новому дому | новой книге |
+| Acusativo | новый дом | новую книгу |
+| Instrumental | новым домом | новой книгой |
+| Preposicional | о новом доме | о новой книге |
 
-```
-Я вижу новый дом.          Eu vejo uma casa nova. (Acusativo)
-Он живёт в новом доме.     Ele mora numa casa nova. (Preposicional)
-Это ключ от нового дома.   Esta é a chave da casa nova. (Genitivo)
-```
+## Para lembrar
 
-> 🎯 Padrão que ajuda: o Genitivo/Dativo/Instrumental/Preposicional masculino usa **нов-ого/ому/ым/ом**, e o feminino quase sempre **нов-ой**. Reconhecer o "nov-" + terminação de caso desbloqueia a concordância.
-
-## Aprofundamento guiado
-
-A terminação do adjetivo é uma segunda pista do caso: o substantivo e o adjetivo devem caminhar juntos. O masculino singular mostra bem a oposição novo: новый, нового, новому, новым, новом; o feminino frequentemente neutraliza várias oposições em -ой.
-
-### Quadro de decisão
-
-| Caso | Masc. новый | Fem. новая | Exemplo |
-|---|---|---|---|
-| Genitivo | нового | новой | около нового дома |
-| Dativo | новому | новой | к новой школе |
-| Acusativo | новый/нового | новую | вижу новую книгу |
-| Instrumental | новым | новой | с новым другом |
-| Preposicional | новом | новой | о новой работе |
-
-### Exemplos em contexto
-
-```text
-Я вижу новый дом. — Vejo uma casa nova.
-Он живёт в новом доме. — Ele mora numa casa nova.
-Она говорит о новой работе. — Ela fala sobre o trabalho novo.
-```
-
-### Erro comum
-
-Escolher a forma pelo som do adjetivo isolado é arriscado. Em в новом доме, tanto в quanto a ideia de localização pedem Preposicional; em вижу новый дом, o objeto inanimado mantém a forma do Nominativo.
-
-### Resumo
-
-Determine preposição/função e animacidade, flexione o substantivo e faça o adjetivo repetir o mesmo gênero, número e caso.
+- Ele mora numa casa nova. **Он живёт в новом доме.**
+- Eu vejo um livro novo. **Я вижу новую книгу.**
+- Eu penso no trabalho novo. **Я думаю о новой работе.**
 
 # Exercícios
 

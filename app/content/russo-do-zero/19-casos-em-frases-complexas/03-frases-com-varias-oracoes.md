@@ -5,30 +5,48 @@ titulo: Frases com várias orações
 
 # Frases com várias orações
 
-No C1, as frases combinam várias orações com conjunções e casos:
+Uma frase longa é feita de frases curtas coladas. Cada pedaço com sua ação se chama **oração**. Veja a colagem:
 
-```
-Я знаю, что он работает в банке.
-Eu sei que ele trabalha no banco. (в + банке = Preposicional)
+- **Я знаю.** Eu sei.
+- **Он работает в банке.** Ele trabalha no banco.
+- **Я знаю, что он работает в банке.** Eu sei que ele trabalha no banco.
 
-Она сказала, что видела человека, который работает с ней.
-Ela disse que viu o homem que trabalha com ela. (с + ней = Instrumental)
+A cola foi **что**, o nosso "que". Em russo, sempre vai uma vírgula antes dela.
 
-Я надеюсь, что мы встретимся, хотя я очень занят.
-Espero que nos encontremos, embora esteja muito ocupado.
-```
+## Outras colas
 
-> 🎯 Cada oração exige seus próprios casos: "в банке" (Preposicional), "с ней" (Instrumental), "который работает" (Nominativo). Frases complexas = casos em cascata.
+- Она сказала, **что** видела человека, **который** работает с ней. Ela disse que viu o homem que trabalha com ela.
+- Я надеюсь, **что** мы встретимся, **хотя** я очень занят. Espero que nos encontremos, embora eu esteja muito ocupado.
+- Он думает, **что** я занят, **хотя** я свободен. Ele acha que estou ocupado, embora eu esteja livre.
 
-## Aprofundando
+**Который** explica de qual pessoa se fala. **Хотя** é "embora".
 
-Em russo, a oração introduzida por **что** vem sempre separada por vírgula, e o tempo verbal dentro dela é o da fala original: não há "concordância de tempos" como em português. Se a pessoa disse "trabalho", o presente se mantém mesmo depois de um verbo no passado.
+## Cada pedaço cuida de si
 
-- Она сказала, что работает в банке. (Ela disse que trabalhava no banco.)
-- Я знал, что он живёт в Москве. (Eu sabia que ele morava em Moscou.)
-- Он думает, что я занят, хотя я свободен. (Ele acha que estou ocupado, embora eu esteja livre.)
+Para escolher a forma das palavras, olhe só o pedaço em que elas estão:
 
-**Erro comum:** "Она сказала, что работала в банке" para dizer "disse que trabalhava (naquele momento)". O certo é "что работает": o passado indicaria um trabalho anterior à fala.
+- **в банке**: no banco. Diz onde (Preposicional).
+- **с ней**: com ela. Diz com quem (Instrumental). Com ele: **с ним**.
+- **который работает**: que trabalha. É quem faz (Nominativo).
+
+> 🎯 Frase comprida assusta menos se você parar em cada vírgula e ler um pedaço por vez.
+
+## Ela disse que trabalha ou trabalhava?
+
+Aqui o russo é diferente do português:
+
+- Она сказала, что **работает** в банке. Ela disse que trabalhava no banco.
+- Я знал, что он **живёт** в Москве. Eu sabia que ele morava em Moscou.
+
+Em português, "disse" puxa "trabalhava". Em russo, vale o tempo da fala original. Ela disse "eu trabalho", então fica **работает**, no presente.
+
+> ⚠️ "Она сказала, что **работала** в банке" existe, mas quer dizer que ela tinha trabalhado lá antes.
+
+## Para lembrar
+
+- Eu sei que ele trabalha no banco. **Я знаю, что он работает в банке.**
+- Ela disse que trabalhava no banco (naquele momento). **Она сказала, что работает в банке.**
+- Embora eu esteja muito ocupado: **хотя я очень занят**
 
 # Exercícios
 

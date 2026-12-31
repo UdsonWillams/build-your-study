@@ -5,53 +5,60 @@ titulo: Pedidos educados
 
 # Pedidos educados
 
-O B1 tem formas mais educadas de pedir:
+Do mais simples ao mais educado:
 
-```
-Можно мне...?            Posso...?
-Я хотел бы...            Eu gostaria de...
-Не могли бы вы...?       O senhor/a senhora poderia...? (muito educado)
-Пожалуйста!              Por favor!
-```
+- **Можно мне** воды? Posso tomar água?
+- **Я хотел бы** поговорить с тобой. Eu gostaria de conversar com você.
+- **Не могли бы вы** помочь мне? Você poderia me ajudar?
 
-## Exemplos
+**Пожалуйста** é "por favor" e deixa qualquer pedido mais gentil.
 
-```
-Я хотел бы поговорить с тобой.      Eu gostaria de conversar com você.
-Не могли бы вы помочь мне?          Você poderia me ajudar? (мне = Dativo)
-Можно мне ещё чая?                 Posso [ter] mais chá? (ещё чая = Genitivo)
-```
+## Можно мне...? Posso...?
 
-> 🎯 A frase-motivo do curso começa aqui: **"Я хотел бы поговорить с тобой о том, что произошло вчера"** — "с тобой" (Instrumental), "о том" (Preposicional), "произошло" (perfectivo passado). Cada peça é um espiral que você já viu!
+É o pedido do dia a dia:
 
-## Aprofundamento guiado
+- Можно мне ещё **чая**? Posso tomar mais chá?
+- Можно мне ещё **воды**? Posso tomar mais água?
 
-A polidez russa pode ser graduada. Можно мне é um pedido neutro; Я хотел бы suaviza a vontade; Не могли бы вы...? é uma pergunta muito cortês. O destinatário de помочь aparece no Dativo, enquanto o objeto/quantidade mantém seu próprio caso.
+Chá é **чай** e água é **вода**. Quando você pede "um pouco de" ou "mais", o final muda: **чая**, **воды**. Essa forma se chama **Genitivo**, e aqui indica quantidade.
 
-### Quadro de decisão
+> 💡 Existe também **воду** (Acusativo). Ela aparece quando se fala de uma água certa, como o copo ou a garrafa.
 
-| Fórmula | Registro | Exemplo |
-|---|---|---|
-| Можно мне...? | pedido neutro | Можно мне воды? |
-| Я хотел бы... | gostaria de | Я хотел бы поговорить |
-| Не могли бы вы...? | muito educado | Не могли бы вы помочь мне? |
-| пожалуйста | suaviza | Скажите, пожалуйста |
+## Я хотел бы... Eu gostaria de...
 
-### Exemplos em contexto
+É mais suave do que **хочу** (quero). Depois vem a ação:
 
-```text
-Не могли бы вы повторить, пожалуйста? — Você poderia repetir, por favor?
-Можно мне ещё воды? — Posso tomar mais água?
-Я хотел бы поговорить с тобой. — Eu gostaria de conversar com você.
-```
+- Я **хотел бы** поговорить с тобой. (homem falando)
+- Я **хотела бы** поговорить с тобой. (mulher falando)
 
-### Erro comum
+**С тобой** é "com você". "Você" é **ты**, e vira **тобой** porque responde a "com quem?" (Instrumental).
 
-Não use меня depois de помочь: a pessoa beneficiária é мне. E não confunda воды, Genitivo de quantidade, com воду, o Acusativo usado quando se pede uma porção determinada (o copo, a garrafa).
+## Не могли бы вы...? Você poderia...?
 
-### Resumo
+É muito educado, como "o senhor poderia...?":
 
-Escolha a fórmula pelo grau de polidez, use Dativo para quem recebe a ajuda e confira o caso do item pedido.
+- Не могли бы вы **повторить**, пожалуйста? Você poderia repetir, por favor?
+- Не могли бы вы помочь **мне**? Você poderia me ajudar?
+
+> ⚠️ Com **помочь** (ajudar), "me" é **мне**, não **меня**. Pense em "dar ajuda para mim": para quem? (Dativo)
+
+## Para pedir informação na rua
+
+- Скажите, пожалуйста, как пройти...? Diga, por favor, como eu chego a...?
+
+## Uma frase grande
+
+Junte as peças que você já conhece:
+
+- Я хотел бы поговорить **с тобой** **о том**, что **произошло** вчера. Eu gostaria de conversar com você sobre o que aconteceu ontem.
+
+**О том** é "sobre aquilo" (Preposicional), e **произошло** é "aconteceu" (perfectivo, já terminou).
+
+## Para lembrar
+
+- Posso tomar mais água? **Можно мне ещё воды?**
+- Eu gostaria de conversar com você. **Я хотел бы поговорить с тобой.**
+- Você poderia me ajudar? **Не могли бы вы помочь мне?**
 
 # Exercícios
 

@@ -5,40 +5,54 @@ titulo: Pensando em russo
 
 # Pensando em russo
 
-A fluência real começa quando você **pensa direto em russo** — sem traduzir mentalmente.
+Olhe para a porta e pense direto **дверь**, sem passar por "porta". Isso é pensar em russo: formar a ideia já na língua, sem traduzir na cabeça.
 
-## Como praticar
+> 💡 A fala fica mais rápida e natural, porque você pula a etapa da tradução.
 
-- **Rotule** objetos ao redor em russo (стол, окно, книга).
-- **Narre** o que faz: "Я открываю дверь", "Мне нужны ключи".
-- Forme pensamentos simples direto no idioma.
+## Comece pelo que está perto
 
-> 💡 Pensar em russo deixa a fala mais **rápida e natural** — porque você pula a etapa da tradução.
+- Dê nome às coisas ao redor (rotular): **стол** (mesa), **окно** (janela), **книга** (livro).
+- Conte o que está fazendo (narrar): **Я открываю дверь.** Estou abrindo a porta.
+- Forme pensamentos simples: **Мне нужны ключи.** Preciso das chaves.
 
-## Aprofundando
+## O que estou fazendo agora
 
-Ao narrar em pensamento o que você está fazendo agora, use o presente **imperfectivo**. Para dizer do que precisa, lembre que **нужен, нужна, нужно, нужны** concordam com a coisa necessária, e quem precisa fica no Dativo.
+- Я **наливаю** чай. Estou servindo o chá.
+- Я **закрываю** окно. Estou fechando a janela.
 
-- Я **наливаю** чай. — Estou servindo o chá.
-- Мне **нужен** зонт. — Preciso de um guarda-chuva.
-- Мне **нужно** зеркало. — Preciso de um espelho.
+Para o que acontece agora, use a forma da ação em andamento (imperfectivo). **Я закрыл окно** já é "fechei a janela", e **я закрою окно** é "vou fechar a janela".
 
-**Erro comum:** "Я нужна ручка" está errado para dizer "preciso de uma caneta"; o certo é "Мне нужна ручка". Em russo, a caneta é o sujeito da frase e a pessoa é apenas quem sente a necessidade, por isso vai para o Dativo.
+## Do que eu preciso
 
-## Na prática
+Em russo, a ideia é "para mim é necessária uma caneta":
 
-Um monólogo de manhã, só com frases curtas. Leia em voz alta e depois repita sem olhar:
+- Мне **нужен** зонт. Preciso de um guarda-chuva.
+- Мне **нужна** ручка. Preciso de uma caneta.
+- Мне **нужно** зеркало. Preciso de um espelho.
+- Мне **нужны** ключи. Preciso das chaves.
+- Мне срочно **нужен** мой телефон. Preciso do meu telefone com urgência.
+
+**Нужен** muda para combinar com a coisa. A pessoa fica na forma do "para quem" (dativo): **мне**, para mim.
+
+> ⚠️ "Я нужна ручка" está errado. O certo é **Мне нужна ручка**.
+
+## Um pensamento de manhã
+
+Leia em voz alta e depois repita sem olhar:
 
 | Em russo | Em português |
 |---|---|
 | Так, уже восемь часов. | Bom, já são oito horas. |
 | Я встаю и иду на кухню. | Eu me levanto e vou para a cozinha. |
 | Где моя чашка? А, вот она. | Cadê minha xícara? Ah, aqui está. |
+| Я беру мою чашку. | Pego minha xícara. |
 | Сначала я пью кофе, потом читаю новости. | Primeiro tomo café, depois leio as notícias. |
 | На улице холодно, мне нужна куртка. | Lá fora está frio, preciso de um casaco. |
 | Всё, пора выходить. | Pronto, está na hora de sair. |
 
-Quem pensa em outra língua também usa palavras que ligam uma ideia à outra. Estas aparecem o tempo todo no pensamento e na fala:
+Repare: **моя чашка** é a xícara que está ali. Quando ela é o que você pega, vira **мою чашку**.
+
+## Palavras que ligam as ideias
 
 | Em russo | Em português |
 |---|---|
@@ -50,7 +64,12 @@ Quem pensa em outra língua também usa palavras que ligam uma ideia à outra. E
 
 ## Treine agora
 
-Durante um minuto, narre em russo o que você está vendo e fazendo. Se faltar uma palavra, não volte ao português: diga **эта вещь** (esta coisa) e siga em frente.
+Durante um minuto, narre em russo o que você vê e faz. Se faltar uma palavra, não volte ao português: diga **эта вещь** (esta coisa) e siga em frente.
+
+## Para lembrar
+
+- Estou abrindo a porta. **Я открываю дверь.**
+- Preciso das chaves. **Мне нужны ключи.**
 
 # Exercícios
 
@@ -93,6 +112,7 @@ R: нужна
 ## text
 P: Complete: "Я беру ___ и иду на кухню." (моя чашка)
 R: мою чашку
+Aceita: свою чашку
 
 ## quiz
 P: Qual frase narra uma ação que você está fazendo agora?

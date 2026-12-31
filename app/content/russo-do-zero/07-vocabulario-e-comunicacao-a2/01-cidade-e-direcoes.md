@@ -5,6 +5,18 @@ titulo: Cidade e direções
 
 # Cidade e direções
 
+Você está na rua e quer achar a estação. A pergunta é esta:
+
+- **Где находится вокзал?** Onde fica a estação?
+
+Para perguntar de outro lugar, troque só a última palavra:
+
+- **Где находится парк?** Onde fica o parque?
+
+Você também pode dizer só **Где вокзал?** (Onde é a estação?).
+
+## Entender a resposta
+
 | Russo | Português |
 |---|---|
 | где находится...? | onde fica...? |
@@ -14,35 +26,38 @@ titulo: Cidade e direções
 | рядом | perto |
 | далеко | longe |
 
-## Exemplos
+Quem explica o caminho costuma começar com **идите**, que é "vá":
 
-```
-Где находится вокзал?       Onde fica a estação?
-Идите прямо.                Vá em frente.
-Магазин рядом с домом.      A loja é perto de casa. (с + домом = Instrumental)
-```
+- **Идите прямо.** Vá em frente.
+- **Идите налево.** Vá à esquerda.
+- **Идите направо.** Vá à direita.
 
-> 🎯 Atenção ao caso: "Магазин рядом с ___" (дом) exige o **Instrumental** (домом). A espiral do Módulo 4 aparece aqui.
+É a forma educada, boa para falar com quem você não conhece.
 
-## Explicação consolidada
+> ⚠️ **Налево** e **направо** começam igual. Olhe o resto: **лево** é esquerda e **право** é direita.
 
-Para orientar alguém, combine pergunta de localização com direção e distância. Рядом с exige companhia/local de referência no Instrumental; Идите прямо e Идите налево são imperativos formais úteis.
+## Perto de alguma coisa
 
-## Exemplos guiados
+Compare:
 
-Где находится парк? — Onde fica o parque?
-Идите налево. — Vá à esquerda.
-Магазин рядом с домом. — A loja fica perto de casa.
+- Это **дом**. Isto é uma casa.
+- Магазин рядом с **домом**. A loja fica perto de casa.
 
-## Erros comuns
+A palavra "casa" era **дом** e virou **домом**. Isso acontece por causa da palavrinha **с**, que vem depois de **рядом**.
 
-- Confundir налево, à esquerda, com направо, à direita.
-- Usar дом depois de с, em vez de домом.
-- Tratar находится como uma tradução obrigatória de estar em toda frase; ele é útil para localizar algo.
+É a mesma forma que você usa para dizer "com alguém":
 
-## Resumo prático
+- Я иду с **другом**. Eu vou com um amigo.
+- Я иду с **тобой**. Eu vou com você. (**ты** vira **тобой**)
 
-Pergunte onde fica, escolha a direção e lembre que рядом с puxa Instrumental para o ponto de referência.
+> 💡 Nas aulas, essa forma que responde "com quem?" ou "com o quê?" se chama **Instrumental**. É o que os exercícios pedem depois de **с**.
+
+## Para lembrar
+
+- Onde fica a estação? **Где находится вокзал?**
+- Vá em frente. **Идите прямо.**
+- À esquerda, à direita: **налево, направо**
+- A loja fica perto de casa. **Магазин рядом с домом.**
 
 # Exercícios
 

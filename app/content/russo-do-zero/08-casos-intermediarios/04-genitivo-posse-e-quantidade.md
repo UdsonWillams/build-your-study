@@ -5,67 +5,73 @@ titulo: Genitivo: posse, у+есть, нет e quantidades
 
 # Genitivo: posse, у+есть, нет e quantidades
 
-O **Genitivo** indica **posse**, é a base da construção "ter" e das quantidades.
+Veja o nome "Anna" em duas frases:
 
-## Terminações no Genitivo (singular)
+- Это **Анна**. Esta é a Anna.
+- Это книга **Анны**. É o livro da Anna.
 
-| Gênero | Terminação | Exemplo |
-|---|---|---|
-| Masculino/Neutro | -а/-я | стол -> стола, окно -> окна |
-| Feminino (-а) | -ы/-и | книга -> книги |
+**Анна** virou **Анны**. Esse final novo faz o trabalho do nosso "da". A forma que diz "de quem" se chama **Genitivo**.
 
-## A construção "ter": у + Genitivo + есть
+Ela serve para mais três coisas: ter, não ter e contar.
 
-```
-У меня есть книга.       Eu tenho um livro.
-У него есть машина.      Ele tem um carro.
-```
+## Ter
 
-## "Não há / não tenho" — нет + Genitivo
+O russo não usa a palavra "ter" aqui. É como dizer "comigo há um livro":
 
-```
-У меня нет книги.        Eu não tenho um livro.
-Здесь нет воды.          Aqui não há água.
-```
+- **У меня есть** книга. Eu tenho um livro.
+- **У него есть** машина. Ele tem um carro.
 
-## Quantidades
+Para as outras pessoas: **у тебя** (você), **у неё** (ela), **у нас** (nós), **у вас** (vocês), **у них** (eles).
 
-Depois de **2, 3, 4**: Genitivo **singular**. Depois de **5+**: Genitivo **plural**.
+## Não ter
 
-```
-одна книга          (1 livro — Nominativo)
-две книги           (2 livros — Genitivo singular)
-пять книг           (5 livros — Genitivo plural)
-```
+Troque **есть** por **нет**. Agora a coisa que falta também muda:
 
-## Preposições com Genitivo
+- **книга**: У меня нет **книги**. Eu não tenho um livro.
+- **вода**: Здесь нет **воды**. Aqui não há água.
+- **время**: У неё нет **времени**. Ela não tem tempo.
 
-у (perto de / na casa de), для (para), из (vindo de), до (até), после (depois de)
+## Contar
 
-```
-Я из Бразилии.          Eu sou/venho do Brasil.
-Это подарок для мамы.   Isso é um presente para a mãe.
-```
+O nome da coisa contada (substantivo) muda conforme o número. Veja livros e mesas:
 
-## Explicação consolidada
+- **1**: одна **книга**, один **стол** (a forma do dicionário, **Nominativo**)
+- **2, 3 e 4**: две **книги**, два **стола**
+- **5 a 20**: пять **книг**, пять **столов**
 
-O Genitivo singular aparece com posse, ausência e depois de 2, 3 e 4. Depois de 5 ou mais, usa-se o Genitivo plural. Em números compostos, quem manda é a última palavra (21 книга, 22 книги, 25 книг); 11 a 14 pedem Genitivo plural (12 книг). Não basta contar: a forma do substantivo depende do número e do padrão de declinação.
+A forma de 2, 3 e 4 é a mesma de "нет книги": **Genitivo singular** (de um só). A de 5 a 20 é o **Genitivo plural** (de mais de um).
 
-## Exemplos guiados
+Depois do 20, olhe a última palavra: 21 **книга**, 22 **книги**, 25 **книг**.
 
-У неё нет времени. — Ela não tem tempo.
-Две книги. — Dois livros.
-Пять книг. — Cinco livros.
+> ⚠️ Cuidado com o 12: o número termina em 2, mas usa a forma do cinco, 12 **книг**. O mesmo vale para 11, 13 e 14.
 
-## Erros comuns
+## Palavrinhas que pedem essa forma
 
-- Usar Nominativo depois de нет ou depois de две.
-- Aplicar Genitivo singular depois de cinco sem reconhecer o Genitivo plural.
-- Confundir у неё, posse de ela, com ей, Dativo de ela.
+São palavrinhas de ligação (preposições):
 
-## Resumo prático
+- **из** (vindo de): Я из **Бразилии**. Eu sou do Brasil.
+- **для** (para): Это подарок для **мамы**. Isso é um presente para a mãe.
+- **у** (na casa de, perto de): Я у **друга**. Estou na casa de um amigo.
+- **до** (até): до **вокзала**, até a estação.
+- **после** (depois de): после **работы**, depois do trabalho.
 
-Para quantidades, separe 1, 2–4 e 5+. Para ausência, procure нет; para posse, procure у + pessoa.
+## Para consultar
+
+Não precisa decorar:
+
+| Tem | Não tem |
+|---|---|
+| стол (mesa) | нет стола |
+| окно (janela) | нет окна |
+| книга (livro) | нет книги |
+| мама (mãe) | нет мамы |
+
+## Para lembrar
+
+- Eu tenho um livro. **У меня есть книга.**
+- Eu não tenho um livro. **У меня нет книги.**
+- Um, dois, cinco livros: **одна книга, две книги, пять книг**
+- Eu sou do Brasil. **Я из Бразилии.**
 
 # Exercícios
 
@@ -85,7 +91,7 @@ R: у меня нет книги
 Aceita: книги у меня нет
 
 ## quiz
-P: Depois do número 5, o substantivo vai para:
+P: Depois do número 5 (пять), o substantivo vai para:
 - [x] Genitivo plural
 - [ ] Genitivo singular
 - [ ] Nominativo
