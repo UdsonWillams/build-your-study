@@ -166,6 +166,21 @@ main.wrap {
   text-align: center;
 }
 
+/* Aplicativo: instalar, versão nova e lembrete de cópia */
+.install-btn { margin-top: var(--space-3); }
+.app-notice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--leading);
+  padding: var(--space-3);
+  background: var(--color-panel);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-btn);
+}
+.app-notice span { flex: 1 1 auto; }
+
 /* Revisão */
 .exercises.review { max-width: 720px; margin: 0 auto; padding-top: 0; border-top: 0; }
 .review-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: var(--leading); }
@@ -885,4 +900,5 @@ a.btn-primary, a.btn-primary:visited, a.btn-primary:hover { color: var(--color-b
   .roadmap-detail-header .progress-wrap { margin-top: var(--space-3); }
   .today-card { gap: var(--space-3); padding: var(--space-3); flex-wrap: wrap; }
   .today-card .btn { flex: 1 1 100%; }
+  .install-btn { width: 100%; }
 }

@@ -50,6 +50,7 @@
       link.download = `progresso-${day}.json`;
       link.click();
       setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+      localStorage.setItem("estudai:copia", Dia.in(0));
       const total = Object.keys(topics).length;
       say(`Arquivo criado com ${count(total, "lição concluída", "lições concluídas")}.`, "ok");
     } catch (e) {
