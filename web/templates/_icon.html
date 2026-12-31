@@ -1,0 +1,9 @@
+{# Ícone de cada curso. Curso novo sem ícone aqui usa o emoji do próprio conteúdo
+   (bandeiras não servem: o Windows mostra só as letras "RU"/"GB"). #}
+{% macro course_icon(roadmap) -%}
+{%- set icons = {'python-do-zero': 'ph-code', 'sql-do-zero': 'ph-database', 'logica-de-programacao': 'ph-tree-structure'} -%}
+{%- set letters = {'ingles-do-zero': 'Aa', 'russo-do-zero': 'Яя'} -%}
+{%- if roadmap.slug in icons -%}<i class="ph-duotone {{ icons[roadmap.slug] }}"></i>
+{%- elif roadmap.slug in letters -%}<span class="icon-letters" aria-hidden="true">{{ letters[roadmap.slug] }}</span>
+{%- else -%}{{ roadmap.icon }}{%- endif -%}
+{%- endmacro %}

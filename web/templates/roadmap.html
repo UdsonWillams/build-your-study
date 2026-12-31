@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_icon.html" import course_icon %}
 
 {% block title %}{{ roadmap.title }} — BuildYourStudy{% endblock %}
 
@@ -11,7 +12,7 @@
 
 <section class="roadmap-detail-header">
   <div class="roadmap-title-row">
-    <span class="roadmap-icon-lg"><i class="ph-duotone ph-graduation-cap"></i></span>
+    <span class="roadmap-icon-lg">{{ course_icon(roadmap) }}</span>
     <div>
       <div class="course-badges">
         <span class="tag tag-accent">{{ roadmap.category }}</span>
@@ -27,10 +28,20 @@
     <span class="progress-label">{{ done }}/{{ total }} lições concluídas ({{ pct }}%){% if average is not none %} · média {{ ("%.1f"|format(average))|replace(".", ",") }} em {{ graded_count }} liç{{ "ões" if graded_count != 1 else "ão" }}{% endif %}</span>
   </div>
 
+  {% if next_topic %}
+  <a href="/topic/{{ next_topic.slug }}" class="btn btn-primary btn-continue">
+    <span class="btn-course-label">{% if done > 0 %}Continuar{% else %}Começar{% endif %}: {{ next_topic.title }}</span>
+    <i class="ph-duotone ph-arrow-right"></i>
+  </a>
+  {% endif %}
+
+  {% if done > 0 or roadmap.active %}
+  <details class="course-options">
+  <summary>Opções do curso</summary>
   <div class="roadmap-admin-form">
     {% if done > 0 %}
-    <form method="post" action="/roadmap/{{ roadmap.slug }}/reset-progress"
-          onsubmit="return confirm('Reiniciar o progresso deste curso? Isso apaga todas as lições concluídas e notas salvas. Essa ação não pode ser desfeita.');">
+    <form method="post" action="/roadmap/{{ roadmap.slug }}/reset-progress" id="reset-form"
+          onsubmit="return confirm('Reiniciar o progresso deste curso? Isso apaga todas as lições concluídas, notas e respostas salvas. Essa ação não pode ser desfeita.');">
       <button type="submit" class="btn btn-ghost btn-sm btn-danger"><i class="ph-duotone ph-arrow-counter-clockwise"></i> Reiniciar progresso</button>
     </form>
     {% endif %}
@@ -41,6 +52,8 @@
     </form>
     {% endif %}
   </div>
+  </details>
+  {% endif %}
   {% if not roadmap.active %}
   <div class="disabled-banner">
     <span><i class="ph-duotone ph-warning"></i> Este curso está desativado e não aparece no catálogo.</span>
@@ -51,14 +64,21 @@
   {% endif %}
 </section>
 
+<div class="modules-toolbar">
+  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir todos os módulos</button>
+</div>
+
 <section class="modules-container">
   {% for module in roadmap.modules %}
-  <article class="module-card">
-    <header class="module-header">
-      <span class="kicker">Módulo {{ loop.index }}</span>
+  {% set m_total = module.topics|length %}
+  {% set m_done = module.topics|selectattr('id', 'in', completed)|list|length %}
+  <details class="module-card" {% if next_topic and next_topic.module_id == module.id %}open{% endif %}>
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
       <h2>{{ module.title }}</h2>
+      <span class="module-count {% if m_total and m_done == m_total %}is-done{% endif %}">{% if m_total and m_done == m_total %}<i class="ph-duotone ph-check-circle"></i> {% endif %}{{ m_done }} de {{ m_total }}</span>
+    </summary>
       {% if module.summary %}<p class="module-summary">{{ module.summary }}</p>{% endif %}
-    </header>
     <ol class="topic-list">
       {% for topic in module.topics %}
       <li class="topic-item {% if topic.id in completed %}is-done{% endif %}">
@@ -79,7 +99,38 @@
       </li>
       {% endfor %}
     </ol>
-  </article>
+  </details>
   {% endfor %}
 </section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  (function () {
+    const btn = document.getElementById("toggle-modules");
+    const modules = [...document.querySelectorAll(".module-card")];
+    const allOpen = () => modules.every((m) => m.open);
+    const paint = () => {
+      btn.textContent = allOpen() ? "Recolher todos os módulos" : "Abrir todos os módulos";
+    };
+    btn.addEventListener("click", () => {
+      const open = !allOpen();
+      modules.forEach((m) => { m.open = open; });
+      paint();
+    });
+    modules.forEach((m) => m.addEventListener("toggle", paint));
+    paint();
+
+    // Reiniciar o curso também apaga as respostas guardadas neste navegador.
+    const reset = document.getElementById("reset-form");
+    if (reset) reset.addEventListener("submit", (e) => {
+      if (e.defaultPrevented) return;
+      try {
+        Object.keys(localStorage)
+          .filter((k) => k.startsWith("respostas:{{ roadmap.slug }}:"))
+          .forEach((k) => localStorage.removeItem(k));
+      } catch (err) {}
+    });
+  })();
+</script>
 {% endblock %}

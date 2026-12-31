@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_icon.html" import course_icon %}
 
 {% block title %}BuildYourStudy — Estude o que quiser{% endblock %}
 
@@ -37,24 +38,16 @@
     {% set s = stats[roadmap.id] %}
     <article class="course-card card" data-category="{{ roadmap.category }}">
       <div class="course-card-header">
-        <span class="course-icon"><i class="ph-duotone ph-graduation-cap"></i></span>
+        <span class="course-icon">{{ course_icon(roadmap) }}</span>
         <div class="course-card-header-right">
           <div class="course-badges">
             <span class="tag tag-accent">{{ roadmap.category }}</span>
             <span class="tag tag-neutral">{{ roadmap.level }}</span>
           </div>
-          {% if s.done > 0 %}
-          <form method="post" action="/roadmap/{{ roadmap.slug }}/reset-progress"
-                onsubmit="return confirm('Reiniciar o progresso deste curso? Isso apaga todas as lições concluídas e notas salvas. Essa ação não pode ser desfeita.');">
-            <button type="submit" class="btn btn-ghost btn-icon course-card-reset" title="Reiniciar progresso" aria-label="Reiniciar progresso">
-              <i class="ph-duotone ph-arrow-counter-clockwise"></i>
-            </button>
-          </form>
-          {% endif %}
         </div>
       </div>
 
-      <h3 class="course-title card-title">{{ roadmap.title }}</h3>
+      <h3 class="course-title card-title"><a href="/roadmap/{{ roadmap.slug }}">{{ roadmap.title }}</a></h3>
       <p class="course-description card-body">{{ roadmap.description }}</p>
 
       <div class="course-meta">
@@ -67,16 +60,19 @@
           <span style="width: {{ s.pct }}%"></span>
         </div>
         <div class="progress-label-wrap">
-          <span class="progress-status">{% if s.pct == 100 %}Concluído{% elif s.pct > 0 %}Em andamento{% else %}Não iniciado{% endif %}</span>
+          <span class="progress-status">{% if s.pct == 100 %}Concluído{% elif s.done > 0 %}Em andamento{% else %}Não iniciado{% endif %}</span>
           <span class="progress-pct">{{ s.pct }}% ({{ s.done }}/{{ s.total }})</span>
         </div>
       </div>
 
       <div class="course-card-action">
-        <a href="/roadmap/{{ roadmap.slug }}" class="btn btn-primary btn-block btn-course">
-          {% if s.pct > 0 %}Continuar trilha{% else %}Iniciar trilha{% endif %}
+        {% if s.next %}
+        <a href="/topic/{{ s.next.slug }}" class="btn btn-primary btn-block btn-course">
+          <span class="btn-course-label">{% if s.done > 0 %}Continuar{% else %}Começar{% endif %}: {{ s.next.title }}</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
+        {% endif %}
+        <a href="/roadmap/{{ roadmap.slug }}" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     {% endfor %}

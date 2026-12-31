@@ -29,14 +29,7 @@
 
     function pickVoice(lang) {
         if (!voices.length) loadVoices();
-        const wanted = (lang || "en-US").toLowerCase().replace("_", "-");
-        const base = wanted.split("-")[0];
-        const norm = (v) => v.lang.toLowerCase().replace("_", "-");
-        return (
-            voices.find((v) => norm(v) === wanted) ||
-            voices.find((v) => norm(v).split("-")[0] === base) ||
-            null
-        );
+        return Voz.pick(voices, lang);
     }
 
     // Avisa uma vez por idioma em vez de ler a frase com a voz errada.
@@ -50,9 +43,10 @@
         warning.className = "voice-warning";
         warning.innerHTML =
             '<i class="ph-duotone ph-warning"></i> Seu navegador não tem nenhuma voz de ' +
-            `<strong>${base}</strong> instalada, então o áudio foi desligado para não ` +
+            `<strong>${Voz.name(lang)}</strong> instalada, então o áudio foi desligado para não ` +
             "ler a frase com sotaque errado. No Chrome/Edge as vozes vêm prontas; no " +
-            "Firefox é preciso instalar a voz do idioma no sistema.";
+            "Firefox é preciso instalar a voz do idioma no sistema. " +
+            '<a href="/configuracoes">Ver como resolver</a>';
         host.insertBefore(warning, host.firstChild);
     }
 
@@ -257,6 +251,37 @@
             wireListen(root, cyrillicSplitter);
             if (latinSplitter) wireListen(root, latinSplitter);
         });
+
+        if (lessonEl && document.querySelector('.lesson[data-category="Idiomas"]'))
+            lessonEl.querySelectorAll("pre").forEach(markColumnGaps);
+    }
+
+    // Nos exemplos de idioma, a tradução vem depois de um recuo de 2+ espaços.
+    // Marcar o recuo deixa o CSS quebrar a linha ali quando a tela é estreita,
+    // em vez de cortar a tradução.
+    function markColumnGaps(pre) {
+        const walker = document.createTreeWalker(pre, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        let node;
+        while ((node = walker.nextNode())) nodes.push(node);
+        let lineStart = true;
+        nodes.forEach((textNode) => {
+            const frag = document.createDocumentFragment();
+            textNode.nodeValue.split(/(\n| {2,})/).forEach((part) => {
+                if (!part) return;
+                if (/^ {2,}$/.test(part) && !lineStart) {
+                    const gap = document.createElement("span");
+                    gap.className = "col-gap";
+                    gap.textContent = part;
+                    frag.appendChild(gap);
+                } else {
+                    frag.appendChild(document.createTextNode(part));
+                }
+                if (part === "\n") lineStart = true;
+                else if (part.trim()) lineStart = false;
+            });
+            textNode.parentNode.replaceChild(frag, textNode);
+        });
     }
 
     // --- 2. Editores de código (CodeMirror) ---
@@ -294,6 +319,13 @@
                 }
 
                 const audioLang = ex.dataset.audioLang || "en-US";
+
+                // No conteúdo a certa costuma vir primeiro: sorteia a ordem a cada
+                // vez que a página abre (a correção compara o texto, não a posição).
+                for (let i = opts.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [opts[i], opts[j]] = [opts[j], opts[i]];
+                }
 
                 opts.forEach((opt) => {
                     const row = document.createElement("div");
@@ -610,27 +642,42 @@
         window.SpeechRecognition || window.webkitSpeechRecognition
     );
     const allExercises = [...document.querySelectorAll(".exercise")];
+    const exIdOf = (ex) => parseInt(ex.dataset.exerciseId, 10);
+    // Exercícios de fala que o aluno não pode responder agora (microfone negado
+    // ou "Não posso falar agora").
+    const skipped = new Set();
     // Sem reconhecimento de voz (Firefox, Safari) não há como responder um
     // exercício de fala — ele sai da conta da nota em vez de valer um zero injusto.
-    const gradedExercises = allExercises.filter(
-        (ex) => speechRecognitionSupported || ex.dataset.type !== "speak",
-    );
-    const totalExercises = gradedExercises.length;
+    function gradedExercises() {
+        return allExercises.filter(
+            (ex) =>
+                ex.dataset.type !== "speak" ||
+                (speechRecognitionSupported && !skipped.has(exIdOf(ex))),
+        );
+    }
     const passed = new Set();
     const attempted = new Set(); // Rastreia exercícios que o aluno já tentou
     const completeBtn = document.getElementById("complete-btn");
 
+    function missingExercises() {
+        return gradedExercises().filter((ex) => !attempted.has(exIdOf(ex)));
+    }
+
     function refreshCompleteButton() {
-        if (!completeBtn) return;
-        const isDone = completeBtn.classList.contains("is-done");
-        if (isDone) return;
-        if (totalExercises === 0) {
-            completeBtn.disabled = false;
-        } else if (attempted.size >= totalExercises) {
-            completeBtn.disabled = false;
-            completeBtn.innerHTML = "Marcar como concluído";
-        } else {
-            completeBtn.disabled = true;
+        if (!completeBtn || completeBtn.classList.contains("is-done")) return;
+        const missing = missingExercises();
+        // Com pendência o botão continua clicável: leva ao primeiro que falta.
+        completeBtn.classList.toggle("is-pending", missing.length > 0);
+        if (missing.length > 0) {
+            const numbers = missing.map((ex) => allExercises.indexOf(ex) + 1);
+            if (numbers.length === 1)
+                completeBtn.textContent = `Falta o exercício ${numbers[0]}`;
+            else if (numbers.length <= 4)
+                completeBtn.textContent = `Faltam os exercícios ${numbers.slice(0, -1).join(", ")} e ${numbers[numbers.length - 1]}`;
+            else
+                completeBtn.textContent = `Faltam ${numbers.length} exercícios`;
+        } else if (allExercises.length > 0) {
+            completeBtn.textContent = "Marcar como concluído";
         }
     }
 
@@ -639,11 +686,6 @@
     // nota: o aluno pode revisar a lição e tentar novamente.
     const wrongTries = new Map(); // exId -> erros antes de acertar
     const scorePanel = document.getElementById("score-panel");
-    // O painel do fluxo e o espelho fixo mostram sempre o mesmo estado.
-    const scoreViews = [
-        scorePanel,
-        document.getElementById("score-float"),
-    ].filter(Boolean);
     // Melhor nota já salva no servidor (vazia em tópico ainda não avaliado).
     const savedScore =
         scorePanel && scorePanel.dataset.savedScore !== ""
@@ -653,21 +695,15 @@
     // que o servidor descartaria de qualquer jeito.
     let bestSavedScore = savedScore;
 
-    // Pinta a nota nos dois painéis. `hits` é a versão curta que cabe no fixo.
-    function paintScore(value, detail, hits, isFull) {
-        scoreViews.forEach((view) => {
-            view.hidden = false;
-            view.querySelector("[data-score]").textContent = value;
-            const detailEl = view.querySelector("[data-score-detail]");
-            if (detailEl) detailEl.textContent = detail;
-            const hitsEl = view.querySelector("[data-score-hits]");
-            if (hitsEl) hitsEl.textContent = hits;
-            view.classList.toggle("is-full", isFull);
-        });
+    function paintScore(value, detail, isFull) {
+        scorePanel.hidden = false;
+        scorePanel.querySelector("[data-score]").textContent = value;
+        scorePanel.querySelector("[data-score-detail]").textContent = detail;
+        scorePanel.classList.toggle("is-full", isFull);
     }
 
     function registerMiss(exId) {
-        if (!passed.has(exId))
+        if (!passed.has(exId) || reviewing.has(exId))
             wrongTries.set(exId, (wrongTries.get(exId) || 0) + 1);
     }
 
@@ -676,17 +712,21 @@
     }
 
     function currentScore() {
-        if (totalExercises === 0) return null;
+        const graded = gradedExercises();
+        if (graded.length === 0) return null;
         let points = 0;
-        gradedExercises.forEach((ex) => {
+        graded.forEach((ex) => {
             points += exercisePoints(parseInt(ex.dataset.exerciseId, 10));
         });
         // nota = pontos/total * 10, arredondada a 1 casa decimal.
-        return Math.round((100 * points) / totalExercises) / 10;
+        return Math.round((100 * points) / graded.length) / 10;
     }
 
     function refreshScorePanel() {
+        const totalExercises = gradedExercises().length;
         if (!scorePanel || totalExercises === 0) return;
+        const restartBtn = document.getElementById("restart-btn");
+        if (restartBtn) restartBtn.hidden = attempted.size === 0;
         const score = currentScore();
         // O número grande é sempre a melhor nota: refazer um tópico não pode fazer
         // a nota antiga "sumir" enquanto a tentativa atual ainda está no começo.
@@ -697,7 +737,6 @@
             savedScore !== null && savedScore > score
                 ? `Melhor nota: ${savedScore.toFixed(1).replace(".", ",")} · ${detail}`
                 : detail,
-            `${passed.size}/${totalExercises} acertos`,
             best === 10,
         );
     }
@@ -706,7 +745,7 @@
     // nova sem precisar de clique — o servidor só troca se for melhor que a antiga.
     function autoSaveScore() {
         if (!completeBtn || !completeBtn.classList.contains("is-done")) return;
-        if (totalExercises === 0) return;
+        if (gradedExercises().length === 0) return;
         // Salva assim que a tentativa atual supera a melhor nota guardada. Antes só
         // salvava se o aluno refizesse os exercícios todos de uma sentada, então
         // corrigir só os que errou não guardava nada.
@@ -719,10 +758,255 @@
         ).catch(() => {});
     }
 
-    function onAnswerChecked() {
+    function onAnswerChecked(ex) {
+        if (ex) {
+            const exId = exIdOf(ex);
+            if (reviewing.has(exId) && lastCheckOk(ex)) {
+                reviewing.delete(exId);
+                wrongTries.delete(exId);
+            }
+            revealAnswerAudio(ex);
+        }
+        if (restoring) return;
+        saveAnswers();
         refreshCompleteButton();
         refreshScorePanel();
         autoSaveScore();
+        refreshSummary();
+    }
+
+    function lastCheckOk(ex) {
+        return !!ex.querySelector(".output.ok, .speak-result.ok");
+    }
+
+    // O alto-falante dos exercícios de escrever lê a solução: só aparece
+    // depois que o aluno respondeu.
+    function revealAnswerAudio(ex) {
+        const btn = ex.querySelector("[data-reveals-answer]");
+        if (btn) btn.hidden = false;
+    }
+
+    // --- 4c. Respostas guardadas no navegador ---
+    // Ficam no localStorage até "Recomeçar do zero". A chave de cada exercício vem
+    // do conteúdo, porque os ids mudam a cada vez que o app reinicia.
+    const lessonBox = document.querySelector(".lesson");
+    const storageKey = lessonBox ? lessonBox.dataset.storageKey : null;
+    let restoring = false;
+
+    const exerciseKeys = new Map();
+    allExercises.forEach((ex) => {
+        const text = [
+            ex.dataset.type,
+            ex.querySelector("[data-prompt-md]").textContent,
+            ex.querySelector("[data-solution-code]").textContent,
+        ].join("|");
+        let hash = 5381;
+        for (let i = 0; i < text.length; i++)
+            hash = ((hash * 33) ^ text.charCodeAt(i)) >>> 0;
+        let key = hash.toString(36);
+        while ([...exerciseKeys.values()].includes(key)) key += "+";
+        exerciseKeys.set(ex, key);
+    });
+
+    function readAnswer(ex) {
+        const cm = editors.get(ex);
+        if (cm) {
+            const starter = ex.querySelector(".code-editor").defaultValue;
+            return cm.getValue().trim() === starter.trim() ? "" : cm.getValue();
+        }
+        if (ex.dataset.type === "quiz") {
+            const selected = ex.querySelector(".quiz-option.is-selected");
+            return selected ? selected.textContent : "";
+        }
+        const input = ex.querySelector(".text-input");
+        return input ? input.value : "";
+    }
+
+    function writeAnswer(ex, answer) {
+        const cm = editors.get(ex);
+        const input = ex.querySelector(".text-input");
+        if (cm) cm.setValue(answer);
+        else if (input) input.value = answer;
+        else
+            ex.querySelectorAll(".quiz-option").forEach((b) =>
+                b.classList.toggle("is-selected", b.textContent === answer),
+            );
+    }
+
+    function saveAnswers() {
+        if (!storageKey || restoring) return;
+        const data = {};
+        allExercises.forEach((ex) => {
+            const exId = exIdOf(ex);
+            const item = {};
+            const answer = readAnswer(ex);
+            if (answer) item.answer = answer;
+            if (attempted.has(exId)) item.tried = true;
+            if (passed.has(exId)) item.ok = true;
+            if (wrongTries.has(exId)) item.misses = wrongTries.get(exId);
+            if (skipped.has(exId)) item.skipped = true;
+            // Só refaz a correção ao reabrir se a resposta à vista já foi verificada.
+            const output = ex.querySelector("[data-output]");
+            if (output && !output.hidden) item.checked = true;
+            if (Object.keys(item).length) data[exerciseKeys.get(ex)] = item;
+        });
+        try {
+            if (Object.keys(data).length)
+                localStorage.setItem(storageKey, JSON.stringify(data));
+            else localStorage.removeItem(storageKey);
+        } catch (e) {
+            // Navegador sem armazenamento: a lição funciona, só não guarda.
+        }
+    }
+
+    function restoreAnswers() {
+        let data = null;
+        try {
+            data = JSON.parse(localStorage.getItem(storageKey));
+        } catch (e) {
+            data = null;
+        }
+        if (!data) return;
+        restoring = true;
+        allExercises.forEach((ex) => {
+            const item = data[exerciseKeys.get(ex)];
+            if (!item) return;
+            const exId = exIdOf(ex);
+            const type = ex.dataset.type || "code";
+            if (item.answer) writeAnswer(ex, item.answer);
+            if (item.skipped) skipExercise(ex);
+            if (["text", "audio", "quiz"].includes(type) && item.checked && item.answer)
+                runExercise(ex);
+            else if (item.ok) {
+                const box = ex.querySelector(
+                    type === "speak" ? ".speak-result" : "[data-output]",
+                );
+                box.hidden = false;
+                box.classList.add("ok");
+                box.textContent = "Você já acertou este exercício.";
+            }
+            if (item.tried) {
+                attempted.add(exId);
+                revealAnswerAudio(ex);
+            } else attempted.delete(exId);
+            if (item.ok) passed.add(exId);
+            else passed.delete(exId);
+            if (item.misses) wrongTries.set(exId, item.misses);
+            else wrongTries.delete(exId);
+        });
+        restoring = false;
+        if (attempted.size > 0) onAnswerChecked();
+        else refreshCompleteButton();
+    }
+
+    // --- 4d. Fechamento da lição ---
+    const summary = document.getElementById("lesson-summary");
+    const reviewing = new Set(); // exercícios sendo refeitos agora
+    const missedExercises = () =>
+        allExercises.filter((ex) => wrongTries.has(exIdOf(ex)));
+
+    function refreshSummary() {
+        if (!summary || !completeBtn) return;
+        const isDone = completeBtn.classList.contains("is-done");
+        const finished = missingExercises().length === 0;
+        // Lição só de leitura não tem o que resumir antes de marcar como lida.
+        const visible = allExercises.length > 0 ? finished : isDone;
+        summary.hidden = !visible;
+        completeBtn.hidden = visible;
+        if (!visible) return;
+
+        const part = (name) => summary.querySelector(`[data-summary-${name}]`);
+        const total = gradedExercises().length;
+        const misses = missedExercises();
+        part("title").textContent = isDone
+            ? "Lição concluída"
+            : "Você respondeu tudo";
+        part("text").textContent = total
+            ? `Nota ${currentScore().toFixed(1).replace(".", ",")}: ${passed.size} de ${total} ${total === 1 ? "exercício certo" : "exercícios certos"}.` +
+              (misses.length ? " Você errou pelo menos uma vez em:" : "")
+            : "";
+
+        const list = part("misses");
+        list.hidden = misses.length === 0;
+        list.innerHTML = "";
+        misses.forEach((ex) => {
+            const li = document.createElement("li");
+            const link = document.createElement("button");
+            link.type = "button";
+            link.className = "summary-miss";
+            const prompt = ex
+                .querySelector("[data-prompt]")
+                .textContent.trim()
+                .replace(/\s+/g, " ");
+            link.textContent =
+                `Exercício ${allExercises.indexOf(ex) + 1}: ` +
+                (prompt.length > 70 ? prompt.slice(0, 70) + "…" : prompt);
+            link.addEventListener("click", () => goToExercise(ex));
+            li.appendChild(link);
+            list.appendChild(li);
+        });
+
+        part("complete").hidden = isDone;
+        part("next").hidden = !isDone;
+        const redo = part("redo");
+        redo.hidden = misses.length === 0 || reviewing.size > 0;
+        redo.textContent =
+            misses.length === 1
+                ? "Refazer o que errei"
+                : `Refazer os ${misses.length} que errei`;
+        part("all").hidden = !allExercises.some((ex) => ex.hidden);
+    }
+
+    function goToExercise(ex) {
+        ex.hidden = false;
+        ex.scrollIntoView({ block: "center" });
+        const field = ex.querySelector(".text-input, .quiz-option, .btn-speak");
+        if (field) field.focus({ preventScroll: true });
+    }
+
+    // Mostra só os exercícios com erro, em branco. Os pontos já ganhos ficam:
+    // refazer pode melhorar a nota, nunca piorar.
+    function redoMissed() {
+        const misses = missedExercises();
+        if (!misses.length) return;
+        allExercises.forEach((ex) => {
+            ex.hidden = !misses.includes(ex);
+        });
+        misses.forEach((ex) => {
+            reviewing.add(exIdOf(ex));
+            const starter = ex.querySelector(".code-editor");
+            writeAnswer(ex, starter ? starter.defaultValue : "");
+            ex.querySelectorAll(".quiz-option").forEach((b) =>
+                b.classList.remove("is-correct", "is-wrong"),
+            );
+            ex.querySelectorAll(
+                "[data-output], .speak-result, [data-sql-result], [data-reveals-answer]",
+            ).forEach((el) => {
+                el.hidden = true;
+                el.classList.remove("ok", "err");
+            });
+        });
+        saveAnswers();
+        refreshSummary();
+        goToExercise(misses[0]);
+    }
+
+    function showAllExercises() {
+        allExercises.forEach((ex) => {
+            ex.hidden = false;
+        });
+        reviewing.clear();
+        refreshSummary();
+    }
+
+    function skipExercise(ex) {
+        skipped.add(exIdOf(ex));
+        const resultEl = ex.querySelector(".speak-result");
+        resultEl.hidden = false;
+        resultEl.className = "speak-result";
+        resultEl.textContent =
+            "Tudo bem: este exercício não entra na nota. Se quiser fazer depois, é só gravar.";
+        if (!restoring) onAnswerChecked();
     }
 
     // --- 5. Normalização de texto para exercícios de idioma ---
@@ -834,7 +1118,7 @@
                 );
                 registerMiss(exId);
             }
-            onAnswerChecked();
+            onAnswerChecked(ex);
             return;
         }
 
@@ -868,7 +1152,7 @@
                     "Não foi dessa vez. A opção correta está destacada.";
                 registerMiss(exId);
             }
-            onAnswerChecked();
+            onAnswerChecked(ex);
             return;
         }
 
@@ -908,7 +1192,7 @@
                 }
                 if (resultEl) resultEl.hidden = true;
                 registerMiss(exId);
-                refreshScorePanel();
+                onAnswerChecked(ex);
                 return;
             }
 
@@ -944,7 +1228,7 @@
                     : "Sua consulta rodou, mas o resultado não é o esperado. Veja a tabela acima e compare.";
                 registerMiss(exId);
             }
-            onAnswerChecked();
+            onAnswerChecked(ex);
             return;
         }
 
@@ -978,12 +1262,12 @@ exec(_test_src, _ns)
             output.classList.add("ok");
             output.textContent = "Correto! Muito bem.";
             passed.add(exId);
-            onAnswerChecked();
+            onAnswerChecked(ex);
         } catch (err) {
             output.classList.add("err");
             output.textContent = formatPyError(err.message);
             registerMiss(exId);
-            refreshScorePanel();
+            onAnswerChecked(ex);
         } finally {
             py.globals.delete("_student_src");
             py.globals.delete("_test_src");
@@ -1050,17 +1334,18 @@ exec(_test_src, _ns)
             // Só aqui o exercício conta como respondido: microfone negado, sem fala ou
             // navegador sem reconhecimento não podem valer um zero na nota.
             attempted.add(exId);
+            skipped.delete(exId);
 
             if (transcripts.some((t) => sameAnswer(t, solution))) {
                 resultEl.className = "speak-result ok";
                 resultEl.textContent = `Perfeito! Você disse: "${best}"`;
                 passed.add(exId);
-                onAnswerChecked();
+                onAnswerChecked(ex);
             } else {
                 resultEl.className = "speak-result err";
                 resultEl.textContent = `Ouvi: "${best}". A pronúncia esperada era: "${solution}". Tente novamente!`;
                 registerMiss(exId);
-                refreshScorePanel();
+                onAnswerChecked(ex);
             }
         };
 
@@ -1070,10 +1355,17 @@ exec(_test_src, _ns)
                 resultEl.textContent =
                     "Nenhuma fala detectada. Fique mais perto do microfone.";
             } else if (event.error === "not-allowed") {
+                skipExercise(ex);
                 resultEl.textContent =
-                    "Acesso ao microfone negado. Habilite nas configurações do navegador.";
+                    "Acesso ao microfone negado, então este exercício não entra na nota. " +
+                    "Para praticar a fala, habilite o microfone nas configurações do navegador.";
+            } else if (event.error === "aborted") {
+                resultEl.textContent = "Gravação interrompida. Tente de novo.";
             } else {
-                resultEl.textContent = `Erro no reconhecimento: ${event.error}`;
+                skipExercise(ex);
+                resultEl.textContent =
+                    `O reconhecimento de voz falhou (${event.error}), então este exercício ` +
+                    "não entra na nota. Você pode tentar gravar de novo.";
             }
         };
 
@@ -1097,13 +1389,19 @@ exec(_test_src, _ns)
                     btn.title =
                         "Reconhecimento de voz indisponível neste navegador";
                 }
+                const skipBtn = ex.querySelector("[data-skip]");
+                if (skipBtn) skipBtn.hidden = true;
                 const resultEl = ex.querySelector(".speak-result");
                 if (!resultEl) return;
                 resultEl.hidden = false;
                 resultEl.className = "speak-result";
                 resultEl.textContent =
                     "Este navegador não faz reconhecimento de voz — use o Chrome ou o Edge para " +
-                    "praticar a fala. Este exercício não entra na nota do tópico.";
+                    "praticar a fala. Este exercício não entra na nota do tópico. ";
+                const link = document.createElement("a");
+                link.href = "/configuracoes";
+                link.textContent = "Ver o que cada navegador precisa";
+                resultEl.appendChild(link);
             });
     }
 
@@ -1152,9 +1450,39 @@ exec(_test_src, _ns)
                     } else {
                         const input = ex.querySelector(".text-input");
                         if (input) input.value = solution;
+                        revealAnswerAudio(ex);
                     }
+                    // Mostrar não é responder: a resposta à vista ainda não foi verificada.
+                    const output = ex.querySelector("[data-output]");
+                    if (output) output.hidden = true;
+                    saveAnswers();
                 }
             });
+
+            const skipBtn = ex.querySelector("[data-skip]");
+            if (skipBtn) skipBtn.addEventListener("click", () => skipExercise(ex));
+
+            const input = ex.querySelector(".text-input");
+            if (input) {
+                input.addEventListener("keydown", (e) => {
+                    // isComposing: Enter que só confirma um teclado de idioma.
+                    if (e.key !== "Enter" || e.isComposing) return;
+                    e.preventDefault();
+                    runExercise(ex);
+                });
+            }
+
+            // Guarda também o que foi escrito e ainda não verificado.
+            const onEdit = () => {
+                const output = ex.querySelector("[data-output]");
+                if (output && !restoring) output.hidden = true;
+                saveAnswers();
+            };
+            ex.addEventListener("input", onEdit);
+            ex.querySelectorAll(".quiz-option, .kb-key").forEach((b) =>
+                b.addEventListener("click", onEdit),
+            );
+            if (editors.has(ex)) editors.get(ex).on("change", saveAnswers);
 
             // Botões de TTS (áudio)
             const audioBtns = ex.querySelectorAll(".btn-audio");
@@ -1180,16 +1508,47 @@ exec(_test_src, _ns)
         if (completeBtn) {
             completeBtn.addEventListener("click", async () => {
                 if (completeBtn.classList.contains("is-done")) return;
+                const missing = missingExercises();
+                if (missing.length) {
+                    goToExercise(missing[0]);
+                    return;
+                }
                 const topicId = parseInt(completeBtn.dataset.topicId, 10);
                 try {
                     await Progress.markDone(topicId, currentScore());
                     completeBtn.classList.add("is-done");
                     completeBtn.innerHTML =
                         '<i class="ph-duotone ph-check"></i> Concluído';
-                    completeBtn.disabled = false;
+                    refreshSummary();
                 } catch (e) {
                     alert("Não foi possível salvar o progresso.");
                 }
+            });
+        }
+
+        if (summary) {
+            const on = (name, handler) =>
+                summary
+                    .querySelector(`[data-summary-${name}]`)
+                    .addEventListener("click", handler);
+            on("complete", () => completeBtn.click());
+            on("redo", redoMissed);
+            on("all", showAllExercises);
+        }
+
+        const restartBtn = document.getElementById("restart-btn");
+        if (restartBtn) {
+            restartBtn.addEventListener("click", () => {
+                if (
+                    !confirm(
+                        "Apagar as respostas desta lição e começar de novo? Sua melhor nota salva continua.",
+                    )
+                )
+                    return;
+                try {
+                    localStorage.removeItem(storageKey);
+                } catch (e) {}
+                location.reload();
             });
         }
     }
@@ -1197,13 +1556,12 @@ exec(_test_src, _ns)
     // Ao reabrir um tópico já feito, mostra a nota guardada até o aluno responder
     // algo de novo — aí o painel passa a refletir a tentativa atual.
     function showSavedScore() {
-        if (!scorePanel || totalExercises === 0) return;
+        if (!scorePanel || gradedExercises().length === 0) return;
         const saved = scorePanel.dataset.savedScore;
         if (saved === "") return;
         paintScore(
             Number(saved).toFixed(1).replace(".", ","),
             "Sua melhor nota neste tópico",
-            "melhor nota",
             Number(saved) === 10,
         );
     }
@@ -1218,6 +1576,7 @@ exec(_test_src, _ns)
         wireButtons();
         refreshCompleteButton();
         showSavedScore();
+        if (storageKey) restoreAnswers();
         if (codeExercisesCount > 0) ensurePyodide();
     });
 })();

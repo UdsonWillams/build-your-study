@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block title %}Configurações — BuildYourStudy{% endblock %}
+
+{% block content %}
+<nav class="breadcrumb">
+  <a href="/">Catálogo</a>
+  <span>/</span>
+  <strong>Configurações</strong>
+</nav>
+
+<h1 class="settings-title">Configurações</h1>
+<p class="roadmap-desc">O app usa a voz e o reconhecimento de fala do próprio navegador. É de graça, mas o que funciona depende do navegador e do aparelho. Os testes abaixo usam os idiomas dos seus cursos.</p>
+
+<section class="settings-section">
+  <h2>Neste navegador: <span id="browser-name">verificando…</span></h2>
+  {% if not languages %}
+  <p>Nenhum curso ativo tem exercícios de áudio ou de fala. Quando tiver, os testes do idioma aparecem aqui.</p>
+  {% else %}
+
+  <h3><i class="ph-duotone ph-speaker-high"></i> Voz que lê as frases <span class="settings-term">text-to-speech</span></h3>
+  <ul class="settings-checks">
+    {% for lang in languages %}
+    <li data-voice="{{ lang.code }}" data-sample="{{ lang.sample }}">
+      <strong data-lang-name>{{ lang.code }}</strong>
+      <span class="check-status" data-status>Procurando vozes…</span>
+      <button type="button" class="btn btn-secondary btn-sm" data-play hidden>Ouvir</button>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="settings-note">Clique em Ouvir para ter certeza: alguns navegadores listam uma voz que ainda não foi baixada.</p>
+
+  <h3><i class="ph-duotone ph-microphone"></i> Reconhecimento da sua fala <span class="settings-term">speech-to-text</span></h3>
+  <ul class="settings-checks">
+    {% for lang in languages %}
+    <li data-speech="{{ lang.code }}" data-sample="{{ lang.sample }}">
+      <strong data-lang-name>{{ lang.code }}</strong>
+      <span class="check-status" data-status></span>
+      <button type="button" class="btn btn-secondary btn-sm" data-record hidden>Testar</button>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="settings-note" id="insecure-note" hidden>Você abriu o app por um endereço sem conexão segura (https), como o endereço do PC na rede. Nesse caso o navegador pode bloquear o microfone.</p>
+  {% endif %}
+</section>
+
+<section class="settings-section">
+  <h2>O que cada navegador precisa</h2>
+  <div class="browser-list">
+    <article class="browser-item" data-browser="chrome">
+      <h3>Chrome no computador</h3>
+      <dl>
+        <dt>Voz</dt><dd>O mais tranquilo: já traz vozes dos idiomas mais comuns. Precisa de internet.</dd>
+        <dt>Fala</dt><dd>Funciona ao permitir o microfone. O áudio vai para um servidor do navegador, então também precisa de internet.</dd>
+      </dl>
+    </article>
+    <article class="browser-item" data-browser="edge">
+      <h3>Edge no computador</h3>
+      <dl>
+        <dt>Voz</dt><dd>Tem a maior variedade de vozes, e as mais naturais. Precisa de internet.</dd>
+        <dt>Fala</dt><dd>Funciona como no Chrome: permita o microfone e fique com a internet ligada.</dd>
+      </dl>
+    </article>
+    <article class="browser-item" data-browser="firefox">
+      <h3>Firefox no computador</h3>
+      <dl>
+        <dt>Voz</dt><dd>Não traz voz própria: usa as que estão instaladas no Windows. Sem uma voz do idioma do curso, o áudio dele fica desligado (<a href="#instalar-voz">como instalar</a>).</dd>
+        <dt>Fala</dt><dd>Só a partir da versão 160. O reconhecimento roda no seu computador e precisa baixar um pacote para cada idioma, uma única vez. Se houver pacote, o botão para baixar aparece no teste acima.</dd>
+      </dl>
+    </article>
+    <article class="browser-item" data-browser="chrome-android">
+      <h3>Chrome no Android</h3>
+      <dl>
+        <dt>Voz</dt><dd>Usa as vozes do aparelho. Sem o pacote de voz do idioma, pode ler as frases com voz inglesa (<a href="#instalar-voz">como instalar</a>).</dd>
+        <dt>Fala</dt><dd>Funciona ao permitir o microfone, com internet.</dd>
+      </dl>
+    </article>
+    <article class="browser-item" data-browser="other-android">
+      <h3>Edge e Firefox no Android</h3>
+      <dl>
+        <dt>Voz</dt><dd>No Edge, a lista de vozes costuma vir vazia e o áudio pode não sair. No Firefox, depende das vozes do aparelho. Prefira o Chrome.</dd>
+        <dt>Fala</dt><dd>O Firefox não tem reconhecimento no Android. No Edge, use o teste acima.</dd>
+      </dl>
+    </article>
+    <article class="browser-item" data-browser="safari">
+      <h3>Safari (Mac, iPhone e iPad)</h3>
+      <dl>
+        <dt>Voz</dt><dd>Usa as vozes do sistema, que já vem com vozes de vários idiomas.</dd>
+        <dt>Fala</dt><dd>Funciona a partir da versão 14.1, ao permitir o microfone.</dd>
+      </dl>
+    </article>
+  </div>
+  <p class="settings-note">Sem reconhecimento de fala, você não perde nota: os exercícios de falar saem da conta da lição.</p>
+</section>
+
+<section class="settings-section" id="instalar-voz">
+  <h2>Como instalar a voz de um idioma</h2>
+  <div class="settings-columns">
+  <div>
+  <h3>No Windows</h3>
+  <ol>
+    <li>Abra as Configurações do Windows e entre em <strong>Hora e idioma</strong>.</li>
+    <li>Na parte de idioma, escolha <strong>Adicionar um idioma</strong> e procure o idioma do curso.</li>
+    <li>Deixe marcada a opção de <strong>conversão de texto em fala</strong> e instale.</li>
+    <li>Feche e abra o navegador de novo e volte aqui para testar.</li>
+  </ol>
+  </div>
+  <div>
+  <h3>No Android</h3>
+  <ol>
+    <li>Nas Configurações do aparelho, procure por <strong>conversão de texto em voz</strong>.</li>
+    <li>Abra as opções do mecanismo de voz do Google e entre em instalar dados de voz.</li>
+    <li>Baixe o idioma do curso e volte aqui para testar.</li>
+  </ol>
+  </div>
+  </div>
+  <p class="settings-note">Nem todo idioma tem voz para instalar, e os nomes dos menus mudam um pouco conforme a versão do sistema.</p>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/voz.js?v={{ static_mtime('js/voz.js') }}"></script>
+<script src="/static/js/configuracoes.js?v={{ static_mtime('js/configuracoes.js') }}"></script>
+{% endblock %}

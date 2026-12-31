@@ -14,7 +14,7 @@ from sqlalchemy import delete, select
 from sqlalchemy.orm import Session, selectinload
 
 from .database import get_db
-from .models import DeletedRoadmap, Module, Progress, Roadmap, Topic
+from .models import DeletedRoadmap, Exercise, Module, Progress, Roadmap, Topic
 from .schemas import ProgressIn, ProgressOut
 from .seed import seed
 
@@ -46,6 +46,43 @@ templates.env.globals["static_mtime"] = _static_mtime
 
 def _completed_topic_ids(db: Session) -> set[int]:
     return set(db.scalars(select(Progress.topic_id)).all())
+
+
+def _next_topic(topics: list[Topic], completed: set[int]) -> Topic | None:
+    """Onde o aluno parou: a primeira lição pendente depois da última concluída.
+
+    Pela ordem do curso, e não por `completed_at`, que o reseed regrava. Se só
+    sobraram lições puladas antes desse ponto, volta para a primeira delas.
+    """
+    last = max((i for i, t in enumerate(topics) if t.id in completed), default=-1)
+    pending = [t for t in topics[last + 1:] + topics[:last + 1] if t.id not in completed]
+    return pending[0] if pending else None
+
+
+def _course_languages(db: Session) -> list[dict]:
+    """Idiomas estudados nos cursos ativos, com uma frase curta de cada para teste.
+
+    Saem dos próprios exercícios de áudio e fala: um curso novo de qualquer idioma
+    aparece em Configurações sem mexer no código.
+    """
+    rows = db.execute(
+        select(Exercise.audio_lang, Exercise.audio_text)
+        .join(Topic).join(Module).join(Roadmap)
+        .where(Roadmap.active.is_(True), Exercise.type.in_(("audio", "speak")))
+        .order_by(Roadmap.position, Module.position, Topic.position, Exercise.position)
+    ).all()
+    phrases: dict[str, list[str]] = {}
+    for lang, text in rows:
+        if lang and text:
+            phrases.setdefault(lang, []).append(text)
+    return [
+        # A primeira frase curta do curso; se todas forem longas, a menor delas.
+        {
+            "code": lang,
+            "sample": next((t for t in texts if 5 <= len(t) <= 25), min(texts, key=len)),
+        }
+        for lang, texts in phrases.items()
+    ]
 
 
 def _scores_by_topic_id(db: Session) -> dict[int, float]:
@@ -85,6 +122,7 @@ def index(request: Request, db: Session = Depends(get_db)):
             "total": len(topics),
             "done": done,
             "pct": round(100 * done / len(topics)) if topics else 0,
+            "next": _next_topic(topics, completed),
         }
 
     global_pct = (
@@ -136,6 +174,7 @@ def roadmap_page(slug: str, request: Request, db: Session = Depends(get_db)):
             "done": done,
             "total": len(topics),
             "pct": pct,
+            "next_topic": _next_topic(topics, completed),
             "scores": scores,
             "average": average,
             "graded_count": len(graded),
@@ -160,6 +199,13 @@ def lixeira_page(request: Request, db: Session = Depends(get_db)):
     return templates.TemplateResponse(
         "lixeira.html",
         {"request": request, "roadmaps": roadmaps, "stats": stats},
+    )
+
+
+@app.get("/configuracoes", response_class=HTMLResponse)
+def configuracoes_page(request: Request, db: Session = Depends(get_db)):
+    return templates.TemplateResponse(
+        "configuracoes.html", {"request": request, "languages": _course_languages(db)}
     )
 
 

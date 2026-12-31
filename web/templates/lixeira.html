@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_icon.html" import course_icon %}
 
 {% block title %}Lixeira — BuildYourStudy{% endblock %}
 
@@ -19,7 +20,7 @@
   {% for rm in roadmaps %}
   <article class="trash-item card">
     <div class="trash-item-info">
-      <span class="course-icon"><i class="ph-duotone ph-graduation-cap"></i></span>
+      <span class="course-icon">{{ course_icon(rm) }}</span>
       <div>
         <div class="course-badges">
           <span class="tag tag-accent">{{ rm.category }}</span>

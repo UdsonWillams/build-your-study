@@ -1,6 +1,7 @@
 {
     "slug": "python-do-zero",
     "title": "Python do Zero",
+    "description": "Do primeiro programa ao Python profissional: lógica, funções, orientação a objetos, arquivos, testes, web com FastAPI e uma introdução à IA. O código roda direto no seu navegador.",
     "modules": [
         {
             "slug": "hello-world",
