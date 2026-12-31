@@ -1,24 +1,24 @@
 {% extends "base.html" %} {% block title %}{{ topic.title }} — Estudaí{%
 endblock %} {% block head %}
 <!-- Markdown -->
-<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
 <!-- CodeMirror (editor) -->
 <link
   rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css" integrity="sha384-bsaAhvdduZPAwUb7RRLRvDgtEtOsggrgjkr/EjPO1i/vdoi+DmdLaG79UOt6M5hD" crossorigin="anonymous"
 />
 <link
   rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css" integrity="sha384-8Q4oVdkXS0g8qSdedXknw9E+LAgELnjtGG0XlqLny8xVH61TblZLEd1gc0ka8xQs" crossorigin="anonymous"
 />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js" integrity="sha384-/WlgLpnUCi+5eS6SnLPKTwRY0l8X4TxBIroMKS0KpFjlFoST+ZbSMKqTpgS24m8i" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
-<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
 {% if topic.exercises|selectattr('type', 'equalto', 'sql')|list %}
 <!-- sql.js (só carregado em tópicos com exercício sql) -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/sql/sql.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/sql.js@1.14.1/dist/sql-wasm.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/sql/sql.js" integrity="sha384-5mZ0wgGadq62iwrtIuhzdfqkzx6vVnwaidvmUNsSPKHVXF6D1jrCBPBqo0ASTMO7" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/sql.js@1.14.1/dist/sql-wasm.js" integrity="sha384-4BFYB3flXPr2Z7nY58MEovqPlVDyWWBDlHTclbOjtPii317X+bu9vsbPUCkb//6+" crossorigin="anonymous"></script>
 {% endif %} {% endblock %} {% block main_class %}{% if topic.exercises %}wrap-lesson{% endif %}{% endblock %} {% block content %}
 <nav class="breadcrumb">
   <a href="/">Catálogo</a> <span>/</span>
@@ -85,7 +85,7 @@ endblock %} {% block head %}
       />
       <button
         type="button"
-        class="btn btn-ghost btn-icon btn-audio"
+        class="btn btn-secondary btn-icon btn-audio"
         data-reveals-answer
         hidden
         data-audio-text="{{ ex.solution }}"
@@ -109,12 +109,12 @@ endblock %} {% block head %}
         <i class="ph-duotone ph-speaker-high"></i> Ouvir
       </button>
       <button
-        class="btn btn-ghost btn-audio"
+        class="btn btn-secondary btn-audio"
         data-audio-text="{{ ex.audio_text }}"
         data-audio-lang="{{ ex.audio_lang }}"
         data-speed="0.5"
       >
-        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+        <i class="ph-duotone ph-hourglass-simple"></i> Devagar
       </button>
     </div>
     <input
@@ -141,7 +141,7 @@ endblock %} {% block head %}
         <i class="ph-duotone ph-microphone"></i> Gravar fala
       </button>
       <button
-        class="btn btn-ghost btn-audio"
+        class="btn btn-secondary btn-audio"
         data-audio-text="{{ ex.audio_text }}"
         data-audio-lang="{{ ex.audio_lang }}"
         data-speed="0.5"
@@ -162,11 +162,11 @@ endblock %} {% block head %}
 
     <div class="exercise-actions">
       {% if ex.type != 'speak' %}
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       {% else %}
-      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      <button type="button" class="btn btn-secondary" data-skip>Pular fala</button>
       {% endif %}
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -183,8 +183,13 @@ endblock %} {% block head %}
 
 <!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
 <section id="lesson-summary" class="lesson-summary" hidden>
-  <h2 data-summary-title></h2>
-  <p class="summary-medal" data-summary-medal hidden></p>
+  <div class="summary-head">
+    <div>
+      <h2 data-summary-title></h2>
+      <p data-summary-result hidden></p>
+    </div>
+    <span class="summary-medal" data-summary-medal hidden></span>
+  </div>
   <div class="summary-actions">
     <button type="button" class="btn btn-primary" data-summary-complete>
       Concluir lição
@@ -198,7 +203,7 @@ endblock %} {% block head %}
     <a class="btn btn-primary" data-summary-next href="/roadmap/{{ roadmap.slug }}">Voltar ao curso</a>
     {% endif %}
     <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
-    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+    <button type="button" class="btn btn-secondary" data-summary-all hidden>
       Mostrar todos os exercícios
     </button>
   </div>
@@ -206,7 +211,7 @@ endblock %} {% block head %}
 
 <section class="topic-footer">
   <div class="footer-left">
-    <a href="/roadmap/{{ roadmap.slug }}" class="btn btn-ghost"
+    <a href="/roadmap/{{ roadmap.slug }}" class="btn btn-secondary"
       ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
     >
   </div>
@@ -226,11 +231,11 @@ endblock %} {% block head %}
 
   <div class="nav-buttons">
     {% if prev_topic %}<a
-      class="btn btn-ghost"
+      class="btn btn-secondary"
       href="/topic/{{ prev_topic.slug }}"
       ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
     >{% endif %} {% if next_topic %}<a
-      class="btn btn-ghost"
+      class="btn btn-secondary"
       href="/topic/{{ next_topic.slug }}"
       >Próximo <i class="ph-duotone ph-arrow-right"></i></a
     >{% endif %}

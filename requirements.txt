@@ -1,4 +1,5 @@
-fastapi==0.115.0
-uvicorn[standard]==0.30.6
-jinja2==3.1.4
-SQLAlchemy==2.0.35
+fastapi==0.170.9
+starlette==1.11.2
+uvicorn[standard]==0.58.0
+jinja2==3.1.6
+SQLAlchemy==2.0.59

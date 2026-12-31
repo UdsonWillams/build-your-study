@@ -43,7 +43,8 @@ realmente usa — um tópico só de quiz, por exemplo, não baixa nem o Python n
 
 Todo tópico com exercícios recebe uma nota: **cada exercício vale 1 ponto quando fica
 correto**, e a nota é `acertos / total × 10`. Errar não tira ponto — dá para rever a
-lição e tentar de novo quantas vezes quiser.
+lição e tentar de novo quantas vezes quiser. Quem abre **Ver solução** antes de acertar só
+ganha o ponto refazendo o exercício.
 
 - A nota aparece num painel acima dos exercícios.
 - O servidor guarda só a **melhor nota** já obtida: refazer um tópico nunca piora o que
@@ -249,6 +250,9 @@ Para corrigi-lo, siga [`app/content/COMO-EDITAR.md`](app/content/COMO-EDITAR.md)
 Depois é só reiniciar o app. O conteúdo é recarregado a cada inicialização, e o
 **progresso e o estado ativo/desativado de cada curso são preservados** (religados pelos
 `slug`).
+
+> **Só adicione cursos de quem você confia.** Ao iniciar, o app executa no seu computador o
+> código dos exercícios `code` para validar o conteúdo, e o texto das lições pode conter HTML.
 
 ### Níveis do curso
 

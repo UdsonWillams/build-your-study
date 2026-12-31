@@ -6,9 +6,10 @@ Roda com:  uvicorn app.main:app --reload
 from contextlib import asynccontextmanager
 from itertools import groupby
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from fastapi import Depends, FastAPI, HTTPException, Request
-from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from sqlalchemy import delete, select
@@ -32,6 +33,22 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="Estudaí", lifespan=lifespan)
 app.mount("/static", StaticFiles(directory=WEB_DIR / "static"), name="static")
+
+
+@app.middleware("http")
+async def _block_other_sites(request: Request, call_next):
+    """Recusa mudanças pedidas por outros sites.
+
+    O app não tem login: sem isto, uma página qualquer aberta no navegador poderia
+    mandar um formulário para localhost e apagar um curso ou o progresso.
+    """
+    origin = request.headers.get("origin")
+    if request.method not in ("GET", "HEAD", "OPTIONS") and origin is not None:
+        if urlsplit(origin).netloc != request.headers.get("host"):
+            return PlainTextResponse("Pedido de outro site recusado.", status_code=403)
+    return await call_next(request)
+
+
 templates = Jinja2Templates(directory=str(WEB_DIR / "templates"))
 
 
@@ -146,9 +163,9 @@ def index(request: Request, db: Session = Depends(get_db)):
     )
 
     return templates.TemplateResponse(
+        request,
         "index.html",
         {
-            "request": request,
             "roadmaps": roadmaps,
             "completed": completed,
             "stats": stats,
@@ -180,9 +197,9 @@ def roadmap_page(slug: str, request: Request, db: Session = Depends(get_db)):
     average = round(sum(graded) / len(graded), 1) if graded else None
 
     return templates.TemplateResponse(
+        request,
         "roadmap.html",
         {
-            "request": request,
             "roadmap": roadmap,
             "levels": _levels(roadmap.modules),
             "completed": completed,
@@ -212,15 +229,14 @@ def lixeira_page(request: Request, db: Session = Depends(get_db)):
     }
 
     return templates.TemplateResponse(
-        "lixeira.html",
-        {"request": request, "roadmaps": roadmaps, "stats": stats},
+        request, "lixeira.html", {"roadmaps": roadmaps, "stats": stats},
     )
 
 
 @app.get("/configuracoes", response_class=HTMLResponse)
 def configuracoes_page(request: Request, db: Session = Depends(get_db)):
     return templates.TemplateResponse(
-        "configuracoes.html", {"request": request, "languages": _course_languages(db)}
+        request, "configuracoes.html", {"languages": _course_languages(db)}
     )
 
 
@@ -293,9 +309,9 @@ def topic_page(slug: str, request: Request, db: Session = Depends(get_db)):
     completed = _completed_topic_ids(db)
 
     return templates.TemplateResponse(
+        request,
         "topic.html",
         {
-            "request": request,
             "topic": topic,
             "module": topic.module,
             "roadmap": roadmap,
