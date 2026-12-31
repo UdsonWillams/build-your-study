@@ -618,7 +618,9 @@
     }
 
     function resolveSetupSql(ex) {
-        const topicSetupEl = document.getElementById("topic-setup-sql");
+        const topicSetupEl =
+            ex.querySelector("[data-topic-setup-sql]") ||
+            document.getElementById("topic-setup-sql");
         const topicSetupSql = topicSetupEl ? topicSetupEl.textContent : "";
         const optionsEl = ex.querySelector("[data-exercise-options]");
         let opts = null;
@@ -704,21 +706,36 @@
         scorePanel.dataset.medal = Medalhas.of(Number(value.replace(",", ".")));
     }
 
-    function registerMiss(exId) {
-        if (!passed.has(exId) || reviewing.has(exId))
-            wrongTries.set(exId, (wrongTries.get(exId) || 0) + 1);
+    function registerMiss(ex) {
+        const exId = exIdOf(ex);
+        if (passed.has(exId) && !reviewing.has(exId)) return;
+        wrongTries.set(exId, (wrongTries.get(exId) || 0) + 1);
+        if (!restoring) Revisao.miss(reviewId(ex), ex.dataset.type);
+    }
+
+    function registerHit(ex) {
+        const exId = exIdOf(ex);
+        if (!passed.has(exId) && !restoring) Estudo.addHit();
+        passed.add(exId);
+        if (onReviewPage) Revisao.hit(reviewId(ex));
+    }
+
+    // A resposta certa apareceu na tela: acertar agora seria só copiar.
+    function markSolutionSeen(exId) {
+        if (!passed.has(exId) || reviewing.has(exId)) seenSolution.add(exId);
     }
 
     // Copiar a solução à vista não vale ponto: o exercício fica para refazer.
     function acceptAnswer(ex, output) {
-        const exId = exIdOf(ex);
-        if (!seenSolution.has(exId)) {
-            passed.add(exId);
+        if (!seenSolution.has(exIdOf(ex))) {
+            registerHit(ex);
             return;
         }
         output.classList.remove("ok");
-        output.textContent = "Certo, mas com a solução. Refaça para valer ponto.";
-        registerMiss(exId);
+        output.textContent = onReviewPage
+            ? "Certo, mas com a solução. Ele volta amanhã."
+            : "Certo, mas com a solução. Refaça para valer ponto.";
+        registerMiss(ex);
     }
 
     function exercisePoints(exId) {
@@ -779,6 +796,10 @@
             revealAnswerAudio(ex);
         }
         if (restoring) return;
+        if (ex)
+            document.dispatchEvent(
+                new CustomEvent("exercicio-respondido", { detail: ex }),
+            );
         saveAnswers();
         refreshCompleteButton();
         refreshScorePanel();
@@ -791,10 +812,10 @@
     }
 
     // O alto-falante dos exercícios de escrever lê a solução: só aparece
-    // depois que o aluno respondeu.
+    // depois que o aluno acertou ou viu a solução.
     function revealAnswerAudio(ex) {
         const btn = ex.querySelector("[data-reveals-answer]");
-        if (btn) btn.hidden = false;
+        if (btn && (lastCheckOk(ex) || seenSolution.has(exIdOf(ex)))) btn.hidden = false;
     }
 
     // --- 4c. Respostas guardadas no navegador ---
@@ -804,20 +825,13 @@
     const storageKey = lessonBox ? lessonBox.dataset.storageKey : null;
     let restoring = false;
 
-    const exerciseKeys = new Map();
-    allExercises.forEach((ex) => {
-        const text = [
-            ex.dataset.type,
-            ex.querySelector("[data-prompt-md]").textContent,
-            ex.querySelector("[data-solution-code]").textContent,
-        ].join("|");
-        let hash = 5381;
-        for (let i = 0; i < text.length; i++)
-            hash = ((hash * 33) ^ text.charCodeAt(i)) >>> 0;
-        let key = hash.toString(36);
-        while ([...exerciseKeys.values()].includes(key)) key += "+";
-        exerciseKeys.set(ex, key);
-    });
+    const exerciseKeys = Revisao.keysOf(allExercises);
+
+    // Na página de revisão cada exercício já traz de que lição veio.
+    const onReviewPage = !!document.querySelector("[data-review]");
+    const reviewId = (ex) =>
+        ex.dataset.reviewId ||
+        `${storageKey.slice("respostas:".length)}:${exerciseKeys.get(ex)}`;
 
     function readAnswer(ex) {
         const cm = editors.get(ex);
@@ -948,7 +962,13 @@
         part("complete").hidden = isDone;
         part("next").hidden = !isDone;
         const redo = part("redo");
-        redo.hidden = misses.length === 0 || reviewing.size > 0;
+        // Some só enquanto há exercício reaberto e ainda sem resposta.
+        const waiting = allExercises.some(
+            (ex) =>
+                reviewing.has(exIdOf(ex)) &&
+                !ex.querySelector(".output:not([hidden]), .speak-result:not([hidden])"),
+        );
+        redo.hidden = misses.length === 0 || waiting;
         redo.textContent =
             misses.length === 1
                 ? "Refazer o que errei"
@@ -1006,7 +1026,8 @@
         resultEl.className = "speak-result";
         resultEl.textContent =
             "Tudo bem: este exercício não entra na nota. Se quiser fazer depois, é só gravar.";
-        if (!restoring) onAnswerChecked();
+        if (onReviewPage) Revisao.postpone(reviewId(ex));
+        if (!restoring) onAnswerChecked(ex);
     }
 
     // --- 5. Normalização de texto para exercícios de idioma ---
@@ -1055,31 +1076,52 @@
         );
     }
 
-    function buildTextErrorFeedback(student, solution) {
-        const normStudent = normalize(student);
-        const normSolution = normalize(solution);
-        const wordsStudent = normStudent.split(" ").filter(Boolean);
-        const wordsSolution = normSolution.split(" ").filter(Boolean);
+    // `solution` e as outras respostas que o exercício aceita.
+    function answersOf(ex) {
+        const solution = ex.querySelector("[data-solution-code]").textContent.trim();
+        const accept = ex.querySelector("[data-accept]");
+        return [solution, ...(accept ? JSON.parse(accept.textContent) : [])];
+    }
 
-        const correctWords = wordsStudent.filter((w) =>
-            wordsSolution.includes(w),
-        );
-        const missingWords = wordsSolution.filter(
-            (w) => !wordsStudent.includes(w),
-        );
+    // Tira de `words` uma ocorrência de cada palavra de `others`.
+    function wordsLeft(words, others) {
+        const left = [...others];
+        return words.filter((w) => {
+            const i = left.indexOf(w);
+            if (i >= 0) left.splice(i, 1);
+            return i < 0;
+        });
+    }
 
-        let hint = "Quase lá! ";
-        if (student.trim() === "") {
-            hint = "Digite sua resposta antes de verificar.";
-        } else if (missingWords.length > 0 && missingWords.length <= 3) {
-            hint += `Palavras faltando ou erradas: "${missingWords.join('", "')}"`;
-        } else if (correctWords.length > 0) {
-            hint += `${correctWords.length} de ${wordsSolution.length} palavras corretas. Continue tentando!`;
-        } else {
-            hint +=
-                "A resposta está bem diferente. Ouça novamente ou reveja a lição.";
+    // Aponta o que está errado sem escrever a palavra que falta: ela é a resposta.
+    function buildTextErrorFeedback(student, answers) {
+        const typed = normalize(student).split(" ").filter(Boolean);
+        const { extra, missing, total } = answers
+            .map((answer) => {
+                const words = normalize(answer).split(" ").filter(Boolean);
+                return {
+                    extra: wordsLeft(typed, words),
+                    missing: wordsLeft(words, typed),
+                    total: words.length,
+                };
+            })
+            .reduce((best, item) =>
+                item.extra.length + item.missing.length <
+                best.extra.length + best.missing.length
+                    ? item
+                    : best,
+            );
+
+        if (missing.length === total) return "Ainda não. Tente de novo ou reveja a lição.";
+        if (!extra.length && !missing.length)
+            return "Quase lá! As palavras estão certas, confira a ordem.";
+        const hints = [];
+        if (extra.length) hints.push(`Confira: "${extra.join('", "')}".`);
+        if (missing.length > extra.length) {
+            const n = missing.length - extra.length;
+            hints.push(n === 1 ? "Falta 1 palavra." : `Faltam ${n} palavras.`);
         }
-        return hint;
+        return `Quase lá! ${hints.join(" ")}`;
     }
 
     // --- 7. Rodar um exercício ---
@@ -1106,17 +1148,20 @@
             }
             attempted.add(exId);
 
-            if (sameAnswer(studentAnswer, solution)) {
+            const answers = answersOf(ex);
+            if (answers.some((answer) => sameAnswer(studentAnswer, answer))) {
                 output.classList.add("ok");
-                output.textContent = "Correto! Muito bem.";
+                output.textContent = sameAnswer(studentAnswer, solution)
+                    ? "Correto! Muito bem."
+                    : `Correto! Outra forma: "${solution}"`;
                 acceptAnswer(ex, output);
             } else {
                 output.classList.add("err");
                 output.textContent = buildTextErrorFeedback(
                     studentAnswer,
-                    solution,
+                    answers,
                 );
-                registerMiss(exId);
+                registerMiss(ex);
             }
             onAnswerChecked(ex);
             return;
@@ -1150,7 +1195,8 @@
                 output.classList.add("err");
                 output.textContent =
                     "Não foi dessa vez. A opção correta está destacada.";
-                registerMiss(exId);
+                registerMiss(ex);
+                markSolutionSeen(exId);
             }
             onAnswerChecked(ex);
             return;
@@ -1191,7 +1237,7 @@
                             : "Erro ao executar seu comando.";
                 }
                 if (resultEl) resultEl.hidden = true;
-                registerMiss(exId);
+                registerMiss(ex);
                 onAnswerChecked(ex);
                 return;
             }
@@ -1226,7 +1272,7 @@
                 output.textContent = verifyQuery
                     ? "Seu comando rodou, mas o estado da tabela depois não é o esperado. Veja a tabela acima e compare."
                     : "Sua consulta rodou, mas o resultado não é o esperado. Veja a tabela acima e compare.";
-                registerMiss(exId);
+                registerMiss(ex);
             }
             onAnswerChecked(ex);
             return;
@@ -1266,7 +1312,7 @@ exec(_test_src, _ns)
         } catch (err) {
             output.classList.add("err");
             output.textContent = formatPyError(err.message);
-            registerMiss(exId);
+            registerMiss(ex);
             onAnswerChecked(ex);
         } finally {
             py.globals.delete("_student_src");
@@ -1339,12 +1385,12 @@ exec(_test_src, _ns)
             if (transcripts.some((t) => sameAnswer(t, solution))) {
                 resultEl.className = "speak-result ok";
                 resultEl.textContent = `Perfeito! Você disse: "${best}"`;
-                passed.add(exId);
+                registerHit(ex);
                 onAnswerChecked(ex);
             } else {
                 resultEl.className = "speak-result err";
                 resultEl.textContent = `Ouvi: "${best}". A pronúncia esperada era: "${solution}". Tente novamente!`;
-                registerMiss(exId);
+                registerMiss(ex);
                 onAnswerChecked(ex);
             }
         };
@@ -1430,8 +1476,7 @@ exec(_test_src, _ns)
                     );
                 if (showSolution) {
                     // Na fala, a frase já está na tela: ver a solução não muda nada.
-                    if (type !== "speak" && (!passed.has(exId) || reviewing.has(exId)))
-                        seenSolution.add(exId);
+                    if (type !== "speak") markSolutionSeen(exId);
                     refreshScorePanel();
                     if (type === "code" || type === "sql") {
                         editors.get(ex).setValue(solution);
@@ -1568,7 +1613,7 @@ exec(_test_src, _ns)
     }
 
     // --- Inicialização ---
-    document.addEventListener("DOMContentLoaded", () => {
+    function start() {
         renderMarkdown();
         setupEditors();
         setupQuizzes();
@@ -1579,5 +1624,9 @@ exec(_test_src, _ns)
         showSavedScore();
         if (storageKey) restoreAnswers();
         if (codeExercisesCount > 0) ensurePyodide();
-    });
+    }
+    // Na revisão este arquivo entra depois de a página já ter carregado.
+    if (document.readyState === "loading")
+        document.addEventListener("DOMContentLoaded", start);
+    else start();
 })();

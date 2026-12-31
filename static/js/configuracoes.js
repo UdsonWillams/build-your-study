@@ -180,3 +180,27 @@
   }
   document.querySelectorAll("[data-speech]").forEach(prepareSpeech);
 })();
+
+// Meta diária
+(function () {
+  const box = document.getElementById("goal-options");
+  function paint() {
+    box.replaceChildren(
+      ...Estudo.GOALS.map((goal) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "filter-btn";
+        btn.textContent = goal;
+        const current = goal === Estudo.goal();
+        btn.classList.toggle("active", current);
+        btn.setAttribute("aria-pressed", String(current));
+        btn.addEventListener("click", () => {
+          Estudo.setGoal(goal);
+          paint();
+        });
+        return btn;
+      }),
+    );
+  }
+  paint();
+})();
