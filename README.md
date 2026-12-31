@@ -29,6 +29,7 @@ tópico e navegação sequencial (anterior/próximo).
 
 | Versão     | O que trouxe |
 | ---------- | ------------ |
+| **v4.0.0** | Um vídeo do YouTube por módulo em xadrez, Python, SQL e lógica, como complemento da lição. Só carrega quando a pessoa toca |
 | **v3.0.0** | Curso de xadrez com tabuleiro interativo: 9 módulos, das regras às combinações, mais dois de extras com 24 partidas marcantes. Lições de todos os cursos com título e partes em blocos separados |
 | **v2.1.0** | Na fala, o exemplo vem antes de gravar e não toca durante a gravação; o teclado russo não abre mais o do celular; aviso de atualização novo |
 | **v2.0.0** | Visual novo, cores por curso, exercícios em cartas e letra mais legível |
@@ -38,7 +39,7 @@ tópico e navegação sequencial (anterior/próximo).
 
 Planos, sem data e sujeitos a mudança:
 
-- **v4: vídeos.** Vídeos escolhidos para acompanhar os módulos, como complemento da lição.
+- **v4.1: mais vídeos.** Um vídeo por módulo também em inglês e russo.
 - **v5: cursos de todo mundo.** Qualquer pessoa poderá criar um curso, de programação a
   receitas, com o nome de quem criou e um contato, se quiser. Virá com um passo a passo para
   contribuir com este repositório.

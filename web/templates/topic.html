@@ -43,6 +43,21 @@ endblock %} {% block head %}
 >
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain">{{ topic.lesson_md | safe }}</script>
+  {% if video %}
+  <div class="markdown-body">
+    <section class="lesson-block video-block">
+      <h2>Vídeo</h2>
+      {# O YouTube só é chamado quando a pessoa toca na capa. #}
+      <button type="button" class="video-cover" data-video="{{ video.id }}" aria-label="Assistir: {{ video.title }}">
+        <span><i class="ph-duotone ph-play"></i></span>
+      </button>
+      <p class="video-title">{{ video.title }}</p>
+      <p class="video-meta">{{ video.channel }}{% if video.duration %} · {{ video.duration }}{% endif %} · <a href="https://www.youtube.com/watch?v={{ video.id }}" target="_blank" rel="noopener">Ver no YouTube</a></p>
+      <p class="video-rights">Complemento da lição. Todos os direitos reservados ao criador do vídeo.</p>
+      <p class="video-offline" role="status" hidden>O vídeo precisa de internet.</p>
+    </section>
+  </div>
+  {% endif %}
   {% if topic.exercises %}
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>
   {% endif %}
@@ -268,4 +283,5 @@ endblock %} {% block head %}
 <script src="/static/js/voz.js?v={{ static_mtime('js/voz.js') }}"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "{{ roadmap.slug }}"); } catch (e) {}</script>
 <script src="/static/js/runner.js?v={{ static_mtime('js/runner.js') }}"></script>
-{% endblock %}
+{% if video %}<script src="/static/js/video.js?v={{ static_mtime('js/video.js') }}"></script>
+{% endif %}{% endblock %}

@@ -19,6 +19,7 @@ from .database import get_db
 from .models import DeletedRoadmap, Exercise, Module, Progress, Roadmap, Topic
 from .schemas import ImportOut, ProgressFile, ProgressIn, ProgressOut
 from .seed import seed
+from .videos import load_videos
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 WEB_DIR = BASE_DIR / "web"
@@ -320,6 +321,7 @@ def topic_page(slug: str, request: Request, db: Session = Depends(get_db)):
         "topic.html",
         {
             "topic": topic,
+            "video": load_videos().get(topic.slug),
             "module": topic.module,
             "roadmap": roadmap,
             "prev_topic": prev_topic,

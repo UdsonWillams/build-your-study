@@ -92,3 +92,13 @@ Uma citação que começa com um destes símbolos vira uma caixa com ícone e no
 - `> ⚠️ texto`: Atenção
 
 Cada título `##` da lição vira um bloco separado.
+
+## Vídeos nas lições
+
+Os vídeos ficam em `videos/`, um arquivo por curso e uma linha por vídeo:
+
+`- lição | link do YouTube | duração | canal | título`
+
+A lição é o `slug` dela e aceita um vídeo só. A duração pode ficar vazia. O vídeo toca direto do
+YouTube, com o nome do canal; nada é baixado. Para trocar, mude a linha e reinicie o app.
+`python tools/conferir_videos.py` avisa se algum saiu do ar.

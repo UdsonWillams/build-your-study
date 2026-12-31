@@ -609,6 +609,15 @@ a.btn-primary, a.btn-primary:visited, a.btn-primary:hover { color: var(--color-b
 .markdown-body .callout div > p:first-child { margin-top: 0; }
 .markdown-body .lesson-block > .callout:last-child { margin-bottom: 4px; }
 .to-exercises { margin-top: 14px; }
+.video-block { margin-top: var(--space-4); }
+.video-cover, .video-player { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; border-radius: 14px; }
+.video-cover { display: grid; place-items: center; padding: 0; background: linear-gradient(135deg, var(--band), color-mix(in srgb, var(--band) 60%, black)); cursor: pointer; }
+.video-cover span { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--sun); color: #14242b; font-size: 30px; }
+.video-player { background: #000; }
+.markdown-body .video-block > p { margin: 2px 0 0; text-align: left; color: var(--ink-70); font-size: 15px; }
+.markdown-body .video-block > .video-title { margin-top: 12px; color: inherit; font-size: inherit; font-weight: 700; }
+.video-meta a { white-space: nowrap; }
+.markdown-body .video-block > .video-rights { margin-top: 10px; font-size: 13px; }
 .markdown-body h3 { margin: var(--leading) 0 var(--half); font-size: 18px; }
 .markdown-body { font-size: 17px; line-height: var(--leading); }
 .markdown-body h1 {
