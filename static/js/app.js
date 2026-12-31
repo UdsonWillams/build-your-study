@@ -4,29 +4,33 @@
 (function () {
   const installed =
     matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-  const main = document.querySelector("main");
 
-  // Aviso no topo da página, sem cobrir o conteúdo. actions: [[texto, função], ...]
-  function notice(text, actions) {
+  // Cartão no pé da tela. actions: [[texto, função], ...]; a função que devolve um
+  // texto deixa o cartão aberto mostrando esse texto.
+  function notice(icon, text, actions) {
     if (document.querySelector(".app-notice")) return;
     const box = document.createElement("div");
     box.className = "app-notice";
     box.setAttribute("role", "status");
+    box.innerHTML = `<b aria-hidden="true"><i class="ph-duotone ${icon}"></i></b>`;
     const label = document.createElement("span");
     label.textContent = text;
-    box.append(label);
+    const row = document.createElement("div");
+    box.append(label, row);
     actions.forEach(([name, run], i) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = `btn btn-sm ${i ? "btn-ghost" : "btn-primary"}`;
       btn.textContent = name;
       btn.addEventListener("click", () => {
-        run();
-        box.remove();
+        const busy = run();
+        if (typeof busy !== "string") return box.remove();
+        label.textContent = busy;
+        row.remove();
       });
-      box.append(btn);
+      row.prepend(btn); // a ação principal fica à direita
     });
-    main.prepend(box);
+    document.body.append(box);
   }
 
   // --- Instalar ---
@@ -77,12 +81,15 @@
       if (updating) location.reload();
     });
     const offerUpdate = (worker) =>
-      notice("Tem versão nova.", [
+      // No meio de uma lição o aviso espera: ele volta na próxima página.
+      !document.querySelector(".lesson") &&
+      notice("ph-sparkle", "Versão nova do Estudaí", [
         [
           "Atualizar",
           () => {
             updating = true;
             worker.postMessage("atualizar");
+            return "Atualizando…";
           },
         ],
         ["Depois", () => {}],
@@ -117,7 +124,7 @@
     const last = localStorage.getItem(COPY);
     if (!last) localStorage.setItem(COPY, Dia.in(0));
     else if (last <= Dia.in(-EVERY) && Object.keys(Progress.read()).length)
-      notice("Guarde uma cópia do seu progresso.", [
+      notice("ph-floppy-disk", "Guarde uma cópia do seu progresso", [
         ["Exportar", () => (location.href = `${window.BASE}configuracoes/#seu-progresso`)],
         ["Depois", () => localStorage.setItem(COPY, Dia.in(0))],
       ]);
