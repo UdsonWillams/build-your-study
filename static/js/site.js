@@ -140,11 +140,9 @@ const Progress = (function () {
     const scores = course.topics
       .map(([slug]) => saved[slug])
       .filter((s) => typeof s === "number");
-    let label = `${done}/${total} lições concluídas (${percent(done, total)}%)`;
-    if (scores.length) {
-      const average = scores.reduce((a, b) => a + b, 0) / scores.length;
-      label += ` · média ${formatScore(average)} em ${scores.length} ${scores.length === 1 ? "lição" : "lições"}`;
-    }
+    let label = `${done} de ${total} lições`;
+    if (scores.length)
+      label += ` · média ${formatScore(scores.reduce((a, b) => a + b, 0) / scores.length)}`;
     header.querySelector(".progress-label").textContent = label;
     header.querySelector(".progress-bar span").style.width = `${percent(done, total)}%`;
     document.querySelectorAll(".level-card").forEach((level) => {

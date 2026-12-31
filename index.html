@@ -3,9 +3,9 @@
 <head>
   <script>window.BASE = "";</script>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Estudaí — Estude o que quiser</title>
-  <meta name="theme-color" content="#f3f2f2" />
+  <meta name="theme-color" content="#ffffff" />
   <script>
     // Antes do CSS, para a página não piscar clara no modo escuro.
     (function () {
@@ -13,7 +13,7 @@
       try { theme = localStorage.getItem("tema"); } catch (e) {}
       if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       document.documentElement.dataset.theme = theme;
-      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#1b1a1a" : "#f3f2f2";
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
     })();
   </script>
   <link rel="icon" type="image/svg+xml" href="static/favicon.svg" />
@@ -23,18 +23,22 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
-  <link rel="stylesheet" href="static/css/broadsheet.css?v=7528a85d" />
-  <link rel="stylesheet" href="static/css/style.css?v=b8d10e7f" />
+  <link rel="stylesheet" href="static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="static/css/style.css?v=9becdfe2" />
   
 </head>
-<body>
+<body class="">
   <nav class="nav">
-    <a class="nav-brand" href="./" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span style="color:var(--color-accent-700)">aí</span></a>
-    <a href="./">Catálogo</a>
+    <a class="nav-brand" href="./" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
     
-    <a href="configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <div class="nav-links">
+      <a href="./" aria-current="page"><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
     <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
       <i class="ph-duotone ph-moon"></i>
     </button>
@@ -42,42 +46,45 @@
 
   <main class="wrap ">
     
-<section class="hero">
-  <span class="hero-badge"><i class="ph-duotone ph-sparkle"></i> Plataforma de Estudos Interativa</span>
-  <h1 class="hero-title">O que você quer aprender hoje?</h1>
-  <p class="hero-subtitle">Escolha um curso, aprenda conceitos direto no navegador e acompanhe seu progresso em tempo real.</p>
+<section class="band hero">
+  <div class="hero-main">
+    
+    <p class="hero-kicker" data-hero-course hidden></p>
+    <h1 class="hero-title" data-hero-title>O que você quer aprender hoje?</h1>
+    <div class="hero-actions">
+      <a class="btn btn-sun" data-hero-continue hidden>Continuar <i class="ph-duotone ph-arrow-right"></i></a>
+      
+      <button type="button" class="btn btn-on-band install-btn" data-install hidden>Instalar app <i class="ph-duotone ph-download-simple"></i></button>
+      
+    </div>
+  </div>
 
   
   <div class="today-card" data-today="python-do-zero,sql-do-zero,logica-de-programacao,ingles-do-zero,russo-do-zero">
-    <span class="today-streak" title="Dias seguidos"><i class="ph-duotone ph-fire"></i> <strong data-today-streak>0 dias</strong></span>
     <a class="today-goal" href="configuracoes/#meta" title="Meta de hoje">
-      <span>Hoje <strong data-today-count>0</strong></span>
-      <span class="progress-bar"><span data-today-bar></span></span>
+      <span class="today-ring" data-today-ring><strong data-today-count>0</strong></span>
+      <span class="today-goal-label">hoje, de <span data-today-target>10</span></span>
     </a>
-    <a class="btn btn-primary" href="revisar/" data-today-review hidden>Revisar <span class="today-review-count" data-today-review-count></span></a>
-  </div>
-  
-
-  
-  <button type="button" class="btn btn-secondary install-btn" data-install hidden>Instalar app <i class="ph-duotone ph-download-simple"></i></button>
-  
-
-  
-  <div class="global-progress-card">
-    <div class="global-progress-info">
-      <span class="global-progress-title">Seu progresso global</span>
-      <span class="global-progress-stats">0 de 673 lições (0%)</span>
+    <div class="today-days">
+      <span class="today-streak"><i class="ph-duotone ph-fire"></i> <strong data-today-streak>0 dias</strong> seguidos</span>
+      <ol class="today-week" data-today-week aria-label="Últimos 7 dias"></ol>
     </div>
-    <div class="progress-bar">
-      <span style="width: 0%"></span>
-    </div>
+    <a class="btn btn-on-band" href="revisar/" data-today-review hidden>Revisar <span class="today-review-count" data-today-review-count></span></a>
   </div>
   
 </section>
 
 <section class="catalog-section">
   <div class="catalog-header">
-    <h2>Cursos disponíveis</h2>
+    <div>
+      <h2>Cursos</h2>
+      
+      <div class="global-progress-card">
+        <span class="global-progress-stats">0 de 673 lições (0%)</span>
+        <div class="progress-bar"><span style="width: 0%"></span></div>
+      </div>
+      
+    </div>
     <div class="category-filters">
       <button class="filter-btn active" data-filter="all">Todos</button>
       
@@ -95,18 +102,13 @@
   <div class="courses-grid">
     
     
-    <article class="course-card card" data-course="python-do-zero" data-category="Geral">
+    <article class="course-card card cor-1" data-course="python-do-zero" data-category="Geral">
       <div class="course-card-header">
         <span class="course-icon"><i class="ph-duotone ph-code"></i></span>
-        <div class="course-card-header-right">
-          <div class="course-badges">
-            <span class="tag tag-accent">Geral</span>
-            <span class="tag tag-neutral">Iniciante</span>
-          </div>
-        </div>
       </div>
 
       <h3 class="course-title card-title"><a href="roadmap/python-do-zero/">Python do Zero</a></h3>
+      <p class="course-facts">Geral · Iniciante</p>
       <p class="course-description card-body">Do primeiro programa ao Python profissional: lógica, funções, orientação a objetos, arquivos, testes, web com FastAPI e uma introdução à IA. O código roda direto no seu navegador.</p>
 
       <div class="course-meta">
@@ -127,28 +129,22 @@
 
       <div class="course-card-action">
         
-        <a href="topic/o-que-e-programacao/" class="btn btn-primary btn-block btn-course">
+        <a href="topic/o-que-e-programacao/" class="btn btn-secondary btn-block btn-course">
           <span class="btn-course-label">Começar: O que é programação?</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
         
-        <a href="roadmap/python-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     
     
-    <article class="course-card card" data-course="sql-do-zero" data-category="Banco de Dados">
+    <article class="course-card card cor-2" data-course="sql-do-zero" data-category="Banco de Dados">
       <div class="course-card-header">
         <span class="course-icon"><i class="ph-duotone ph-database"></i></span>
-        <div class="course-card-header-right">
-          <div class="course-badges">
-            <span class="tag tag-accent">Banco de Dados</span>
-            <span class="tag tag-neutral">Iniciante ao Intermediário</span>
-          </div>
-        </div>
       </div>
 
       <h3 class="course-title card-title"><a href="roadmap/sql-do-zero/">SQL &amp; Banco de Dados</a></h3>
+      <p class="course-facts">Banco de Dados · Iniciante ao Intermediário</p>
       <p class="course-description card-body">Aprenda a consultar, filtrar, agregar e modificar bancos de dados relacionais com SQL — do primeiro SELECT a JOINs e subconsultas. As consultas rodam de verdade no seu navegador, comparando o resultado com o esperado.</p>
 
       <div class="course-meta">
@@ -169,28 +165,22 @@
 
       <div class="course-card-action">
         
-        <a href="topic/o-que-e-sql/" class="btn btn-primary btn-block btn-course">
+        <a href="topic/o-que-e-sql/" class="btn btn-secondary btn-block btn-course">
           <span class="btn-course-label">Começar: O que é SQL e Banco de Dados Relacional?</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
         
-        <a href="roadmap/sql-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     
     
-    <article class="course-card card" data-course="logica-de-programacao" data-category="Lógica">
+    <article class="course-card card cor-3" data-course="logica-de-programacao" data-category="Lógica">
       <div class="course-card-header">
         <span class="course-icon"><i class="ph-duotone ph-tree-structure"></i></span>
-        <div class="course-card-header-right">
-          <div class="course-badges">
-            <span class="tag tag-accent">Lógica</span>
-            <span class="tag tag-neutral">Iniciante ao Avançado</span>
-          </div>
-        </div>
       </div>
 
       <h3 class="course-title card-title"><a href="roadmap/logica-de-programacao/">Lógica de Programação &amp; Estruturas de Dados</a></h3>
+      <p class="course-facts">Lógica · Iniciante ao Avançado</p>
       <p class="course-description card-body">Uma trilha completa de fundamentos de ciência da computação usando Python: lógica proposicional, fluxogramas, desafios clássicos de raciocínio, recursão e complexidade — e depois as estruturas de dados clássicas: busca, ordenação, pilhas, filas, listas ligadas, árvores, hashing, grafos e programação dinâmica.</p>
 
       <div class="course-meta">
@@ -211,28 +201,22 @@
 
       <div class="course-card-action">
         
-        <a href="topic/pilares-do-pensamento-computacional/" class="btn btn-primary btn-block btn-course">
+        <a href="topic/pilares-do-pensamento-computacional/" class="btn btn-secondary btn-block btn-course">
           <span class="btn-course-label">Começar: Os 4 Pilares da Lógica</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
         
-        <a href="roadmap/logica-de-programacao/" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     
     
-    <article class="course-card card" data-course="ingles-do-zero" data-category="Idiomas">
+    <article class="course-card card cor-4" data-course="ingles-do-zero" data-category="Idiomas">
       <div class="course-card-header">
         <span class="course-icon"><span class="icon-letters" aria-hidden="true">Aa</span></span>
-        <div class="course-card-header-right">
-          <div class="course-badges">
-            <span class="tag tag-accent">Idiomas</span>
-            <span class="tag tag-neutral">Do zero ao avançado (A1–C1)</span>
-          </div>
-        </div>
       </div>
 
       <h3 class="course-title card-title"><a href="roadmap/ingles-do-zero/">Inglês do Zero</a></h3>
+      <p class="course-facts">Idiomas · Do zero ao avançado (A1–C1)</p>
       <p class="course-description card-body">Uma trilha completa de inglês, do absoluto zero (A1) até um nível avançado (C1), organizada em 27 módulos por nível e habilidade (gramática, vocabulário, comunicação, speaking, listening, writing), mais uma trilha aplicada de trabalho, tecnologia e fluência. Cada tópico explica o conteúdo em português, com bastante exemplo em inglês, e você pratica digitando, ouvindo, falando e respondendo quizzes direto no navegador — clique em qualquer opção de quiz ou frase de exemplo para ouvir a pronúncia.</p>
 
       <div class="course-meta">
@@ -253,28 +237,22 @@
 
       <div class="course-card-action">
         
-        <a href="topic/alfabeto-e-pronuncia/" class="btn btn-primary btn-block btn-course">
+        <a href="topic/alfabeto-e-pronuncia/" class="btn btn-secondary btn-block btn-course">
           <span class="btn-course-label">Começar: Alfabeto e pronúncia</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
         
-        <a href="roadmap/ingles-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     
     
-    <article class="course-card card" data-course="russo-do-zero" data-category="Idiomas">
+    <article class="course-card card cor-5" data-course="russo-do-zero" data-category="Idiomas">
       <div class="course-card-header">
         <span class="course-icon"><span class="icon-letters" aria-hidden="true">Яя</span></span>
-        <div class="course-card-header-right">
-          <div class="course-badges">
-            <span class="tag tag-accent">Idiomas</span>
-            <span class="tag tag-neutral">Do zero ao avançado (A1–C1)</span>
-          </div>
-        </div>
       </div>
 
       <h3 class="course-title card-title"><a href="roadmap/russo-do-zero/">Russo do Zero</a></h3>
+      <p class="course-facts">Idiomas · Do zero ao avançado (A1–C1)</p>
       <p class="course-description card-body">Uma trilha completa de russo em espiral, do alfabeto cirílico (A1) até particípios, gerúndios e discurso indireto (C1) — com os 6 casos gramaticais, o aspecto verbal e os verbos de movimento revisitados em vários níveis. Pratica digitando (com teclado cirílico virtual e ouvindo a pronúncia com um clique em qualquer palavra em russo), ouvindo, falando e respondendo quizzes.</p>
 
       <div class="course-meta">
@@ -295,12 +273,11 @@
 
       <div class="course-card-action">
         
-        <a href="topic/como-o-curso-funciona/" class="btn btn-primary btn-block btn-course">
+        <a href="topic/como-o-curso-funciona/" class="btn btn-secondary btn-block btn-course">
           <span class="btn-course-label">Começar: Como este curso funciona: CEFR e currículo em espiral</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
         
-        <a href="roadmap/russo-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     
@@ -327,22 +304,45 @@
       btn.addEventListener("click", () => {
         root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
         try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
-        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#1b1a1a" : "#f3f2f2";
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
         paint();
       });
       paint();
     })();
   </script>
-  <script src="static/js/estudo.js?v=2d2ee44e"></script>
+  <script src="static/js/estudo.js?v=7c20b74b"></script>
   
   <script src="static/js/cursos.js?v=cbc4979a"></script>
-  <script src="static/js/site.js?v=49ab0720"></script>
+  <script src="static/js/site.js?v=488dc6be"></script>
   
   <script src="static/js/app.js?v=3c4ab4c"></script>
   <script src="static/js/medalhas.js?v=c33b4be6"></script>
   
 <script>
   document.addEventListener('DOMContentLoaded', () => {
+    // Destaque: o último curso aberto ou, sem ele, o mais adiantado ainda em andamento.
+    const doneIn = (card) => parseInt(card.querySelector('.progress-pct').textContent.split('(')[1], 10);
+    const started = [...document.querySelectorAll('.course-card')].filter((card) => {
+      const link = card.querySelector('.btn-course');
+      return link && !link.hidden && doneIn(card) > 0;
+    });
+    let last = null;
+    try { last = localStorage.getItem('estudai:ultimo'); } catch (e) {}
+    const current = started.find((card) => card.dataset.course === last) ||
+      started.sort((a, b) => doneIn(b) - doneIn(a))[0];
+    if (current) {
+      const hero = document.querySelector('.hero');
+      const link = current.querySelector('.btn-course');
+      const kicker = hero.querySelector('[data-hero-course]');
+      kicker.textContent = current.querySelector('.course-title').textContent;
+      kicker.hidden = false;
+      hero.querySelector('[data-hero-title]').textContent =
+        link.querySelector('.btn-course-label').textContent.trim().replace(/^[^:]+: /, '');
+      const go = hero.querySelector('[data-hero-continue]');
+      go.href = link.getAttribute('href');
+      go.hidden = false;
+    }
+
     const filterBtns = document.querySelectorAll('.filter-btn');
     const courseCards = document.querySelectorAll('.course-card');
 
@@ -355,7 +355,7 @@
 
         courseCards.forEach(card => {
           if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.style.display = 'flex';
+            card.style.display = '';
           } else {
             card.style.display = 'none';
           }

@@ -3,9 +3,9 @@
 <head>
   <script>window.BASE = "../../";</script>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Lógica de Programação &amp; Estruturas de Dados — Estudaí</title>
-  <meta name="theme-color" content="#f3f2f2" />
+  <meta name="theme-color" content="#ffffff" />
   <script>
     // Antes do CSS, para a página não piscar clara no modo escuro.
     (function () {
@@ -13,7 +13,7 @@
       try { theme = localStorage.getItem("tema"); } catch (e) {}
       if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       document.documentElement.dataset.theme = theme;
-      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#1b1a1a" : "#f3f2f2";
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
     })();
   </script>
   <link rel="icon" type="image/svg+xml" href="../../static/favicon.svg" />
@@ -23,65 +23,44 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
-  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=b8d10e7f" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=9becdfe2" />
   
 </head>
-<body>
+<body class="">
   <nav class="nav">
-    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span style="color:var(--color-accent-700)">aí</span></a>
-    <a href="../../">Catálogo</a>
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
     
-    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <div class="nav-links">
+      <a href="../../" ><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="../../revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="../../configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
     <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
       <i class="ph-duotone ph-moon"></i>
     </button>
   </nav>
 
-  <main class="wrap ">
+  <main class="wrap cor-3">
     
-<nav class="breadcrumb">
-  <a href="../../">Catálogo</a>
-  <span>/</span>
-  <strong>Lógica de Programação &amp; Estruturas de Dados</strong>
-</nav>
-
-<section class="roadmap-detail-header" data-course="logica-de-programacao">
+<section class="band roadmap-detail-header" data-course="logica-de-programacao">
+  <div class="course-main">
+  <a class="back-link" href="../../"><i class="ph-duotone ph-arrow-left"></i> Cursos</a>
   <div class="roadmap-title-row">
     <span class="roadmap-icon-lg"><i class="ph-duotone ph-tree-structure"></i></span>
     <div>
-      <div class="course-badges">
-        <span class="tag tag-accent">Lógica</span>
-        <span class="tag tag-neutral">Iniciante ao Avançado</span>
-      </div>
       <h1>Lógica de Programação &amp; Estruturas de Dados</h1>
+      <p class="course-facts">Lógica · Iniciante ao Avançado</p>
     </div>
   </div>
   <p class="roadmap-desc is-short" id="course-desc">Uma trilha completa de fundamentos de ciência da computação usando Python: lógica proposicional, fluxogramas, desafios clássicos de raciocínio, recursão e complexidade — e depois as estruturas de dados clássicas: busca, ordenação, pilhas, filas, listas ligadas, árvores, hashing, grafos e programação dinâmica.</p>
   <button type="button" class="desc-more" id="desc-more" hidden>Ler mais</button>
 
-  <div class="progress-wrap">
-    <div class="progress-bar"><span style="width: 0%"></span></div>
-    <span class="progress-label">0/37 lições concluídas (0%)</span>
-  </div>
-
-  <p class="medal-counts" data-medal-counts hidden></p>
   
-  <nav class="level-badges" aria-label="Níveis do curso">
-    
-    <a href="#nivel-1" class="level-badge" data-badge="Raciocínio"><i class="ph-duotone ph-circle"></i> Raciocínio</a>
-    
-    <a href="#nivel-2" class="level-badge" data-badge="Algoritmos"><i class="ph-duotone ph-circle"></i> Algoritmos</a>
-    
-    <a href="#nivel-3" class="level-badge" data-badge="Estruturas"><i class="ph-duotone ph-circle"></i> Estruturas</a>
-    
-  </nav>
-  
-
-  
-  <a href="../../topic/pilares-do-pensamento-computacional/" class="btn btn-primary btn-continue">
+  <a href="../../topic/pilares-do-pensamento-computacional/" class="btn btn-sun btn-continue">
     <span class="btn-course-label">Começar: Os 4 Pilares da Lógica</span>
     <i class="ph-duotone ph-arrow-right"></i>
   </a>
@@ -102,9 +81,33 @@
   </details>
   
   
+  </div>
+
+  <div class="course-panel">
+  <div class="progress-wrap">
+    <div class="progress-bar"><span style="width: 0%"></span></div>
+    <span class="progress-label">0 de 37 lições</span>
+  </div>
+
+  <p class="medal-counts" data-medal-counts hidden></p>
+  
+  
+  
+  <nav class="level-badges " aria-label="Níveis do curso">
+    
+    <a href="#nivel-1" class="level-badge" data-badge="Raciocínio"><i class="ph-duotone ph-circle"></i> Raciocínio</a>
+    
+    <a href="#nivel-2" class="level-badge" data-badge="Algoritmos"><i class="ph-duotone ph-circle"></i> Algoritmos</a>
+    
+    <a href="#nivel-3" class="level-badge" data-badge="Estruturas"><i class="ph-duotone ph-circle"></i> Estruturas</a>
+    
+  </nav>
+  
+  </div>
 </section>
 
 <div class="modules-toolbar">
+  <h2>Lições</h2>
   <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir tudo</button>
 </div>
 
@@ -660,16 +663,16 @@
       btn.addEventListener("click", () => {
         root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
         try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
-        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#1b1a1a" : "#f3f2f2";
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
         paint();
       });
       paint();
     })();
   </script>
-  <script src="../../static/js/estudo.js?v=2d2ee44e"></script>
+  <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
   <script src="../../static/js/cursos.js?v=cbc4979a"></script>
-  <script src="../../static/js/site.js?v=49ab0720"></script>
+  <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=3c4ab4c"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
