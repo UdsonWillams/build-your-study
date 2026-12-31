@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Como fazer um plano — Estudaí</title>
+  <meta name="theme-color" content="#ffffff" />
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../static/favicon.svg" />
+  
+  <link rel="manifest" href="../../static/estudai.webmanifest" />
+  <link rel="apple-touch-icon" href="../../static/icons/apple-180.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css" integrity="sha384-bsaAhvdduZPAwUb7RRLRvDgtEtOsggrgjkr/EjPO1i/vdoi+DmdLaG79UOt6M5hD" crossorigin="anonymous"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css" integrity="sha384-8Q4oVdkXS0g8qSdedXknw9E+LAgELnjtGG0XlqLny8xVH61TblZLEd1gc0ka8xQs" crossorigin="anonymous"
+/>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js" integrity="sha384-/WlgLpnUCi+5eS6SnLPKTwRY0l8X4TxBIroMKS0KpFjlFoST+ZbSMKqTpgS24m8i" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
+
+<!-- chess.js: regras do xadrez -->
+<script src="https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js" integrity="sha384-2D/YG6ZVRMpAIE2PL+zjrxBjvzCSytPKkNUB1Ut84ncxjOuTSrkoO66SGAKjsec3" crossorigin="anonymous"></script>
+ 
+</head>
+<body class="page-lesson">
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
+    
+    <div class="nav-links">
+      <a href="../../" ><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="../../revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="../../configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap cor-6 wrap-lesson">
+    
+<nav class="lesson-top">
+  <a class="back-link" href="../../roadmap/xadrez-do-zero/"><i class="ph-duotone ph-arrow-left"></i> Xadrez do Zero</a>
+</nav>
+
+
+<div class="lesson-tabs" data-tabs>
+  <button type="button" data-view="licao" aria-pressed="true">Lição</button>
+  <button type="button" data-view="exercicios" aria-pressed="false">Exercícios <span data-tab-count></span></button>
+</div>
+
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Jogos"
+  data-storage-key="respostas:xadrez-do-zero:xadrez-como-fazer-um-plano"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Como fazer um plano
+
+Sem xeque, captura ou ameaça boa, você precisa de um **plano**. Responda a quatro perguntas:
+
+1. **Material:** quem tem mais? Quem está na frente quer trocar.
+2. **Reis:** algum está exposto? Ataque.
+3. **Peças:** qual é a minha pior? Melhore.
+4. **Peões:** onde há uma fraqueza? Pressione.
+
+O plano pode ser pequeno. "Levar a torre para a coluna aberta" já é um plano.
+
+```xadrez
+2r3k1/pp3ppp/4p3/3p4/3P4/4P3/PP1K1PPP/R7 w - - 0 1
+setas: a1c1
+casas: c1 c2 c3 c4 c5 c6 c7 c8
+```
+
+Material igual e reis seguros. A única coluna aberta é a **c**, e as pretas já estão nela. O plano é disputá-la com **Tc1**.
+
+## Um exemplo completo
+
+Na posição acima, passe pelas perguntas:
+
+1. **Material:** igual.
+2. **Reis:** os dois seguros, sem ataque à vista.
+3. **Peças:** a torre preta domina a coluna c. A sua, em a1, não faz nada.
+4. **Peões:** nenhuma fraqueza clara.
+
+A resposta aparece na terceira pergunta. **Tc1** põe a pior peça na única linha importante. O seu rei em d2 protege a torre, e por isso o lance funciona.
+
+## Quando trocar de plano
+
+O plano não é um contrato. Se o adversário criou uma ameaça ou deixou uma peça solta, responda a isso primeiro. Refaça as quatro perguntas sempre que houver uma **troca** ou um **avanço de peão**, porque a posição mudou.
+
+## Ter um plano ruim é melhor que não ter
+
+Jogando sem plano, as suas peças puxam para lados diferentes. Com um plano simples, elas trabalham juntas.</script>
+  
+  <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>
+  
+</article>
+
+
+<section class="exercises" id="exercicios">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="1742"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Dispute a coluna aberta.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>2r3k1/pp3ppp/4p3/3p4/3P4/4P3/PP1K1PPP/R7 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Tc1</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1743"
+    data-type="quiz"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Você tem um cavalo a mais e o rei está seguro. Qual é o plano?</script>
+
+    
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Trocar pe\u00e7as e ir para o final", "Atacar com tudo o rei advers\u00e1rio", "Evitar qualquer troca"]</script>
+    
+
+    
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Trocar peças e ir para o final</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1744"
+    data-type="quiz"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O adversário tem um peão isolado. Qual é o plano?</script>
+
+    
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Bloque\u00e1-lo e atac\u00e1-lo com pe\u00e7as", "Trocar esse pe\u00e3o logo", "Ignor\u00e1-lo"]</script>
+    
+
+    
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Bloqueá-lo e atacá-lo com peças</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1745"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Você tem uma torre a mais. Simplifique.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>3q2k1/pp3pp1/7p/8/8/8/PP3PPP/R2Q2K1 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Dxd8+</script>
+    
+  </div>
+  
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <div class="summary-head">
+    <div>
+      <h2 data-summary-title></h2>
+      <p data-summary-result hidden></p>
+    </div>
+    <span class="summary-medal" data-summary-medal hidden></span>
+  </div>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/xadrez-partida-do-seculo/"
+      ><span class="btn-course-label">Próxima: Partida famosa: a Partida do Século, 1956</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-secondary" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/xadrez-do-zero/" class="btn btn-secondary"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="199"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-seguranca-do-rei/"
+      ><i class="ph-duotone ph-arrow-left"></i> Lição anterior</a
+    > <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-partida-do-seculo/"
+      >Próxima lição <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="../../static/js/estudo.js?v=7c20b74b"></script>
+  
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
+  <script src="../../static/js/site.js?v=488dc6be"></script>
+  
+  <script src="../../static/js/app.js?v=7a0463e5"></script>
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
+  
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script>try { localStorage.setItem("estudai:ultimo", "xadrez-do-zero"); } catch (e) {}</script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
+
+</body>
+</html>

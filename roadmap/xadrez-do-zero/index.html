@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Xadrez do Zero — Estudaí</title>
+  <meta name="theme-color" content="#ffffff" />
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../static/favicon.svg" />
+  
+  <link rel="manifest" href="../../static/estudai.webmanifest" />
+  <link rel="apple-touch-icon" href="../../static/icons/apple-180.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
+  
+</head>
+<body class="">
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
+    
+    <div class="nav-links">
+      <a href="../../" ><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="../../revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="../../configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap cor-6">
+    
+<section class="band roadmap-detail-header" data-course="xadrez-do-zero">
+  <div class="course-main">
+  <a class="back-link" href="../../"><i class="ph-duotone ph-arrow-left"></i> Cursos</a>
+  <div class="roadmap-title-row">
+    <span class="roadmap-icon-lg"><i class="ph-duotone ph-horse"></i></span>
+    <div>
+      <h1>Xadrez do Zero</h1>
+      <p class="course-facts">Jogos · Do zero ao intermediário</p>
+    </div>
+  </div>
+  <p class="roadmap-desc is-short" id="course-desc">Aprenda xadrez mexendo nas peças: das regras às combinações, com táticas, finais, aberturas e 24 partidas marcantes de Tal, Fischer, Kasparov, Carlsen e outros.</p>
+  <button type="button" class="desc-more" id="desc-more" hidden>Ler mais</button>
+
+  
+  <a href="../../topic/xadrez-o-tabuleiro/" class="btn btn-sun btn-continue">
+    <span class="btn-course-label">Começar: O tabuleiro</span>
+    <i class="ph-duotone ph-arrow-right"></i>
+  </a>
+  
+
+  
+  <details class="course-options">
+  <summary>Opções do curso</summary>
+  <div class="roadmap-admin-form">
+    
+    <form method="post" action="../../roadmap/xadrez-do-zero/reset-progress/" id="reset-form"
+          onsubmit="return confirm('Reiniciar o progresso deste curso? Isso apaga todas as lições concluídas, notas e respostas salvas. Essa ação não pode ser desfeita.');">
+      <button type="submit" class="btn btn-ghost btn-sm btn-danger"><i class="ph-duotone ph-arrow-counter-clockwise"></i> Reiniciar progresso</button>
+    </form>
+    
+    
+  </div>
+  </details>
+  
+  
+  </div>
+
+  <div class="course-panel">
+  <div class="progress-wrap">
+    <div class="progress-bar"><span style="width: 0%"></span></div>
+    <span class="progress-label">0 de 76 lições</span>
+  </div>
+
+  <p class="medal-counts" data-medal-counts hidden></p>
+  
+  
+  
+  <nav class="level-badges " aria-label="Níveis do curso">
+    
+    <a href="#nivel-1" class="level-badge" data-badge="Iniciante"><i class="ph-duotone ph-circle"></i> Iniciante</a>
+    
+    <a href="#nivel-2" class="level-badge" data-badge="Básico"><i class="ph-duotone ph-circle"></i> Básico</a>
+    
+    <a href="#nivel-3" class="level-badge" data-badge="Intermediário"><i class="ph-duotone ph-circle"></i> Intermediário</a>
+    
+    <a href="#nivel-4" class="level-badge" data-badge="Extras"><i class="ph-duotone ph-circle"></i> Extras</a>
+    
+  </nav>
+  
+  </div>
+</section>
+
+<div class="modules-toolbar">
+  <h2>Lições</h2>
+  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir tudo</button>
+</div>
+
+
+
+
+<section class="modules-container">
+  
+  
+  <details class="level-card" id="nivel-1" data-level="Iniciante" open>
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Iniciante</h2>
+        
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
+  
+  
+  
+  <details class="module-card" open>
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 1</small> Tabuleiro e Peças</h3>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+    <p class="module-summary">O tabuleiro, como cada peça anda, xeque e os primeiros mates.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-o-tabuleiro" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-o-tabuleiro/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O tabuleiro</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-torre-bispo-e-dama" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-torre-bispo-e-dama/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Torre, bispo e dama</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-cavalo" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-cavalo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O cavalo</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-rei-e-peao" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-rei-e-peao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Rei e peão</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-xeque-e-xeque-mate" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-xeque-e-xeque-mate/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Xeque e xeque-mate</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 2</small> Primeiros Mates</h3>
+      <span class="module-count ">0 de 6</span>
+    </summary>
+    <p class="module-summary">Os mates que mais aparecem: corredor, dama com rei e duas torres.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-mate-do-corredor" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-mate-do-corredor/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mate do corredor</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-mate-com-a-dama" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-mate-com-a-dama/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mate com a dama</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-escada-das-torres" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-escada-das-torres/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mate com duas torres</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-mate-do-pastor" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-mate-do-pastor/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mate do pastor</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-treino-mate-em-um" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-treino-mate-em-um/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Treino: mate em um</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-partida-greco" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-partida-greco/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: Greco, 1625</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 3</small> Trocas e Defesa</h3>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+    <p class="module-summary">Quanto vale cada troca, como achar peças soltas e como se defender.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-valor-e-trocas" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-valor-e-trocas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Valor das peças e trocas</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-pecas-soltas" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-pecas-soltas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Peças sem defesa</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-como-defender" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-como-defender/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Quatro jeitos de defender</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-antes-de-jogar" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-antes-de-jogar/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Antes de jogar</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-partida-legal" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-partida-legal/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: o mate de Légal</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-2" data-level="Básico" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Básico</h2>
+        
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 4</small> Táticas 1</h3>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+    <p class="module-summary">Garfo, cravada, espeto e ataque descoberto.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-garfo" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-garfo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Garfo</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-cravada" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-cravada/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Cravada</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-espeto" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-espeto/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Espeto</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-ataque-descoberto" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-ataque-descoberto/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Ataque descoberto</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-partida-reti" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-partida-reti/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: Réti contra Tartakower, 1910</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 5</small> Táticas 2</h3>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+    <p class="module-summary">Eliminar o defensor, desviar, atrair e o mate sufocado.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-eliminar-o-defensor" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-eliminar-o-defensor/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Eliminar o defensor</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-desvio-e-atracao" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-desvio-e-atracao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Desvio e atração</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-mate-sufocado" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-mate-sufocado/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mate sufocado</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-treino-taticas" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-treino-taticas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Treino: qual é a tática?</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-partida-da-opera" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-partida-da-opera/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: a Partida da Ópera, 1858</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 6</small> Finais</h3>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+    <p class="module-summary">Como ganhar quando sobram poucas peças.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-final-de-dama" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-final-de-dama/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Rei e dama contra rei</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-final-de-torre" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-final-de-torre/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Rei e torre contra rei</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-peao-que-vira-dama" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-peao-que-vira-dama/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O peão que vira dama</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-oposicao" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-oposicao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Oposição</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-estudo-de-reti" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-estudo-de-reti/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Posição famosa: o estudo de Réti, 1921</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-3" data-level="Intermediário" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Intermediário</h2>
+        
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 7</small> Aberturas</h3>
+      <span class="module-count ">0 de 10</span>
+    </summary>
+    <p class="module-summary">Princípios, as aberturas mais jogadas e as armadilhas que todo mundo encontra.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-principios-da-abertura" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-principios-da-abertura/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Princípios da abertura</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-abertura-italiana" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-abertura-italiana/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Abertura Italiana</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-abertura-espanhola" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-abertura-espanhola/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Abertura Espanhola</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-abertura-escocesa" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-abertura-escocesa/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Abertura Escocesa</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-gambito-da-dama" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-gambito-da-dama/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Gambito da Dama</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-sistema-londres" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-sistema-londres/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Sistema Londres</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-defesas-contra-e4" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-defesas-contra-e4/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Defesas contra 1. e4</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-defesa-india-do-rei" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-defesa-india-do-rei/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Defesa Índia do Rei</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-armadilhas-de-abertura" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-armadilhas-de-abertura/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Armadilhas da abertura</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-a-imortal" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-a-imortal/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: a Imortal, 1851</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 8</small> Estratégia</h3>
+      <span class="module-count ">0 de 6</span>
+    </summary>
+    <p class="module-summary">O que fazer quando não há tática: peças, peões, colunas, rei e plano.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-pecas-ativas" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-pecas-ativas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Peças ativas</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-estrutura-de-peoes" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-estrutura-de-peoes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Estrutura de peões</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-torres-e-colunas" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-torres-e-colunas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Torres e colunas abertas</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-seguranca-do-rei" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-seguranca-do-rei/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Segurança do rei</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-como-fazer-um-plano" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-como-fazer-um-plano/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Como fazer um plano</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-partida-do-seculo" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-partida-do-seculo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: a Partida do Século, 1956</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3><small>Módulo 9</small> Combinações</h3>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+    <p class="module-summary">Mates em dois e três lances, sacrifícios e o desafio final.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-mates-em-dois" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-mates-em-dois/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mates em dois</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-mates-em-tres" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-mates-em-tres/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mates em três</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-sacrificios-classicos" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-sacrificios-classicos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Sacrifícios clássicos</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-a-sempre-viva" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-a-sempre-viva/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Partida famosa: a Sempre-Viva, 1852</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-desafio-final" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-desafio-final/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Desafio final</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-4" data-level="Extras" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Extras</h2>
+        
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3>Gênios do Tabuleiro</h3>
+      <span class="module-count ">0 de 16</span>
+    </summary>
+    <p class="module-summary">O lance mais marcante de Capablanca, Tal, Fischer, Karpov, Kasparov, Carlsen e Sindarov.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-capablanca-tartakower" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-capablanca-tartakower/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Capablanca: o rei que atacou, 1924</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-capablanca-bernstein" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-capablanca-bernstein/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Capablanca: a dama no meio das brancas, 1914</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-tal-botvinnik" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-tal-botvinnik/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Tal: o cavalo de f4, 1960</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-tal-smyslov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-tal-smyslov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Tal: a dama em f7, 1959</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-tal-larsen" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-tal-larsen/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Tal: o cavalo por um ataque, 1965</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-fischer-byrne" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-fischer-byrne/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Fischer: ninguém entendeu, 1963</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-fischer-spassky" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-fischer-spassky/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Fischer: aplaudido pelo adversário, 1972</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-karpov-unzicker" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-karpov-unzicker/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Karpov: o bispo que fechou a porta, 1974</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-karpov-topalov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-karpov-topalov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Karpov: a torre que não parava, 1994</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-kasparov-karpov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-kasparov-karpov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Kasparov: o cavalo polvo, 1985</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-kasparov-topalov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-kasparov-topalov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Kasparov: a caçada ao rei, 1999</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-carlsen-ernst" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-carlsen-ernst/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Carlsen: treze anos e uma dama, 2004</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-carlsen-karjakin" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-carlsen-karjakin/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Carlsen: a dama de aniversário, 2016</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-carlsen-anand" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-carlsen-anand/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Carlsen: um lance de dama e o título, 2013</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-sindarov-torre" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-sindarov-torre/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Sindarov: a torre que ninguém pediu, 2026</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-sindarov-dama" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-sindarov-dama/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Sindarov: a dama no dia do aniversário, 2026</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h3>Partidas Marcantes</h3>
+      <span class="module-count ">0 de 8</span>
+    </summary>
+    <p class="module-summary">Oito golpes que entraram para a história, de 1895 a 1998, com um computador no meio.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="xadrez-steinitz-bardeleben" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-steinitz-bardeleben/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Steinitz: a torre intocável, 1895</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-rubinstein-rotlewi" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-rubinstein-rotlewi/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Rubinstein: tudo se entrega, 1907</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-marshall-levitsky" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-marshall-levitsky/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Marshall: chuva de moedas, 1912</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-spassky-bronstein" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-spassky-bronstein/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Spassky: a partida do filme, 1960</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-nezhmetdinov-chernikov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-nezhmetdinov-chernikov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Nezhmetdinov: a dama no lance 12, 1962</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-short-timman" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-short-timman/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Short: o rei que foi dar mate, 1991</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-deep-blue-kasparov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-deep-blue-kasparov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Deep Blue: a máquina e o campeão, 1997</span>
+        </a>
+      </li>
+      
+      <li data-topic="xadrez-shirov-topalov" data-score="" class="topic-item ">
+        <a href="../../topic/xadrez-shirov-topalov/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Shirov: o bispo de graça, 1998</span>
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+
+    </div>
+  </details>
+  
+  
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="../../static/js/estudo.js?v=7c20b74b"></script>
+  
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
+  <script src="../../static/js/site.js?v=488dc6be"></script>
+  
+  <script src="../../static/js/app.js?v=7a0463e5"></script>
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
+  
+<script>
+  (function () {
+    const btn = document.getElementById("toggle-modules");
+    const modules = [...document.querySelectorAll(".level-card, .module-card")];
+    const allOpen = () => modules.every((m) => m.open);
+    const paint = () => {
+      btn.textContent = allOpen() ? "Recolher tudo" : "Abrir tudo";
+    };
+    btn.addEventListener("click", () => {
+      const open = !allOpen();
+      modules.forEach((m) => { m.open = open; });
+      paint();
+    });
+    modules.forEach((m) => m.addEventListener("toggle", paint));
+    paint();
+
+    document.querySelectorAll(".level-badge").forEach((badge) => {
+      badge.addEventListener("click", () => {
+        document.querySelector(badge.getAttribute("href")).open = true;
+      });
+    });
+
+    // No celular a descrição abre cortada: só mostra o botão se faltou texto.
+    const desc = document.getElementById("course-desc");
+    const descMore = document.getElementById("desc-more");
+    descMore.hidden = desc.scrollHeight <= desc.clientHeight + 1;
+    descMore.addEventListener("click", () => {
+      desc.classList.remove("is-short");
+      descMore.hidden = true;
+    });
+
+    // Reiniciar o curso também apaga as respostas guardadas neste navegador.
+    const reset = document.getElementById("reset-form");
+    if (reset) reset.addEventListener("submit", (e) => {
+      if (e.defaultPrevented) return;
+      try {
+        Object.keys(localStorage)
+          .filter((k) => k.startsWith("respostas:xadrez-do-zero:"))
+          .forEach((k) => localStorage.removeItem(k));
+        Revisao.forgetCourse("xadrez-do-zero");
+      } catch (err) {}
+    });
+  })();
+</script>
+
+</body>
+</html>

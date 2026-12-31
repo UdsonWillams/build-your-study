@@ -252,12 +252,64 @@
         });
 
         roots.forEach((root) => {
+            Xadrez.renderDiagrams(root);
             wireListen(root, cyrillicSplitter);
             if (latinSplitter) wireListen(root, latinSplitter);
         });
 
         if (lessonEl && document.querySelector('.lesson[data-category="Idiomas"]'))
             lessonEl.querySelectorAll("pre").forEach(markColumnGaps);
+        if (lessonEl) {
+            lessonEl.querySelectorAll("blockquote").forEach(makeCallout);
+            splitSections(lessonEl);
+        }
+    }
+
+    // Citação que começa com símbolo ("> 💡 ...") ou rótulo ("> Tema: ...") vira
+    // uma caixa com ícone e nome. Sem um dos dois, continua sendo citação.
+    const CALLOUTS = {
+        "💡": ["dica", "ph-lightbulb", "Dica"],
+        "🎯": ["foco", "ph-target", "Ponto-chave"],
+        "⚠️": ["atencao", "ph-warning", "Atenção"],
+    };
+    function makeCallout(quote) {
+        const first = quote.querySelector("p")?.firstChild;
+        if (!first || first.nodeType !== Node.TEXT_NODE) return;
+        const symbol = first.nodeValue.match(/^\s*(\p{Extended_Pictographic}\uFE0F?)\s*/u);
+        const label = first.nodeValue.match(/^\s*(Tema|Nos Extras):\s*/);
+        if (!symbol && !label) return;
+        first.nodeValue = first.nodeValue.slice((symbol || label)[0].length);
+        const [kind, icon, name] = symbol
+            ? CALLOUTS[symbol[1]] || ["nota", "", ""]
+            : ["nota", "ph-link", label[1]];
+        const badge = document.createElement("span");
+        badge.className = "callout-icon";
+        badge.setAttribute("aria-hidden", "true");
+        if (icon) badge.innerHTML = `<i class="ph-duotone ${icon}"></i>`;
+        else badge.textContent = symbol[1];
+        const body = document.createElement("div");
+        if (name) {
+            const title = document.createElement("strong");
+            title.className = "callout-title";
+            title.textContent = name;
+            body.append(title);
+        }
+        body.append(...quote.childNodes);
+        quote.className = `callout callout-${kind}`;
+        quote.append(badge, body);
+    }
+
+    // Cada parte da lição (título com a abertura, depois cada "##") vira um bloco.
+    function splitSections(root) {
+        let block = null;
+        [...root.childNodes].forEach((node) => {
+            if (!block || node.nodeName === "H2") {
+                block = document.createElement("section");
+                block.className = "lesson-block";
+                root.append(block);
+            }
+            block.append(node);
+        });
     }
 
     // Nos exemplos de idioma, a tradução vem depois de um recuo de 2+ espaços.
@@ -360,7 +412,8 @@
                     audioBtn.dataset.speed = "1";
 
                     row.appendChild(btn);
-                    row.appendChild(audioBtn);
+                    // Curso sem idioma não tem o que ouvir.
+                    if (ex.dataset.audioLang) row.appendChild(audioBtn);
                     container.appendChild(row);
                 });
             });
@@ -880,7 +933,18 @@
         ex.dataset.reviewId ||
         `${storageKey.slice("respostas:".length)}:${exerciseKeys.get(ex)}`;
 
+    // Exercícios de tabuleiro (xadrez.js), que guardam a própria resposta.
+    const boards = new Map();
+    function setupBoards() {
+        allExercises.forEach((ex) => {
+            if (!ex.querySelector("[data-board]")) return;
+            const board = Xadrez.exercise(ex, () => runExercise(ex));
+            if (board) boards.set(ex, board);
+        });
+    }
+
     function readAnswer(ex) {
+        if (boards.has(ex)) return boards.get(ex).read();
         const cm = editors.get(ex);
         if (cm) {
             const starter = ex.querySelector(".code-editor").defaultValue;
@@ -895,6 +959,7 @@
     }
 
     function writeAnswer(ex, answer) {
+        if (boards.has(ex)) return boards.get(ex).write(answer);
         const cm = editors.get(ex);
         const input = ex.querySelector(".text-input");
         if (cm) cm.setValue(answer);
@@ -949,7 +1014,7 @@
             if (item.answer) writeAnswer(ex, item.answer);
             if (item.skipped) skipExercise(ex);
             if (item.seen) seenSolution.add(exId);
-            if (["text", "audio", "quiz"].includes(type) && item.checked && item.answer)
+            if (["text", "audio", "quiz", "casas"].includes(type) && item.checked && item.answer)
                 runExercise(ex);
             else if (item.ok) {
                 const box = ex.querySelector(
@@ -1070,7 +1135,7 @@
             (e) => {
                 const { clientX: x, clientY: y } = e.touches[0];
                 // Onde o dedo já tem outro uso: texto, código, tabela e a borda (voltar).
-                const busy = e.target.closest("input, .CodeMirror, pre, table, .sql-result");
+                const busy = e.target.closest("input, .CodeMirror, pre, table, .sql-result, .tabuleiro");
                 const edge = x < 24 || x > innerWidth - 24;
                 start = e.touches.length > 1 || busy || edge ? null : { x, y };
             },
@@ -1357,6 +1422,25 @@
 
         output.hidden = false;
         output.className = "output";
+
+        if (boards.has(ex)) {
+            const board = boards.get(ex);
+            const right = board.check();
+            if (right === null) {
+                output.classList.add("err");
+                output.textContent = "Toque nas casas antes de verificar.";
+                return;
+            }
+            attempted.add(exId);
+            output.classList.add(right ? "ok" : "err");
+            output.textContent = right
+                ? "Correto! Muito bem."
+                : `Não foi dessa vez. ${board.hint()}`.trim();
+            if (right) acceptAnswer(ex, output);
+            else registerMiss(ex);
+            onAnswerChecked(ex);
+            return;
+        }
 
         if (type === "text" || type === "audio") {
             const studentInput = ex.querySelector(".text-input");
@@ -1711,7 +1795,8 @@ exec(_test_src, _ns)
                     // Na fala, a frase já está na tela: ver a solução não muda nada.
                     if (type !== "speak") markSolutionSeen(exId);
                     refreshScorePanel();
-                    if (type === "code" || type === "sql") {
+                    if (boards.has(ex)) boards.get(ex).solve();
+                    else if (type === "code" || type === "sql") {
                         editors.get(ex).setValue(solution);
                     } else if (type === "speak") {
                         const resultEl = ex.querySelector(".speak-result");
@@ -1853,6 +1938,7 @@ exec(_test_src, _ns)
         renderMarkdown();
         setupEditors();
         setupQuizzes();
+        setupBoards();
         setupCyrillicKeyboards();
         markUnsupportedSpeak();
         wireButtons();

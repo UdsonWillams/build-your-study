@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=ef3ce37b" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
   
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
@@ -43,6 +43,7 @@
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
  
 </head>
 <body class="page-lesson">
@@ -134,7 +135,7 @@ for chave, valor in aluno.items():
   
   <div
     class="exercise"
-    data-exercise-id="4691"
+    data-exercise-id="5011"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -142,6 +143,7 @@ for chave, valor in aluno.items():
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Crie um dicionário `usuario` com chave `"nome"` valendo `"Ana"` e chave `"idade"` valendo `20`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -168,7 +170,7 @@ assert usuario['idade'] == 20, f'idade deveria ser 20, mas é {usuario["idade"]!
   
   <div
     class="exercise"
-    data-exercise-id="4692"
+    data-exercise-id="5012"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -176,6 +178,7 @@ assert usuario['idade'] == 20, f'idade deveria ser 20, mas é {usuario["idade"]!
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dado o dicionário `aluno`, adicione a chave `"curso"` com o valor `"Python"`.</script>
 
+    
     
     <textarea class="code-editor">aluno = {&#34;nome&#34;: &#34;Ana&#34;}
 # adicione a chave curso
@@ -203,7 +206,7 @@ aluno["curso"] = "Python"</script>
   
   <div
     class="exercise"
-    data-exercise-id="4693"
+    data-exercise-id="5013"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -211,6 +214,7 @@ aluno["curso"] = "Python"</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dado o dicionário `produto`, crie `preco` usando `get` para a chave `"preco"`, e `desconhecido` usando `get` para a chave `"cor"` com padrão `"sem cor"`.</script>
 
+    
     
     <textarea class="code-editor">produto = {&#34;nome&#34;: &#34;Camiseta&#34;, &#34;preco&#34;: 29.9}
 # crie preco e desconhecido com get
@@ -241,7 +245,7 @@ desconhecido = produto.get("cor", "sem cor")</script>
   
   <div
     class="exercise"
-    data-exercise-id="4694"
+    data-exercise-id="5014"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -249,6 +253,7 @@ desconhecido = produto.get("cor", "sem cor")</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dado o dicionário `aluno`, crie a variável `total_chaves` com a quantidade de chaves (use `len`).</script>
 
+    
     
     <textarea class="code-editor">aluno = {&#34;nome&#34;: &#34;Ana&#34;, &#34;idade&#34;: 20, &#34;curso&#34;: &#34;Python&#34;}
 # crie total_chaves
@@ -276,7 +281,7 @@ total_chaves = len(aluno)</script>
   
   <div
     class="exercise"
-    data-exercise-id="4695"
+    data-exercise-id="5015"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -284,6 +289,7 @@ total_chaves = len(aluno)</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Num dicionário, o acesso é feito por:</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["chave", "posi\u00e7\u00e3o (\u00edndice)", "endere\u00e7o de mem\u00f3ria"]</script>
@@ -301,7 +307,7 @@ total_chaves = len(aluno)</script>
   
   <div
     class="exercise"
-    data-exercise-id="4696"
+    data-exercise-id="5016"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -309,6 +315,7 @@ total_chaves = len(aluno)</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Para que serve `dicionario.get("chave", "padrão")`?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Devolver o valor da chave ou um padr\u00e3o se ela n\u00e3o existir", "Adicionar a chave com o padr\u00e3o", "Apagar a chave"]</script>
@@ -326,7 +333,7 @@ total_chaves = len(aluno)</script>
   
   <div
     class="exercise"
-    data-exercise-id="4697"
+    data-exercise-id="5017"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -334,6 +341,7 @@ total_chaves = len(aluno)</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O método `items()` de um dicionário devolve:</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["pares (chave, valor)", "apenas as chaves", "apenas os valores"]</script>
@@ -407,7 +415,7 @@ total_chaves = len(aluno)</script>
     <button
       id="complete-btn"
       class="btn btn-primary "
-      data-topic-id="575"
+      data-topic-id="651"
       data-has-exercises="true"
     >
       Responda os exercícios
@@ -454,15 +462,16 @@ total_chaves = len(aluno)</script>
   </script>
   <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
-  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
   <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=7a0463e5"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
 <script src="../../static/js/voz.js?v=cd214bb"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "python-do-zero"); } catch (e) {}</script>
-<script src="../../static/js/runner.js?v=300832e7"></script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
 
 </body>
 </html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Mate com duas torres — Estudaí</title>
+  <meta name="theme-color" content="#ffffff" />
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../static/favicon.svg" />
+  
+  <link rel="manifest" href="../../static/estudai.webmanifest" />
+  <link rel="apple-touch-icon" href="../../static/icons/apple-180.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css" integrity="sha384-bsaAhvdduZPAwUb7RRLRvDgtEtOsggrgjkr/EjPO1i/vdoi+DmdLaG79UOt6M5hD" crossorigin="anonymous"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css" integrity="sha384-8Q4oVdkXS0g8qSdedXknw9E+LAgELnjtGG0XlqLny8xVH61TblZLEd1gc0ka8xQs" crossorigin="anonymous"
+/>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js" integrity="sha384-/WlgLpnUCi+5eS6SnLPKTwRY0l8X4TxBIroMKS0KpFjlFoST+ZbSMKqTpgS24m8i" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
+
+<!-- chess.js: regras do xadrez -->
+<script src="https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js" integrity="sha384-2D/YG6ZVRMpAIE2PL+zjrxBjvzCSytPKkNUB1Ut84ncxjOuTSrkoO66SGAKjsec3" crossorigin="anonymous"></script>
+ 
+</head>
+<body class="page-lesson">
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
+    
+    <div class="nav-links">
+      <a href="../../" ><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="../../revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="../../configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap cor-6 wrap-lesson">
+    
+<nav class="lesson-top">
+  <a class="back-link" href="../../roadmap/xadrez-do-zero/"><i class="ph-duotone ph-arrow-left"></i> Xadrez do Zero</a>
+</nav>
+
+
+<div class="lesson-tabs" data-tabs>
+  <button type="button" data-view="licao" aria-pressed="true">Lição</button>
+  <button type="button" data-view="exercicios" aria-pressed="false">Exercícios <span data-tab-count></span></button>
+</div>
+
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Jogos"
+  data-storage-key="respostas:xadrez-do-zero:xadrez-escada-das-torres"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Mate com duas torres
+
+Duas torres não precisam do rei. Uma **corta** uma fileira e a outra dá xeque na seguinte. Depois trocam de papel, como quem sobe uma escada.
+
+```xadrez
+8/5k2/1R6/R7/8/8/8/6K1 w - - 0 1
+setas: a5a7
+casas: a6 b6 c6 d6 e6 f6 g6 h6
+```
+
+A torre em b6 não deixa o rei descer. A outra dá xeque na sétima e empurra o rei para a borda.
+
+## Se o rei atacar a torre
+
+Leve a torre para o **outro lado** do tabuleiro, na mesma fileira. Ela continua cortando o rei e fica longe dele.
+
+## A sequência completa
+
+Com o rei preto em g6 e as torres em a5 e b4, a escada fica assim:
+
+1. **Tb6+**: a torre de b4 dá xeque. A de a5 corta a fileira 5, então o rei só pode subir.
+2. **Ta7+**: agora é a outra que sobe, enquanto a de b6 corta a fileira 6.
+3. **Tb8#**: o rei está na borda, e a torre de a7 corta a fileira 7.
+
+Repare que uma torre nunca dá xeque duas vezes seguidas. Elas se revezam.
+
+## Erro comum
+
+Dar xeque com a torre que está **cortando**. Isso abre a passagem, o rei desce, e a escada precisa recomeçar. Antes de cada xeque, veja qual torre segura o rei e mexa na outra.</script>
+  
+  <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>
+  
+</article>
+
+
+<section class="exercises" id="exercicios">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="1570"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Suba a escada: mate em três lances.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>8/8/6k1/R7/1R6/8/8/6K1 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Tb6+ Rf7 Ta7+ Re8 Tb8#</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1571"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>A escada também funciona nas colunas. Mate em um.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>8/8/8/7k/8/6R1/8/K4R2 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Th1#</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1572"
+    data-type="quiz"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O rei preto atacou a torre em a6. O que fazer?</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>8/1k6/R7/7R/8/8/8/6K1 w - - 0 1</script>
+    
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Levar a torre para g6, na mesma fileira", "Defender a torre com o rei", "Trocar a torre pelo rei preto"]</script>
+    
+
+    
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Levar a torre para g6, na mesma fileira</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1573"
+    data-type="quiz"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual é o papel da torre que não dá xeque?</script>
+
+    
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Cortar a fileira para o rei n\u00e3o descer", "Proteger o pr\u00f3prio rei", "Capturar pe\u00f5es"]</script>
+    
+
+    
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Cortar a fileira para o rei não descer</script>
+    
+  </div>
+  
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <div class="summary-head">
+    <div>
+      <h2 data-summary-title></h2>
+      <p data-summary-result hidden></p>
+    </div>
+    <span class="summary-medal" data-summary-medal hidden></span>
+  </div>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/xadrez-mate-do-pastor/"
+      ><span class="btn-course-label">Próxima: Mate do pastor</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-secondary" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/xadrez-do-zero/" class="btn btn-secondary"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="161"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-mate-com-a-dama/"
+      ><i class="ph-duotone ph-arrow-left"></i> Lição anterior</a
+    > <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-mate-do-pastor/"
+      >Próxima lição <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="../../static/js/estudo.js?v=7c20b74b"></script>
+  
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
+  <script src="../../static/js/site.js?v=488dc6be"></script>
+  
+  <script src="../../static/js/app.js?v=7a0463e5"></script>
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
+  
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script>try { localStorage.setItem("estudai:ultimo", "xadrez-do-zero"); } catch (e) {}</script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
+
+</body>
+</html>

@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=ef3ce37b" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
   
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
@@ -43,6 +43,7 @@
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
  
 </head>
 <body class="page-lesson">
@@ -136,7 +137,7 @@ resultado = asyncio.run(saudacao())   # roda e devolve "oi"
   
   <div
     class="exercise"
-    data-exercise-id="5067"
+    data-exercise-id="5387"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -144,6 +145,7 @@ resultado = asyncio.run(saudacao())   # roda e devolve "oi"
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Importe `asyncio` e defina `async def saudacao()` que retorna `"oi"`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -174,7 +176,7 @@ async def saudacao():
   
   <div
     class="exercise"
-    data-exercise-id="5068"
+    data-exercise-id="5388"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -182,6 +184,7 @@ async def saudacao():
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Importe `asyncio` e defina `async def somar(a, b)` que retorna `a + b`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -209,7 +212,7 @@ async def somar(a, b):
   
   <div
     class="exercise"
-    data-exercise-id="5069"
+    data-exercise-id="5389"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -217,6 +220,7 @@ async def somar(a, b):
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Importe `asyncio` e defina `async def esperar()` que faz `await asyncio.sleep(0.01)` e retorna `"pronto"`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -246,7 +250,7 @@ async def esperar():
   
   <div
     class="exercise"
-    data-exercise-id="5070"
+    data-exercise-id="5390"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -254,6 +258,7 @@ async def esperar():
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que o `await` faz numa coroutine?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Chama a coroutine e espera o resultado, pausando sem travar o programa", "Encerra o programa", "Cria um processo"]</script>
@@ -271,7 +276,7 @@ async def esperar():
   
   <div
     class="exercise"
-    data-exercise-id="5071"
+    data-exercise-id="5391"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -279,6 +284,7 @@ async def esperar():
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que é uma coroutine?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Uma fun\u00e7\u00e3o async def que pode ser pausada e retomada", "Uma thread", "Um tipo de lista"]</script>
@@ -296,7 +302,7 @@ async def esperar():
   
   <div
     class="exercise"
-    data-exercise-id="5072"
+    data-exercise-id="5392"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -304,6 +310,7 @@ async def esperar():
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Chamar `saudacao()` (uma async def) sem await ou asyncio.run:</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["n\u00e3o executa a fun\u00e7\u00e3o; s\u00f3 cria o objeto coroutine", "executa normalmente", "levanta um erro sempre"]</script>
@@ -377,7 +384,7 @@ async def esperar():
     <button
       id="complete-btn"
       class="btn btn-primary "
-      data-topic-id="641"
+      data-topic-id="717"
       data-has-exercises="true"
     >
       Responda os exercícios
@@ -424,15 +431,16 @@ async def esperar():
   </script>
   <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
-  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
   <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=7a0463e5"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
 <script src="../../static/js/voz.js?v=cd214bb"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "python-do-zero"); } catch (e) {}</script>
-<script src="../../static/js/runner.js?v=300832e7"></script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
 
 </body>
 </html>

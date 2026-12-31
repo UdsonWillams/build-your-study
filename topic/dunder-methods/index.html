@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=ef3ce37b" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
   
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
@@ -43,6 +43,7 @@
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
  
 </head>
 <body class="page-lesson">
@@ -142,7 +143,7 @@ len(Equipe(["Ana", "Bia"]))   # 2
   
   <div
     class="exercise"
-    data-exercise-id="4815"
+    data-exercise-id="5135"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -150,6 +151,7 @@ len(Equipe(["Ana", "Bia"]))   # 2
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Defina `class Pessoa` com `__init__(self, nome, idade)` e `__str__(self)` retornando `f"{self.nome} ({self.idade} anos)"`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -181,7 +183,7 @@ assert str(p) == 'Ana (20 anos)', f'str deveria ser Ana (20 anos), mas é {str(p
   
   <div
     class="exercise"
-    data-exercise-id="4816"
+    data-exercise-id="5136"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -189,6 +191,7 @@ assert str(p) == 'Ana (20 anos)', f'str deveria ser Ana (20 anos), mas é {str(p
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Defina `class Pessoa` com `__init__(self, nome, idade)` e `__eq__(self, outro)` retornando `self.nome == outro.nome and self.idade == outro.idade`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -223,7 +226,7 @@ assert p1 != p3, 'pessoas diferentes não deveriam ser =='</script>
   
   <div
     class="exercise"
-    data-exercise-id="4817"
+    data-exercise-id="5137"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -231,6 +234,7 @@ assert p1 != p3, 'pessoas diferentes não deveriam ser =='</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Defina `class Equipe` com `__init__(self, membros)` guardando `self.membros`, e `__len__(self)` retornando `len(self.membros)`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -261,7 +265,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
   
   <div
     class="exercise"
-    data-exercise-id="4818"
+    data-exercise-id="5138"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -269,6 +273,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que o método `__str__` controla?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["O que print()/str() mostram do objeto", "O tamanho do objeto", "A compara\u00e7\u00e3o com =="]</script>
@@ -286,7 +291,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
   
   <div
     class="exercise"
-    data-exercise-id="4819"
+    data-exercise-id="5139"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -294,6 +299,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Para comparar dois objetos com `==` de forma personalizada, você implementa:</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["__eq__", "__str__", "__len__"]</script>
@@ -311,7 +317,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
   
   <div
     class="exercise"
-    data-exercise-id="4820"
+    data-exercise-id="5140"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -319,6 +325,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que acontece com o `print` de um objeto sem `__str__`?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Mostra algo pouco \u00fatil, como o endere\u00e7o de mem\u00f3ria", "Levanta um erro", "Mostra os atributos automaticamente"]</script>
@@ -336,7 +343,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
   
   <div
     class="exercise"
-    data-exercise-id="4821"
+    data-exercise-id="5141"
     data-type="text"
     data-audio-lang="en-US"
   >
@@ -344,6 +351,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Complete: métodos mágicos começam e terminam com dois ___.</script>
 
+    
     
     <div class="text-input-row">
       <input
@@ -442,7 +450,7 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
     <button
       id="complete-btn"
       class="btn btn-primary "
-      data-topic-id="596"
+      data-topic-id="672"
       data-has-exercises="true"
     >
       Responda os exercícios
@@ -489,15 +497,16 @@ assert len(eq) == 3, f'len deveria ser 3, mas é {len(eq)!r}'</script>
   </script>
   <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
-  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
   <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=7a0463e5"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
 <script src="../../static/js/voz.js?v=cd214bb"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "python-do-zero"); } catch (e) {}</script>
-<script src="../../static/js/runner.js?v=300832e7"></script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
 
 </body>
 </html>

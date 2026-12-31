@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=ef3ce37b" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
   
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
@@ -43,6 +43,7 @@
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
  
 </head>
 <body class="page-lesson">
@@ -134,7 +135,7 @@ with open("dados.json") as f:
   
   <div
     class="exercise"
-    data-exercise-id="4896"
+    data-exercise-id="5216"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -142,6 +143,7 @@ with open("dados.json") as f:
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Importe `json` e serialize `pessoa = {"nome": "Ana", "idade": 20}` com `json.dumps`, guardando em `texto`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -169,7 +171,7 @@ texto = json.dumps(pessoa)</script>
   
   <div
     class="exercise"
-    data-exercise-id="4897"
+    data-exercise-id="5217"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -177,6 +179,7 @@ texto = json.dumps(pessoa)</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Importe `json` e converta a string `'{"nome": "Ana"}'` de volta para um dicionário com `json.loads`, guardando em `dados`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -203,7 +206,7 @@ dados = json.loads('{"nome": "Ana"}')</script>
   
   <div
     class="exercise"
-    data-exercise-id="4898"
+    data-exercise-id="5218"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -211,6 +214,7 @@ dados = json.loads('{"nome": "Ana"}')</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Use `json.dump` para salvar `{"cidade": "SP"}` no arquivo `dados.json` e depois leia de volta com `json.load`, guardando em `carregado`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -240,7 +244,7 @@ with open("dados.json") as f:
   
   <div
     class="exercise"
-    data-exercise-id="4899"
+    data-exercise-id="5219"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -248,6 +252,7 @@ with open("dados.json") as f:
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que `json.dumps` faz?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Converte um objeto Python em uma string JSON", "Converte uma string JSON em um objeto Python", "Salva um objeto num arquivo"]</script>
@@ -265,7 +270,7 @@ with open("dados.json") as f:
   
   <div
     class="exercise"
-    data-exercise-id="4900"
+    data-exercise-id="5220"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -273,6 +278,7 @@ with open("dados.json") as f:
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que `json.loads` faz?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Converte uma string JSON em um objeto Python", "Converte um objeto Python em string JSON", "L\u00ea um arquivo JSON"]</script>
@@ -290,7 +296,7 @@ with open("dados.json") as f:
   
   <div
     class="exercise"
-    data-exercise-id="4901"
+    data-exercise-id="5221"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -298,6 +304,7 @@ with open("dados.json") as f:
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Qual a diferença entre `dumps` e `dump`?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["dumps mexe em strings; dump em arquivos", "S\u00e3o id\u00eanticos", "dumps \u00e9 mais r\u00e1pido que dump"]</script>
@@ -315,7 +322,7 @@ with open("dados.json") as f:
   
   <div
     class="exercise"
-    data-exercise-id="4902"
+    data-exercise-id="5222"
     data-type="text"
     data-audio-lang="en-US"
   >
@@ -323,6 +330,7 @@ with open("dados.json") as f:
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Complete: `dump`/`load` (sem s) trabalham com ___; `dumps`/`loads` com strings.</script>
 
+    
     
     <div class="text-input-row">
       <input
@@ -421,7 +429,7 @@ with open("dados.json") as f:
     <button
       id="complete-btn"
       class="btn btn-primary "
-      data-topic-id="609"
+      data-topic-id="685"
       data-has-exercises="true"
     >
       Responda os exercícios
@@ -468,15 +476,16 @@ with open("dados.json") as f:
   </script>
   <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
-  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
   <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=7a0463e5"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
 <script src="../../static/js/voz.js?v=cd214bb"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "python-do-zero"); } catch (e) {}</script>
-<script src="../../static/js/runner.js?v=300832e7"></script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
 
 </body>
 </html>

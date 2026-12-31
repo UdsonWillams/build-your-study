@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>O cavalo — Estudaí</title>
+  <meta name="theme-color" content="#ffffff" />
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../static/favicon.svg" />
+  
+  <link rel="manifest" href="../../static/estudai.webmanifest" />
+  <link rel="apple-touch-icon" href="../../static/icons/apple-180.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css" integrity="sha384-bsaAhvdduZPAwUb7RRLRvDgtEtOsggrgjkr/EjPO1i/vdoi+DmdLaG79UOt6M5hD" crossorigin="anonymous"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css" integrity="sha384-8Q4oVdkXS0g8qSdedXknw9E+LAgELnjtGG0XlqLny8xVH61TblZLEd1gc0ka8xQs" crossorigin="anonymous"
+/>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js" integrity="sha384-/WlgLpnUCi+5eS6SnLPKTwRY0l8X4TxBIroMKS0KpFjlFoST+ZbSMKqTpgS24m8i" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
+
+<!-- chess.js: regras do xadrez -->
+<script src="https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js" integrity="sha384-2D/YG6ZVRMpAIE2PL+zjrxBjvzCSytPKkNUB1Ut84ncxjOuTSrkoO66SGAKjsec3" crossorigin="anonymous"></script>
+ 
+</head>
+<body class="page-lesson">
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
+    
+    <div class="nav-links">
+      <a href="../../" ><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="../../revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="../../configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap cor-6 wrap-lesson">
+    
+<nav class="lesson-top">
+  <a class="back-link" href="../../roadmap/xadrez-do-zero/"><i class="ph-duotone ph-arrow-left"></i> Xadrez do Zero</a>
+</nav>
+
+
+<div class="lesson-tabs" data-tabs>
+  <button type="button" data-view="licao" aria-pressed="true">Lição</button>
+  <button type="button" data-view="exercicios" aria-pressed="false">Exercícios <span data-tab-count></span></button>
+</div>
+
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Jogos"
+  data-storage-key="respostas:xadrez-do-zero:xadrez-cavalo"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># O cavalo
+
+O cavalo anda em **L**: duas casas em linha reta e uma para o lado.
+
+```xadrez
+8/8/8/8/3N4/8/8/8 w - - 0 1
+casas: b3 b5 c2 c6 e2 e6 f3 f5
+```
+
+No centro ele alcança 8 casas. No canto, só 2. Por isso, o cavalo costuma ser melhor perto do centro.
+
+## Ele pula
+
+O cavalo é a única peça que passa por cima das outras. No começo da partida, ele já pode sair de trás dos peões:
+
+```xadrez
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+setas: g1f3 b1c3
+```
+
+## Troca de cor
+
+Se está em casa clara, o próximo lance cai em casa escura, e o contrário também.
+
+## O garfo
+
+Atacar duas peças ao mesmo tempo se chama **garfo**, e o cavalo é ótimo nisso.
+
+```xadrez
+2r3k1/4Np1p/8/8/8/8/8/6K1 w - - 0 1
+setas: e7g8 e7c8
+```
+
+Se uma das peças atacadas é o rei, o adversário é obrigado a cuidar dele, e você captura a outra.
+
+## Um jeito de enxergar o L
+
+Pense em duas etapas: **duas casas** para a frente, para trás ou para um dos lados, e depois **uma casa** virando. O que está no meio não importa, porque o cavalo não passa pelas casas: ele salta direto para a última.
+
+## Quantos lances ele leva?
+
+O cavalo é forte de perto e lento de longe. Para ir de um canto ao outro do tabuleiro, precisa de vários lances, enquanto a torre e o bispo atravessam em um. Por isso, traga os cavalos para o centro logo no começo: de lá, eles chegam rápido a qualquer lado.
+
+## Por que ele assusta
+
+Nenhuma outra peça ataca do jeito que ele ataca. A dama pode estar perto de um cavalo e não conseguir atacá-lo sem se expor. E não dá para **bloquear** um xeque de cavalo: só resta mover o rei ou capturar o cavalo.</script>
+  
+  <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>
+  
+</article>
+
+
+<section class="exercises" id="exercicios">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="1542"
+    data-type="casas"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Toque em todas as casas para onde o cavalo pode ir.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>8/8/8/8/4N3/8/8/8 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>d6 f6 c5 g5 c3 g3 d2 f2</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1543"
+    data-type="casas"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>E do canto, para onde ele pode ir?</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>8/8/8/8/8/8/8/N7 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>b3 c2</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1544"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Capture o peão com o cavalo.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>4k3/8/8/3p4/8/2N5/PPPPPPPP/4K3 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Cxd5</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1545"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Faça um garfo no rei e na torre. Depois, capture a torre.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>r3k3/5ppp/8/3N4/8/8/5PPP/6K1 w - - 0 1</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Cc7+ Rd7 Cxa8</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1546"
+    data-type="quiz"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual é a única peça que pula por cima das outras?</script>
+
+    
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Cavalo", "Bispo", "Dama", "Torre"]</script>
+    
+
+    
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Cavalo</script>
+    
+  </div>
+  
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <div class="summary-head">
+    <div>
+      <h2 data-summary-title></h2>
+      <p data-summary-result hidden></p>
+    </div>
+    <span class="summary-medal" data-summary-medal hidden></span>
+  </div>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/xadrez-rei-e-peao/"
+      ><span class="btn-course-label">Próxima: Rei e peão</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-secondary" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/xadrez-do-zero/" class="btn btn-secondary"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="156"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-torre-bispo-e-dama/"
+      ><i class="ph-duotone ph-arrow-left"></i> Lição anterior</a
+    > <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-rei-e-peao/"
+      >Próxima lição <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="../../static/js/estudo.js?v=7c20b74b"></script>
+  
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
+  <script src="../../static/js/site.js?v=488dc6be"></script>
+  
+  <script src="../../static/js/app.js?v=7a0463e5"></script>
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
+  
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script>try { localStorage.setItem("estudai:ultimo", "xadrez-do-zero"); } catch (e) {}</script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
+
+</body>
+</html>

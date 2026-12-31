@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Carlsen: um lance de dama e o título, 2013 — Estudaí</title>
+  <meta name="theme-color" content="#ffffff" />
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#12181b" : "#ffffff";
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../static/favicon.svg" />
+  
+  <link rel="manifest" href="../../static/estudai.webmanifest" />
+  <link rel="apple-touch-icon" href="../../static/icons/apple-180.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css" integrity="sha384-bsaAhvdduZPAwUb7RRLRvDgtEtOsggrgjkr/EjPO1i/vdoi+DmdLaG79UOt6M5hD" crossorigin="anonymous"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css" integrity="sha384-8Q4oVdkXS0g8qSdedXknw9E+LAgELnjtGG0XlqLny8xVH61TblZLEd1gc0ka8xQs" crossorigin="anonymous"
+/>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js" integrity="sha384-/WlgLpnUCi+5eS6SnLPKTwRY0l8X4TxBIroMKS0KpFjlFoST+ZbSMKqTpgS24m8i" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
+
+<!-- chess.js: regras do xadrez -->
+<script src="https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js" integrity="sha384-2D/YG6ZVRMpAIE2PL+zjrxBjvzCSytPKkNUB1Ut84ncxjOuTSrkoO66SGAKjsec3" crossorigin="anonymous"></script>
+ 
+</head>
+<body class="page-lesson">
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span class="brand-end">aí</span></a>
+    
+    <div class="nav-links">
+      <a href="../../" ><i class="ph-duotone ph-house"></i> Início</a>
+      <a href="../../revisar/" ><i class="ph-duotone ph-arrows-clockwise"></i> Revisar</a>
+      
+      <a href="../../configuracoes/" ><i class="ph-duotone ph-gear-six"></i> Configurações</a>
+    </div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap cor-6 wrap-lesson">
+    
+<nav class="lesson-top">
+  <a class="back-link" href="../../roadmap/xadrez-do-zero/"><i class="ph-duotone ph-arrow-left"></i> Xadrez do Zero</a>
+</nav>
+
+
+<div class="lesson-tabs" data-tabs>
+  <button type="button" data-view="licao" aria-pressed="true">Lição</button>
+  <button type="button" data-view="exercicios" aria-pressed="false">Exercícios <span data-tab-count></span></button>
+</div>
+
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Jogos"
+  data-storage-key="respostas:xadrez-do-zero:xadrez-carlsen-anand"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Carlsen: um lance de dama e o título, 2013
+
+Chennai, na Índia, 2013. **Viswanathan Anand** defendia o título em casa e estava perdendo. Na nona partida, partiu com tudo para cima do rei de Carlsen. Um único lance decidiu o confronto.
+
+## A corrida
+
+```xadrez
+2bqnrk1/5p1p/5PpQ/3pP1P1/2pP4/1pP3N1/6BP/5RK1 b - - 3 26
+setas: b3b2 h6h7
+casas: b1
+```
+
+As brancas querem trazer a torre para **h4** e dar mate em h7. As pretas têm um peão a dois passos de virar dama. Quem chega primeiro?
+
+**26... b2 27. Tf4 b1=D+**
+
+A nova dama chega com **xeque**. Anand precisava responder com o bispo em f1. Escolheu o cavalo.
+
+## O momento
+
+```xadrez
+2bqnrk1/5p1p/5PpQ/3pP1P1/2pP1R2/2P5/6BP/1q3NK1 b - - 1 28
+setas: b1e1 e1h4
+casas: h4
+```
+
+**28... De1**, e Anand abandonou.
+
+## Por que foi bom
+
+A dama em e1 vigia **h4**, justamente a casa de que a torre precisa. Se **29. Th4 Dxh4 30. Dxh4**, as brancas ficam com torre a menos e sem ataque. Se Anand tivesse respondido com o bispo, a dama não teria essa entrada, e a luta seguiria.
+
+## Leve para as suas partidas
+
+Em posições de ataque dos dois lados, não basta ver a sua ideia. Pergunte **de qual casa** o ataque do adversário depende e encontre um jeito de controlá-la. Defender uma casa pode ganhar a partida.
+
+> Tema: antes de jogar, do módulo 3.</script>
+  
+  <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>
+  
+</article>
+
+
+<section class="exercises" id="exercicios">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="1817"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Pretas jogam. Avance e promova com xeque.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>2bqnrk1/5p1p/5PpQ/3pP1P1/2pP4/1pP3N1/6BP/5RK1 b - - 3 26</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>b2 Tf4 b1=D+</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1818"
+    data-type="xadrez"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Pretas jogam. Acabe com o ataque das brancas.</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>2bqnrk1/5p1p/5PpQ/3pP1P1/2pP1R2/2P5/6BP/1q3NK1 b - - 1 28</script>
+    
+    
+
+    
+    
+    <div class="exercise-actions">
+      
+      
+      
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
+    </div>
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>De1 Th4 Dxh4</script>
+    
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1819"
+    data-type="quiz"
+    data-audio-lang=""
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual casa as brancas precisavam para dar mate em h7?</script>
+
+    
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>2bqnrk1/5p1p/5PpQ/3pP1P1/2pP1R2/2P5/6BP/1q3NK1 b - - 1 28</script>
+    
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["h4, para a torre", "e1, para o cavalo", "f1, para o bispo"]</script>
+    
+
+    
+    
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>h4, para a torre</script>
+    
+  </div>
+  
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <div class="summary-head">
+    <div>
+      <h2 data-summary-title></h2>
+      <p data-summary-result hidden></p>
+    </div>
+    <span class="summary-medal" data-summary-medal hidden></span>
+  </div>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/xadrez-sindarov-torre/"
+      ><span class="btn-course-label">Próxima: Sindarov: a torre que ninguém pediu, 2026</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-secondary" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/xadrez-do-zero/" class="btn btn-secondary"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="219"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-carlsen-karjakin/"
+      ><i class="ph-duotone ph-arrow-left"></i> Lição anterior</a
+    > <a
+      class="btn btn-secondary"
+      href="../../topic/xadrez-sindarov-torre/"
+      >Próxima lição <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#12181b" : "#ffffff";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="../../static/js/estudo.js?v=7c20b74b"></script>
+  
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
+  <script src="../../static/js/site.js?v=488dc6be"></script>
+  
+  <script src="../../static/js/app.js?v=7a0463e5"></script>
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
+  
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script>try { localStorage.setItem("estudai:ultimo", "xadrez-do-zero"); } catch (e) {}</script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
+
+</body>
+</html>

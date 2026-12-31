@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=ef3ce37b" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
   
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
@@ -43,6 +43,7 @@
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
  
 </head>
 <body class="page-lesson">
@@ -132,7 +133,7 @@ atributos, mesmo vindo da mesma classe.
   
   <div
     class="exercise"
-    data-exercise-id="4786"
+    data-exercise-id="5106"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -140,6 +141,7 @@ atributos, mesmo vindo da mesma classe.
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Defina uma classe `Pessoa` com `__init__(self, nome, idade)` que guarda `self.nome` e `self.idade`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -169,7 +171,7 @@ assert p.idade == 20, f'idade deveria ser 20, mas é {p.idade!r}'</script>
   
   <div
     class="exercise"
-    data-exercise-id="4787"
+    data-exercise-id="5107"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -177,6 +179,7 @@ assert p.idade == 20, f'idade deveria ser 20, mas é {p.idade!r}'</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Defina uma classe `Cachorro` com `__init__(self, nome)` que guarda `self.nome` e `self.raca = "vira-lata"`.</script>
 
+    
     
     <textarea class="code-editor"># escreva seu código aqui
 </textarea>
@@ -206,7 +209,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
   
   <div
     class="exercise"
-    data-exercise-id="4788"
+    data-exercise-id="5108"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -214,6 +217,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>O que o `self` representa dentro de uma classe?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["A inst\u00e2ncia (o objeto) que est\u00e1 sendo criada", "A classe em si", "O arquivo do programa"]</script>
@@ -231,7 +235,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
   
   <div
     class="exercise"
-    data-exercise-id="4789"
+    data-exercise-id="5109"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -239,6 +243,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Para que serve o método `__init__`?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Inicializar o objeto (guardar atributos) quando ele \u00e9 criado", "Destruir o objeto", "Imprimir o objeto"]</script>
@@ -256,7 +261,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
   
   <div
     class="exercise"
-    data-exercise-id="4790"
+    data-exercise-id="5110"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -264,6 +269,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Como você cria um objeto da classe `Pessoa` com nome Ana e idade 20?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["Pessoa(\"Ana\", 20)", "new Pessoa(\"Ana\", 20)", "Pessoa.instanciar(\"Ana\", 20)"]</script>
@@ -281,7 +287,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
   
   <div
     class="exercise"
-    data-exercise-id="4791"
+    data-exercise-id="5111"
     data-type="text"
     data-audio-lang="en-US"
   >
@@ -289,6 +295,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Complete: criar um objeto a partir de uma classe se chama ___.</script>
 
+    
     
     <div class="text-input-row">
       <input
@@ -387,7 +394,7 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
     <button
       id="complete-btn"
       class="btn btn-primary "
-      data-topic-id="591"
+      data-topic-id="667"
       data-has-exercises="true"
     >
       Responda os exercícios
@@ -434,15 +441,16 @@ assert c.raca == 'vira-lata', f'raca deveria ser vira-lata, mas é {c.raca!r}'</
   </script>
   <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
-  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
   <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=7a0463e5"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
 <script src="../../static/js/voz.js?v=cd214bb"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "python-do-zero"); } catch (e) {}</script>
-<script src="../../static/js/runner.js?v=300832e7"></script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
 
 </body>
 </html>

@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=51e67048" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=ef3ce37b" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=c8c5481b" />
   
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
@@ -43,6 +43,7 @@
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
+
  
 </head>
 <body class="page-lesson">
@@ -128,7 +129,7 @@ texto.replace("P", "J")  # "Jython"
   
   <div
     class="exercise"
-    data-exercise-id="4623"
+    data-exercise-id="4943"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -136,6 +137,7 @@ texto.replace("P", "J")  # "Jython"
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dada a variável `nome`, crie uma variável `mensagem` com o texto `Bem-vindo(a), <nome>!` usando uma f-string. Ex.: se nome for `"Ana"`, mensagem deve ser `"Bem-vindo(a), Ana!"`.</script>
 
+    
     
     <textarea class="code-editor">nome = &#34;Ana&#34;
 # crie mensagem usando f-string
@@ -163,7 +165,7 @@ mensagem = f"Bem-vindo(a), {nome}!"</script>
   
   <div
     class="exercise"
-    data-exercise-id="4624"
+    data-exercise-id="4944"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -171,6 +173,7 @@ mensagem = f"Bem-vindo(a), {nome}!"</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dada a variável `nome = "Carlos"`, crie a variável `saudacao` juntando `"Olá, "`, o nome e `"!"` usando concatenação (com `+`).</script>
 
+    
     
     <textarea class="code-editor">nome = &#34;Carlos&#34;
 # crie saudacao por concatenação
@@ -198,7 +201,7 @@ saudacao = "Olá, " + nome + "!"</script>
   
   <div
     class="exercise"
-    data-exercise-id="4625"
+    data-exercise-id="4945"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -206,6 +209,7 @@ saudacao = "Olá, " + nome + "!"</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dada a variável `frase = "Python é incrível"`, crie `frase_upper` (tudo maiúsculo) e `frase_lower` (tudo minúsculo).</script>
 
+    
     
     <textarea class="code-editor">frase = &#34;Python é incrível&#34;
 # crie frase_upper e frase_lower
@@ -236,7 +240,7 @@ frase_lower = frase.lower()</script>
   
   <div
     class="exercise"
-    data-exercise-id="4626"
+    data-exercise-id="4946"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -244,6 +248,7 @@ frase_lower = frase.lower()</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dado `texto = "Python"`, crie a variável `tamanho` com o número de caracteres (use `len`).</script>
 
+    
     
     <textarea class="code-editor">texto = &#34;Python&#34;
 # crie tamanho
@@ -271,7 +276,7 @@ tamanho = len(texto)</script>
   
   <div
     class="exercise"
-    data-exercise-id="4627"
+    data-exercise-id="4947"
     data-type="code"
     data-audio-lang="en-US"
   >
@@ -279,6 +284,7 @@ tamanho = len(texto)</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Dada a variável `frase = "Amo Python"`, crie `frase_nova` substituindo `"Python"` por `"programar"` (use `replace`).</script>
 
+    
     
     <textarea class="code-editor">frase = &#34;Amo Python&#34;
 # crie frase_nova
@@ -306,7 +312,7 @@ frase_nova = frase.replace("Python", "programar")</script>
   
   <div
     class="exercise"
-    data-exercise-id="4628"
+    data-exercise-id="4948"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -314,6 +320,7 @@ frase_nova = frase.replace("Python", "programar")</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Qual método remove espaços em branco das pontas de uma string?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["strip()", "cut()", "trim()"]</script>
@@ -331,7 +338,7 @@ frase_nova = frase.replace("Python", "programar")</script>
   
   <div
     class="exercise"
-    data-exercise-id="4629"
+    data-exercise-id="4949"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -339,6 +346,7 @@ frase_nova = frase.replace("Python", "programar")</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Qual o resultado de `f"{2 + 3}"`?</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["o texto \"5\"", "o n\u00famero 5", "um erro"]</script>
@@ -356,7 +364,7 @@ frase_nova = frase.replace("Python", "programar")</script>
   
   <div
     class="exercise"
-    data-exercise-id="4630"
+    data-exercise-id="4950"
     data-type="quiz"
     data-audio-lang="en-US"
   >
@@ -364,6 +372,7 @@ frase_nova = frase.replace("Python", "programar")</script>
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>Para usar uma f-string, você coloca ___ antes das aspas.</script>
 
+    
     
     <div class="quiz-options" data-quiz-options></div>
     <script type="text/plain" data-quiz-options-data>["a letra f", "a letra s", "o sinal de #"]</script>
@@ -437,7 +446,7 @@ frase_nova = frase.replace("Python", "programar")</script>
     <button
       id="complete-btn"
       class="btn btn-primary "
-      data-topic-id="565"
+      data-topic-id="641"
       data-has-exercises="true"
     >
       Responda os exercícios
@@ -484,15 +493,16 @@ frase_nova = frase.replace("Python", "programar")</script>
   </script>
   <script src="../../static/js/estudo.js?v=7c20b74b"></script>
   
-  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/cursos.js?v=853b2023"></script>
   <script src="../../static/js/site.js?v=488dc6be"></script>
   
   <script src="../../static/js/app.js?v=7a0463e5"></script>
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
+<script src="../../static/js/xadrez.js?v=46e81bee"></script>
 <script src="../../static/js/voz.js?v=cd214bb"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "python-do-zero"); } catch (e) {}</script>
-<script src="../../static/js/runner.js?v=300832e7"></script>
+<script src="../../static/js/runner.js?v=7cf5eeea"></script>
 
 </body>
 </html>
