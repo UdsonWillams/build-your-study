@@ -4,7 +4,7 @@
   <script>window.BASE = "../../";</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lógica de Programação &amp; Estruturas de Dados — BuildYourStudy</title>
+  <title>Lógica de Programação &amp; Estruturas de Dados — Estudaí</title>
   <script>
     // Antes do CSS, para a página não piscar clara no modo escuro.
     (function () {
@@ -19,12 +19,12 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=aa054346" />
   
 </head>
 <body>
   <nav class="nav">
-    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span style="color:var(--color-accent-700)">aí</span></a>
     <a href="../../">Catálogo</a>
     
     <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
@@ -59,6 +59,19 @@
     <span class="progress-label">0/37 lições concluídas (0%)</span>
   </div>
 
+  <p class="medal-counts" data-medal-counts hidden></p>
+  
+  <nav class="level-badges" aria-label="Níveis do curso">
+    
+    <a href="#nivel-1" class="level-badge" data-badge="Raciocínio"><i class="ph-duotone ph-circle"></i> Raciocínio</a>
+    
+    <a href="#nivel-2" class="level-badge" data-badge="Algoritmos"><i class="ph-duotone ph-circle"></i> Algoritmos</a>
+    
+    <a href="#nivel-3" class="level-badge" data-badge="Estruturas"><i class="ph-duotone ph-circle"></i> Estruturas</a>
+    
+  </nav>
+  
+
   
   <a href="../../topic/pilares-do-pensamento-computacional/" class="btn btn-primary btn-continue">
     <span class="btn-course-label">Começar: Os 4 Pilares da Lógica</span>
@@ -84,613 +97,539 @@
 </section>
 
 <div class="modules-toolbar">
-  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir todos os módulos</button>
+  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir tudo</button>
 </div>
 
+
+
+
 <section class="modules-container">
+  
+  
+  <details class="level-card" id="nivel-1" data-level="Raciocínio" open>
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Raciocínio</h2>
+        <span>Pensar antes de programar</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" open>
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 0 — Pensamento Computacional</h2>
+      <h3><small>Módulo 0</small> Pensamento Computacional</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Os 4 pilares do pensamento computacional e o que é um algoritmo.</p>
+    <p class="module-summary">Os 4 pilares do pensamento computacional e o que é um algoritmo.</p>
     <ol class="topic-list">
       
-      <li data-topic="pilares-do-pensamento-computacional" class="topic-item ">
+      <li data-topic="pilares-do-pensamento-computacional" data-score="" class="topic-item ">
         <a href="../../topic/pilares-do-pensamento-computacional/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Os 4 Pilares da Lógica</span>
-          
-          
-            <span class="tag tag-neutral badge"><i class="ph-duotone ph-book-open"></i> Leitura</span>
-          
         </a>
       </li>
       
-      <li data-topic="o-que-e-um-algoritmo" class="topic-item ">
+      <li data-topic="o-que-e-um-algoritmo" data-score="" class="topic-item ">
         <a href="../../topic/o-que-e-um-algoritmo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O que é um algoritmo?</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 1 — Lógica Proposicional e Tabelas-Verdade</h2>
+      <h3><small>Módulo 1</small> Lógica Proposicional e Tabelas-Verdade</h3>
       <span class="module-count ">0 de 3</span>
     </summary>
-      <p class="module-summary">Proposições, conectivos lógicos (E, OU, NÃO), tabelas-verdade e as leis de De Morgan.</p>
+    <p class="module-summary">Proposições, conectivos lógicos (E, OU, NÃO), tabelas-verdade e as leis de De Morgan.</p>
     <ol class="topic-list">
       
-      <li data-topic="proposicoes-e-conectivos" class="topic-item ">
+      <li data-topic="proposicoes-e-conectivos" data-score="" class="topic-item ">
         <a href="../../topic/proposicoes-e-conectivos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Proposições e conectivos lógicos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="tabelas-verdade" class="topic-item ">
+      <li data-topic="tabelas-verdade" data-score="" class="topic-item ">
         <a href="../../topic/tabelas-verdade/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Tabelas-verdade</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="leis-de-morgan" class="topic-item ">
+      <li data-topic="leis-de-morgan" data-score="" class="topic-item ">
         <a href="../../topic/leis-de-morgan/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Leis de De Morgan</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 2 — Fluxogramas e Pseudocódigo</h2>
+      <h3><small>Módulo 2</small> Fluxogramas e Pseudocódigo</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Representar um algoritmo antes de programar: pseudocódigo e símbolos de fluxograma.</p>
+    <p class="module-summary">Representar um algoritmo antes de programar: pseudocódigo e símbolos de fluxograma.</p>
     <ol class="topic-list">
       
-      <li data-topic="pseudocodigo" class="topic-item ">
+      <li data-topic="pseudocodigo" data-score="" class="topic-item ">
         <a href="../../topic/pseudocodigo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pseudocódigo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="fluxogramas" class="topic-item ">
+      <li data-topic="fluxogramas" data-score="" class="topic-item ">
         <a href="../../topic/fluxogramas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Fluxogramas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-2" data-level="Algoritmos" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Algoritmos</h2>
+        <span>Resolver, buscar e ordenar</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 3 — Vetores e Matrizes</h2>
+      <h3><small>Módulo 3</small> Vetores e Matrizes</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Vetores (arrays) representados por listas, e matrizes como listas de listas.</p>
+    <p class="module-summary">Vetores (arrays) representados por listas, e matrizes como listas de listas.</p>
     <ol class="topic-list">
       
-      <li data-topic="vetores" class="topic-item ">
+      <li data-topic="vetores" data-score="" class="topic-item ">
         <a href="../../topic/vetores/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Vetores (arrays)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="matrizes" class="topic-item ">
+      <li data-topic="matrizes" data-score="" class="topic-item ">
         <a href="../../topic/matrizes/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Matrizes</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 4 — Desafios Clássicos de Lógica</h2>
+      <h3><small>Módulo 4</small> Desafios Clássicos de Lógica</h3>
       <span class="module-count ">0 de 4</span>
     </summary>
-      <p class="module-summary">A bateria clássica de problemas de raciocínio: fatorial, tabuada, primos, MDC/MMC, palíndromo e ordenação manual.</p>
+    <p class="module-summary">A bateria clássica de problemas de raciocínio: fatorial, tabuada, primos, MDC/MMC, palíndromo e ordenação manual.</p>
     <ol class="topic-list">
       
-      <li data-topic="fatorial-e-tabuada" class="topic-item ">
+      <li data-topic="fatorial-e-tabuada" data-score="" class="topic-item ">
         <a href="../../topic/fatorial-e-tabuada/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Fatorial e tabuada</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="primos-mdc-mmc" class="topic-item ">
+      <li data-topic="primos-mdc-mmc" data-score="" class="topic-item ">
         <a href="../../topic/primos-mdc-mmc/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Números primos e MDC</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="palindromo-e-contagem" class="topic-item ">
+      <li data-topic="palindromo-e-contagem" data-score="" class="topic-item ">
         <a href="../../topic/palindromo-e-contagem/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Palíndromo e contagem de vogais</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="ordenar-sem-sorted" class="topic-item ">
+      <li data-topic="ordenar-sem-sorted" data-score="" class="topic-item ">
         <a href="../../topic/ordenar-sem-sorted/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Ordenando 3 números manualmente</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 5 — Recursão e Complexidade</h2>
+      <h3><small>Módulo 5</small> Recursão e Complexidade</h3>
       <span class="module-count ">0 de 3</span>
     </summary>
-      <p class="module-summary">O que é recursão, recursão vs iteração, e uma introdução intuitiva a Big-O.</p>
+    <p class="module-summary">O que é recursão, recursão vs iteração, e uma introdução intuitiva a Big-O.</p>
     <ol class="topic-list">
       
-      <li data-topic="o-que-e-recursao" class="topic-item ">
+      <li data-topic="o-que-e-recursao" data-score="" class="topic-item ">
         <a href="../../topic/o-que-e-recursao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O que é recursão?</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="recursao-vs-iteracao" class="topic-item ">
+      <li data-topic="recursao-vs-iteracao" data-score="" class="topic-item ">
         <a href="../../topic/recursao-vs-iteracao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Recursão vs Iteração</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="complexidade-big-o" class="topic-item ">
+      <li data-topic="complexidade-big-o" data-score="" class="topic-item ">
         <a href="../../topic/complexidade-big-o/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Complexidade de algoritmos (Big-O)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">3 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 6 — Busca e Ordenação Básica</h2>
+      <h3><small>Módulo 6</small> Busca e Ordenação Básica</h3>
       <span class="module-count ">0 de 4</span>
     </summary>
-      <p class="module-summary">Busca linear, busca binária, bubble sort, insertion sort e selection sort.</p>
+    <p class="module-summary">Busca linear, busca binária, bubble sort, insertion sort e selection sort.</p>
     <ol class="topic-list">
       
-      <li data-topic="busca-linear" class="topic-item ">
+      <li data-topic="busca-linear" data-score="" class="topic-item ">
         <a href="../../topic/busca-linear/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Busca Linear</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="busca-binaria" class="topic-item ">
+      <li data-topic="busca-binaria" data-score="" class="topic-item ">
         <a href="../../topic/busca-binaria/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Busca Binária</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="bubble-sort" class="topic-item ">
+      <li data-topic="bubble-sort" data-score="" class="topic-item ">
         <a href="../../topic/bubble-sort/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Bubble Sort</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="insertion-selection-sort" class="topic-item ">
+      <li data-topic="insertion-selection-sort" data-score="" class="topic-item ">
         <a href="../../topic/insertion-selection-sort/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Insertion Sort e Selection Sort</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 7 — Ordenação Avançada</h2>
+      <h3><small>Módulo 7</small> Ordenação Avançada</h3>
       <span class="module-count ">0 de 3</span>
     </summary>
-      <p class="module-summary">Merge sort, quick sort e uma comparação entre todos os algoritmos de ordenação vistos.</p>
+    <p class="module-summary">Merge sort, quick sort e uma comparação entre todos os algoritmos de ordenação vistos.</p>
     <ol class="topic-list">
       
-      <li data-topic="merge-sort" class="topic-item ">
+      <li data-topic="merge-sort" data-score="" class="topic-item ">
         <a href="../../topic/merge-sort/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Merge Sort</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="quick-sort" class="topic-item ">
+      <li data-topic="quick-sort" data-score="" class="topic-item ">
         <a href="../../topic/quick-sort/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Quick Sort</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="comparando-algoritmos" class="topic-item ">
+      <li data-topic="comparando-algoritmos" data-score="" class="topic-item ">
         <a href="../../topic/comparando-algoritmos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Comparando os algoritmos de ordenação</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-3" data-level="Estruturas" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Estruturas</h2>
+        <span>Organizar dados</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 8 — Pilhas e Filas</h2>
+      <h3><small>Módulo 8</small> Pilhas e Filas</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Pilha (LIFO) e fila (FIFO): conceito, implementação e casos de uso do dia a dia.</p>
+    <p class="module-summary">Pilha (LIFO) e fila (FIFO): conceito, implementação e casos de uso do dia a dia.</p>
     <ol class="topic-list">
       
-      <li data-topic="pilhas" class="topic-item ">
+      <li data-topic="pilhas" data-score="" class="topic-item ">
         <a href="../../topic/pilhas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pilhas (Stack)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="filas" class="topic-item ">
+      <li data-topic="filas" data-score="" class="topic-item ">
         <a href="../../topic/filas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Filas (Queue)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 9 — Listas Ligadas</h2>
+      <h3><small>Módulo 9</small> Listas Ligadas</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Nó, lista ligada simples, inserção no início e percurso.</p>
+    <p class="module-summary">Nó, lista ligada simples, inserção no início e percurso.</p>
     <ol class="topic-list">
       
-      <li data-topic="no-e-lista-ligada" class="topic-item ">
+      <li data-topic="no-e-lista-ligada" data-score="" class="topic-item ">
         <a href="../../topic/no-e-lista-ligada/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Nó e lista ligada</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="insercao-remocao-lista-ligada" class="topic-item ">
+      <li data-topic="insercao-remocao-lista-ligada" data-score="" class="topic-item ">
         <a href="../../topic/insercao-remocao-lista-ligada/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Inserção e percurso em lista ligada</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 10 — Árvores</h2>
+      <h3><small>Módulo 10</small> Árvores</h3>
       <span class="module-count ">0 de 3</span>
     </summary>
-      <p class="module-summary">Árvore binária, árvore binária de busca (BST) e os três percursos clássicos.</p>
+    <p class="module-summary">Árvore binária, árvore binária de busca (BST) e os três percursos clássicos.</p>
     <ol class="topic-list">
       
-      <li data-topic="arvore-binaria" class="topic-item ">
+      <li data-topic="arvore-binaria" data-score="" class="topic-item ">
         <a href="../../topic/arvore-binaria/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Árvores Binárias</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="arvore-binaria-de-busca" class="topic-item ">
+      <li data-topic="arvore-binaria-de-busca" data-score="" class="topic-item ">
         <a href="../../topic/arvore-binaria-de-busca/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Árvore Binária de Busca (BST)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="percursos-em-arvore" class="topic-item ">
+      <li data-topic="percursos-em-arvore" data-score="" class="topic-item ">
         <a href="../../topic/percursos-em-arvore/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Percursos em árvore: pré-ordem, em ordem, pós-ordem</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 11 — Tabelas Hash</h2>
+      <h3><small>Módulo 11</small> Tabelas Hash</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Hashing, colisões e a implementação de uma tabela hash simplificada.</p>
+    <p class="module-summary">Hashing, colisões e a implementação de uma tabela hash simplificada.</p>
     <ol class="topic-list">
       
-      <li data-topic="hashing-e-colisoes" class="topic-item ">
+      <li data-topic="hashing-e-colisoes" data-score="" class="topic-item ">
         <a href="../../topic/hashing-e-colisoes/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Hashing e colisões</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="implementando-um-dicionario-simples" class="topic-item ">
+      <li data-topic="implementando-um-dicionario-simples" data-score="" class="topic-item ">
         <a href="../../topic/implementando-um-dicionario-simples/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Implementando uma tabela hash simplificada</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 12 — Grafos</h2>
+      <h3><small>Módulo 12</small> Grafos</h3>
       <span class="module-count ">0 de 3</span>
     </summary>
-      <p class="module-summary">Representação de grafos com lista de adjacência, busca em largura (BFS) e busca em profundidade (DFS).</p>
+    <p class="module-summary">Representação de grafos com lista de adjacência, busca em largura (BFS) e busca em profundidade (DFS).</p>
     <ol class="topic-list">
       
-      <li data-topic="representando-grafos" class="topic-item ">
+      <li data-topic="representando-grafos" data-score="" class="topic-item ">
         <a href="../../topic/representando-grafos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Representando grafos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="bfs" class="topic-item ">
+      <li data-topic="bfs" data-score="" class="topic-item ">
         <a href="../../topic/bfs/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Busca em Largura (BFS)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="dfs" class="topic-item ">
+      <li data-topic="dfs" data-score="" class="topic-item ">
         <a href="../../topic/dfs/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Busca em Profundidade (DFS)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">2 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 13 — Programação Dinâmica</h2>
+      <h3><small>Módulo 13</small> Programação Dinâmica</h3>
       <span class="module-count ">0 de 2</span>
     </summary>
-      <p class="module-summary">Memoização e o clássico problema das moedas resolvido com programação dinâmica.</p>
+    <p class="module-summary">Memoização e o clássico problema das moedas resolvido com programação dinâmica.</p>
     <ol class="topic-list">
       
-      <li data-topic="memoizacao" class="topic-item ">
+      <li data-topic="memoizacao" data-score="" class="topic-item ">
         <a href="../../topic/memoizacao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Memoização</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="problema-classico-moedas" class="topic-item ">
+      <li data-topic="problema-classico-moedas" data-score="" class="topic-item ">
         <a href="../../topic/problema-classico-moedas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Problema clássico: o menor número de moedas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">1 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
   
 </section>
 
@@ -698,7 +637,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
     </div>
   </footer>
 
@@ -720,16 +659,17 @@
   </script>
   
   <script src="../../static/js/cursos.js?v=cbc4979a"></script>
-  <script src="../../static/js/site.js?v=13d568be"></script>
+  <script src="../../static/js/site.js?v=4ac0de1b"></script>
   
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
 <script>
   (function () {
     const btn = document.getElementById("toggle-modules");
-    const modules = [...document.querySelectorAll(".module-card")];
+    const modules = [...document.querySelectorAll(".level-card, .module-card")];
     const allOpen = () => modules.every((m) => m.open);
     const paint = () => {
-      btn.textContent = allOpen() ? "Recolher todos os módulos" : "Abrir todos os módulos";
+      btn.textContent = allOpen() ? "Recolher tudo" : "Abrir tudo";
     };
     btn.addEventListener("click", () => {
       const open = !allOpen();
@@ -738,6 +678,12 @@
     });
     modules.forEach((m) => m.addEventListener("toggle", paint));
     paint();
+
+    document.querySelectorAll(".level-badge").forEach((badge) => {
+      badge.addEventListener("click", () => {
+        document.querySelector(badge.getAttribute("href")).open = true;
+      });
+    });
 
     // Reiniciar o curso também apaga as respostas guardadas neste navegador.
     const reset = document.getElementById("reset-form");

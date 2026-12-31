@@ -700,6 +700,7 @@
         scorePanel.querySelector("[data-score]").textContent = value;
         scorePanel.querySelector("[data-score-detail]").textContent = detail;
         scorePanel.classList.toggle("is-full", isFull);
+        scorePanel.dataset.medal = Medalhas.of(Number(value.replace(",", ".")));
     }
 
     function registerMiss(exId) {
@@ -731,12 +732,9 @@
         // O número grande é sempre a melhor nota: refazer um tópico não pode fazer
         // a nota antiga "sumir" enquanto a tentativa atual ainda está no começo.
         const best = savedScore !== null ? Math.max(savedScore, score) : score;
-        const detail = `${passed.size} de ${totalExercises} acertos nesta tentativa · ${wrongTries.size} exercício(s) com erro`;
         paintScore(
             best.toFixed(1).replace(".", ","),
-            savedScore !== null && savedScore > score
-                ? `Melhor nota: ${savedScore.toFixed(1).replace(".", ",")} · ${detail}`
-                : detail,
+            `${passed.size} de ${totalExercises} certos`,
             best === 10,
         );
     }
@@ -921,30 +919,17 @@
         part("title").textContent = isDone
             ? "Lição concluída"
             : "Você respondeu tudo";
-        part("text").textContent = total
-            ? `Nota ${currentScore().toFixed(1).replace(".", ",")}: ${passed.size} de ${total} ${total === 1 ? "exercício certo" : "exercícios certos"}.` +
-              (misses.length ? " Você errou pelo menos uma vez em:" : "")
+        // A medalha é da melhor nota: só aparece depois de concluir a lição.
+        const medal = isDone && total
+            ? Medalhas.of(Math.max(savedScore ?? 0, currentScore()))
             : "";
-
-        const list = part("misses");
-        list.hidden = misses.length === 0;
-        list.innerHTML = "";
-        misses.forEach((ex) => {
-            const li = document.createElement("li");
-            const link = document.createElement("button");
-            link.type = "button";
-            link.className = "summary-miss";
-            const prompt = ex
-                .querySelector("[data-prompt]")
-                .textContent.trim()
-                .replace(/\s+/g, " ");
-            link.textContent =
-                `Exercício ${allExercises.indexOf(ex) + 1}: ` +
-                (prompt.length > 70 ? prompt.slice(0, 70) + "…" : prompt);
-            link.addEventListener("click", () => goToExercise(ex));
-            li.appendChild(link);
-            list.appendChild(li);
-        });
+        part("medal").hidden = !medal;
+        if (medal) {
+            part("medal").replaceChildren(
+                Medalhas.icon(medal),
+                ` Medalha de ${medal}`,
+            );
+        }
 
         part("complete").hidden = isDone;
         part("next").hidden = !isDone;
@@ -1397,7 +1382,7 @@ exec(_test_src, _ns)
                 resultEl.className = "speak-result";
                 resultEl.textContent =
                     "Este navegador não faz reconhecimento de voz — use o Chrome ou o Edge para " +
-                    "praticar a fala. Este exercício não entra na nota do tópico. ";
+                    "praticar a fala. Este exercício não entra na nota da lição. ";
                 const link = document.createElement("a");
                 link.href = `${window.BASE || "/"}configuracoes`;
                 link.textContent = "Ver o que cada navegador precisa";
@@ -1561,7 +1546,7 @@ exec(_test_src, _ns)
         if (saved === "") return;
         paintScore(
             Number(saved).toFixed(1).replace(".", ","),
-            "Sua melhor nota neste tópico",
+            "Sua melhor nota",
             Number(saved) === 10,
         );
     }

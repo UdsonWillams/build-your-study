@@ -4,7 +4,7 @@
   <script>window.BASE = "../../";</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Russo do Zero — BuildYourStudy</title>
+  <title>Russo do Zero — Estudaí</title>
   <script>
     // Antes do CSS, para a página não piscar clara no modo escuro.
     (function () {
@@ -19,12 +19,12 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=aa054346" />
   
 </head>
 <body>
   <nav class="nav">
-    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span style="color:var(--color-accent-700)">aí</span></a>
     <a href="../../">Catálogo</a>
     
     <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
@@ -59,6 +59,25 @@
     <span class="progress-label">0/153 lições concluídas (0%)</span>
   </div>
 
+  <p class="medal-counts" data-medal-counts hidden></p>
+  
+  <nav class="level-badges" aria-label="Níveis do curso">
+    
+    <a href="#nivel-1" class="level-badge" data-badge="A1"><i class="ph-duotone ph-circle"></i> A1</a>
+    
+    <a href="#nivel-2" class="level-badge" data-badge="A2"><i class="ph-duotone ph-circle"></i> A2</a>
+    
+    <a href="#nivel-3" class="level-badge" data-badge="B1"><i class="ph-duotone ph-circle"></i> B1</a>
+    
+    <a href="#nivel-4" class="level-badge" data-badge="B2"><i class="ph-duotone ph-circle"></i> B2</a>
+    
+    <a href="#nivel-5" class="level-badge" data-badge="C1"><i class="ph-duotone ph-circle"></i> C1</a>
+    
+    <a href="#nivel-6" class="level-badge" data-badge="Prática"><i class="ph-duotone ph-circle"></i> Prática</a>
+    
+  </nav>
+  
+
   
   <a href="../../topic/como-o-curso-funciona/" class="btn btn-primary btn-continue">
     <span class="btn-course-label">Começar: Como este curso funciona: CEFR e currículo em espiral</span>
@@ -84,2099 +103,1633 @@
 </section>
 
 <div class="modules-toolbar">
-  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir todos os módulos</button>
+  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir tudo</button>
 </div>
 
+
+
+
 <section class="modules-container">
+  
+  
+  <details class="level-card" id="nivel-1" data-level="A1" open>
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>A1</h2>
+        <span>Iniciante</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" open>
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 1 — Alfabeto e Primeiros Passos — A1</h2>
+      <h3><small>Módulo 1</small> Alfabeto e Primeiros Passos</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Como funciona o curso (níveis CEFR e o currículo em espiral), o alfabeto cirílico, os sons difíceis, as primeiras palavras e saudações e os números de 1 a 10 — ainda com apoio de romanização.</p>
+    <p class="module-summary">Como funciona o curso (níveis CEFR e o currículo em espiral), o alfabeto cirílico, os sons difíceis, as primeiras palavras e saudações e os números de 1 a 10 — ainda com apoio de romanização.</p>
     <ol class="topic-list">
       
-      <li data-topic="como-o-curso-funciona" class="topic-item ">
+      <li data-topic="como-o-curso-funciona" data-score="" class="topic-item ">
         <a href="../../topic/como-o-curso-funciona/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Como este curso funciona: CEFR e currículo em espiral</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="alfabeto-cirilico" class="topic-item ">
+      <li data-topic="alfabeto-cirilico" data-score="" class="topic-item ">
         <a href="../../topic/alfabeto-cirilico/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O alfabeto cirílico</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="sons-dificeis-do-russo" class="topic-item ">
+      <li data-topic="sons-dificeis-do-russo" data-score="" class="topic-item ">
         <a href="../../topic/sons-dificeis-do-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Sons difíceis do russo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="primeiras-palavras-e-saudacoes" class="topic-item ">
+      <li data-topic="primeiras-palavras-e-saudacoes" data-score="" class="topic-item ">
         <a href="../../topic/primeiras-palavras-e-saudacoes/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Primeiras palavras e saudações</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="numeros-1-a-10-russo" class="topic-item ">
+      <li data-topic="numeros-1-a-10-russo" data-score="" class="topic-item ">
         <a href="../../topic/numeros-1-a-10-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Números de 1 a 10</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 2 — Frases Básicas sem o Verbo &#34;Ser&#34; — A1</h2>
+      <h3><small>Módulo 2</small> Frases Básicas sem o Verbo &#34;Ser&#34;</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Pronomes pessoais, gênero dos substantivos, frases sem o verbo &#34;ser&#34; no presente e o plural básico — ainda com apoio de romanização (último módulo com esse apoio).</p>
+    <p class="module-summary">Pronomes pessoais, gênero dos substantivos, frases sem o verbo &#34;ser&#34; no presente e o plural básico — ainda com apoio de romanização (último módulo com esse apoio).</p>
     <ol class="topic-list">
       
-      <li data-topic="pronomes-pessoais-russo" class="topic-item ">
+      <li data-topic="pronomes-pessoais-russo" data-score="" class="topic-item ">
         <a href="../../topic/pronomes-pessoais-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pronomes pessoais</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="genero-dos-substantivos" class="topic-item ">
+      <li data-topic="genero-dos-substantivos" data-score="" class="topic-item ">
         <a href="../../topic/genero-dos-substantivos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Gênero dos substantivos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="frases-sem-verbo-ser" class="topic-item ">
+      <li data-topic="frases-sem-verbo-ser" data-score="" class="topic-item ">
         <a href="../../topic/frases-sem-verbo-ser/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Frases sem o verbo &#34;ser/estar&#34;</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="plural-basico-russo" class="topic-item ">
+      <li data-topic="plural-basico-russo" data-score="" class="topic-item ">
         <a href="../../topic/plural-basico-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Plural básico</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="isso-e-palavras-comuns" class="topic-item ">
+      <li data-topic="isso-e-palavras-comuns" data-score="" class="topic-item ">
         <a href="../../topic/isso-e-palavras-comuns/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">&#34;Это&#34; (isto é) e palavras comuns</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 3 — Perguntas e Negação — A1</h2>
+      <h3><small>Módulo 3</small> Perguntas e Negação</h3>
       <span class="module-count ">0 de 4</span>
     </summary>
-      <p class="module-summary">As palavras interrogativas, a diferença entre где e куда, a negação com не e as respostas curtas. A partir daqui, o curso é 100% em cirílico.</p>
+    <p class="module-summary">As palavras interrogativas, a diferença entre где e куда, a negação com не e as respostas curtas. A partir daqui, o curso é 100% em cirílico.</p>
     <ol class="topic-list">
       
-      <li data-topic="palavras-interrogativas-russo" class="topic-item ">
+      <li data-topic="palavras-interrogativas-russo" data-score="" class="topic-item ">
         <a href="../../topic/palavras-interrogativas-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Palavras interrogativas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="gde-vs-kuda" class="topic-item ">
+      <li data-topic="gde-vs-kuda" data-score="" class="topic-item ">
         <a href="../../topic/gde-vs-kuda/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">где vs куда (onde vs para onde)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="negacao-com-nao" class="topic-item ">
+      <li data-topic="negacao-com-nao" data-score="" class="topic-item ">
         <a href="../../topic/negacao-com-nao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Negação com &#34;не&#34;</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="respostas-curtas" class="topic-item ">
+      <li data-topic="respostas-curtas" data-score="" class="topic-item ">
         <a href="../../topic/respostas-curtas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Respostas curtas: да e нет</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 4 — Casos: Primeiro Contato — A1</h2>
+      <h3><small>Módulo 4</small> Casos: Primeiro Contato</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Os 6 casos gramaticais de relance: reconhecimento e frases fixas comuns por caso, sem tabela de declinação completa. As declinações de verdade ficam para os Módulos 8 (A2) e 11 (B1).</p>
+    <p class="module-summary">Os 6 casos gramaticais de relance: reconhecimento e frases fixas comuns por caso, sem tabela de declinação completa. As declinações de verdade ficam para os Módulos 8 (A2) e 11 (B1).</p>
     <ol class="topic-list">
       
-      <li data-topic="o-que-sao-os-casos" class="topic-item ">
+      <li data-topic="o-que-sao-os-casos" data-score="" class="topic-item ">
         <a href="../../topic/o-que-sao-os-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O que são os casos gramaticais?</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="caso-nominativo-contato" class="topic-item ">
+      <li data-topic="caso-nominativo-contato" data-score="" class="topic-item ">
         <a href="../../topic/caso-nominativo-contato/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Nominativo: o caso do sujeito</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="caso-acusativo-contato" class="topic-item ">
+      <li data-topic="caso-acusativo-contato" data-score="" class="topic-item ">
         <a href="../../topic/caso-acusativo-contato/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Acusativo: objeto direto e &#34;меня зовут&#34;</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="caso-genitivo-contato" class="topic-item ">
+      <li data-topic="caso-genitivo-contato" data-score="" class="topic-item ">
         <a href="../../topic/caso-genitivo-contato/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Genitivo: posse e &#34;у меня есть&#34;</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="caso-dativo-contato" class="topic-item ">
+      <li data-topic="caso-dativo-contato" data-score="" class="topic-item ">
         <a href="../../topic/caso-dativo-contato/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Dativo: objeto indireto e &#34;мне нравится&#34;</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="caso-instrumental-e-preposicional-contato" class="topic-item ">
+      <li data-topic="caso-instrumental-e-preposicional-contato" data-score="" class="topic-item ">
         <a href="../../topic/caso-instrumental-e-preposicional-contato/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Instrumental e Preposicional: &#34;с другом&#34; e &#34;в школе&#34;</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 5 — Vocabulário e Comunicação — A1</h2>
+      <h3><small>Módulo 5</small> Vocabulário e Comunicação</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Rotina, família, lugares, comida, apresentações e pedidos simples — com frases fixas que já flexionam os casos vistos no Módulo 4.</p>
+    <p class="module-summary">Rotina, família, lugares, comida, apresentações e pedidos simples — com frases fixas que já flexionam os casos vistos no Módulo 4.</p>
     <ol class="topic-list">
       
-      <li data-topic="rotina-diaria" class="topic-item ">
+      <li data-topic="rotina-diaria" data-score="" class="topic-item ">
         <a href="../../topic/rotina-diaria/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Rotina diária</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="familia-e-pessoas" class="topic-item ">
+      <li data-topic="familia-e-pessoas" data-score="" class="topic-item ">
         <a href="../../topic/familia-e-pessoas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Família e pessoas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="lugares-na-cidade-russo" class="topic-item ">
+      <li data-topic="lugares-na-cidade-russo" data-score="" class="topic-item ">
         <a href="../../topic/lugares-na-cidade-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Lugares na cidade</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="comida-e-bebida" class="topic-item ">
+      <li data-topic="comida-e-bebida" data-score="" class="topic-item ">
         <a href="../../topic/comida-e-bebida/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Comida e bebida</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="apresentacoes-basicas" class="topic-item ">
+      <li data-topic="apresentacoes-basicas" data-score="" class="topic-item ">
         <a href="../../topic/apresentacoes-basicas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Apresentações básicas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pedidos-simples-russo" class="topic-item ">
+      <li data-topic="pedidos-simples-russo" data-score="" class="topic-item ">
         <a href="../../topic/pedidos-simples-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pedidos simples</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-2" data-level="A2" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>A2</h2>
+        <span>Básico</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 6 — Presente dos Verbos — A2</h2>
+      <h3><small>Módulo 6</small> Presente dos Verbos</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">As duas conjugações do presente, os verbos irregulares mais comuns, verbos da rotina e perguntas/negação no presente.</p>
+    <p class="module-summary">As duas conjugações do presente, os verbos irregulares mais comuns, verbos da rotina e perguntas/negação no presente.</p>
     <ol class="topic-list">
       
-      <li data-topic="primeira-conjugacao" class="topic-item ">
+      <li data-topic="primeira-conjugacao" data-score="" class="topic-item ">
         <a href="../../topic/primeira-conjugacao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Presente: 1ª conjugação</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="segunda-conjugacao" class="topic-item ">
+      <li data-topic="segunda-conjugacao" data-score="" class="topic-item ">
         <a href="../../topic/segunda-conjugacao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Presente: 2ª conjugação</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="verbos-irregulares-comuns" class="topic-item ">
+      <li data-topic="verbos-irregulares-comuns" data-score="" class="topic-item ">
         <a href="../../topic/verbos-irregulares-comuns/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos irregulares comuns</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="verbos-comuns-da-rotina" class="topic-item ">
+      <li data-topic="verbos-comuns-da-rotina" data-score="" class="topic-item ">
         <a href="../../topic/verbos-comuns-da-rotina/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos comuns da rotina</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="perguntas-e-negacao-no-presente" class="topic-item ">
+      <li data-topic="perguntas-e-negacao-no-presente" data-score="" class="topic-item ">
         <a href="../../topic/perguntas-e-negacao-no-presente/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Perguntas e negação no presente</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 7 — Vocabulário e Comunicação — A2</h2>
+      <h3><small>Módulo 7</small> Vocabulário e Comunicação</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Cidade e direções, viagem, compras, restaurante, pedidos educados e localização — com lacunas que obrigam a flexionar os casos já vistos.</p>
+    <p class="module-summary">Cidade e direções, viagem, compras, restaurante, pedidos educados e localização — com lacunas que obrigam a flexionar os casos já vistos.</p>
     <ol class="topic-list">
       
-      <li data-topic="cidade-e-direcoes" class="topic-item ">
+      <li data-topic="cidade-e-direcoes" data-score="" class="topic-item ">
         <a href="../../topic/cidade-e-direcoes/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Cidade e direções</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="viagem-em-russo" class="topic-item ">
+      <li data-topic="viagem-em-russo" data-score="" class="topic-item ">
         <a href="../../topic/viagem-em-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Viagem</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="compras" class="topic-item ">
+      <li data-topic="compras" data-score="" class="topic-item ">
         <a href="../../topic/compras/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Compras</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="restaurante" class="topic-item ">
+      <li data-topic="restaurante" data-score="" class="topic-item ">
         <a href="../../topic/restaurante/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Restaurante</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pedidos-educados" class="topic-item ">
+      <li data-topic="pedidos-educados" data-score="" class="topic-item ">
         <a href="../../topic/pedidos-educados/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pedidos educados</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="localizar-objetos" class="topic-item ">
+      <li data-topic="localizar-objetos" data-score="" class="topic-item ">
         <a href="../../topic/localizar-objetos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Localizando objetos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 8 — Casos Intermediários — A2</h2>
+      <h3><small>Módulo 8</small> Casos Intermediários</h3>
       <span class="module-count ">0 de 7</span>
     </summary>
-      <p class="module-summary">As declinações de verdade dos casos: Preposicional, Acusativo, Genitivo, Dativo, Instrumental e o plural em todos os casos — aprofundando o primeiro contato do Módulo 4.</p>
+    <p class="module-summary">As declinações de verdade dos casos: Preposicional, Acusativo, Genitivo, Dativo, Instrumental e o plural em todos os casos — aprofundando o primeiro contato do Módulo 4.</p>
     <ol class="topic-list">
       
-      <li data-topic="preposicional-lugar-e-assunto" class="topic-item ">
+      <li data-topic="preposicional-lugar-e-assunto" data-score="" class="topic-item ">
         <a href="../../topic/preposicional-lugar-e-assunto/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Preposicional: lugar (в/на) e assunto (о/об)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="preposicional-pronomes" class="topic-item ">
+      <li data-topic="preposicional-pronomes" data-score="" class="topic-item ">
         <a href="../../topic/preposicional-pronomes/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Preposicional dos pronomes pessoais</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="acusativo-objeto-e-direcao" class="topic-item ">
+      <li data-topic="acusativo-objeto-e-direcao" data-score="" class="topic-item ">
         <a href="../../topic/acusativo-objeto-e-direcao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Acusativo: objeto direto, direção e animados</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="genitivo-posse-e-quantidade" class="topic-item ">
+      <li data-topic="genitivo-posse-e-quantidade" data-score="" class="topic-item ">
         <a href="../../topic/genitivo-posse-e-quantidade/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Genitivo: posse, у+есть, нет e quantidades</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="dativo-objeto-e-impessoais" class="topic-item ">
+      <li data-topic="dativo-objeto-e-impessoais" data-score="" class="topic-item ">
         <a href="../../topic/dativo-objeto-e-impessoais/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Dativo: objeto indireto, gosto e necessidade</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="instrumental-meio-e-tempo" class="topic-item ">
+      <li data-topic="instrumental-meio-e-tempo" data-score="" class="topic-item ">
         <a href="../../topic/instrumental-meio-e-tempo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Instrumental: meio, companhia e tempo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="plural-nos-casos" class="topic-item ">
+      <li data-topic="plural-nos-casos" data-score="" class="topic-item ">
         <a href="../../topic/plural-nos-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O plural em todos os casos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-3" data-level="B1" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>B1</h2>
+        <span>Intermediário</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 9 — Aspecto Verbal: Conceito — B1</h2>
+      <h3><small>Módulo 9</small> Aspecto Verbal: Conceito</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Perfectivo vs imperfectivo, como formar o perfectivo e como a escolha do aspecto muda o sentido no presente, no infinitivo e no passado.</p>
+    <p class="module-summary">Perfectivo vs imperfectivo, como formar o perfectivo e como a escolha do aspecto muda o sentido no presente, no infinitivo e no passado.</p>
     <ol class="topic-list">
       
-      <li data-topic="o-que-e-aspecto-verbal" class="topic-item ">
+      <li data-topic="o-que-e-aspecto-verbal" data-score="" class="topic-item ">
         <a href="../../topic/o-que-e-aspecto-verbal/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O que é aspecto verbal?</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="formando-o-perfectivo" class="topic-item ">
+      <li data-topic="formando-o-perfectivo" data-score="" class="topic-item ">
         <a href="../../topic/formando-o-perfectivo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Formando o perfectivo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="aspecto-no-presente-e-infinitivo" class="topic-item ">
+      <li data-topic="aspecto-no-presente-e-infinitivo" data-score="" class="topic-item ">
         <a href="../../topic/aspecto-no-presente-e-infinitivo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Aspecto no presente e no infinitivo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="usando-aspecto-no-passado" class="topic-item ">
+      <li data-topic="usando-aspecto-no-passado" data-score="" class="topic-item ">
         <a href="../../topic/usando-aspecto-no-passado/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Usando o aspecto no passado</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pares-comuns-de-aspecto" class="topic-item ">
+      <li data-topic="pares-comuns-de-aspecto" data-score="" class="topic-item ">
         <a href="../../topic/pares-comuns-de-aspecto/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pares comuns de aspecto</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 10 — Passado e Futuro — B1</h2>
+      <h3><small>Módulo 10</small> Passado e Futuro</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">O passado com concordância de gênero, os verbos irregulares no passado, o futuro simples vs composto, a negação no futuro e o modo condicional com бы.</p>
+    <p class="module-summary">O passado com concordância de gênero, os verbos irregulares no passado, o futuro simples vs composto, a negação no futuro e o modo condicional com бы.</p>
     <ol class="topic-list">
       
-      <li data-topic="passado-com-genero" class="topic-item ">
+      <li data-topic="passado-com-genero" data-score="" class="topic-item ">
         <a href="../../topic/passado-com-genero/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Passado: concordância de gênero</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="passado-dos-irregulares" class="topic-item ">
+      <li data-topic="passado-dos-irregulares" data-score="" class="topic-item ">
         <a href="../../topic/passado-dos-irregulares/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Passado dos verbos irregulares</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="futuro-simples-e-composto" class="topic-item ">
+      <li data-topic="futuro-simples-e-composto" data-score="" class="topic-item ">
         <a href="../../topic/futuro-simples-e-composto/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Futuro: simples e composto</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="negacao-no-futuro" class="topic-item ">
+      <li data-topic="negacao-no-futuro" data-score="" class="topic-item ">
         <a href="../../topic/negacao-no-futuro/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Negação no futuro</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="modo-condicional" class="topic-item ">
+      <li data-topic="modo-condicional" data-score="" class="topic-item ">
         <a href="../../topic/modo-condicional/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O modo condicional (бы)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 11 — Casos Avançados — B1</h2>
+      <h3><small>Módulo 11</small> Casos Avançados</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Concordância de adjetivos em todos os casos, a tabela completa dos pronomes pessoais e as orações relativas com который.</p>
+    <p class="module-summary">Concordância de adjetivos em todos os casos, a tabela completa dos pronomes pessoais e as orações relativas com который.</p>
     <ol class="topic-list">
       
-      <li data-topic="adjetivos-no-nominativo" class="topic-item ">
+      <li data-topic="adjetivos-no-nominativo" data-score="" class="topic-item ">
         <a href="../../topic/adjetivos-no-nominativo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Concordância de adjetivos no Nominativo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="adjetivos-nos-casos" class="topic-item ">
+      <li data-topic="adjetivos-nos-casos" data-score="" class="topic-item ">
         <a href="../../topic/adjetivos-nos-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Adjetivos nos casos oblíquos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pronomes-em-todos-os-casos" class="topic-item ">
+      <li data-topic="pronomes-em-todos-os-casos" data-score="" class="topic-item ">
         <a href="../../topic/pronomes-em-todos-os-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pronomes pessoais em todos os casos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="oracoes-com-kotoryi" class="topic-item ">
+      <li data-topic="oracoes-com-kotoryi" data-score="" class="topic-item ">
         <a href="../../topic/oracoes-com-kotoryi/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Orações relativas: который (quem/que)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="kotoryi-nos-casos" class="topic-item ">
+      <li data-topic="kotoryi-nos-casos" data-score="" class="topic-item ">
         <a href="../../topic/kotoryi-nos-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">который nos casos oblíquos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="adjetivos-no-plural" class="topic-item ">
+      <li data-topic="adjetivos-no-plural" data-score="" class="topic-item ">
         <a href="../../topic/adjetivos-no-plural/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Adjetivos no plural (todos os casos)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 12 — Verbos de Movimento — B1</h2>
+      <h3><small>Módulo 12</small> Verbos de Movimento</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">O capítulo clássico do russo: идти/ходить, ехать/ездить, лететь/летать, плыть/плавать e бежать/бегать — unidirecional vs multidirecional.</p>
+    <p class="module-summary">O capítulo clássico do russo: идти/ходить, ехать/ездить, лететь/летать, плыть/плавать e бежать/бегать — unidirecional vs multidirecional.</p>
     <ol class="topic-list">
       
-      <li data-topic="idti-vs-khodit" class="topic-item ">
+      <li data-topic="idti-vs-khodit" data-score="" class="topic-item ">
         <a href="../../topic/idti-vs-khodit/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos de movimento: идти vs ходить</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="ekhat-vs-ezdit" class="topic-item ">
+      <li data-topic="ekhat-vs-ezdit" data-score="" class="topic-item ">
         <a href="../../topic/ekhat-vs-ezdit/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos de movimento: ехать vs ездить</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="letet-vs-letat" class="topic-item ">
+      <li data-topic="letet-vs-letat" data-score="" class="topic-item ">
         <a href="../../topic/letet-vs-letat/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos de movimento: лететь vs летать</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="plyt-vs-plavat" class="topic-item ">
+      <li data-topic="plyt-vs-plavat" data-score="" class="topic-item ">
         <a href="../../topic/plyt-vs-plavat/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos de movimento: плыть vs плавать</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="bezhat-vs-begat" class="topic-item ">
+      <li data-topic="bezhat-vs-begat" data-score="" class="topic-item ">
         <a href="../../topic/bezhat-vs-begat/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos de movimento: бежать vs бегать</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 13 — Comunicação — B1</h2>
+      <h3><small>Módulo 13</small> Comunicação</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Contar histórias com aspecto, opinar, falar de planos, pedidos educados, gostos e justificativas — com lacunas que forçam o caso e o aspecto certos.</p>
+    <p class="module-summary">Contar histórias com aspecto, opinar, falar de planos, pedidos educados, gostos e justificativas — com lacunas que forçam o caso e o aspecto certos.</p>
     <ol class="topic-list">
       
-      <li data-topic="contando-historias-russo" class="topic-item ">
+      <li data-topic="contando-historias-russo" data-score="" class="topic-item ">
         <a href="../../topic/contando-historias-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Contando histórias</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="opinando" class="topic-item ">
+      <li data-topic="opinando" data-score="" class="topic-item ">
         <a href="../../topic/opinando/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Opiniões</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="falando-de-planos-russo" class="topic-item ">
+      <li data-topic="falando-de-planos-russo" data-score="" class="topic-item ">
         <a href="../../topic/falando-de-planos-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Falando de planos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pedidos-educados-b1" class="topic-item ">
+      <li data-topic="pedidos-educados-b1" data-score="" class="topic-item ">
         <a href="../../topic/pedidos-educados-b1/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pedidos educados</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="expressando-gostos" class="topic-item ">
+      <li data-topic="expressando-gostos" data-score="" class="topic-item ">
         <a href="../../topic/expressando-gostos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Expressando gostos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="desculpas-e-justificativas" class="topic-item ">
+      <li data-topic="desculpas-e-justificativas" data-score="" class="topic-item ">
         <a href="../../topic/desculpas-e-justificativas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Desculpas e justificativas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-4" data-level="B2" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>B2</h2>
+        <span>Intermediário avançado</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 14 — Particípios, Gerúndios e Discurso Indireto — B2</h2>
+      <h3><small>Módulo 14</small> Particípios, Gerúndios e Discurso Indireto</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">As formas verbais mais avançadas: particípios (причастия), gerúndios (деепричастия), o particípio passivo curto e o discurso indireto.</p>
+    <p class="module-summary">As formas verbais mais avançadas: particípios (причастия), gerúndios (деепричастия), o particípio passivo curto e o discurso indireto.</p>
     <ol class="topic-list">
       
-      <li data-topic="participios" class="topic-item ">
+      <li data-topic="participios" data-score="" class="topic-item ">
         <a href="../../topic/participios/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Particípios (причастия)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="gerundios-russo" class="topic-item ">
+      <li data-topic="gerundios-russo" data-score="" class="topic-item ">
         <a href="../../topic/gerundios-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Gerúndios (деепричастия)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="participio-passivo-curto" class="topic-item ">
+      <li data-topic="participio-passivo-curto" data-score="" class="topic-item ">
         <a href="../../topic/participio-passivo-curto/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">O particípio passivo curto</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="discurso-indireto-russo" class="topic-item ">
+      <li data-topic="discurso-indireto-russo" data-score="" class="topic-item ">
         <a href="../../topic/discurso-indireto-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Discurso indireto</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="verbos-de-citacao" class="topic-item ">
+      <li data-topic="verbos-de-citacao" data-score="" class="topic-item ">
         <a href="../../topic/verbos-de-citacao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos de citação</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 15 — Verbos de Movimento com Prefixo — B2</h2>
+      <h3><small>Módulo 15</small> Verbos de Movimento com Prefixo</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Os prefixos при-/у-/в-/вы-/пере- combinados aos verbos de movimento, formando pares de aspecto e precisão de direção.</p>
+    <p class="module-summary">Os prefixos при-/у-/в-/вы-/пере- combinados aos verbos de movimento, formando pares de aspecto e precisão de direção.</p>
     <ol class="topic-list">
       
-      <li data-topic="prefixos-chegar-e-sair" class="topic-item ">
+      <li data-topic="prefixos-chegar-e-sair" data-score="" class="topic-item ">
         <a href="../../topic/prefixos-chegar-e-sair/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Prefixos при- (chegar) e у- (sair)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="prefixos-entrar-e-sair" class="topic-item ">
+      <li data-topic="prefixos-entrar-e-sair" data-score="" class="topic-item ">
         <a href="../../topic/prefixos-entrar-e-sair/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Prefixos в- (entrar) e вы- (sair de dentro)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="prefixo-pere" class="topic-item ">
+      <li data-topic="prefixo-pere" data-score="" class="topic-item ">
         <a href="../../topic/prefixo-pere/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Prefixo пере- (atravessar) e outros</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pares-imperfectivos-de-movimento" class="topic-item ">
+      <li data-topic="pares-imperfectivos-de-movimento" data-score="" class="topic-item ">
         <a href="../../topic/pares-imperfectivos-de-movimento/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pares imperfectivos dos prefixados</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="movimento-prefixado-e-casos" class="topic-item ">
+      <li data-topic="movimento-prefixado-e-casos" data-score="" class="topic-item ">
         <a href="../../topic/movimento-prefixado-e-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Movimento prefixado e os casos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 16 — Imperativo e Aspecto — B2</h2>
+      <h3><small>Módulo 16</small> Imperativo e Aspecto</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">O modo imperativo (formal e informal), o imperativo negativo e a escolha de aspecto nas ordens e pedidos.</p>
+    <p class="module-summary">O modo imperativo (formal e informal), o imperativo negativo e a escolha de aspecto nas ordens e pedidos.</p>
     <ol class="topic-list">
       
-      <li data-topic="modo-imperativo" class="topic-item ">
+      <li data-topic="modo-imperativo" data-score="" class="topic-item ">
         <a href="../../topic/modo-imperativo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Modo imperativo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="imperativo-negativo" class="topic-item ">
+      <li data-topic="imperativo-negativo" data-score="" class="topic-item ">
         <a href="../../topic/imperativo-negativo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Imperativo negativo e o aspecto no imperativo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="aspecto-no-imperativo" class="topic-item ">
+      <li data-topic="aspecto-no-imperativo" data-score="" class="topic-item ">
         <a href="../../topic/aspecto-no-imperativo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Escolhendo o aspecto no imperativo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="imperativo-formal" class="topic-item ">
+      <li data-topic="imperativo-formal" data-score="" class="topic-item ">
         <a href="../../topic/imperativo-formal/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Imperativo formal (вы) e polidez</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pedidos-com-imperativo" class="topic-item ">
+      <li data-topic="pedidos-com-imperativo" data-score="" class="topic-item ">
         <a href="../../topic/pedidos-com-imperativo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pedidos com imperativo no dia a dia</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 17 — Comparação, Pronomes e Reflexivos — B2</h2>
+      <h3><small>Módulo 17</small> Comparação, Pronomes e Reflexivos</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Comparativo e superlativo, a comparação com чем, a forma curta dos adjetivos e os verbos reflexivos.</p>
+    <p class="module-summary">Comparativo e superlativo, a comparação com чем, a forma curta dos adjetivos e os verbos reflexivos.</p>
     <ol class="topic-list">
       
-      <li data-topic="comparativo-e-superlativo-russo" class="topic-item ">
+      <li data-topic="comparativo-e-superlativo-russo" data-score="" class="topic-item ">
         <a href="../../topic/comparativo-e-superlativo-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Comparativo e superlativo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="comparacao-com-chem" class="topic-item ">
+      <li data-topic="comparacao-com-chem" data-score="" class="topic-item ">
         <a href="../../topic/comparacao-com-chem/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Comparando com чем</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="adjetivos-forma-curta" class="topic-item ">
+      <li data-topic="adjetivos-forma-curta" data-score="" class="topic-item ">
         <a href="../../topic/adjetivos-forma-curta/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">A forma curta dos adjetivos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="verbos-reflexivos" class="topic-item ">
+      <li data-topic="verbos-reflexivos" data-score="" class="topic-item ">
         <a href="../../topic/verbos-reflexivos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos reflexivos (-ся/-сь)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="reflexivos-na-rotina" class="topic-item ">
+      <li data-topic="reflexivos-na-rotina" data-score="" class="topic-item ">
         <a href="../../topic/reflexivos-na-rotina/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Reflexivos na rotina</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 18 — Vocabulário e Expressões — B2</h2>
+      <h3><small>Módulo 18</small> Vocabulário e Expressões</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Expressões do dia a dia, colocações com casos, verbos com prefixo, expressões de tempo, frases prontas e expressões idiomáticas.</p>
+    <p class="module-summary">Expressões do dia a dia, colocações com casos, verbos com prefixo, expressões de tempo, frases prontas e expressões idiomáticas.</p>
     <ol class="topic-list">
       
-      <li data-topic="expressoes-do-dia-a-dia-russo" class="topic-item ">
+      <li data-topic="expressoes-do-dia-a-dia-russo" data-score="" class="topic-item ">
         <a href="../../topic/expressoes-do-dia-a-dia-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Expressões do dia a dia</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="colocacoes-com-casos" class="topic-item ">
+      <li data-topic="colocacoes-com-casos" data-score="" class="topic-item ">
         <a href="../../topic/colocacoes-com-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Colocações com casos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="verbos-com-prefixo" class="topic-item ">
+      <li data-topic="verbos-com-prefixo" data-score="" class="topic-item ">
         <a href="../../topic/verbos-com-prefixo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Verbos com prefixo (coloquial)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="expressoes-de-tempo" class="topic-item ">
+      <li data-topic="expressoes-de-tempo" data-score="" class="topic-item ">
         <a href="../../topic/expressoes-de-tempo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Expressões de tempo e os casos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="frases-prontas" class="topic-item ">
+      <li data-topic="frases-prontas" data-score="" class="topic-item ">
         <a href="../../topic/frases-prontas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Frases prontas do cotidiano</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="expressoes-idiomaticas-russo" class="topic-item ">
+      <li data-topic="expressoes-idiomaticas-russo" data-score="" class="topic-item ">
         <a href="../../topic/expressoes-idiomaticas-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Expressões idiomáticas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-5" data-level="C1" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>C1</h2>
+        <span>Avançado</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 19 — Casos em Frases Complexas — C1</h2>
+      <h3><small>Módulo 19</small> Casos em Frases Complexas</h3>
       <span class="module-count ">0 de 6</span>
     </summary>
-      <p class="module-summary">Orações relativas com который em todos os casos, particípios concordando em caso, frases com várias orações e a frase-motivo completa do curso.</p>
+    <p class="module-summary">Orações relativas com который em todos os casos, particípios concordando em caso, frases com várias orações e a frase-motivo completa do curso.</p>
     <ol class="topic-list">
       
-      <li data-topic="relativas-em-todos-os-casos" class="topic-item ">
+      <li data-topic="relativas-em-todos-os-casos" data-score="" class="topic-item ">
         <a href="../../topic/relativas-em-todos-os-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Orações relativas: который em todos os casos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="participios-em-casos" class="topic-item ">
+      <li data-topic="participios-em-casos" data-score="" class="topic-item ">
         <a href="../../topic/participios-em-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Particípios concordando em caso</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="frases-com-varias-oracoes" class="topic-item ">
+      <li data-topic="frases-com-varias-oracoes" data-score="" class="topic-item ">
         <a href="../../topic/frases-com-varias-oracoes/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Frases com várias orações</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="conjuncoes-complexas" class="topic-item ">
+      <li data-topic="conjuncoes-complexas" data-score="" class="topic-item ">
         <a href="../../topic/conjuncoes-complexas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Conjunções complexas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="frase-motivo-completa" class="topic-item ">
+      <li data-topic="frase-motivo-completa" data-score="" class="topic-item ">
         <a href="../../topic/frase-motivo-completa/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">A frase-motivo completa</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="relatando-acontecimentos" class="topic-item ">
+      <li data-topic="relatando-acontecimentos" data-score="" class="topic-item ">
         <a href="../../topic/relatando-acontecimentos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Relatando acontecimentos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 20 — Aspecto e Nuance — C1</h2>
+      <h3><small>Módulo 20</small> Aspecto e Nuance</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">A escolha sutil do aspecto (processo vs resultado, repetição vs uma vez), a nuance dos prefixos e o aspecto na conversa natural.</p>
+    <p class="module-summary">A escolha sutil do aspecto (processo vs resultado, repetição vs uma vez), a nuance dos prefixos e o aspecto na conversa natural.</p>
     <ol class="topic-list">
       
-      <li data-topic="processo-vs-resultado" class="topic-item ">
+      <li data-topic="processo-vs-resultado" data-score="" class="topic-item ">
         <a href="../../topic/processo-vs-resultado/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Processo vs resultado</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="repeticao-vs-uma-vez" class="topic-item ">
+      <li data-topic="repeticao-vs-uma-vez" data-score="" class="topic-item ">
         <a href="../../topic/repeticao-vs-uma-vez/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Repetição vs uma vez</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="prefixos-e-nuance" class="topic-item ">
+      <li data-topic="prefixos-e-nuance" data-score="" class="topic-item ">
         <a href="../../topic/prefixos-e-nuance/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Nuance com prefixos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="aspecto-na-conversa" class="topic-item ">
+      <li data-topic="aspecto-na-conversa" data-score="" class="topic-item ">
         <a href="../../topic/aspecto-na-conversa/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Aspecto na conversa natural</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="aspecto-em-relatos" class="topic-item ">
+      <li data-topic="aspecto-em-relatos" data-score="" class="topic-item ">
         <a href="../../topic/aspecto-em-relatos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Aspecto em relatos avançados</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 21 — Registro e Estilo — C1</h2>
+      <h3><small>Módulo 21</small> Registro e Estilo</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Registro formal e informal, escrita vs fala, estilo e naturalidade e polidez avançada.</p>
+    <p class="module-summary">Registro formal e informal, escrita vs fala, estilo e naturalidade e polidez avançada.</p>
     <ol class="topic-list">
       
-      <li data-topic="registro-formal-russo" class="topic-item ">
+      <li data-topic="registro-formal-russo" data-score="" class="topic-item ">
         <a href="../../topic/registro-formal-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Registro formal</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="registro-informal-russo" class="topic-item ">
+      <li data-topic="registro-informal-russo" data-score="" class="topic-item ">
         <a href="../../topic/registro-informal-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Registro informal</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="escrito-vs-falado" class="topic-item ">
+      <li data-topic="escrito-vs-falado" data-score="" class="topic-item ">
         <a href="../../topic/escrito-vs-falado/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Escrita vs fala</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="estilo-e-naturalidade" class="topic-item ">
+      <li data-topic="estilo-e-naturalidade" data-score="" class="topic-item ">
         <a href="../../topic/estilo-e-naturalidade/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Estilo e naturalidade</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="polidez-avancada" class="topic-item ">
+      <li data-topic="polidez-avancada" data-score="" class="topic-item ">
         <a href="../../topic/polidez-avancada/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Polidez avançada</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 22 — Speaking — C1</h2>
+      <h3><small>Módulo 22</small> Speaking</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Debates, opiniões sutis, hipóteses, persuasão e conversa natural em russo.</p>
+    <p class="module-summary">Debates, opiniões sutis, hipóteses, persuasão e conversa natural em russo.</p>
     <ol class="topic-list">
       
-      <li data-topic="debates-russo" class="topic-item ">
+      <li data-topic="debates-russo" data-score="" class="topic-item ">
         <a href="../../topic/debates-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Debates</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="opinioes-sutis-russo" class="topic-item ">
+      <li data-topic="opinioes-sutis-russo" data-score="" class="topic-item ">
         <a href="../../topic/opinioes-sutis-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Opiniões sutis</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="hipoteses" class="topic-item ">
+      <li data-topic="hipoteses" data-score="" class="topic-item ">
         <a href="../../topic/hipoteses/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Hipóteses</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="persuadindo-russo" class="topic-item ">
+      <li data-topic="persuadindo-russo" data-score="" class="topic-item ">
         <a href="../../topic/persuadindo-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Persuadindo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="conversa-natural-russo" class="topic-item ">
+      <li data-topic="conversa-natural-russo" data-score="" class="topic-item ">
         <a href="../../topic/conversa-natural-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Conversa natural</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 23 — Listening e Reading — C1</h2>
+      <h3><small>Módulo 23</small> Listening e Reading</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Entender fala nativa, notícias e artigos, literatura, filmes e séries, e captar o sentido implícito.</p>
+    <p class="module-summary">Entender fala nativa, notícias e artigos, literatura, filmes e séries, e captar o sentido implícito.</p>
     <ol class="topic-list">
       
-      <li data-topic="entendendo-fala-nativa" class="topic-item ">
+      <li data-topic="entendendo-fala-nativa" data-score="" class="topic-item ">
         <a href="../../topic/entendendo-fala-nativa/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Entendendo fala nativa</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="noticias-e-artigos" class="topic-item ">
+      <li data-topic="noticias-e-artigos" data-score="" class="topic-item ">
         <a href="../../topic/noticias-e-artigos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Notícias e artigos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="literatura-russo" class="topic-item ">
+      <li data-topic="literatura-russo" data-score="" class="topic-item ">
         <a href="../../topic/literatura-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Literatura</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="filmes-e-series" class="topic-item ">
+      <li data-topic="filmes-e-series" data-score="" class="topic-item ">
         <a href="../../topic/filmes-e-series/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Filmes e séries</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="sentido-implicito-russo" class="topic-item ">
+      <li data-topic="sentido-implicito-russo" data-score="" class="topic-item ">
         <a href="../../topic/sentido-implicito-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Sentido implícito</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 24 — Escrita — C1</h2>
+      <h3><small>Módulo 24</small> Escrita</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">E-mails formais, textos narrativos com aspecto, relatos com casos precisos, edição e estilo e escrita acadêmica.</p>
+    <p class="module-summary">E-mails formais, textos narrativos com aspecto, relatos com casos precisos, edição e estilo e escrita acadêmica.</p>
     <ol class="topic-list">
       
-      <li data-topic="emails-formais-russo" class="topic-item ">
+      <li data-topic="emails-formais-russo" data-score="" class="topic-item ">
         <a href="../../topic/emails-formais-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">E-mails formais</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="textos-narrativos" class="topic-item ">
+      <li data-topic="textos-narrativos" data-score="" class="topic-item ">
         <a href="../../topic/textos-narrativos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Textos narrativos com aspecto</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="relatos-com-casos" class="topic-item ">
+      <li data-topic="relatos-com-casos" data-score="" class="topic-item ">
         <a href="../../topic/relatos-com-casos/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Relatos com casos precisos</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="edicao-e-estilo" class="topic-item ">
+      <li data-topic="edicao-e-estilo" data-score="" class="topic-item ">
         <a href="../../topic/edicao-e-estilo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Edição e estilo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="escrita-academica-russo" class="topic-item ">
+      <li data-topic="escrita-academica-russo" data-score="" class="topic-item ">
         <a href="../../topic/escrita-academica-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Escrita acadêmica</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
+  
+  
+  <details class="level-card" id="nivel-6" data-level="Prática" >
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>Prática</h2>
+        <span>Trabalho, fluência e imersão</span>
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 25 — Russo para o Trabalho</h2>
+      <h3><small>Módulo 25</small> Russo para o Trabalho</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Entrevistas, reuniões, e-mails profissionais, feedback e negociação em russo.</p>
+    <p class="module-summary">Entrevistas, reuniões, e-mails profissionais, feedback e negociação em russo.</p>
     <ol class="topic-list">
       
-      <li data-topic="entrevistas-de-emprego-russo" class="topic-item ">
+      <li data-topic="entrevistas-de-emprego-russo" data-score="" class="topic-item ">
         <a href="../../topic/entrevistas-de-emprego-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Entrevistas de emprego</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="reunioes-russo" class="topic-item ">
+      <li data-topic="reunioes-russo" data-score="" class="topic-item ">
         <a href="../../topic/reunioes-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Reuniões</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="emails-profissionais-russo" class="topic-item ">
+      <li data-topic="emails-profissionais-russo" data-score="" class="topic-item ">
         <a href="../../topic/emails-profissionais-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">E-mails profissionais</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="feedback-russo" class="topic-item ">
+      <li data-topic="feedback-russo" data-score="" class="topic-item ">
         <a href="../../topic/feedback-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Feedback</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="negociando-no-trabalho-russo" class="topic-item ">
+      <li data-topic="negociando-no-trabalho-russo" data-score="" class="topic-item ">
         <a href="../../topic/negociando-no-trabalho-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Negociando no trabalho</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 26 — Russo para Tecnologia</h2>
+      <h3><small>Módulo 26</small> Russo para Tecnologia</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Vocabulário de programação, Git/GitHub, documentação técnica, debugging e conversas técnicas em russo.</p>
+    <p class="module-summary">Vocabulário de programação, Git/GitHub, documentação técnica, debugging e conversas técnicas em russo.</p>
     <ol class="topic-list">
       
-      <li data-topic="vocabulario-de-programacao-russo" class="topic-item ">
+      <li data-topic="vocabulario-de-programacao-russo" data-score="" class="topic-item ">
         <a href="../../topic/vocabulario-de-programacao-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Vocabulário de programação</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="git-e-github-russo" class="topic-item ">
+      <li data-topic="git-e-github-russo" data-score="" class="topic-item ">
         <a href="../../topic/git-e-github-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Git e GitHub</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="documentacao-tecnica-russo" class="topic-item ">
+      <li data-topic="documentacao-tecnica-russo" data-score="" class="topic-item ">
         <a href="../../topic/documentacao-tecnica-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Documentação técnica</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="debugging-russo" class="topic-item ">
+      <li data-topic="debugging-russo" data-score="" class="topic-item ">
         <a href="../../topic/debugging-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Debugging</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="conversas-tecnicas" class="topic-item ">
+      <li data-topic="conversas-tecnicas" data-score="" class="topic-item ">
         <a href="../../topic/conversas-tecnicas/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Conversas técnicas</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 27 — Treino de Fluência</h2>
+      <h3><small>Módulo 27</small> Treino de Fluência</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Pensar em russo, evitar a tradução mental, parafrasear, circunlocução e recall de vocabulário.</p>
+    <p class="module-summary">Pensar em russo, evitar a tradução mental, parafrasear, circunlocução e recall de vocabulário.</p>
     <ol class="topic-list">
       
-      <li data-topic="pensando-em-russo" class="topic-item ">
+      <li data-topic="pensando-em-russo" data-score="" class="topic-item ">
         <a href="../../topic/pensando-em-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pensando em russo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="evitando-traducao-mental-russo" class="topic-item ">
+      <li data-topic="evitando-traducao-mental-russo" data-score="" class="topic-item ">
         <a href="../../topic/evitando-traducao-mental-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Evitando a tradução mental</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="parafrase-russo" class="topic-item ">
+      <li data-topic="parafrase-russo" data-score="" class="topic-item ">
         <a href="../../topic/parafrase-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Paráfrase</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="circunlocucao-russo" class="topic-item ">
+      <li data-topic="circunlocucao-russo" data-score="" class="topic-item ">
         <a href="../../topic/circunlocucao-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Circunlocução</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="recall-de-vocabulario-russo" class="topic-item ">
+      <li data-topic="recall-de-vocabulario-russo" data-score="" class="topic-item ">
         <a href="../../topic/recall-de-vocabulario-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Recall de vocabulário</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 28 — Domínio C1</h2>
+      <h3><small>Módulo 28</small> Domínio C1</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Nuance, humor e sarcasmo, linguagem idiomática, registros e comunicação precisa em russo.</p>
+    <p class="module-summary">Nuance, humor e sarcasmo, linguagem idiomática, registros e comunicação precisa em russo.</p>
     <ol class="topic-list">
       
-      <li data-topic="entendendo-nuance-russo" class="topic-item ">
+      <li data-topic="entendendo-nuance-russo" data-score="" class="topic-item ">
         <a href="../../topic/entendendo-nuance-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Entendendo nuance</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="humor-e-sarcasmo-russo" class="topic-item ">
+      <li data-topic="humor-e-sarcasmo-russo" data-score="" class="topic-item ">
         <a href="../../topic/humor-e-sarcasmo-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Humor e sarcasmo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="linguagem-idiomatica-russo" class="topic-item ">
+      <li data-topic="linguagem-idiomatica-russo" data-score="" class="topic-item ">
         <a href="../../topic/linguagem-idiomatica-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Linguagem idiomática</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="registros-diferentes-russo" class="topic-item ">
+      <li data-topic="registros-diferentes-russo" data-score="" class="topic-item ">
         <a href="../../topic/registros-diferentes-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Registros diferentes</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="comunicacao-precisa-russo" class="topic-item ">
+      <li data-topic="comunicacao-precisa-russo" data-score="" class="topic-item ">
         <a href="../../topic/comunicacao-precisa-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Comunicação precisa</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
   
   
   
   <details class="module-card" >
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>Módulo 29 — Imersão Final</h2>
+      <h3><small>Módulo 29</small> Imersão Final</h3>
       <span class="module-count ">0 de 5</span>
     </summary>
-      <p class="module-summary">Ler livros, assistir filmes sem legenda, ouvir podcasts, escrever e falar todos os dias, e pensar em russo — o fechamento do curso.</p>
+    <p class="module-summary">Ler livros, assistir filmes sem legenda, ouvir podcasts, escrever e falar todos os dias, e pensar em russo — o fechamento do curso.</p>
     <ol class="topic-list">
       
-      <li data-topic="ler-livros-em-russo" class="topic-item ">
+      <li data-topic="ler-livros-em-russo" data-score="" class="topic-item ">
         <a href="../../topic/ler-livros-em-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Ler livros em russo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="filmes-sem-legenda-russo" class="topic-item ">
+      <li data-topic="filmes-sem-legenda-russo" data-score="" class="topic-item ">
         <a href="../../topic/filmes-sem-legenda-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Assistir filmes sem legenda</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="podcasts-em-russo" class="topic-item ">
+      <li data-topic="podcasts-em-russo" data-score="" class="topic-item ">
         <a href="../../topic/podcasts-em-russo/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Ouvir podcasts em russo</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="escrever-e-falar-todos-os-dias" class="topic-item ">
+      <li data-topic="escrever-e-falar-todos-os-dias" data-score="" class="topic-item ">
         <a href="../../topic/escrever-e-falar-todos-os-dias/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Escrever e falar todos os dias</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
-      <li data-topic="pensar-em-russo-imersao" class="topic-item ">
+      <li data-topic="pensar-em-russo-imersao" data-score="" class="topic-item ">
         <a href="../../topic/pensar-em-russo-imersao/">
           <span class="check"><i class="ph-duotone ph-circle"></i></span>
           <span class="topic-title">Pensar em russo (imersão)</span>
-          
-          
-            <span class="tag tag-accent-2 badge">10 ex.</span>
-          
         </a>
       </li>
       
     </ol>
   </details>
+
+    </div>
+  </details>
+  
   
 </section>
 
@@ -2184,7 +1737,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
     </div>
   </footer>
 
@@ -2206,16 +1759,17 @@
   </script>
   
   <script src="../../static/js/cursos.js?v=cbc4979a"></script>
-  <script src="../../static/js/site.js?v=13d568be"></script>
+  <script src="../../static/js/site.js?v=4ac0de1b"></script>
   
+  <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
 <script>
   (function () {
     const btn = document.getElementById("toggle-modules");
-    const modules = [...document.querySelectorAll(".module-card")];
+    const modules = [...document.querySelectorAll(".level-card, .module-card")];
     const allOpen = () => modules.every((m) => m.open);
     const paint = () => {
-      btn.textContent = allOpen() ? "Recolher todos os módulos" : "Abrir todos os módulos";
+      btn.textContent = allOpen() ? "Recolher tudo" : "Abrir tudo";
     };
     btn.addEventListener("click", () => {
       const open = !allOpen();
@@ -2224,6 +1778,12 @@
     });
     modules.forEach((m) => m.addEventListener("toggle", paint));
     paint();
+
+    document.querySelectorAll(".level-badge").forEach((badge) => {
+      badge.addEventListener("click", () => {
+        document.querySelector(badge.getAttribute("href")).open = true;
+      });
+    });
 
     // Reiniciar o curso também apaga as respostas guardadas neste navegador.
     const reset = document.getElementById("reset-form");
