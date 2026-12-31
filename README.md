@@ -6,8 +6,10 @@ próprio navegador**, e o app corrige na hora. O progresso fica salvo num banco 
 local — sem servidor externo, sem assinatura, sem conta.
 
 O que começou como um treino de Python virou uma plataforma multi-curso: hoje o
-Estudaí tem **5 trilhas completas**, cobrindo programação, banco de dados,
-fundamentos de ciência da computação e dois idiomas.
+Estudaí tem **6 trilhas completas**, cobrindo programação, banco de dados,
+fundamentos de ciência da computação, dois idiomas e xadrez.
+
+**Use agora, sem instalar nada:** <https://udsonwillams.github.io/build-your-study/>
 
 ## Cursos disponíveis
 
@@ -18,9 +20,28 @@ fundamentos de ciência da computação e dois idiomas.
 | 🧠 **Lógica de Programação & Estruturas de Dados** | Lógica         | Iniciante ao Avançado      |
 | 🇬🇧 **Inglês do Zero**                              | Idiomas        | A1 a C1                    |
 | 🇷🇺 **Russo do Zero**                               | Idiomas        | A1 a C1                    |
+| ♞ **Xadrez do Zero**                               | Jogos          | Iniciante ao Intermediário |
 
 Cada curso é dividido em **Níveis → Módulos → Lições**, com progresso salvo por
 tópico e navegação sequencial (anterior/próximo).
+
+## Versões
+
+| Versão     | O que trouxe |
+| ---------- | ------------ |
+| **v3.0.0** | Curso de xadrez com tabuleiro interativo: 9 módulos, das regras às combinações, mais dois de extras com 24 partidas marcantes. Lições de todos os cursos com título e partes em blocos separados |
+| **v2.1.0** | Na fala, o exemplo vem antes de gravar e não toca durante a gravação; o teclado russo não abre mais o do celular; aviso de atualização novo |
+| **v2.0.0** | Visual novo, cores por curso, exercícios em cartas e letra mais legível |
+| **v1.0.0** | Cinco cursos, notas e medalhas, revisão do que errou, meta diária, site no GitHub Pages e instalação no celular |
+
+### O que vem por aí
+
+Planos, sem data e sujeitos a mudança:
+
+- **v4: vídeos.** Vídeos escolhidos para acompanhar os módulos, como complemento da lição.
+- **v5: cursos de todo mundo.** Qualquer pessoa poderá criar um curso, de programação a
+  receitas, com o nome de quem criou e um contato, se quiser. Virá com um passo a passo para
+  contribuir com este repositório.
 
 ## Como os exercícios rodam (sem servidor)
 
@@ -35,8 +56,10 @@ executa nada dos alunos:
 | `audio` | Toca uma frase por TTS (`speechSynthesis`, com opção de velocidade lenta) e o aluno transcreve o que ouviu.                                                                                                                                                                                                         |
 | `speak` | O aluno fala em voz alta e o navegador transcreve via reconhecimento de voz (`SpeechRecognition`), comparando com a frase alvo. **Depende do navegador** — ver [Navegadores](#navegadores).                                                                                                                    |
 | `quiz`  | Múltipla escolha, com feedback visual de certo/errado e destaque da opção correta. Cada alternativa tem um botão 🔊 próprio para ouvir a pronúncia daquela opção via TTS.                                                                                                                                            |
+| `xadrez` | O aluno joga o lance no tabuleiro, tocando ou arrastando. As regras vêm do [chess.js](https://github.com/jhlywa/chess.js); em exercícios de mate, qualquer lance final que dê mate vale. |
+| `casas` | O aluno toca nas casas pedidas do tabuleiro (para onde a peça vai, qual peão é fraco). |
 
-Cada página de tópico só carrega os motores (Pyodide/sql.js) que aquele tópico
+Cada página de tópico só carrega os motores (Pyodide/sql.js/chess.js) que aquele tópico
 realmente usa — um tópico só de quiz, por exemplo, não baixa nem o Python nem o SQL.
 
 ## Nota do tópico (0 a 10)
@@ -169,8 +192,8 @@ O site também instala como aplicativo no celular e funciona sem internet:
 - `tools/build_site.py` gera o manifesto, o `pacote.json` (todas as páginas em um arquivo) e o
   `sw.js`, a partir de `web/pwa/sw.js`. Editor, SQL, fontes e ícones são guardados na
   instalação; o Python, na primeira lição de Python aberta com internet.
-- Quando uma versão nova é publicada, quem já usa vê "Tem versão nova" e escolhe quando
-  atualizar. O progresso não muda. A parte da tela está em `web/static/js/app.js`.
+- Quando uma versão nova é publicada, quem já usa vê um aviso, fora das lições, e escolhe
+  quando atualizar. O progresso não muda. A parte da tela está em `web/static/js/app.js`.
 
 A publicação é manual: o conteúdo de `site/` vai para a branch `gh-pages`, que o GitHub Pages
 serve. Enviar mudanças à `main` não atualiza o site.
@@ -191,6 +214,7 @@ serve. Enviar mudanças à `main` não atualiza o site.
 │     ├─ logica-de-programacao.json
 │     ├─ ingles-do-zero.json
 │     ├─ russo-do-zero/          # um .md por tópico (ver COMO-EDITAR.md); vale no lugar do .json
+│     ├─ xadrez-do-zero/         # também um .md por tópico
 │     └─ russo-do-zero.json      # formato antigo, guardado para poder voltar
 ├─ web/
 │  ├─ templates/         # uma por página: catálogo, curso, lição, configurações, lixeira
@@ -265,9 +289,9 @@ o formato:
 }
 ```
 
-O curso de russo já usa o formato novo: uma pasta com um arquivo Markdown por tópico.
-Nele, cada outra resposta certa vai em uma linha `Aceita:` logo depois de `R:`.
-Para corrigi-lo, siga [`app/content/COMO-EDITAR.md`](app/content/COMO-EDITAR.md).
+Os cursos de russo e de xadrez usam o formato novo: uma pasta com um arquivo Markdown por
+tópico. Nele, cada outra resposta certa vai em uma linha `Aceita:` logo depois de `R:`.
+Para corrigir ou criar um curso assim, siga [`app/content/COMO-EDITAR.md`](app/content/COMO-EDITAR.md).
 
 Depois é só reiniciar o app. O conteúdo é recarregado a cada inicialização, e o
 **progresso e o estado ativo/desativado de cada curso são preservados** (religados pelos
@@ -327,7 +351,7 @@ apontando o tópico e a posição do exercício, em vez de chegar até o aluno.
 
 ## Tecnologias
 
-FastAPI · Uvicorn · SQLAlchemy · Jinja2 · SQLite · Pyodide · sql.js · CodeMirror · Web Speech API (TTS/STT)
+FastAPI · Uvicorn · SQLAlchemy · Jinja2 · SQLite · Pyodide · sql.js · chess.js · CodeMirror · Web Speech API (TTS/STT)
 
 ## Inspiração de conteúdo
 

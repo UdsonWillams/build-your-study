@@ -28,6 +28,7 @@
 {% endblock %}
 
 {% block scripts %}
+<script src="/static/js/xadrez.js?v={{ static_mtime('js/xadrez.js') }}"></script>
 <script src="/static/js/voz.js?v={{ static_mtime('js/voz.js') }}"></script>
 <script src="/static/js/revisar.js?v={{ static_mtime('js/revisar.js') }}"></script>
 {% endblock %}

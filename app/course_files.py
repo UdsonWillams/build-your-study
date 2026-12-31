@@ -17,10 +17,14 @@ import re
 from pathlib import Path
 
 EXERCISES_MARK = "# Exercícios"
-TYPES = ("quiz", "text", "audio", "speak")
+TYPES = ("quiz", "text", "audio", "speak", "xadrez", "casas")
 CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 OPTION = re.compile(r"- \[( |x|X)\] (.+)")
-FIELD = re.compile(r"(P|R|Aceita|Áudio|Voz): ?(.*)")
+FIELD = re.compile(r"(P|R|Aceita|Áudio|Voz|Posição): ?(.*)")
+
+
+FEN = re.compile(r"[1-8pnbrqkPNBRQK/]+ [wb] (-|[KQkq]+) (-|[a-h][36]) \d+ \d+")
+SQUARES = re.compile(r"[a-h][1-8]( [a-h][1-8])*")
 
 
 def _normalize(s: str) -> str:
@@ -65,7 +69,16 @@ def _finish(ex: dict, where: str, lang: str) -> dict:
             raise ValueError(f"{where}: alternativas faltando ou iguais para o corretor")
     if not ex.get("solution"):
         raise ValueError(f"{where}: exercício sem resposta")
+    fen = ex.get("starter_code")
+    if fen and not FEN.fullmatch(fen):
+        raise ValueError(f"{where}: Posição: não está no formato FEN")
+    if kind in ("xadrez", "casas") and not fen:
+        raise ValueError(f"{where}: exercício sem Posição:")
+    if kind == "casas" and not SQUARES.fullmatch(ex["solution"]):
+        raise ValueError(f"{where}: R: deve ter só casas, como 'e4 d5'")
     if kind in ("audio", "speak"):
+        if not (lang or ex.get("audio_lang")):
+            raise ValueError(f"{where}: falta 'Voz:' (ou 'idioma:' no curso.md)")
         ex.setdefault("audio_text", ex["solution"])
         if _normalize(ex["audio_text"]) != _normalize(ex["solution"]):
             raise ValueError(f"{where}: Áudio: diferente de R:")
@@ -84,7 +97,7 @@ def _finish(ex: dict, where: str, lang: str) -> dict:
 def _exercises(lines: list[str], first: int, path: Path, lang: str) -> list[dict]:
     result: list[dict] = []
     ex, where = None, ""
-    names = {"P": "prompt", "R": "solution", "Áudio": "audio_text", "Voz": "audio_lang"}
+    names = {"P": "prompt", "R": "solution", "Áudio": "audio_text", "Voz": "audio_lang", "Posição": "starter_code"}
     for n, raw in enumerate(lines, first):
         line = raw.strip()
         here = f"{path}, linha {n}"
@@ -108,8 +121,8 @@ def _exercises(lines: list[str], first: int, path: Path, lang: str) -> list[dict
                 ex["marked"] = ex.get("marked", 0) + 1
                 ex["solution"] = option[2]
         elif field[1] == "Aceita":
-            if ex["type"] not in ("text", "audio") or not field[2]:
-                raise ValueError(f"{here}: 'Aceita:' é uma outra resposta certa de um text ou audio")
+            if ex["type"] not in ("text", "audio", "xadrez") or not field[2]:
+                raise ValueError(f"{here}: 'Aceita:' é uma outra resposta certa de um text, audio ou xadrez")
             ex.setdefault("accept", []).append(field[2])
         else:
             key = names[field[1]]
@@ -142,8 +155,8 @@ def load_course(folder: Path) -> dict:
     """Monta o curso inteiro a partir da pasta (a que contém `curso.md`)."""
     path = folder / "curso.md"
     meta, body, _ = _read(path)
-    _need(meta, path, "slug", "titulo", "idioma")
-    lang = meta["idioma"]
+    _need(meta, path, "slug", "titulo")
+    lang = meta.get("idioma", "")
     modules = []
     seen: dict[str, Path] = {}
     for m_dir in sorted(p for p in folder.iterdir() if p.is_dir()):

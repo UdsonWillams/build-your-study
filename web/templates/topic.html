@@ -19,6 +19,10 @@ endblock %} {% block head %}
 <!-- sql.js (só carregado em tópicos com exercício sql) -->
 <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/sql/sql.js" integrity="sha384-5mZ0wgGadq62iwrtIuhzdfqkzx6vVnwaidvmUNsSPKHVXF6D1jrCBPBqo0ASTMO7" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/sql.js@1.14.1/dist/sql-wasm.js" integrity="sha384-4BFYB3flXPr2Z7nY58MEovqPlVDyWWBDlHTclbOjtPii317X+bu9vsbPUCkb//6+" crossorigin="anonymous"></script>
+{% endif %}
+{% if topic.exercises|selectattr('type', 'equalto', 'xadrez')|list %}
+<!-- chess.js: regras do xadrez -->
+<script src="https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js" integrity="sha384-2D/YG6ZVRMpAIE2PL+zjrxBjvzCSytPKkNUB1Ut84ncxjOuTSrkoO66SGAKjsec3" crossorigin="anonymous"></script>
 {% endif %} {% endblock %} {% block body_class %}page-lesson{% endblock %} {% block main_class %}{{ course_color(roadmap) }} {% if topic.exercises %}wrap-lesson{% endif %}{% endblock %} {% block content %}
 <nav class="lesson-top">
   <a class="back-link" href="/roadmap/{{ roadmap.slug }}"><i class="ph-duotone ph-arrow-left"></i> {{ roadmap.title }}</a>
@@ -64,6 +68,10 @@ endblock %} {% block head %}
     <div class="exercise-prompt markdown-body" data-prompt></div>
     <script type="text/plain" data-prompt-md>{{ ex.prompt | safe }}</script>
 
+    {% if ex.starter_code and ex.type in ('xadrez', 'casas', 'quiz') %}
+    <div class="tabuleiro-area" data-board></div>
+    <script type="text/plain" data-fen>{{ ex.starter_code | safe }}</script>
+    {% endif %}
     {% if ex.type == 'code' or not ex.type %}
     <textarea class="code-editor">{{ ex.starter_code }}</textarea>
     {% elif ex.type == 'text' %}
@@ -154,7 +162,9 @@ endblock %} {% block head %}
     {# No quiz, tocar na opção já responde. #}
     {% if ex.type != 'quiz' %}
     <div class="exercise-actions">
-      {% if ex.type != 'speak' %}
+      {% if ex.type == 'xadrez' %}
+      {# Fazer o lance já responde. #}
+      {% elif ex.type != 'speak' %}
       <button type="button" class="btn btn-primary" data-run>Verificar</button>
       {% else %}
       <button type="button" class="btn btn-secondary" data-skip>Pular fala</button>
@@ -254,6 +264,7 @@ endblock %} {% block head %}
   </div>
 </section>
 {% endblock %} {% block scripts %}
+<script src="/static/js/xadrez.js?v={{ static_mtime('js/xadrez.js') }}"></script>
 <script src="/static/js/voz.js?v={{ static_mtime('js/voz.js') }}"></script>
 <script>try { localStorage.setItem("estudai:ultimo", "{{ roadmap.slug }}"); } catch (e) {}</script>
 <script src="/static/js/runner.js?v={{ static_mtime('js/runner.js') }}"></script>

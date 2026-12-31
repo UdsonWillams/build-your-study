@@ -1,6 +1,7 @@
-# Como editar o curso de russo
+# Como editar os cursos em pasta
 
-O curso fica em `russo-do-zero/`: uma pasta por módulo e um arquivo por tópico. Abra o
+Os cursos de russo e de xadrez ficam em `russo-do-zero/` e `xadrez-do-zero/`: uma pasta por
+módulo e um arquivo por tópico. Abra o
 arquivo do tópico, corrija, salve e reinicie o app.
 
 ## Um tópico
@@ -31,7 +32,8 @@ P: Escute e transcreva:
 R: где ты
 ```
 
-- **Tipos:** `text` (digitar), `quiz` (escolher), `audio` (ouvir e escrever), `speak` (falar).
+- **Tipos:** `text` (digitar), `quiz` (escolher), `audio` (ouvir e escrever), `speak` (falar),
+  `xadrez` (jogar no tabuleiro) e `casas` (tocar em casas do tabuleiro).
 - `P:` é o enunciado e `R:` a resposta, cada um em uma linha só. O corretor ignora maiúsculas,
   pontuação e a diferença entre е e ё.
 - `Aceita:` (opcional) é outra resposta certa de um `text` ou `audio`. Pode repetir, uma por linha,
@@ -40,13 +42,53 @@ R: где ты
 - `Áudio:` (opcional) é o texto lido em voz alta, quando a pontuação difere de `R:`.
 - `Voz:` (opcional) força a voz, como `pt-BR`. Sem ela, o app escolhe pelo alfabeto.
 
+## Xadrez
+
+````
+```xadrez
+6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1
+setas: d1d8
+casas: f7 g7 h7
+```
+
+# Exercícios
+
+## xadrez
+P: Mate em dois lances.
+Posição: r2r2k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 w - - 0 1
+R: Dxd8+ Txd8 Txd8#
+
+## casas
+P: Para onde o cavalo pode ir?
+Posição: 8/8/8/8/8/8/8/N7 w - - 0 1
+R: b3 c2
+````
+
+- O bloco `xadrez` no meio da lição vira um diagrama. `setas:` e `casas:` são opcionais.
+- `Posição:` é a posição no formato FEN. Em `quiz` ela é opcional e mostra o tabuleiro.
+- Em `xadrez`, `R:` traz os lances na notação brasileira (R, D, T, B, C), alternando aluno e
+  adversário, e termina com um lance do aluno. `Aceita:` traz outra sequência inteira. Se a
+  resposta termina em mate, qualquer mate no último lance vale.
+- Depois de mexer, rode `pip install chess` (uma vez) e `python tools/conferir_xadrez.py`: ele
+  confere se as posições e os lances são possíveis.
+
 ## Cuidados
 
 - **Não mude o `slug`:** é por ele que o app lembra do seu progresso.
 - O número no começo do nome do arquivo define a ordem.
 - Se algo estiver escrito errado, o app não inicia e mostra o arquivo e a linha.
 
-## Voltar ao formato antigo
+## Voltar o russo ao formato antigo
 
 Apague (ou tire daqui) a pasta `russo-do-zero/` e reinicie: o app volta a usar o
 `russo-do-zero.json`. O que for corrigido nos arquivos novos não passa para o JSON.
+
+## Caixas de destaque na lição
+
+Uma citação que começa com um destes símbolos vira uma caixa com ícone e nome:
+
+- `> 💡 texto`: Dica
+- `> 🎯 texto`: Ponto-chave
+- `> ⚠️ texto`: Atenção
+
+Cada título `##` da lição vira um bloco separado.
