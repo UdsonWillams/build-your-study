@@ -1,45 +1,49 @@
 {% extends "base.html" %}
-{% from "_icon.html" import course_icon %}
+{% from "_icon.html" import course_icon, course_color %}
+{% set tab = "inicio" %}
 
 {% block title %}Estudaí — Estude o que quiser{% endblock %}
 
 {% block content %}
-<section class="hero">
-  <span class="hero-badge"><i class="ph-duotone ph-sparkle"></i> Plataforma de Estudos Interativa</span>
-  <h1 class="hero-title">O que você quer aprender hoje?</h1>
-  <p class="hero-subtitle">Escolha um curso, aprenda conceitos direto no navegador e acompanhe seu progresso em tempo real.</p>
+<section class="band hero">
+  <div class="hero-main">
+    {# Quem já começou um curso vê a próxima lição aqui; o script no fim da página preenche. #}
+    <p class="hero-kicker" data-hero-course hidden></p>
+    <h1 class="hero-title" data-hero-title>O que você quer aprender hoje?</h1>
+    <div class="hero-actions">
+      <a class="btn btn-sun" data-hero-continue hidden>Continuar <i class="ph-duotone ph-arrow-right"></i></a>
+      {% if site %}
+      <button type="button" class="btn btn-on-band install-btn" data-install hidden>Instalar app <i class="ph-duotone ph-download-simple"></i></button>
+      {% endif %}
+    </div>
+  </div>
 
   {% if roadmaps %}
   <div class="today-card" data-today="{{ roadmaps|map(attribute='slug')|join(',') }}">
-    <span class="today-streak" title="Dias seguidos"><i class="ph-duotone ph-fire"></i> <strong data-today-streak>0 dias</strong></span>
     <a class="today-goal" href="/configuracoes#meta" title="Meta de hoje">
-      <span>Hoje <strong data-today-count>0</strong></span>
-      <span class="progress-bar"><span data-today-bar></span></span>
+      <span class="today-ring" data-today-ring><strong data-today-count>0</strong></span>
+      <span class="today-goal-label">hoje, de <span data-today-target>10</span></span>
     </a>
-    <a class="btn btn-primary" href="/revisar" data-today-review hidden>Revisar <span class="today-review-count" data-today-review-count></span></a>
-  </div>
-  {% endif %}
-
-  {% if site %}
-  <button type="button" class="btn btn-secondary install-btn" data-install hidden>Instalar app <i class="ph-duotone ph-download-simple"></i></button>
-  {% endif %}
-
-  {% if total_all_topics > 0 %}
-  <div class="global-progress-card">
-    <div class="global-progress-info">
-      <span class="global-progress-title">Seu progresso global</span>
-      <span class="global-progress-stats">{{ total_done_topics }} de {{ total_all_topics }} lições ({{ global_pct }}%)</span>
+    <div class="today-days">
+      <span class="today-streak"><i class="ph-duotone ph-fire"></i> <strong data-today-streak>0 dias</strong> seguidos</span>
+      <ol class="today-week" data-today-week aria-label="Últimos 7 dias"></ol>
     </div>
-    <div class="progress-bar">
-      <span style="width: {{ global_pct }}%"></span>
-    </div>
+    <a class="btn btn-on-band" href="/revisar" data-today-review hidden>Revisar <span class="today-review-count" data-today-review-count></span></a>
   </div>
   {% endif %}
 </section>
 
 <section class="catalog-section">
   <div class="catalog-header">
-    <h2>Cursos disponíveis</h2>
+    <div>
+      <h2>Cursos</h2>
+      {% if total_all_topics > 0 %}
+      <div class="global-progress-card">
+        <span class="global-progress-stats">{{ total_done_topics }} de {{ total_all_topics }} lições ({{ global_pct }}%)</span>
+        <div class="progress-bar"><span style="width: {{ global_pct }}%"></span></div>
+      </div>
+      {% endif %}
+    </div>
     <div class="category-filters">
       <button class="filter-btn active" data-filter="all">Todos</button>
       {% for cat in categories %}
@@ -51,18 +55,13 @@
   <div class="courses-grid">
     {% for roadmap in roadmaps %}
     {% set s = stats[roadmap.id] %}
-    <article class="course-card card" data-course="{{ roadmap.slug }}" data-category="{{ roadmap.category }}">
+    <article class="course-card card {{ course_color(roadmap) }}" data-course="{{ roadmap.slug }}" data-category="{{ roadmap.category }}">
       <div class="course-card-header">
         <span class="course-icon">{{ course_icon(roadmap) }}</span>
-        <div class="course-card-header-right">
-          <div class="course-badges">
-            <span class="tag tag-accent">{{ roadmap.category }}</span>
-            <span class="tag tag-neutral">{{ roadmap.level }}</span>
-          </div>
-        </div>
       </div>
 
       <h3 class="course-title card-title"><a href="/roadmap/{{ roadmap.slug }}">{{ roadmap.title }}</a></h3>
+      <p class="course-facts">{{ roadmap.category }} · {{ roadmap.level }}</p>
       <p class="course-description card-body">{{ roadmap.description }}</p>
 
       <div class="course-meta">
@@ -83,12 +82,11 @@
 
       <div class="course-card-action">
         {% if s.next %}
-        <a href="/topic/{{ s.next.slug }}" class="btn btn-primary btn-block btn-course">
+        <a href="/topic/{{ s.next.slug }}" class="btn btn-secondary btn-block btn-course">
           <span class="btn-course-label">{% if s.done > 0 %}Continuar{% else %}Começar{% endif %}: {{ s.next.title }}</span>
           <i class="ph-duotone ph-arrow-right"></i>
         </a>
         {% endif %}
-        <a href="/roadmap/{{ roadmap.slug }}" class="btn btn-ghost btn-block">Ver todas as lições</a>
       </div>
     </article>
     {% endfor %}
@@ -100,6 +98,29 @@
 {% block scripts %}
 <script>
   document.addEventListener('DOMContentLoaded', () => {
+    // Destaque: o último curso aberto ou, sem ele, o mais adiantado ainda em andamento.
+    const doneIn = (card) => parseInt(card.querySelector('.progress-pct').textContent.split('(')[1], 10);
+    const started = [...document.querySelectorAll('.course-card')].filter((card) => {
+      const link = card.querySelector('.btn-course');
+      return link && !link.hidden && doneIn(card) > 0;
+    });
+    let last = null;
+    try { last = localStorage.getItem('estudai:ultimo'); } catch (e) {}
+    const current = started.find((card) => card.dataset.course === last) ||
+      started.sort((a, b) => doneIn(b) - doneIn(a))[0];
+    if (current) {
+      const hero = document.querySelector('.hero');
+      const link = current.querySelector('.btn-course');
+      const kicker = hero.querySelector('[data-hero-course]');
+      kicker.textContent = current.querySelector('.course-title').textContent;
+      kicker.hidden = false;
+      hero.querySelector('[data-hero-title]').textContent =
+        link.querySelector('.btn-course-label').textContent.trim().replace(/^[^:]+: /, '');
+      const go = hero.querySelector('[data-hero-continue]');
+      go.href = link.getAttribute('href');
+      go.hidden = false;
+    }
+
     const filterBtns = document.querySelectorAll('.filter-btn');
     const courseCards = document.querySelectorAll('.course-card');
 
@@ -112,7 +133,7 @@
 
         courseCards.forEach(card => {
           if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.style.display = 'flex';
+            card.style.display = '';
           } else {
             card.style.display = 'none';
           }

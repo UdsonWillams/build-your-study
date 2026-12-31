@@ -932,7 +932,179 @@
     const missedExercises = () =>
         allExercises.filter((ex) => wrongTries.has(exIdOf(ex)));
 
+    // --- 4e. Baralho: um exercício por vez ---
+    // Passa de carta pelas setas, pelos pontinhos ou deslizando.
+    const deck = document.createElement("div");
+    const pager = document.createElement("div");
+    const steps = document.createElement("nav");
+    let current = allExercises[0];
+    const inPlay = () => allExercises.filter((ex) => !ex.hidden);
+
+    function setupDeck() {
+        if (!current) return;
+        deck.className = "deck";
+        current.before(deck);
+        deck.append(...allExercises);
+        steps.className = "steps";
+        steps.setAttribute("aria-label", "Exercícios");
+        steps.append(
+            ...allExercises.map((ex) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.addEventListener("click", () => showExercise(ex));
+                return btn;
+            }),
+        );
+        pager.className = "pager";
+        pager.innerHTML =
+            '<button type="button" class="btn btn-secondary" data-prev aria-label="Anterior"><i class="ph-duotone ph-arrow-left"></i></button>' +
+            '<div class="pager-middle"><span data-position></span></div>' +
+            '<button type="button" class="btn" data-next aria-label="Próximo"><i class="ph-duotone ph-arrow-right"></i></button>';
+        pager.querySelector(".pager-middle").append(steps);
+        pager.querySelector("[data-prev]").addEventListener("click", () => move(-1));
+        pager.querySelector("[data-next]").addEventListener("click", () => move(1));
+        deck.after(pager);
+        setupSwipe();
+        showExercise(missingExercises()[0] || current, false);
+    }
+
+    // Para onde o "Próximo" leva: depois do último, volta ao primeiro sem resposta.
+    function neighbor(step) {
+        const list = inPlay();
+        const next = list[list.indexOf(current) + step];
+        if (next || step < 0) return next;
+        return missingExercises().find((ex) => ex !== current && !ex.hidden);
+    }
+    function move(step) {
+        const ex = neighbor(step);
+        if (ex) showExercise(ex, true, step);
+    }
+
+    const calm = matchMedia("(prefers-reduced-motion: reduce)");
+    function showExercise(ex, animate = true, step) {
+        const old = current;
+        current = ex;
+        // Troca rápida: a carta que ainda estava saindo some de vez.
+        allExercises.forEach((other) => {
+            other.classList.toggle("is-away", other !== ex);
+            other.classList.remove("is-leaving");
+            other.getAnimations().forEach((a) => a.cancel());
+        });
+        const dragged = old.style.transform || "none";
+        old.style.transform = "";
+        // O editor não se mede enquanto está escondido.
+        if (editors.has(ex)) editors.get(ex).refresh();
+        paintSteps();
+        if (!animate || old === ex) return;
+        if (deck.getBoundingClientRect().top < 0) deck.scrollIntoView();
+        if (calm.matches) return;
+        const forward =
+            (step || allExercises.indexOf(ex) - allExercises.indexOf(old)) > 0;
+        const away = `translateX(${forward ? -105 : 105}%) rotate(${forward ? -7 : 7}deg)`;
+        old.classList.add("is-leaving");
+        old.animate(
+            [
+                { transform: dragged, opacity: 1 },
+                { opacity: 1, offset: 0.7 },
+                { transform: away, opacity: 0 },
+            ],
+            { duration: 260, easing: "ease-in" },
+        ).onfinish = () => old.classList.remove("is-leaving");
+        ex.animate(
+            [{ transform: "translateY(-14px) scale(0.92)" }, { transform: "none" }],
+            { duration: 260, easing: "ease-out" },
+        );
+    }
+
+    function setupSwipe() {
+        let start = null;
+        deck.addEventListener(
+            "touchstart",
+            (e) => {
+                const { clientX: x, clientY: y } = e.touches[0];
+                // Onde o dedo já tem outro uso: texto, código, tabela e a borda (voltar).
+                const busy = e.target.closest("input, .CodeMirror, pre, table, .sql-result");
+                const edge = x < 24 || x > innerWidth - 24;
+                start = e.touches.length > 1 || busy || edge ? null : { x, y };
+            },
+            { passive: true },
+        );
+        const distance = (e) => {
+            const dx = e.changedTouches[0].clientX - start.x;
+            const dy = e.changedTouches[0].clientY - start.y;
+            return Math.abs(dx) > 2 * Math.abs(dy) ? dx : 0;
+        };
+        // A carta acompanha o dedo.
+        deck.addEventListener(
+            "touchmove",
+            (e) => {
+                if (!start || calm.matches) return;
+                const dx = distance(e);
+                current.style.transform =
+                    Math.abs(dx) > 8 ? `translateX(${dx}px) rotate(${dx / 40}deg)` : "";
+            },
+            { passive: true },
+        );
+        const release = (e) => {
+            if (!start) return;
+            const dx = e.type === "touchend" ? distance(e) : 0;
+            start = null;
+            const step = dx < 0 ? 1 : -1;
+            if (Math.abs(dx) > 60 && neighbor(step)) return move(step);
+            const from = current.style.transform;
+            current.style.transform = "";
+            if (from)
+                current.animate([{ transform: from }, { transform: "none" }], {
+                    duration: 160,
+                    easing: "ease-out",
+                });
+        };
+        deck.addEventListener("touchend", release);
+        deck.addEventListener("touchcancel", release);
+    }
+
+    function paintSteps() {
+        if (!steps.children.length) return;
+        allExercises.forEach((ex, i) => {
+            const id = exIdOf(ex);
+            const state = passed.has(id) ? "certo" : attempted.has(id) ? "errado" : "";
+            const btn = steps.children[i];
+            btn.className = state && `is-${state}`;
+            btn.hidden = ex.hidden;
+            btn.setAttribute("aria-label", `Exercício ${i + 1}${state && `, ${state}`}`);
+            if (ex === current) btn.setAttribute("aria-current", "step");
+            else btn.removeAttribute("aria-current");
+        });
+        const list = inPlay();
+        const place = list.indexOf(current);
+        pager.querySelector("[data-position]").textContent = `${place + 1} de ${list.length}`;
+        deck.dataset.left = Math.min(2, list.length - 1 - place); // cartas à vista atrás
+        const answered = attempted.has(exIdOf(current)) || passed.has(exIdOf(current));
+        const next = pager.querySelector("[data-next]");
+        pager.querySelector("[data-prev]").disabled = !neighbor(-1);
+        next.disabled = !neighbor(1);
+        next.classList.toggle("btn-primary", answered && !next.disabled);
+        next.classList.toggle("btn-secondary", !answered || next.disabled);
+        const count = document.querySelector("[data-tab-count]");
+        if (count) count.textContent = `${passed.size}/${allExercises.length}`;
+    }
+
+    // Em tela estreita só uma das partes aparece; cada uma guarda onde a leitura parou.
+    const scrolls = {};
+    function setView(view) {
+        const tabs = document.querySelector("[data-tabs]");
+        if (!tabs || document.body.dataset.view === view) return;
+        scrolls[document.body.dataset.view] = scrollY;
+        document.body.dataset.view = view;
+        tabs.querySelectorAll("button").forEach((b) =>
+            b.setAttribute("aria-pressed", b.dataset.view === view),
+        );
+        scrollTo(0, scrolls[view] || 0);
+        if (view === "exercicios") showExercise(current, false);
+    }
+
     function refreshSummary() {
+        paintSteps();
         if (!summary || !completeBtn) return;
         const isDone = completeBtn.classList.contains("is-done");
         const finished = missingExercises().length === 0;
@@ -978,7 +1150,9 @@
 
     function goToExercise(ex) {
         ex.hidden = false;
-        ex.scrollIntoView({ block: "center" });
+        setView("exercicios");
+        showExercise(ex);
+        ex.scrollIntoView({ block: "nearest" });
         const field = ex.querySelector(".text-input, .quiz-option, .btn-speak");
         if (field) field.focus({ preventScroll: true });
     }
@@ -996,9 +1170,10 @@
             seenSolution.delete(exIdOf(ex));
             const starter = ex.querySelector(".code-editor");
             writeAnswer(ex, starter ? starter.defaultValue : "");
-            ex.querySelectorAll(".quiz-option").forEach((b) =>
-                b.classList.remove("is-correct", "is-wrong"),
-            );
+            ex.querySelectorAll(".quiz-option").forEach((b) => {
+                b.classList.remove("is-correct", "is-wrong");
+                b.disabled = false;
+            });
             ex.querySelectorAll(
                 "[data-output], .speak-result, [data-sql-result], [data-reveals-answer]",
             ).forEach((el) => {
@@ -1007,8 +1182,8 @@
             });
         });
         saveAnswers();
-        refreshSummary();
         goToExercise(misses[0]);
+        refreshSummary();
     }
 
     function showAllExercises() {
@@ -1112,7 +1287,7 @@
                     : best,
             );
 
-        if (missing.length === total) return "Ainda não. Tente de novo ou reveja a lição.";
+        if (missing.length === total) return "Ainda não. Tente de novo.";
         if (!extra.length && !missing.length)
             return "Quase lá! As palavras estão certas, confira a ordem.";
         const hints = [];
@@ -1174,11 +1349,9 @@
                 b.classList.remove("is-correct", "is-wrong"),
             );
 
-            if (!selected) {
-                output.classList.add("err");
-                output.textContent = "Selecione uma opção antes de verificar.";
-                return;
-            }
+            options.forEach((b) => {
+                b.disabled = true; // a certa já está à vista
+            });
             attempted.add(exId);
 
             if (sameAnswer(selected.textContent, solution)) {
@@ -1194,7 +1367,7 @@
                 });
                 output.classList.add("err");
                 output.textContent =
-                    "Não foi dessa vez. A opção correta está destacada.";
+                    "Não foi dessa vez.";
                 registerMiss(ex);
                 markSolutionSeen(exId);
             }
@@ -1263,15 +1436,13 @@
                 compareSqlResults(studentResult, solutionResult, orderMatters)
             ) {
                 output.classList.add("ok");
-                output.textContent = verifyQuery
-                    ? "Correto! O estado da tabela depois do seu comando bate com o esperado."
-                    : "Correto! O resultado da sua consulta bate com o esperado.";
+                output.textContent = "Correto! Muito bem.";
                 acceptAnswer(ex, output);
             } else {
                 output.classList.add("err");
                 output.textContent = verifyQuery
-                    ? "Seu comando rodou, mas o estado da tabela depois não é o esperado. Veja a tabela acima e compare."
-                    : "Sua consulta rodou, mas o resultado não é o esperado. Veja a tabela acima e compare.";
+                    ? "Rodou, mas a tabela não ficou como o esperado."
+                    : "Rodou, mas o resultado não é o esperado.";
                 registerMiss(ex);
             }
             onAnswerChecked(ex);
@@ -1389,7 +1560,7 @@ exec(_test_src, _ns)
                 onAnswerChecked(ex);
             } else {
                 resultEl.className = "speak-result err";
-                resultEl.textContent = `Ouvi: "${best}". A pronúncia esperada era: "${solution}". Tente novamente!`;
+                resultEl.textContent = `Ouvi: "${best}". Tente de novo.`;
                 registerMiss(ex);
                 onAnswerChecked(ex);
             }
@@ -1466,7 +1637,7 @@ exec(_test_src, _ns)
                 runBtn.addEventListener("click", () => runExercise(ex));
             }
 
-            solBtn.addEventListener("click", () => {
+            if (solBtn) solBtn.addEventListener("click", () => {
                 // Só pede confirmação se o aluno nunca tentou. Após erro, mostra direto.
                 const hasAttempted = attempted.has(exId);
                 const showSolution =
@@ -1527,6 +1698,9 @@ exec(_test_src, _ns)
             ex.addEventListener("input", onEdit);
             ex.querySelectorAll(".quiz-option, .kb-key").forEach((b) =>
                 b.addEventListener("click", onEdit),
+            );
+            ex.querySelectorAll(".quiz-option").forEach((b) =>
+                b.addEventListener("click", () => runExercise(ex)),
             );
             if (editors.has(ex)) editors.get(ex).on("change", saveAnswers);
 
@@ -1623,6 +1797,11 @@ exec(_test_src, _ns)
         refreshCompleteButton();
         showSavedScore();
         if (storageKey) restoreAnswers();
+        setupDeck();
+        document.querySelectorAll("button[data-view]").forEach((b) =>
+            b.addEventListener("click", () => setView(b.dataset.view)),
+        );
+        setView("licao");
         if (codeExercisesCount > 0) ensurePyodide();
     }
     // Na revisão este arquivo entra depois de a página já ter carregado.

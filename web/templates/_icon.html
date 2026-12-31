@@ -1,3 +1,8 @@
+{# Cor de cada curso: uma das .cor-N do style.css. Curso novo recebe uma pelo slug. #}
+{% macro course_color(roadmap) -%}
+{%- set colors = {'python-do-zero': 1, 'sql-do-zero': 2, 'logica-de-programacao': 3, 'ingles-do-zero': 4, 'russo-do-zero': 5} -%}
+cor-{{ colors.get(roadmap.slug, roadmap.slug|length % 6 + 1) }}
+{%- endmacro %}
 {# Ícone de cada curso. Curso novo sem ícone aqui usa o emoji do próprio conteúdo
    (bandeiras não servem: o Windows mostra só as letras "RU"/"GB"). #}
 {% macro course_icon(roadmap) -%}

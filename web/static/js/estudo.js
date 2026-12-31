@@ -201,6 +201,12 @@ const Estudo = (function () {
       return count;
     },
 
+    // Acertos dos últimos 7 dias, terminando hoje: [["2026-12-31", 12], ...]
+    week() {
+      const { days } = read();
+      return [6, 5, 4, 3, 2, 1, 0].map((back) => [Dia.in(-back), days[Dia.in(-back)] || 0]);
+    },
+
     exportData: () => ({ ...read(), review: Revisao.read() }),
 
     // Como nas lições, importar só acrescenta. Diz se mudou algo.
@@ -239,8 +245,19 @@ const Estudo = (function () {
 
   part("streak").textContent = `${streak} ${streak === 1 ? "dia" : "dias"}`;
   card.classList.toggle("has-streak", streak > 0);
-  part("count").textContent = `${done} de ${goal}`;
-  part("bar").style.width = `${Math.min(100, (100 * done) / goal)}%`;
+  part("count").textContent = done;
+  part("target").textContent = goal;
+  part("ring").style.setProperty("--pct", `${Math.min(100, (100 * done) / goal)}%`);
+  part("week").replaceChildren(
+    ...Estudo.week().map(([day, hits]) => {
+      const li = document.createElement("li");
+      const date = new Date(`${day}T12:00:00`);
+      li.textContent = date.toLocaleDateString("pt-BR", { weekday: "narrow" });
+      li.title = `${date.toLocaleDateString("pt-BR")}: ${hits} ${hits === 1 ? "acerto" : "acertos"}`;
+      li.classList.toggle("is-on", hits > 0);
+      return li;
+    }),
+  );
   card.classList.toggle("is-goal", done >= goal);
 
   const courses = card.dataset.today.split(",");

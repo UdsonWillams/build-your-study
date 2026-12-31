@@ -1,45 +1,25 @@
 {% extends "base.html" %}
-{% from "_icon.html" import course_icon %}
+{% from "_icon.html" import course_icon, course_color %}
 
 {% block title %}{{ roadmap.title }} — Estudaí{% endblock %}
 
+{% block main_class %}{{ course_color(roadmap) }}{% endblock %}
 {% block content %}
-<nav class="breadcrumb">
-  <a href="/">Catálogo</a>
-  <span>/</span>
-  <strong>{{ roadmap.title }}</strong>
-</nav>
-
-<section class="roadmap-detail-header" data-course="{{ roadmap.slug }}">
+<section class="band roadmap-detail-header" data-course="{{ roadmap.slug }}">
+  <div class="course-main">
+  <a class="back-link" href="/"><i class="ph-duotone ph-arrow-left"></i> Cursos</a>
   <div class="roadmap-title-row">
     <span class="roadmap-icon-lg">{{ course_icon(roadmap) }}</span>
     <div>
-      <div class="course-badges">
-        <span class="tag tag-accent">{{ roadmap.category }}</span>
-        <span class="tag tag-neutral">{{ roadmap.level }}</span>
-      </div>
       <h1>{{ roadmap.title }}</h1>
+      <p class="course-facts">{{ roadmap.category }} · {{ roadmap.level }}</p>
     </div>
   </div>
   <p class="roadmap-desc is-short" id="course-desc">{{ roadmap.description }}</p>
   <button type="button" class="desc-more" id="desc-more" hidden>Ler mais</button>
 
-  <div class="progress-wrap">
-    <div class="progress-bar"><span style="width: {{ pct }}%"></span></div>
-    <span class="progress-label">{{ done }}/{{ total }} lições concluídas ({{ pct }}%){% if average is not none %} · média {{ ("%.1f"|format(average))|replace(".", ",") }} em {{ graded_count }} liç{{ "ões" if graded_count != 1 else "ão" }}{% endif %}</span>
-  </div>
-
-  <p class="medal-counts" data-medal-counts hidden></p>
-  {% if levels|length > 1 %}
-  <nav class="level-badges" aria-label="Níveis do curso">
-    {% for level in levels if level.code %}
-    <a href="#nivel-{{ loop.index }}" class="level-badge" data-badge="{{ level.code }}"><i class="ph-duotone ph-circle"></i> {{ level.code }}</a>
-    {% endfor %}
-  </nav>
-  {% endif %}
-
   {% if next_topic %}
-  <a href="/topic/{{ next_topic.slug }}" class="btn btn-primary btn-continue">
+  <a href="/topic/{{ next_topic.slug }}" class="btn btn-sun btn-continue">
     <span class="btn-course-label">{% if done > 0 %}Continuar{% else %}Começar{% endif %}: {{ next_topic.title }}</span>
     <i class="ph-duotone ph-arrow-right"></i>
   </a>
@@ -72,9 +52,29 @@
     </form>
   </div>
   {% endif %}
+  </div>
+
+  <div class="course-panel">
+  <div class="progress-wrap">
+    <div class="progress-bar"><span style="width: {{ pct }}%"></span></div>
+    <span class="progress-label">{{ done }} de {{ total }} lições{% if average is not none %} · média {{ ("%.1f"|format(average))|replace(".", ",") }}{% endif %}</span>
+  </div>
+
+  <p class="medal-counts" data-medal-counts hidden></p>
+  {% if levels|length > 1 %}
+  {# Nomes curtos (A1, B2) cabem todos numa linha; os longos ocupam a linha que precisarem. #}
+  {% set names = levels|map(attribute='code')|select|list %}
+  <nav class="level-badges {% if names|map('length')|max <= 7 %}is-short{% endif %}" aria-label="Níveis do curso">
+    {% for level in levels if level.code %}
+    <a href="#nivel-{{ loop.index }}" class="level-badge" data-badge="{{ level.code }}"><i class="ph-duotone ph-circle"></i> {{ level.code }}</a>
+    {% endfor %}
+  </nav>
+  {% endif %}
+  </div>
 </section>
 
 <div class="modules-toolbar">
+  <h2>Lições</h2>
   <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir tudo</button>
 </div>
 
