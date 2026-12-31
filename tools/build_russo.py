@@ -44,6 +44,17 @@ EXPANDED_MODULE_SLUGS = frozenset({
     "modulo-16-imperativo-e-aspecto",
     "modulo-17-comparacao-pronomes-e-reflexivos",
     "modulo-18-vocabulario-e-expressoes-b2",
+    "modulo-19-casos-em-frases-complexas",
+    "modulo-20-aspecto-e-nuance",
+    "modulo-21-registro-e-estilo",
+    "modulo-22-speaking-c1",
+    "modulo-23-listening-e-reading-c1",
+    "modulo-24-escrita-c1",
+    "modulo-25-russo-para-o-trabalho",
+    "modulo-26-russo-para-tecnologia",
+    "modulo-27-treino-de-fluencia",
+    "modulo-28-dominio-c1",
+    "modulo-29-imersao-final",
 })
 
 
@@ -96,8 +107,8 @@ def check(modules, active_module_slugs):
     """Trava erros de autoria antes de gravar o JSON.
 
     `active_module_slugs`: módulos sendo escritos/tocados NESTA fase — os
-    módulos 1–18 precisam ter exatamente 10 exercícios/tópico; os demais ativos
-    seguem o mínimo de 5.
+    módulos 1–29 precisam ter exatamente 10 exercícios/tópico; qualquer módulo novo
+    segue o mínimo de 5.
     """
     problems = []
     topic_slugs = []
@@ -234,7 +245,7 @@ Russo é uma língua **muito mais distante do português** do que o inglês:
   gramática russa.
 - **Gênero gramatical** (masculino/feminino/neutro), afetando muito mais
   coisas que no português.
-- **Aspecto verbal**: cada ação tem dois verbos — um para "ação completa" e
+- **Aspecto verbal**: a maioria das ações tem dois verbos — um para "ação completa" e
   outro para "ação em andamento/repetida".
 
 > 💡 Nos **dois primeiros módulos** vamos usar **cirílico + romanização** (a
@@ -415,7 +426,7 @@ Esses dois símbolos não têm som próprio — eles **alteram a pronúncia da c
 
 ## Vogais que amolecem a consoante
 
-As vogais **я, ё, ю, е** são chamadas de **iotizadas**: sozinhas (ou no começo da palavra) elas têm um "i" na frente — "ia", "io", "iu", "ie". Junto com **и**, elas "amolecem" a consoante anterior. Já **а, о, у, э, ы** mantêm a consoante "dura". Isso é sutil no início — o ouvido vai se acostumando com a prática.
+As vogais **я, ё, ю, е** são chamadas de **iotizadas**: no começo da palavra, depois de vogal e depois de ь ou ъ, elas têm um "i" na frente — "ia", "io", "iu", "ie". Junto com **и**, elas "amolecem" a consoante anterior. Já **а, о, у, э, ы** mantêm a consoante "dura". Exceções: **ж, ш, ц** são sempre duras, mesmo antes de и/е/ё (жить soa "jyt'"), e **ч, щ** são sempre moles. Isso é sutil no início — o ouvido vai se acostumando com a prática.
 
 ## O acento tônico (ударение)
 
@@ -423,7 +434,7 @@ O **acento tônico** pode cair em qualquer sílaba da palavra, e isso muda a pro
 
 Exemplo clássico: **молоко** (leite) tem o acento na última sílaba, então soa como "malakó" — o primeiro e o segundo "о" (átonos) viram um som de "a", e só o último "о" (tônico) soa como "o" de verdade.
 
-> ⚠️ Isso significa que ler uma palavra russa em voz alta letra por letra quase nunca dá a pronúncia certa — é preciso saber onde cai o acento.
+> ⚠️ Isso significa que ler uma palavra russa em voz alta letra por letra muitas vezes não dá a pronúncia certa — é preciso saber onde cai o acento. Além disso, no fim da palavra as consoantes sonoras ensurdecem: год soa "got", юг soa "yuk", хлеб soa "khlep".
 """,
                 [
                     ex("quiz", "O que o sinal mole (ь) faz?",
@@ -708,7 +719,7 @@ A palavra **это** (isto/esta) é a chave para apresentar qualquer coisa:
 """,
                 [
                     ex("text", "Traduza: Isto é uma mesa. (это + стол)", "это стол"),
-                    ex("quiz", 'Como se diz "casa" (дом)?', "дом", ["дом", "книга", "окно"]),
+                    ex("quiz", 'Como se diz "casa" em russo?', "дом", ["дом", "книга", "окно"]),
                     ex("audio", "Escute e transcreva:", "это мой дом", audio_text="это мой дом"),
                     ex("quiz", 'A palavra "это" (isto é) muda de forma conforme o gênero?',
                        "Não, é invariável", ["Não, é invariável", "Sim, muda com o gênero", "Só muda no plural"]),
@@ -868,7 +879,7 @@ Além de "não", **нет** aparece em "não há / não tem" (você vai ver isso
 > 💡 Repare: "Да, книга" sem o verbo "é" — o russo responde curto, sem repetir o "é".
 """,
                 [
-                    ex("text", "Traduza a resposta curta, sem repetir o verbo: Sim, é um livro.", "да книга"),
+                    ex("text", "Traduza a resposta curta (só да + o substantivo, sem это): Sim, é um livro.", "да книга"),
                     ex("quiz", 'Como responder "sim" em russo?', "Да", ["Да", "Нет", "Пока"]),
                     ex("audio", "Escute e transcreva:", "нет это не книга", audio_text="Нет, это не книга."),
                     ex("quiz", "Além de \"não\", o que \"нет\" também expressa?",
@@ -921,7 +932,7 @@ O russo tem **6 casos gramaticais**. Cada um muda a terminação de substantivos
                     ex("quiz", "O caso que indica LUGAR (ex: в школе) é o:",
                        "Preposicional", ["Preposicional", "Instrumental", "Dativo"]),
                     ex("audio", "Escute e transcreva:", "мне нравится музыка", audio_text="мне нравится музыка"),
-                    ex("text", "Complete: os casos mudam a ___ das palavras conforme a função na frase.",
+                    ex("text", "Complete: os casos mudam a ___ (o final) das palavras conforme a função na frase.",
                        "terminação", audio_lang="pt-BR"),
                 ],
             ),
@@ -1014,12 +1025,14 @@ O **Genitivo** indica **posse** — equivalente ao "de" do português ("o livro 
 
 O **Dativo** marca o **objeto indireto** (para quem algo é dado/dito) e aparece em construções impessoais muito comuns.
 
-## Construção impessoal: Dativo + нравится/нужно
+## Construções com Dativo: нравится/нужно
 
 ```
 Мне нравится музыка.      Eu gosto de música. (literalmente "para mim agrada música")
 Мне нужно время.          Eu preciso de tempo. ("para mim é necessário tempo")
 ```
+
+> ⚠️ **нужно** concorda com a coisa necessária: мне нужен стол (masc.), мне нужна книга (fem.), мне нужно время (neutro), мне нужны деньги (plural).
 
 > 🎯 **Мне нравится...** ("eu gosto de...") é a frase fixa mais importante do Dativo. A lógica é invertida: "para mim agrada" em vez de "eu gosto". No Módulo 8 você aprende as terminações.
 """,
@@ -1218,7 +1231,7 @@ def build_modulo_05_vocabulario_e_comunicacao_a1():
 Мне нравится хлеб.  Eu gosto de pão. (мне = Dativo, M4)
 ```
 
-> 🎯 Repare: "я пью чай" (objeto direto no Acusativo) e "мне нравится хлеб" (Dativo impessoal) — dois casos do Módulo 4 em frases de comida.
+> 🎯 Repare: "я пью чай" (objeto direto no Acusativo) e "мне нравится хлеб" (мне no Dativo) — dois casos do Módulo 4 em frases de comida.
 """,
                 [
                     ex("text", "Traduza: Eu bebo chá. (я + пью + чай)", "я пью чай"),
@@ -1228,7 +1241,7 @@ def build_modulo_05_vocabulario_e_comunicacao_a1():
                     ex("audio", "Escute e transcreva:", "я люблю кофе", audio_text="я люблю кофе"),
                     ex("quiz", 'Em "Мне нравится хлеб", o caso de "мне" é:', 
                        "Dativo", ["Dativo", "Genitivo", "Preposicional"]),
-                    ex("text", "Traduza: Eu gosto de pão (impessoal). (мне + нравится + хлеб)", "мне нравится хлеб"),
+                    ex("text", "Traduza: Eu gosto de pão. (мне + нравится + хлеб)", "мне нравится хлеб"),
                 ],
             ),
             topic(
@@ -1285,7 +1298,7 @@ def build_modulo_05_vocabulario_e_comunicacao_a1():
 > 🎯 "Можно воды?" usa o Genitivo para "um pouco de água" — mesmo caso de "у меня нет времени". O espiral continua!
 """,
                 [
-                    ex("text", "Traduza: Muito obrigado!", "спасибо большое"),
+                    ex("text", "Traduza (comece por Спасибо): Muito obrigado!", "спасибо большое"),
                     ex("quiz", 'Como pedir educadamente "Posso [ter] água?"',
                        "Можно воды?", ["Можно воды?", "Дайте вода!", "Хочу вода!"]),
                     ex("quiz", 'Em "Можно воды?", o caso de "воды" é:', 
@@ -1846,7 +1859,7 @@ Assim como os substantivos, os pronomes pessoais também mudam de forma no Prepo
                     ex("audio", "Escute e transcreva:", "он думает обо мне", audio_text="он думает обо мне"),
                     ex("quiz", 'Qual a forma de "ты" (você) no Preposicional?',
                        "о тебе", ["о тебе", "о ты", "о тебя"]),
-                    ex("text", "Complete: Я думаю ___ (sobre você).", "о тебе"),
+                    ex("text", "Complete: Я думаю ___ (sobre você, informal: ты).", "о тебе"),
                 ],
             ),
             topic(
@@ -1964,7 +1977,7 @@ Depois de **2, 3, 4**: Genitivo **singular**. Depois de **5+**: Genitivo **plura
                        "из", ["из", "для", "до"]),
                     ex("text", "Traduza: Eu sou do Brasil. (я + из + Бразилии)",
                        "я из бразилии"),
-                    ex("quiz", 'Qual a forma de "она" (ela) no Genitivo?',
+                    ex("quiz", 'Qual a forma de "она" (ela) no Genitivo depois de preposição (у ___)?',
                        "неё", ["неё", "него", "них"]),
                     ex("audio", "Escute e transcreva:", "у него есть машина", audio_text="у него есть машина"),
                 ],
@@ -2165,7 +2178,7 @@ Esse é o conceito mais difícil (e mais importante) da gramática russa: quase 
 Я прочитал книгу.       (perfectivo)   Eu li o livro (até o fim, terminei).
 ```
 
-> 🎯 Isso NÃO é a mesma coisa que tempo verbal (presente/passado/futuro) — é uma camada extra. Cada verbo tem uma versão de cada aspecto, e você escolhe qual usar dependendo do que quer dizer.
+> 🎯 Isso NÃO é a mesma coisa que tempo verbal (presente/passado/futuro) — é uma camada extra. A maioria dos verbos tem uma versão de cada aspecto (alguns, como знать ou жить no sentido básico, não formam um par comum), e você escolhe qual usar dependendo do que quer dizer.
 
 ## Por que isso é tão importante
 
@@ -2354,7 +2367,7 @@ def build_modulo_10_passado_e_futuro():
                 """
 # Passado: concordância de gênero
 
-Uma particularidade única do russo: verbos no **passado** concordam em **gênero** com o sujeito (não com a pessoa gramatical, como no presente)!
+Uma particularidade marcante do russo: verbos no **passado** concordam em **gênero** com o sujeito (não com a pessoa gramatical, como no presente)!
 
 ## Formação: raiz + -л (masc.) / -ла (fem.) / -ло (neutro) / -ли (plural)
 
@@ -2407,7 +2420,7 @@ Alguns verbos comuns têm passado irregular — o -л pode sumir no masculino. O
 Мы жили в Москве.      Nós morávamos em Moscou. (в + Москве = Preposicional, M8)
 ```
 
-> 🎯 Repare em "шёл" (masculino, sem -л) vs "шла" (feminino, com -ла). E o espiral: "в Москве" é o Preposicional do Módulo 8.
+> 🎯 Repare em "шёл" (masculino) vs "шла" (feminino): o "ё" do masculino some nas outras formas. E o espiral: "в Москве" é o Preposicional do Módulo 8.
 """,
                 [
                     ex("quiz", 'Qual o passado masculino de "идти" (ir)?',
@@ -3044,7 +3057,7 @@ Para dar opinião em russo:
 Я считаю, что он прав.             Eu acho que ele tem razão.
 ```
 
-> 🎯 Lacuna de caso: "этот фильм" (Nominativo), "о нём" (Preposicional). Ao opinar sobre alguém: "Я думаю о нём хорошо" (o + нём = Preposicional, M8).
+> 🎯 Lacuna de caso: "этот фильм" (Nominativo), "о нём" (Preposicional). Ao opinar sobre alguém: "Я думаю о нём хорошо" (о + нём = Preposicional, M8).
 """,
                 [
                     ex("text", "Traduza: Eu acho que é uma boa ideia. (я + думаю + что + это + хорошая + идея)",
@@ -3295,7 +3308,7 @@ Assim como os adjetivos (Módulo 11), o particípio passivo também tem uma **fo
 
 ## Formação e uso
 
-A forma curta se forma cortando a terminação e concorda só em gênero/número (não em caso):
+A forma curta se forma cortando a terminação (e o -нн- passa a -н-) e concorda só em gênero/número (não em caso):
 
 ```
 написанный -> написан / написана / написано / написаны
@@ -3389,7 +3402,7 @@ Para relatar, use verbos de fala com as conjunções certas:
 Он попросил, чтобы я подождал.   Ele pediu que eu esperasse.
 ```
 
-> 🎯 Lacuna de espiral: "Он попросил, чтобы я подождал" usa **чтобы + passado** — o padrão de ordens indiretas do tópico anterior, agora com попросить (pedir).
+> 🎯 Revisão: "Он попросил, чтобы я подождал" usa **чтобы + passado** — o padrão de ordens indiretas do tópico anterior, agora com попросить (pedir).
 """,
                 [
                     ex("text", "Traduza: Ele respondeu que não sabe. (он + ответил + что + не + знает)",
@@ -3437,7 +3450,7 @@ Adicionar um prefixo a идти/ехать cria verbos novos com sentido preciso
 Мы приехали в Москву.   Chegamos a Moscou (de veículo). (в + Москву = Acusativo de direção)
 ```
 
-> 🎯 Repare no espiral dos casos: "приехали в Москву" (Acusativo de direção, M8). O prefixo dá a direção; o caso confirma o destino.
+> 🎯 Repare na espiral dos casos: "приехали в Москву" (Acusativo de direção, M8). O prefixo dá a direção; o caso confirma o destino.
 """,
                 [
                     ex("quiz", 'Qual prefixo indica "chegar"?',
@@ -3469,7 +3482,7 @@ Adicionar um prefixo a идти/ехать cria verbos novos com sentido preciso
 Машина выехала из города.  O carro saiu da cidade.
 ```
 
-> 🎯 Contraste clássico do espiral: **в + Acusativo** (para onde entrou) vs **из + Genitivo** (de onde saiu). Os dois casos de movimento de M8 em ação.
+> 🎯 Contraste clássico da espiral: **в + Acusativo** (para onde entrou) vs **из + Genitivo** (de onde saiu). Os dois casos de movimento de M8 em ação.
 """,
                 [
                     ex("quiz", 'Qual verbo significa "entrar" (a pé)?',
@@ -3503,7 +3516,7 @@ Adicionar um prefixo a идти/ехать cria verbos novos com sentido preciso
 Он зашёл к другу.          Ele passou na casa de um amigo. (к + другу = Dativo)
 ```
 
-> 🎯 Lacuna de caso: "подошёл к окну" e "зашёл к другу" usam **к + Dativo** (M8) — movimento até uma pessoa/coisa. O prefixo + caso trabalham juntos.
+> 🎯 Atenção ao caso: "подошёл к окну" e "зашёл к другу" usam **к + Dativo** (M8) — movimento até uma pessoa/coisa. O prefixo + caso trabalham juntos.
 """,
                 [
                     ex("quiz", 'Qual verbo significa "atravessar" (a pé)?',
@@ -3513,7 +3526,7 @@ Adicionar um prefixo a идти/ехать cria verbos novos com sentido preciso
                     ex("quiz", 'Em "Он подошёл к окну", o caso de "к окну" é:', 
                        "Dativo", ["Dativo", "Acusativo", "Genitivo"]),
                     ex("audio", "Escute e transcreva:", "он подошёл к окну", audio_text="Он подошёл к окну."),
-                    ex("quiz", 'Qual prefixo indica "passar de passagem" (зайти)?',
+                    ex("quiz", 'Qual prefixo indica "passar de passagem" (dar uma passada em algum lugar)?',
                        "за-", ["за-", "пере-", "от-"]),
                     ex("speak", "Repita em voz alta:", "мы перешли улицу", audio_text="Мы перешли улицу."),
                 ],
@@ -3541,7 +3554,7 @@ Muitos verbos de movimento prefixados são **perfectivos**, mas não todos: **в
 Он приходит в 9 часов.  Ele chega às 9. (imperfectivo, rotina)
 ```
 
-> 🎯 A escolha perfectivo/imperfectivo é o espiral do Módulo 9 aplicado ao movimento: perfectivo = uma vez/resultado; imperfectivo = repetição/rotina.
+> 🎯 A escolha perfectivo/imperfectivo é a espiral do Módulo 9 aplicado ao movimento: perfectivo = uma vez/resultado; imperfectivo = repetição/rotina.
 """,
                 [
                     ex("quiz", 'Qual é o imperfectivo de "прийти" (chegar a pé)?',
@@ -3562,7 +3575,7 @@ Muitos verbos de movimento prefixados são **perfectivos**, mas não todos: **в
                 """
 # Movimento prefixado e os casos
 
-Os prefixos de movimento exigem casos específicos no destino/origem:
+O caso depende da preposição, não só do prefixo (com pessoas usa-se к + Dativo / от + Genitivo: прийти к другу). Combinações mais comuns:
 
 | Prefixo | Caso do lugar | Exemplo |
 |---|---|---|
@@ -3577,7 +3590,7 @@ Os prefixos de movimento exigem casos específicos no destino/origem:
 Я подошёл к другу.          Eu me aproximei do amigo. (к + Dativo)
 ```
 
-> 🎯 Esse é o resumo do espiral de movimento + casos: cada prefixo "puxa" o destino/origem para o caso certo. Domine os três (Acusativo/Genitivo/Dativo) e o movimento fica automático.
+> 🎯 Esse é o resumo da espiral de movimento + casos: cada prefixo "puxa" o destino/origem para o caso certo. Domine os três (Acusativo/Genitivo/Dativo) e o movimento fica automático.
 """,
                 [
                     ex("quiz", 'Para "chegar a" um lugar (приехать в...), o destino fica no:', 
@@ -3625,7 +3638,7 @@ O imperativo (dar ordens/pedidos) geralmente se forma a partir do radical do pre
 Читайте книгу!       Leiam o livro! (formal/plural)
 ```
 
-> 💡 A forma "вы" do imperativo sempre termina em **-те** — é um sinal fácil de reconhecer.
+> 💡 A forma "вы" do imperativo termina em **-те** (nos verbos reflexivos, em **-тесь**: садитесь!) — é um sinal fácil de reconhecer.
 """,
                 [
                     ex("quiz", "Qual terminação marca o imperativo formal/plural (вы)?",
@@ -3699,7 +3712,7 @@ A escolha do aspecto muda o tom do pedido:
 Открывай дверь!            Vá abrindo a porta! (imperfectivo, processo)
 ```
 
-> 🎯 Regra prática: **perfectivo = ação única com resultado**; **imperfectivo = repetição/processo/convite**; **imperfectivo negativo = não faça**. O espiral do Módulo 9 aplicado às ordens.
+> 🎯 Regra prática: **perfectivo = ação única com resultado**; **imperfectivo = repetição/processo/convite**; **imperfectivo negativo = não faça**. A espiral do Módulo 9 aplicada às ordens.
 """,
                 [
                     ex("quiz", 'Para um pedido pontual ("ligue uma vez"), usamos:', 
@@ -3735,7 +3748,7 @@ Para ser educado, use a forma **вы** (-те) e acrescente "пожалуйст�
 Помогите мне, пожалуйста!            Ajude-me, por favor! (мне = Dativo, M8)
 ```
 
-> 🎯 Lacuna de caso: "Помогите ___" (мне) e "Скажите ___" (мне) exigem o **Dativo** — o espiral dos casos em pedidos educados.
+> 🎯 Atenção ao caso: "Помогите ___" (мне) e "Скажите ___" (мне) exigem o **Dativo** — a espiral dos casos em pedidos educados.
 """,
                 [
                     ex("text", "Traduza: Diga-me, por favor, onde fica a estação? (Скажите + пожалуйста + где + вокзал)",
@@ -3771,7 +3784,7 @@ Frases prontas com imperativo para o cotidiano:
 Расскажи мне о себе.             Conte-me sobre você. (о + себе = Preposicional)
 ```
 
-> 🎯 Três casos em três frases: **мне** (Dativo), **воды** (Genitivo de quantidade), **о себе** (Preposicional). O imperativo puxa o Dativo; o que se dá/traz puxa o Acusativo ou Genitivo.
+> 🎯 Três casos em três frases: **мне** (Dativo), **воды** (Genitivo de quantidade), **о себе** (Preposicional). O destinatário vai no Dativo; o que se dá/traz vai no Acusativo ou no Genitivo.
 """,
                 [
                     ex("text", "Traduza: Dê-me, por favor, água. (Дай + мне + пожалуйста + воды)",
@@ -3947,8 +3960,8 @@ A partícula fica **grudada no final**, depois de todas as outras terminações:
 """,
                 [
                     ex("quiz", 'Qual a diferença entre "учить" e "учиться"?',
-                       '"учить" é ensinar, "учиться" é estudar/aprender',
-                       ['"учить" é ensinar, "учиться" é estudar/aprender', "são sinônimos exatos", '"учиться" não existe']),
+                       '"учить" é ensinar ou aprender algo; "учиться" é estudar (sem objeto direto)',
+                       ['"учить" é ensinar ou aprender algo; "учиться" é estudar (sem objeto direto)', "são sinônimos exatos", '"учиться" não existe']),
                     ex("text", "Traduza: eu me lavo (я + моюсь)", "я моюсь"),
                     ex("quiz", 'Depois de qual tipo de som fica "-сь" em vez de "-ся"?',
                        "depois de vogal", ["depois de vogal", "depois de consoante", "nunca muda"]),
@@ -3981,7 +3994,7 @@ Muitos verbos da rotina são reflexivos — mas nem todos, e nem sempre os mesmo
 Он ложится спать в одиннадцать.  Ele se deita às onze.
 ```
 
-> 🎯 Lacuna de caso: "идти на работу" (Acusativo de direção, M8) depois do reflexivo "одеваюсь". A rotina junta reflexivos + casos + movimento — o espiral completo!
+> 🎯 Atenção ao caso: "идти на работу" (Acusativo de direção, M8) depois do reflexivo "одеваюсь". A rotina junta reflexivos + casos + movimento — a espiral completa!
 """,
                 [
                     ex("text", "Traduza: Eu acordo às sete. (я + просыпаюсь + в + семь + часов)",
@@ -4025,7 +4038,7 @@ Frases prontas que flexionam casos:
 Мне надо работать.       Preciso trabalhar. (мне = Dativo)
 ```
 
-> 🎯 Cada expressão fixa carrega um caso do espiral: **мне** (Dativo), **с удовольствием** (Instrumental), **нет времени** (Genitivo). Aprenda a expressão inteira — o caso vem junto.
+> 🎯 Cada expressão fixa carrega um caso da espiral: **мне** (Dativo), **с удовольствием** (Instrumental), **нет времени** (Genitivo). Aprenda a expressão inteira — o caso vem junto.
 """,
                 [
                     ex("text", "Traduza: Não tenho tempo. (у + меня + нет + времени)",
@@ -4126,7 +4139,7 @@ As expressões de tempo usam vários casos:
 | в + dia da semana (Acusativo) | Acusativo | в понедельник (na segunda) |
 | в + mês (Preposicional) | Preposicional | в мае (em maio) |
 | через + tempo (Acusativo) | Acusativo | через час (daqui a uma hora) |
-| назад + tempo (Acusativo) | Acusativo | год назад (há um ano) |
+| tempo (Acusativo) + назад | Acusativo | год назад (há um ano) |
 | с утра до вечера | Genitivo | (de manhã até à noite) |
 
 ```
@@ -4135,7 +4148,7 @@ As expressões de tempo usam vários casos:
 Он уехал год назад.          Ele partiu há um ano.
 ```
 
-> 🎯 Lacuna de caso: "в понедельник" (Acusativo), "в мае" (Preposicional), "с утра" (Genitivo) — as expressões de tempo são um mini-espiral dos casos.
+> 🎯 Atenção ao caso: "в понедельник" (Acusativo), "в мае" (Preposicional), "с утра" (Genitivo) — as expressões de tempo são uma mini-espiral dos casos.
 """,
                 [
                     ex("text", "Traduza: Eu trabalho na segunda. (я + работаю + в + понедельник)",
@@ -4165,7 +4178,7 @@ Expressões fixas que você usa toda hora — cada uma com seu caso:
 Кстати, ...                Aliás, ...
 К сожалению, ...           Infelizmente, ...
 По-моему, ...              Na minha opinião, ...
-На здоровье!               De nada! (literalmente "à saúde")
+На здоровье!               De nada! (ao agradecerem por comida ou bebida; o "de nada" geral é пожалуйста / не за что; literalmente "à saúde")
 ```
 
 ```
@@ -4293,17 +4306,17 @@ Ele conversa com a moça que está lendo o livro.
 (читающей = particípio no Instrumental, concordando com девушкой)
 ```
 
-> 🎯 O particípio declina como um adjetivo: no Acusativo é "читающего" (masculino), no Instrumental "читающей" (feminino). É o espiral de M11/M14 aplicado.
+> 🎯 O particípio declina como um adjetivo: no Acusativo é "читающего" (masculino animado; com inanimado, fica igual ao Nominativo), no Instrumental "читающей" (feminino). É o espiral de M11/M14 aplicado.
 """,
                 [
                     ex("quiz", "Os particípios concordam com o substantivo em:",
                        "gênero, número e caso (como adjetivos)", ["gênero, número e caso (como adjetivos)", "apenas em número", "nada, são invariáveis"]),
-                    ex("text", "Complete no Acusativo: \"Я вижу человека, ___ книгу.\" (читать)",
+                    ex("text", 'Complete no Acusativo com o particípio PRESENTE: "Я вижу человека, ___ книгу." (читать)',
                        "читающего"),
                     ex("quiz", 'Complete no Instrumental feminino: "Он говорит с девушкой, ___ книгу." (читать)',
                        "читающей", ["читающей", "читающую", "читающая"]),
                     ex("audio", "Escute e transcreva:", "я вижу человека читающего книгу", audio_text="Я вижу человека, читающего книгу."),
-                    ex("quiz", "Qual é a forma do particípio de \"читать\" que concorda com um substantivo MASCULINO no Acusativo?",
+                    ex("quiz", 'Qual é a forma do particípio presente de "читать" que concorda com um substantivo MASCULINO ANIMADO no Acusativo?',
                        "читающего", ["читающего", "читающей", "читающий"]),
                 ],
             ),
@@ -4360,7 +4373,7 @@ Para construir frases complexas, use as conjunções certas:
 
 ```
 Хотя он устал, он работает.          Embora esteja cansado, ele trabalha.
-Я учусь, чтобы найти работу.          Eu estudo para encontrar trabalho. (чтобы + infinitivo)
+Я учусь, чтобы найти работу.          Eu estudo para encontrar trabalho. (чтобы + infinitivo se o sujeito é o mesmo; se muda, чтобы + passado: Я хочу, чтобы ты пришёл.)
 Если будет время, я позвоню.          Se tiver tempo, ligarei. (se + futuro)
 ```
 
@@ -4487,7 +4500,7 @@ A escolha do aspecto (Módulo 9) carrega nuance sutil no C1:
                 [
                     ex("quiz", "Qual frase destaca a DURAÇÃO/processo?",
                        "Он писал письмо час.", ["Он писал письмо час.", "Он написал письмо.", "Он пишет письмо."]),
-                    ex("text", "Complete com o perfectivo: \"Я ___ статью до конца.\" (ler — прочитать)",
+                    ex("text", 'Complete com o perfectivo no passado: "Я ___ статью до конца." (ler — прочитать)',
                        "прочитал"),
                     ex("quiz", 'Em "Он писал письмо час", o aspecto é:', 
                        "imperfectivo (processo/duração)", ["imperfectivo (processo/duração)", "perfectivo (resultado)", "não tem"]),
@@ -4554,7 +4567,7 @@ Os prefixos (Módulo 15) adicionam nuance de direção e resultado:
 > 🎯 Cada prefixo muda o "cenário" do movimento — e puxa um caso diferente (M15). Nuance = prefixo + caso + aspecto juntos.
 """,
                 [
-                    ex("quiz", 'Qual verbo indica "passar de passagem" (зайти)?',
+                    ex("quiz", 'Qual verbo significa "passar de passagem" (dar uma passada)?',
                        "зайти", ["зайти", "выйти", "перейти"]),
                     ex("text", "Complete no Dativo: \"Он зашёл к ___ на минуту.\" (nós)",
                        "нам"),
@@ -4745,7 +4758,7 @@ Fala:   Он типа умный.              Ele é, tipo, inteligente.
 Escrita: Он кажется умным.          Ele parece inteligente. (кажется + Instrumental)
 ```
 
-> 🎯 Na escrita formal, os casos são completos: "Он кажется умным" (кажется + умным = Instrumental). Na fala, tudo é atalho.
+> 🎯 A escrita formal prefere construções mais elaboradas, como "Он кажется умным" (кажется + умным = Instrumental). Na fala há muitos atalhos de pronúncia e vocabulário, mas os casos continuam obrigatórios.
 """,
                 [
                     ex("text", "Escreva a forma formal de \"щас\":",
@@ -4753,7 +4766,7 @@ Escrita: Он кажется умным.          Ele parece inteligente. (ка�
                     ex("quiz", 'Em "Он кажется умным", o caso de "умным" é:', 
                        "Instrumental", ["Instrumental", "Acusativo", "Nominativo"]),
                     ex("quiz", 'Qual é a forma coloquial de "что"?',
-                       "чё", ["чё", "что", "чего"]),
+                       "чё", ["чё", "что", "чем"]),
                     ex("audio", "Escute e transcreva:", "сейчас приду", audio_text="Сейчас приду."),
                     ex("quiz", 'Na fala coloquial, o registro é:', 
                        "cheio de atalhos", ["cheio de atalhos", "idêntico ao escrito", "mais formal que o escrito"]),
@@ -4770,14 +4783,14 @@ O estilo natural evita tradução palavra a palavra e usa blocos prontos:
 
 ```
 Я хочу сказать, что...          Quero dizer que...
-Если честно, ...                Sejamos honestos, ...
+Если честно, ...                Para ser sincero, ...
 Честно говоря, ...              Falando honestamente, ...
 На самом деле, ...              Na verdade, ...
 ```
 
 ```
 Честно говоря, я не согласен.      Falando honestamente, eu não concordo.
-На самом деле, это не так просто.  Na verdade, não é tão simples.
+На самом деле это не так просто.   Na verdade, não é tão simples.
 ```
 
 > 🎯 A naturalidade vem dos **chunks** (blocos prontos) — não de montar cada frase do zero. "Честно говоря" e "На самом деле" são o "well/actually" do russo.
@@ -4789,9 +4802,9 @@ O estilo natural evita tradução palavra a palavra e usa blocos prontos:
                        "На самом деле, ...", ["На самом деле, ...", "Если честно, ...", "Привет!"]),
                     ex("quiz", 'Em "Честно говоря", a forma é:', 
                        "um bloco pronto (chunk)", ["um bloco pronto (chunk)", "tradução palavra a palavra", "um erro"]),
-                    ex("audio", "Escute e transcreva:", "на самом деле это не так просто", audio_text="На самом деле, это не так просто."),
+                    ex("audio", "Escute e transcreva:", "на самом деле это не так просто", audio_text="На самом деле это не так просто."),
                     ex("quiz", 'O que "Если честно" significa?',
-                       "Sejamos honestos / Para ser honesto", ["Sejamos honestos / Para ser honesto", "Se for mentira", "Não sei"]),
+                       "Para ser sincero", ["Para ser sincero", "Se for mentira", "Não sei"]),
                     ex("speak", "Repita em voz alta:", "честно говоря я не согласен", audio_text="Честно говоря, я не согласен."),
                 ],
             ),
@@ -5057,7 +5070,7 @@ A fala russa nativa é rápida e cheia de reduções:
 Не понял, повтори!    Não entendi, repita!
 ```
 
-> 🎯 Na fala real, "что" soa como "што", "его" como "ево". Treinar ouvindo muito é essencial — e pedir repetição é normal.
+> 🎯 "что" soa como "што" e "его" como "ево": essa é a pronúncia padrão, mesmo na fala cuidada, e não uma gíria (na escrita, mantêm-se что e его). Treinar ouvindo muito é essencial — e pedir repetição é normal.
 """,
                 [
                     ex("text", "Escreva a forma coloquial de \"сейчас\":", "щас"),
@@ -5358,7 +5371,7 @@ Depois:
 Вчера вечером он написал письмо другу и был счастлив.
 ```
 
-> 🎯 Na edição, revise os casos e o aspecto — os dois "erros" mais comuns de quem aprende russo. Ordem natural: tempo - sujeito - verbo - objeto.
+> 🎯 Na edição, revise os casos e o aspecto — os dois "erros" mais comuns de quem aprende russo. Ordem neutra mais comum: tempo - sujeito - verbo - objeto. Ela não é obrigatória: a ordem russa é flexível, e o que vem no fim recebe o destaque.
 """,
                 [
                     ex("text", "Complete no Dativo: \"Я писал ___ письмо.\" (amigo)",
@@ -5767,7 +5780,7 @@ Para discutir tecnologia em russo:
 Это решение масштабируется.     Esta solução escala.
 ```
 
-> 🎯 Lacuna de caso: "у проекта" (Genitivo), "увеличить скорость" (Acusativo), "микросервисы" (Acusativo). A conversa técnica é o espiral completo em contexto real.
+> 🎯 Lacuna de caso: "у проекта" (Genitivo), "увеличить скорость" (Acusativo), "микросервисы" (Acusativo). A conversa técnica é a espiral completa em contexto real.
 """,
                 [
                     ex("text", "Traduza: Precisamos aumentar a velocidade. (Нам + нужно + увеличить + скорость)",
@@ -5846,7 +5859,7 @@ A tradução palavra a palavra **atrasa** e gera erros. Aprenda em **blocos**.
                        "atrasa e gera erros", ["atrasa e gera erros", "ajuda sempre", "não existe"]),
                     ex("quiz", "Em vez de traduzir, aprenda:",
                        "blocos prontos (chunks)", ["blocos prontos (chunks)", "gramática isolada", "só palavras soltas"]),
-                    ex("text", "Complete o chunk: \"___ нравится музыка.\" (para mim)",
+                    ex("text", 'Complete o bloco pronto: "___ нравится музыка." (para mim)',
                        "мне"),
                     ex("audio", "Escute e transcreva:", "у меня есть книга", audio_text="У меня есть книга."),
                     ex("quiz", "Blocos prontos como \"у меня есть\" são:",
@@ -5865,7 +5878,7 @@ A tradução palavra a palavra **atrasa** e gera erros. Aprenda em **blocos**.
 ## Exemplos
 
 ```
-Я устал.   ->   Я очень устал / Я без сил.
+Я устал.   ->   У меня нет сил / Я без сил.
 Она красивая.   ->   Она очень красивая / Она прекрасная.
 ```
 
@@ -6048,7 +6061,7 @@ No domínio C1, você usa expressões idiomáticas com **naturalidade** — e se
 |---|---|---|
 | держать язык за зубами | manter a língua atrás dos dentes | ficar quieto |
 | вешать нос | pendurar o nariz | ficar triste |
-| рукой подать | é de mão estendida | ser perto |
+| рукой подать | é só estender a mão | ser perto |
 | заварить кашу | preparar o mingau | criar confusão |
 
 ```
@@ -6097,7 +6110,7 @@ Informal:  Спасибо!
                        "adaptar vocabulário e tom", ["adaptar vocabulário e tom", "sempre o mesmo", "nada"]),
                     ex("quiz", "Entre amigos, o registro é:",
                        "informal", ["informal", "formal", "jurídico"]),
-                    ex("text", "Complete no registro formal: \"___ вас попросить...\" (gostaria)",
+                    ex("text", 'Complete no registro formal: "___ вас попросить..." (gostaria; 2 palavras, sem o pronome)',
                        "хотел бы"),
                     ex("audio", "Escute e transcreva:", "благодарю вас", audio_text="Благодарю вас."),
                     ex("quiz", "Em reunião profissional, o registro é:",
@@ -6173,7 +6186,7 @@ Ler é uma das formas mais ricas de imersão — e deve ser **progressiva**.
                        "livros curtos e do seu nível", ["livros curtos e do seu nível", "clássicos difíceis", "nada"]),
                     ex("quiz", "Ler todo dia cria:",
                        "ritmo e vocabulário automático", ["ritmo e vocabulário automático", "cansaço sem ganho", "nada"]),
-                    ex("text", "Complete: \"Читай ___ страниц каждый день.\" (poucas — несколько)",
+                    ex("text", 'Complete: "Читай ___ страниц каждый день." (algumas — несколько)',
                        "несколько"),
                     ex("audio", "Escute e transcreva:", "я читаю несколько страниц каждый день", audio_text="Я читаю несколько страниц каждый день."),
                     ex("quiz", "Ao encontrar palavra nova:",
@@ -6208,7 +6221,7 @@ Ao travar, **rever a cena com legenda** — é assim que se conecta som e escrit
                        "субтитрами"),
                     ex("audio", "Escute e transcreva:", "я могу смотреть это без субтитров", audio_text="Я могу смотреть это без субтитров."),
                     ex("quiz", "Filme sem legenda treina:",
-                       "escuta real e fala rápida", ["escuta real e fala rápida", "só leitura", "nada"]),
+                       "compreensão de fala real e rápida", ["compreensão de fala real e rápida", "só leitura", "nada"]),
                     ex("speak", "Repita em voz alta:", "я могу смотреть это без субтитров", audio_text="Я могу смотреть это без субтитров."),
                 ],
             ),
@@ -6262,7 +6275,7 @@ A escrita e a fala diárias constroem **consistência** e **vocabulário ativo**
                        "consistência e confiança", ["consistência e confiança", "pressão", "nada"]),
                     ex("quiz", "Um bom início de diário:",
                        "Сегодня я...", ["Сегодня я...", "Бла-бла.", "Пока!"]),
-                    ex("text", "Complete: \"Сегодня я ___ рано.\" (acordei — встать)",
+                    ex("text", 'Complete: "Сегодня я ___ рано." (levantei — встать)',
                        "встал"),
                     ex("audio", "Escute e transcreva:", "сегодня я встал рано", audio_text="Сегодня я встал рано."),
                     ex("quiz", "Falar sozinho em russo:",
@@ -6390,13 +6403,13 @@ EARLY_EXERCISES = {
         ex("speak", "Repita em voz alta:", "это моя сестра", audio_text="это моя сестра"),
     ],
     "palavras-interrogativas-russo": [
-        ex("text", "Traduza: Quando você trabalha?", "когда ты работаешь"),
+        ex("text", "Traduza (use ты): Quando você trabalha?", "когда ты работаешь"),
         ex("quiz", 'Qual palavra significa "por quê?"?', "почему", ["почему", "когда", "сколько"]),
         ex("audio", "Escute e transcreva:", "сколько это стоит", audio_text="сколько это стоит"),
         ex("speak", "Repita em voz alta:", "кто это", audio_text="кто это"),
     ],
     "gde-vs-kuda": [
-        ex("text", "Traduza: Para onde você vai?", "куда ты идёшь"),
+        ex("text", "Traduza (use ты): Para onde você vai?", "куда ты идёшь"),
         ex("text", 'Complete com где ou куда: "___ ты живёшь?"', "где"),
         ex("audio", "Escute e transcreva:", "я живу в москве", audio_text="я живу в москве"),
         ex("speak", "Repita em voz alta:", "куда ты идёшь", audio_text="куда ты идёшь"),
@@ -6487,13 +6500,13 @@ EARLY_EXERCISES = {
         ex("speak", "Repita em voz alta:", "я ем хлеб", audio_text="я ем хлеб"),
     ],
     "apresentacoes-basicas": [
-        ex("text", "Traduza: De onde você é?", "откуда ты"),
+        ex("text", "Traduza (informal, com ты): De onde você é?", "откуда ты"),
         ex("quiz", 'Em "Я из Бразилии", o grupo "из Бразилии" expressa:', "origem no Genitivo", ["origem no Genitivo", "destino no Acusativo", "lugar no Preposicional"], audio_lang="pt-BR"),
         ex("audio", "Escute e transcreva:", "это мой друг", audio_text="это мой друг"),
         ex("speak", "Repita em voz alta:", "очень приятно", audio_text="очень приятно"),
     ],
     "pedidos-simples-russo": [
-        ex("text", "Traduza: Dê-me água, por favor.", "дайте пожалуйста воды"),
+        ex("text", "Traduza (comece por Дайте, пожалуйста; sem мне; água no Genitivo de quantidade): Dê-me água, por favor.", "дайте пожалуйста воды"),
         ex("quiz", 'Em "Можно воды?", por que aparece "воды"?',
            "Para indicar uma quantidade não especificada", [
                "Para indicar uma quantidade não especificada",
@@ -6522,19 +6535,19 @@ EARLY_EXERCISES = {
         ex("speak", "Repita em voz alta:", "мы идём домой", audio_text="мы идём домой"),
     ],
     "verbos-comuns-da-rotina": [
-        ex("text", "Traduza: Eu sei russo.", "я знаю русский"),
+        ex("text", "Traduza: Eu sei russo. (use знать, sem a palavra язык)", "я знаю русский"),
         ex("quiz", 'Complete: "Я ___ в Бразилии." (moro)', "живу", ["живу", "живёшь", "живут"]),
         ex("audio", "Escute e transcreva:", "я люблю музыку", audio_text="я люблю музыку"),
         ex("speak", "Repita em voz alta:", "я работаю дома", audio_text="я работаю дома"),
     ],
     "perguntas-e-negacao-no-presente": [
-        ex("text", "Traduza: Você trabalha hoje?", "ты работаешь сегодня"),
+        ex("text", "Traduza: Você trabalha hoje? (informal: ты; сегодня no fim)", "ты работаешь сегодня"),
         ex("quiz", 'Como se nega "Я знаю"?', "Я не знаю", ["Я не знаю", "Я знаю не", "Не я знаю"]),
         ex("audio", "Escute e transcreva:", "что ты читаешь", audio_text="что ты читаешь"),
         ex("speak", "Repita em voz alta:", "нет я не знаю", audio_text="нет я не знаю"),
     ],
     "cidade-e-direcoes": [
-        ex("text", "Traduza: A loja fica perto de casa.", "магазин рядом с домом"),
+        ex("text", "Traduza: A loja fica perto de casa. (use рядом с; sem находится)", "магазин рядом с домом"),
         ex("quiz", 'Em "рядом с домом", qual caso aparece depois de "с"?', "Instrumental", ["Instrumental", "Acusativo", "Genitivo"], audio_lang="pt-BR"),
         ex("audio", "Escute e transcreva:", "идите налево", audio_text="идите налево"),
         ex("speak", "Repita em voz alta:", "где находится парк", audio_text="где находится парк"),
@@ -6558,7 +6571,7 @@ EARLY_EXERCISES = {
         ex("speak", "Repita em voz alta:", "можно салат пожалуйста", audio_text="можно салат пожалуйста"),
     ],
     "pedidos-educados": [
-        ex("text", "Traduza: Posso tomar café?", "можно мне кофе"),
+        ex("text", "Traduza: Posso tomar café? (use Можно + мне)", "можно мне кофе"),
         ex("quiz", 'Em "Можно мне воды?", qual caso é "мне"?', "Dativo", ["Dativo", "Acusativo", "Genitivo"], audio_lang="pt-BR"),
         ex("audio", "Escute e transcreva:", "помогите пожалуйста", audio_text="помогите пожалуйста"),
         ex("speak", "Repita em voz alta:", "дайте пожалуйста воду", audio_text="дайте пожалуйста воду"),
@@ -6570,7 +6583,7 @@ EARLY_EXERCISES = {
         ex("speak", "Repita em voz alta:", "где мой телефон", audio_text="где мой телефон"),
     ],
     "preposicional-lugar-e-assunto": [
-        ex("text", "Traduza: Ela fala sobre o trabalho.", "она говорит о работе"),
+        ex("text", "Traduza: Ela fala sobre o trabalho. (use говорить)", "она говорит о работе"),
         ex("quiz", 'Em "в Москве", qual caso aparece?', "Preposicional", ["Preposicional", "Acusativo", "Genitivo"], audio_lang="pt-BR"),
         ex("audio", "Escute e transcreva:", "мы живём в городе", audio_text="мы живём в городе"),
     ],
@@ -6688,7 +6701,7 @@ EARLY_LESSON_REVISIONS = {
 Восемь (vosem') — oito.
 """,
         [
-            "Trocar семь por семьь ou esquecer o sinal mole em пять, семь, восемь e десять.",
+            "Confundir семь (sete) com семья (família) ou esquecer o sinal mole em пять, семь, восемь e десять.",
             "Confundir четыре (4) com три (3) por tentar memorizar só a primeira sílaba.",
             "Pronunciar о átono como o português sem conferir o áudio.",
         ],
@@ -6919,7 +6932,7 @@ EARLY_LESSON_REVISIONS = {
         "Conjugue o verbo para я e acrescente a rotina. Para dizer onde, use в/на + a forma de lugar já reconhecida.",
     ),
     "familia-e-pessoas": lesson_review(
-        "O vocabulário de família combina apresentação, posse e companhia. Isso faz o mesmo substantivo aparecer em funções diferentes: брат em У меня есть брат, mas другом em Я иду с другом.",
+        "O vocabulário de família combina apresentação, posse e companhia. Isso faz o mesmo substantivo aparecer em funções diferentes: брат em У меня есть брат, mas братом em Я иду с братом.",
         """
 Это мой брат. — Este é o meu irmão.
 У меня есть сестра. — Eu tenho uma irmã.
@@ -6933,7 +6946,7 @@ EARLY_LESSON_REVISIONS = {
         "Pratique cada membro da família em três moldes: это + posse, у меня есть + pessoa e с + companhia.",
     ),
     "lugares-na-cidade-russo": lesson_review(
-        "Lugares da cidade reforçam a diferença entre destino e localização. В школу e в парк respondem para onde; в магазине e в городе respondem onde. A preposição é parecida, mas a forma e o sentido mudam.",
+        "Lugares da cidade reforçam a diferença entre destino e localização. В школу e в парк respondem para onde; в магазине e в городе respondem onde. A preposição é parecida, mas a forma e o sentido mudam. Atenção: com работа e улица usa-se **на**, não в: на работу / на работе, на улицу / на улице.",
         """
 Я иду в парк. — Eu vou para o parque.
 Я в городе. — Eu estou na cidade.
@@ -6947,7 +6960,7 @@ EARLY_LESSON_REVISIONS = {
         "Decida primeiro entre ir para um lugar e estar em um lugar. Depois, escolha Acusativo ou Preposicional e pratique o bloco completo.",
     ),
     "comida-e-bebida": lesson_review(
-        "Comida e bebida mostram duas estruturas: verbos como пить e любить recebem um objeto direto; Мне нравится usa uma construção impessoal, em que o que agrada aparece como tema da frase.",
+        "Comida e bebida mostram duas estruturas: verbos como пить e любить recebem um objeto direto; em Мне нравится, a pessoa fica no Dativo e o que agrada é o sujeito, no Nominativo.",
         """
 Я пью воду. — Eu bebo água.
 Я люблю молоко. — Eu gosto muito de leite.
@@ -6956,9 +6969,9 @@ EARLY_LESSON_REVISIONS = {
         [
             "Usar Мне нравится com o pronome da pessoa como se fosse sujeito de gostar.",
             "Esquecer a forma вода → воду depois de пить.",
-            "Supor que кофе muda de terminação como palavras comuns; ele é invariável neste nível.",
+            "Supor que кофе muda de terminação como palavras comuns; ele é indeclinável: nunca muda de terminação, em nenhum nível.",
         ],
-        "Use Я + verbo + alimento para ação direta. Use Мне нравится + tema para a construção impessoal de gosto.",
+        "Use Я + verbo + alimento para ação direta. Use Мне нравится + aquilo que agrada (sujeito) para falar de gosto.",
     ),
     "apresentacoes-basicas": lesson_review(
         "Apresentações combinam perguntas fixas e casos já reconhecíveis. Меня зовут apresenta o nome; из + lugar indica origem; это мой друг apresenta outra pessoa.",
@@ -7003,7 +7016,7 @@ EARLY_LESSON_REVISIONS = {
         "Identifique o pronome, remova -ть e aplique a terminação correspondente. Confirme a pessoa pelo sujeito antes de responder.",
     ),
     "segunda-conjugacao": lesson_review(
-        "A 2ª conjugação aparece com frequência em verbos em -ить. Suas marcas mais visíveis são -ишь, -ит, -им e -ите, embora a 1ª pessoa e o plural final também exijam atenção.",
+        "A 2ª conjugação aparece com frequência em verbos em -ить. Suas marcas mais visíveis são -ишь, -ит, -им e -ите, embora a 1ª pessoa e o plural final também exijam atenção: depois de б, п, в, м, ф, a 1ª pessoa ganha um л (любить → я люблю, mas ты любишь).",
         """
 Я люблю музыку. — Eu gosto de música.
 Мы любим музыку. — Nós gostamos de música.
@@ -7014,7 +7027,7 @@ EARLY_LESSON_REVISIONS = {
             "Confundir говорим, nós falamos, com говорите, vocês falam.",
             "Aplicar a regra do infinitivo sem lembrar que existem exceções.",
         ],
-        "Procure -ить no infinitivo como pista, identifique o sujeito e observe o núcleo -и- nas terminações oblíquas.",
+        "Procure -ить no infinitivo como pista, identifique o sujeito e observe o núcleo -и- nas terminações de ты, он, мы e вы.",
     ),
     "verbos-irregulares-comuns": lesson_review(
         "Хотеть, идти e есть são frequentes e não devem ser forçados nos modelos regulares. A forma precisa ser recuperada como vocabulário conjugado, especialmente em quero, vou e como.",
@@ -7080,7 +7093,7 @@ EARLY_LESSON_REVISIONS = {
 Сколько стоит билет? — Quanto custa o bilhete?
 """,
         [
-            "Usar в аэропорте para destino; аэропорте indica localização, não movimento para lá.",
+            "Usar в аэропорту para destino; в аэропорту (forma especial de lugar; não se diz в аэропорте) indica localização, não movimento para lá.",
             "Traduzir на поезде como um destino; a expressão indica o meio de transporte.",
             "Confundir билет, bilhete, com багаж, bagagem.",
         ],
@@ -7185,7 +7198,7 @@ EARLY_LESSON_REVISIONS = {
         "Pergunte o que recebe a ação ou qual é o destino; depois classifique o substantivo por gênero e animacidade.",
     ),
     "genitivo-posse-e-quantidade": lesson_review(
-        "O Genitivo singular aparece com posse, ausência e depois de 2, 3 e 4. Depois de 5 ou mais, é comum o Genitivo plural. Não basta contar: a forma do substantivo depende do número e do padrão de declinação.",
+        "O Genitivo singular aparece com posse, ausência e depois de 2, 3 e 4. Depois de 5 ou mais, usa-se o Genitivo plural. Em números compostos, quem manda é a última palavra (21 книга, 22 книги, 25 книг); 11 a 14 pedem Genitivo plural (12 книг). Não basta contar: a forma do substantivo depende do número e do padrão de declinação.",
         """
 У неё нет времени. — Ela não tem tempo.
 Две книги. — Dois livros.
@@ -7199,7 +7212,7 @@ EARLY_LESSON_REVISIONS = {
         "Para quantidades, separe 1, 2–4 e 5+. Para ausência, procure нет; para posse, procure у + pessoa.",
     ),
     "dativo-objeto-e-impessoais": lesson_review(
-        "O Dativo singular usa com frequência -у/-ю no masculino e neutro e -е no feminino em -а. Além de destinatário, aparece com gostar, precisar, idade e movimento em direção a alguém ou lugar.",
+        "O Dativo singular usa com frequência -у/-ю no masculino e neutro e -е no feminino em -а. Além de destinatário, aparece com gostar, precisar, idade e movimento em direção a alguém ou lugar. Atenção: нужен/нужна/нужно/нужны concordam com a coisa necessária (мне нужен билет, мне нужна книга, мне нужно время, мне нужны деньги).",
         """
 Я даю книгу сестре. — Eu dou o livro para a irmã.
 Мне нужно время. — Eu preciso de tempo.
@@ -7208,7 +7221,7 @@ EARLY_LESSON_REVISIONS = {
         [
             "Usar сестра depois de даю; o destinatário é сестре.",
             "Confundir к врачу, direção a uma pessoa, com в врача, uma combinação inadequada.",
-            "Tratar мне нравится como uma concordância comum de sujeito e verbo.",
+            "Fazer нравится concordar com \"eu\": o verbo concorda com aquilo de que se gosta, que é o sujeito (мне нравится музыка, мне нравятся книги).",
         ],
         "Pergunte para quem, reconheça construções impessoais e observe к + Dativo. Memorize as terminações por gênero.",
     ),
@@ -7295,7 +7308,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "мы сделали проект", audio_text="мы сделали проект"),
     ],
     "aspecto-no-presente-e-infinitivo": [
-        ex("text", "Traduza: Amanhã vou ler o livro até o fim.",
+        ex("text", "Traduza: Amanhã vou ler o livro até o fim. (comece por Завтра; use прочитать)",
            "завтра я прочитаю книгу"),
         ex("quiz", 'Em "Я буду читать", o infinitivo читать é:',
            "imperfectivo", ["imperfectivo", "perfectivo", "passado"]),
@@ -7317,7 +7330,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
     "pares-comuns-de-aspecto": [
         ex("quiz", 'Qual é o imperfectivo de "сказать" (dizer)?',
            "говорить", ["говорить", "сказал", "скажу"]),
-        ex("text", "Traduza: Eu normalmente leio antes de dormir.",
+        ex("text", "Traduza: Eu normalmente leio antes de dormir. (comece por Я; use перед сном)",
            "я обычно читаю перед сном"),
         ex("audio", "Escute e transcreva:", "я решил задачу", audio_text="я решил задачу"),
         ex("speak", "Repita em voz alta:", "она сказала правду", audio_text="она сказала правду"),
@@ -7349,17 +7362,17 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "я закончу работу", audio_text="я закончу работу"),
     ],
     "negacao-no-futuro": [
-        ex("text", "Traduza usando o perfectivo: Nós não terminaremos o projeto hoje.",
+        ex("text", "Traduza usando o perfectivo: Nós não terminaremos o projeto hoje. (use закончить; сегодня no final)",
            "мы не закончим проект сегодня"),
         ex("quiz", 'Qual frase nega uma ação futura pontual, não uma intenção contínua?',
-           "Я не подожду.", ["Я не подожду.", "Я не буду ждать.", "Я не жду."]),
-        ex("text", "Traduza: Ela não conseguirá terminar o trabalho.",
+           "Я не позвоню.", ["Я не позвоню.", "Я не буду звонить.", "Я не звоню."]),
+        ex("text", "Traduza: Ela não conseguirá terminar o trabalho. (sem мочь/смочь: use só o futuro perfectivo de закончить)",
            "она не закончит работу"),
         ex("audio", "Escute e transcreva:", "он не придёт завтра", audio_text="он не придёт завтра"),
         ex("speak", "Repita em voz alta:", "я не буду покупать билет", audio_text="я не буду покупать билет"),
     ],
     "modo-condicional": [
-        ex("text", "Traduza: Se eu soubesse a resposta, responderia.",
+        ex("text", "Traduza: Se eu soubesse a resposta, responderia. (comece por Если бы; na segunda parte use «я бы» + ответить)",
            "если бы я знал ответ я бы ответил"),
         ex("quiz", 'Em "Если бы у меня было время", a forma verbal vem no:',
            "passado", ["passado", "presente", "futuro"]),
@@ -7390,7 +7403,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "мы идём к нему", audio_text="мы идём к нему"),
     ],
     "oracoes-com-kotoryi": [
-        ex("text", "Traduza: O livro que você lê é interessante.",
+        ex("text", "Traduza: O livro que você lê é interessante. (use ты e a forma longa do adjetivo)",
            "книга которую ты читаешь интересная"),
         ex("quiz", 'Complete no plural: "Люди, ___ работают здесь, добрые."',
            "которые", ["которые", "которая", "которое"]),
@@ -7415,14 +7428,14 @@ INTERMEDIATE_EXTRA_EXERCISES = {
 
     # Módulo 12 — verbos de movimento
     "idti-vs-khodit": [
-        ex("text", "Traduza: Ele está indo ao médico agora.", "он идёт к врачу"),
+        ex("text", "Traduza: Ele está indo ao médico agora. (use врач; não escreva a palavra сейчас)", "он идёт к врачу"),
         ex("quiz", 'Para "todo sábado", escolha a forma correta: "Я ___ в бассейн."',
            "хожу", ["хожу", "иду", "пойду"]),
         ex("audio", "Escute e transcreva:", "мы идём в музей сейчас", audio_text="мы идём в музей сейчас"),
         ex("speak", "Repita em voz alta:", "она ходит в бассейн по субботам", audio_text="она ходит в бассейн по субботам"),
     ],
     "ekhat-vs-ezdit": [
-        ex("text", "Traduza: Eles estão indo para São Petersburgo agora, de veículo.",
+        ex("text", "Traduza: Eles estão indo para São Petersburgo agora, de veículo. (use Санкт-Петербург; termine com сейчас)",
            "они едут в санкт-петербург сейчас"),
         ex("quiz", 'Para uma rotina de carro, escolha: "Он ___ на работу каждый день."',
            "ездит", ["ездит", "едет", "пойдёт"]),
@@ -7464,7 +7477,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "я шёл домой когда начался дождь", audio_text="я шёл домой когда начался дождь"),
     ],
     "opinando": [
-        ex("text", "Traduza: Na minha opinião, esta é uma decisão importante.",
+        ex("text", "Traduza: Na minha opinião, esta é uma decisão importante. (decisão = решение)",
            "по-моему это важное решение"),
         ex("quiz", 'Em "Я думаю о нём", o pronome está no:',
            "Preposicional", ["Preposicional", "Dativo", "Instrumental"]),
@@ -7480,7 +7493,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "я поеду в петербург летом", audio_text="я поеду в петербург летом"),
     ],
     "pedidos-educados-b1": [
-        ex("text", "Traduza: Você poderia repetir, por favor?",
+        ex("text", "Traduza: Você poderia repetir, por favor? (comece por Не могли бы)",
            "не могли бы вы повторить пожалуйста"),
         ex("quiz", 'Complete no Genitivo de quantidade: "Можно мне ещё ___?" (água: вода)',
            "воды", ["воды", "вода", "воду"]),
@@ -7488,7 +7501,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "скажите пожалуйста как пройти", audio_text="скажите пожалуйста как пройти"),
     ],
     "expressando-gostos": [
-        ex("text", "Traduza: Eu gosto de música clássica.",
+        ex("text", "Traduza: Eu gosto de música clássica. (use нравиться)",
            "мне нравится классическая музыка"),
         ex("quiz", 'Complete no Acusativo: "Я люблю ___ книгу." (nova)',
            "новую", ["новую", "новая", "новой"]),
@@ -7507,7 +7520,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
     "participios": [
         ex("quiz", 'Qual é o particípio ativo presente de "работать"?',
            "работающий", ["работающий", "работаемый", "работавший"]),
-        ex("text", "Traduza: O documento assinado pelo diretor está na mesa.",
+        ex("text", "Traduza: O documento assinado pelo diretor está na mesa. (comece por Документ; o particípio vem depois dele; sem verbo)",
            "документ подписанный директором на столе"),
         ex("quiz", 'Para o resultado concluído "livro lido", escolha:',
            "прочитанная книга", ["прочитанная книга", "читаемая книга", "читающая книга"]),
@@ -7534,15 +7547,15 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "документы подписаны", audio_text="документы подписаны"),
     ],
     "discurso-indireto-russo": [
-        ex("text", "Traduza: Ela disse que virá amanhã.",
+        ex("text", "Traduza: Ela disse que virá amanhã. (sem repetir o pronome depois de что)",
            "она сказала что придёт завтра"),
-        ex("quiz", 'Complete a pergunta indireta: "Он спросил, ___ я приду."',
+        ex("quiz", 'Complete a pergunta indireta: "Он спросил, приду ___ я."',
            "ли", ["ли", "что", "чтобы"]),
         ex("audio", "Escute e transcreva:", "он спросил где находится вокзал", audio_text="он спросил где находится вокзал"),
         ex("speak", "Repita em voz alta:", "она попросила чтобы я подождал", audio_text="она попросила чтобы я подождал"),
     ],
     "verbos-de-citacao": [
-        ex("text", "Traduza: Ela explicou por que se atrasou.",
+        ex("text", "Traduza: Ela explicou por que se atrasou. (sem repetir o pronome depois de почему)",
            "она объяснила почему опоздала"),
         ex("quiz", 'Qual construção completa: "Он попросил, ___ я подождал."',
            "чтобы", ["чтобы", "ли", "что"]),
@@ -7552,7 +7565,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
 
     # Módulo 15 — movimento prefixado
     "prefixos-chegar-e-sair": [
-        ex("text", "Traduza: Nós chegamos à cidade à noite.",
+        ex("text", 'Traduza: Nós chegamos à cidade à noite. (de veículo; comece por Мы e termine com "à noite")',
            "мы приехали в город вечером"),
         ex("quiz", 'Qual verbo significa "ir embora de veículo"?',
            "уехать", ["уехать", "приехать", "въехать"]),
@@ -7560,7 +7573,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "он уехал из москвы утром", audio_text="он уехал из москвы утром"),
     ],
     "prefixos-entrar-e-sair": [
-        ex("text", "Traduza: Ele saiu da loja.", "он вышел из магазина"),
+        ex("text", "Traduza: Ele saiu da loja. (a pé, de dentro para fora: use вы-)", "он вышел из магазина"),
         ex("quiz", 'Qual verbo significa "entrar de veículo"?',
            "въехать", ["въехать", "выйти", "прийти"]),
         ex("audio", "Escute e transcreva:", "машина въехала в гараж", audio_text="машина въехала в гараж"),
@@ -7574,7 +7587,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "я зайду к другу вечером", audio_text="я зайду к другу вечером"),
     ],
     "pares-imperfectivos-de-movimento": [
-        ex("text", "Traduza: Ela chega frequentemente às nove.",
+        ex("text", 'Traduza: Ela chega frequentemente às nove. (a pé; "nove" por extenso, sem часов)',
            "она часто приходит в девять"),
         ex("quiz", 'Qual é o imperfectivo de "выйти"?',
            "выходить", ["выходить", "выйти", "въехать"]),
@@ -7591,7 +7604,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
 
     # Módulo 16 — imperativo e aspecto
     "modo-imperativo": [
-        ex("text", "Traduza no formal: Fale mais devagar.", "говорите медленнее"),
+        ex("text", "Traduza no formal: Fale mais devagar. (use медленнее)", "говорите медленнее"),
         ex("quiz", 'Qual é o imperativo informal de "писать"?',
            "пиши", ["пиши", "пишите", "пишешь"]),
         ex("audio", "Escute e transcreva:", "идите прямо", audio_text="идите прямо"),
@@ -7605,14 +7618,14 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "не забудь паспорт", audio_text="не забудь паспорт"),
     ],
     "aspecto-no-imperativo": [
-        ex("text", "Traduza: Termine o relatório!", "закончи отчёт"),
+        ex("text", "Traduza (informal, ты): Termine o relatório!", "закончи отчёт"),
         ex("quiz", 'Para uma instrução repetida, escolha:',
            "Звони мне каждую неделю.", ["Звони мне каждую неделю.", "Позвони мне один раз.", "Не позвони мне."]),
         ex("audio", "Escute e transcreva:", "прочитай эту статью", audio_text="прочитай эту статью"),
         ex("speak", "Repita em voz alta:", "не опаздывай на работу", audio_text="не опаздывай на работу"),
     ],
     "imperativo-formal": [
-        ex("text", "Traduza: Aguarde, por favor.", "подождите пожалуйста"),
+        ex("text", 'Traduza (formal; "por favor" no fim): Aguarde, por favor.', "подождите пожалуйста"),
         ex("quiz", 'Em "Дайте мне воды", o caso de воды é:',
            "Genitivo de quantidade", ["Genitivo de quantidade", "Acusativo", "Dativo"]),
         ex("audio", "Escute e transcreva:", "помогите мне пожалуйста", audio_text="помогите мне пожалуйста"),
@@ -7628,14 +7641,14 @@ INTERMEDIATE_EXTRA_EXERCISES = {
 
     # Módulo 17 — comparação, pronomes e reflexivos
     "comparativo-e-superlativo-russo": [
-        ex("text", 'Complete: "Этот тест ___, чем предыдущий." (mais fácil)', "легче"),
+        ex("text", 'Complete: "Этот тест ___, чем предыдущий." (mais fácil, de лёгкий)', "легче"),
         ex("quiz", 'Qual é o superlativo feminino de "красивый"?',
            "самая красивая", ["самая красивая", "самый красивый", "красивее"]),
         ex("audio", "Escute e transcreva:", "этот вариант лучше", audio_text="этот вариант лучше"),
         ex("speak", "Repita em voz alta:", "это самый высокий дом", audio_text="это самый высокий дом"),
     ],
     "comparacao-com-chem": [
-        ex("text", "Traduza: Anna é mais velha do que Maria.",
+        ex("text", "Traduza (use чем): Anna é mais velha do que Maria.",
            "анна старше чем мария"),
         ex("quiz", 'Qual frase usa o Genitivo na comparação?',
            "Он младше меня.", ["Он младше меня.", "Он младше я.", "Он младше чем."]),
@@ -7650,7 +7663,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "она уверена в ответе", audio_text="она уверена в ответе"),
     ],
     "verbos-reflexivos": [
-        ex("text", "Traduza: Você estuda na universidade.",
+        ex("text", "Traduza (use ты): Você estuda na universidade.",
            "ты учишься в университете"),
         ex("quiz", 'Qual verbo significa "encontrar-se / encontrar-se com alguém"?',
            "встречаться", ["встречаться", "встречать", "встречу"]),
@@ -7681,7 +7694,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "она гордится сыном", audio_text="она гордится сыном"),
     ],
     "verbos-com-prefixo": [
-        ex("text", "Traduza: Eu entendi imediatamente.", "я сразу понял"),
+        ex("text", "Traduza: Eu entendi imediatamente. (ponha o advérbio antes do verbo)", "я сразу понял"),
         ex("quiz", 'Qual é o imperfectivo correspondente a "позвонить"?',
            "звонить", ["звонить", "позвоню", "звонил"]),
         ex("audio", "Escute e transcreva:", "он прочитал письмо", audio_text="он прочитал письмо"),
@@ -7695,7 +7708,7 @@ INTERMEDIATE_EXTRA_EXERCISES = {
         ex("speak", "Repita em voz alta:", "мы работаем с утра до вечера", audio_text="мы работаем с утра до вечера"),
     ],
     "frases-prontas": [
-        ex("text", "Traduza: Infelizmente, não posso ir.",
+        ex("text", "Traduza: Infelizmente, não posso vir. (use o pronome я)",
            "к сожалению я не могу прийти"),
         ex("quiz", 'O que significa "Кстати"?',
            "Aliás", ["Aliás", "Infelizmente", "Na minha opinião"]),
@@ -7744,7 +7757,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
 |---|---|---|
 | O foco é o desenvolvimento? | читать | — |
 | O foco é o resultado alcançado? | — | прочитать |
-| A ação se repete? | читать | pode ocorrer com prefixo, se cada ocorrência for vista como concluída |""",
+| A ação se repete? | читать | — (repetição pede, em regra, o imperfectivo) |""",
         """Вчера я читал статью, когда ты позвонил. — Ontem eu estava lendo um artigo quando você ligou.
 Вчера я прочитал статью до конца. — Ontem li o artigo até o fim.
 Я часто готовлю дома. — Eu cozinho em casa com frequência.""",
@@ -7787,7 +7800,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
 | Evento que interrompe | perfectivo | Друг позвонил |
 | Resultado alcançado | perfectivo | Я написал письмо |
 | Repetição/hábito passado | imperfectivo | Я часто читал |""",
-        """Я писал письмо, когда зазвонил телефон. — Eu estava escrevendo quando o telefone tocou.
+        """Я писал письмо, когда зазвонил телефон. — Eu estava escrevendo uma carta quando o telefone tocou.
 Я написал письмо и отправил его. — Escrevi a carta e a enviei.
 В детстве я часто читал. — Na infância eu lia com frequência.""",
         "Não traduza automaticamente todo perfectivo por “uma vez” nem todo imperfectivo por “não terminou”. O contexto pode apresentar uma sequência de eventos perfectivos ou um fato imperfectivo sem interesse pelo limite.",
@@ -7859,7 +7872,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
 | Não vou realizar a atividade | не буду + imperfectivo | Я не буду читать |
 | O resultado não acontecerá | не + perfectivo | Я не прочитаю это |
 | Evento pontual não ocorrerá | perfectivo negativo | Он не придёт |
-| Falta de capacidade no processo | не мог | Я не мог прийти |""",
+| Falta de capacidade (no futuro) | не смогу | Я не смогу прийти |""",
         """Я не буду покупать билет. — Não vou comprar/ficar comprando o bilhete.
 Я не куплю билет. — Não comprarei o bilhete, decisão sobre o resultado.
 Он не придёт завтра. — Ele não virá amanhã.""",
@@ -7929,10 +7942,10 @@ INTERMEDIATE_LESSON_REVISIONS = {
         "Который concorda em gênero e número com o antecedente, mas o caso depende da função que ele desempenha na oração relativa. Em Мужчина, который читает, o relativo é sujeito; em книгу, которую я читаю, é objeto e recebe Acusativo feminino.",
         """| Antecedente | Sujeito relativo | Objeto relativo |
 |---|---|---|
-| мужчина | который | которого/который |
+| мужчина | который | которого |
 | женщина | которая | которую |
 | окно | которое | которое |
-| люди | которые | которых/которые |""",
+| люди | которые | которых |""",
         """Женщина, которая работает здесь, — врач. — A mulher que trabalha aqui é médica.
 Книга, которую ты читаешь, интересная. — O livro que você lê é interessante.
 Люди, которые живут здесь, добрые. — As pessoas que vivem aqui são gentis.""",
@@ -7946,7 +7959,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
 | с, companhia | с которым | с которой | друг, с которым я работаю |
 | о, assunto | о котором | о которой | книга, о которой говорю |
 | к/escrever para | которому | которой | человек, которому пишу |
-| objeto | которого/который | которую | дом, который вижу |""",
+| objeto | которого/который (neutro: которое) | которую | дом, который вижу |""",
         """Друг, с которым я иду, — русский. — O amigo com quem vou é russo.
 Книга, о которой я говорил, новая. — O livro sobre o qual falei é novo.
 Девушка, которой я пишу, живёт здесь. — A moça para quem escrevo mora aqui.""",
@@ -8107,7 +8120,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
 | нравиться | Dativo | Nominativo | Мне нравится музыка |
 | любить | Nominativo | Acusativo | Я люблю чай |
 | предпочитать | Nominativo | Acusativo | Я предпочитаю кофе |
-| нравится no plural | Dativo | plural + нравится | Мне нравятся книги |""",
+| нравится no plural | Dativo | plural (verbo: нравятся) | Мне нравятся книги |""",
         """Мне нравится классическая музыка. — Gosto de música clássica.
 Я люблю новую книгу. — Gosto muito do livro novo.
 Мне нравятся эти фильмы. — Gosto destes filmes.""",
@@ -8179,7 +8192,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
 |---|---|---|
 | Я устал | он сказал, что он устал | что |
 | Где ты? | она спросила, где я | palavra interrogativa |
-| Ты придёшь? | он спросил, придёшь ли ты | ли |
+| Ты придёшь? | он спросил, приду ли я | ли |
 | Читай! | он сказал, чтобы я читал | чтобы + passado |""",
         """Она сказала, что придёт завтра. — Ela disse que virá amanhã.
 Он спросил, где находится вокзал. — Ele perguntou onde fica a estação.
@@ -8395,7 +8408,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
         """| Verbo | Sentido | Exemplo |
 |---|---|---|
 | мыть / мыться | lavar / lavar-se | Я моюсь |
-| учить / учиться | ensinar / estudar | Ты учишься |
+| учить / учиться | ensinar; aprender algo (учить русский) / estudar (учиться в школе) | Ты учишься |
 | встречать / встречаться | encontrar / encontrar-se | Мы встречаемся |
 | интересовать / интересоваться | interessar / interessar-se | Он интересуется музыкой |""",
         """Ты учишься в университете. — Você estuda na universidade.
@@ -8405,7 +8418,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
         "Aprenda o verbo reflexivo como unidade lexical, observe sua regência e coloque -ся/-сь depois da terminação verbal.",
     ),
     "reflexivos-na-rotina": lesson_revision(
-        "A rotina combina verbos reflexivos, horários e movimento. Просыпаться, вставать, умываться, одеваться e ложиться são normalmente imperfectivos porque descrevem hábitos; uma forma perfectiva pode narrar um episódio concluído. Destinos continuam exigindo casos próprios.",
+        "A rotina combina verbos reflexivos, horários e movimento. Просыпаться, вставать, умываться, одеваться e ложиться são imperfectivos e por isso servem para hábitos; para narrar um episódio concluído usam-se os pares perfectivos (проснуться, встать, умыться, одеться, лечь). Destinos continuam exigindo casos próprios.",
         """| Rotina | Forma | Complemento |
 |---|---|---|
 | acordar | просыпаться | в семь часов |
@@ -8451,7 +8464,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
         "Memorize verbo + caso + exemplo curto. Quando houver mais de uma regência possível, use contexto de definitude e animacidade.",
     ),
     "verbos-com-prefixo": lesson_revision(
-        "Prefixos criam sentidos lexicais e frequentemente perfectivos, mas não são sinônimo automático de perfectividade. Позвонить, прочитать, сделать e понять precisam ser comparados aos pares imperfeitos звонить, читать, делать e понимать; o prefixo também pode acrescentar direção, início ou completude.",
+        "Prefixos criam sentidos lexicais e frequentemente perfectivos, mas não são sinônimo automático de perfectividade. Позвонить, прочитать, сделать e понять precisam ser comparados aos pares imperfectivos звонить, читать, делать e понимать; o prefixo também pode acrescentar direção, início ou completude.",
         """| Imperfectivo | Perfectivo | Nuance |
 |---|---|---|
 | звонить | позвонить | ligar repetidamente / uma vez |
@@ -8462,7 +8475,7 @@ INTERMEDIATE_LESSON_REVISIONS = {
         """Я сразу понял. — Entendi imediatamente.
 Он позвонил вчера. — Ele ligou ontem, uma vez.
 Он прочитал письмо. — Ele leu a carta até o fim.""",
-        "Não remova o prefixo para voltar ao infinitivo nem conclua que qualquer verbo prefixado é perfectivo em todas as suas formas. O par e o sentido precisam ser aprendidos juntos.",
+        "Não presuma que basta remover o prefixo para achar o imperfectivo (понять → понимать) nem conclua que qualquer verbo prefixado é perfectivo em todas as suas formas. O par e o sentido precisam ser aprendidos juntos.",
         "Compare os dois verbos em uma situação de processo e outra de resultado; depois flexione o aspecto escolhido no tempo necessário.",
     ),
     "expressoes-de-tempo": lesson_revision(
@@ -8552,6 +8565,919 @@ for _expanded_builder_name in (
 ):
     globals()[_expanded_builder_name] = _expand_intermediate_module(
         globals()[_expanded_builder_name]
+    )
+
+
+# ============================================================
+# Expansão dos módulos 19–29: exercícios e reforço das lições
+# ============================================================
+
+ADVANCED_EXTRA_EXERCISES = {
+    # Módulo 19 — Casos em Frases Complexas — C1
+    "relativas-em-todos-os-casos": [
+        ex("text", 'Complete com который na forma correta: "Девушка, ___ я видел вчера, работает в банке." (который)', "которую"),
+        ex("text", 'Complete com который na forma correta: "Коллеги, с ___ я работаю, говорят по-русски." (который, plural)', "которыми"),
+        ex("quiz", 'Complete: "Фильм, ___ мы посмотрели вчера, был интересный." (посмотреть = assistir)', "который", ["которого", "который", "котором"]),
+        ex("audio", "Escute e transcreva:", "дом в котором я живу очень старый", audio_text="Дом, в котором я живу, очень старый."),
+    ],
+    "participios-em-casos": [
+        ex("text", 'Complete com o particípio presente: "Я помогаю студенту, ___ статью." (читать)', "читающему"),
+        ex("text", 'Complete com o particípio presente: "Мы говорим о человеке, ___ эту книгу." (читать)', "читающем"),
+        ex("quiz", "Qual frase está correta?", "Я говорю с мальчиком, читающим письмо.", ["Я говорю с мальчиком, читающий письмо.", "Я говорю с мальчиком, читающего письмо.", "Я говорю с мальчиком, читающим письмо."]),
+        ex("audio", "Escute e transcreva:", "он разговаривает с девушкой читающей книгу", audio_text="Он разговаривает с девушкой, читающей книгу."),
+        ex("speak", "Repita em voz alta:", "я знаю студентку читающую эту статью", audio_text="Я знаю студентку, читающую эту статью."),
+    ],
+    "frases-com-varias-oracoes": [
+        ex("text", 'Complete: "Она сказала, что видела человека, который работает с ___." (он)', "ним"),
+        ex("text", 'Complete (ela disse que, naquele momento, morava lá; use жить): "Она сказала, что ___ в Москве."', "живёт"),
+        ex("quiz", 'Qual frase significa "Ele disse que trabalha muito"?', "Он сказал, что много работает.", ["Он сказал, чтобы много работал.", "Он сказал, что много работает.", "Он сказал, который много работает."]),
+        ex("audio", "Escute e transcreva:", "я надеюсь что мы встретимся хотя я очень занят", audio_text="Я надеюсь, что мы встретимся, хотя я очень занят."),
+    ],
+    "conjuncoes-complexas": [
+        ex("text", 'Complete: "Я хочу, чтобы ты мне ___." (позвонить; fala-se com um homem)', "позвонил"),
+        ex("text", 'Complete com o futuro perfectivo: "Если он ___ работу, он позвонит мне." (найти = encontrar)', "найдёт"),
+        ex("quiz", "Qual frase está correta?", "Я позвоню, чтобы ты не забыл.", ["Я позвоню, чтобы ты не забудешь.", "Я позвоню, чтобы ты не забывать.", "Я позвоню, чтобы ты не забыл."]),
+        ex("speak", "Repita em voz alta:", "если будет время я позвоню", audio_text="Если будет время, я позвоню."),
+    ],
+    "frase-motivo-completa": [
+        ex("text", 'Complete (quem fala é uma mulher): "Я ___ бы поговорить с тобой о том, что произошло вчера." (хотеть)', "хотела"),
+        ex("text", 'Complete: "Мы хотели бы поговорить с ___ о том, что произошло вчера." (вы)', "вами"),
+        ex("quiz", 'Complete: "Я часто думаю о ___, что произошло вчера."', "том", ["то", "том", "тому"]),
+        ex("audio", "Escute e transcreva:", "она хотела бы поговорить с ним о том что произошло", audio_text="Она хотела бы поговорить с ним о том, что произошло."),
+    ],
+    "relatando-acontecimentos": [
+        ex("text", 'Complete: "Вчера на работе ___ позвонили из банка." (она)', "ей"),
+        ex("text", 'Complete: "Мы поговорили обо ___, что случилось на работе." (всё)', "всём"),
+        ex("quiz", 'Complete: "Я рассказал ___ о том, что произошло." (сестра = irmã)', "сестре", ["сестру", "сестре", "сестрой"]),
+        ex("speak", "Repita em voz alta:", "мне сказали что магазин уже закрыт", audio_text="Мне сказали, что магазин уже закрыт."),
+    ],
+    # Módulo 20 — Aspecto e Nuance — C1
+    "processo-vs-resultado": [
+        ex("text", 'Complete (ação concluída, no prazo de): "Он ___ это письмо за десять минут." (писать / написать)', "написал"),
+        ex("text", 'Complete (duração, sem falar de resultado): "Вчера она весь вечер ___ фильмы." (смотреть / посмотреть)', "смотрела"),
+        ex("quiz", "Qual frase deixa claro que o trabalho ficou PRONTO?", "Он написал статью за два часа.", ["Он писал статью два часа.", "Он писал статью весь день.", "Он написал статью за два часа."]),
+        ex("speak", "Repita em voz alta:", "он долго писал письмо но не написал", audio_text="Он долго писал письмо, но не написал."),
+    ],
+    "repeticao-vs-uma-vez": [
+        ex("text", 'Complete (hábito no passado): "Раньше она часто ___ мне." (звонить / позвонить)', "звонила"),
+        ex("text", 'Complete (hábito futuro, forma composta): "Теперь я ___ тебе каждый вечер." (звонить / позвонить)', "буду звонить"),
+        ex("quiz", 'Complete (uma única ligação): "Вчера в пять часов она ___ мне."', "позвонила", ["звонит", "позвонила", "позвонит"]),
+        ex("audio", "Escute e transcreva:", "обычно он звонит мне вечером", audio_text="Обычно он звонит мне вечером."),
+    ],
+    "prefixos-e-nuance": [
+        ex("text", 'Complete com o passado perfectivo: "Она ___ из дома в восемь часов." (выйти)', "вышла"),
+        ex("text", 'Complete: "Он вошёл в ___." (комната = quarto)', "комнату"),
+        ex("quiz", 'Complete (atravessaram a rua): "Дети ___ через улицу."', "перешли", ["зашли", "вышли", "перешли"]),
+        ex("audio", "Escute e transcreva:", "вчера она зашла к нам на минуту", audio_text="Вчера она зашла к нам на минуту."),
+    ],
+    "aspecto-na-conversa": [
+        ex("text", 'Complete (experiência, alguma vez; fala-se com uma mulher): "Ты когда-нибудь ___ Чехова?" (читать / прочитать; Чехов = Tchékhov)', "читала"),
+        ex("text", 'Complete a proibição: "Не ___ мне сегодня, я очень занят." (звонить / позвонить; ты)', "звони"),
+        ex("quiz", 'Complete (pedido pontual): "___ мне, что случилось вчера!"', "Расскажи", ["Расскажешь", "Расскажи", "Рассказал"]),
+        ex("speak", "Repita em voz alta:", "ты когда-нибудь читал толстого", audio_text="Ты когда-нибудь читал Толстого?"),
+    ],
+    "aspecto-em-relatos": [
+        ex("text", 'Complete (cenário): "Она ___ на работу, когда вдруг начался дождь." (идти)', "шла"),
+        ex("text", 'Complete (evento repentino): "Мы говорили о работе, когда вдруг ___ дождь." (начинаться / начаться)', "начался"),
+        ex("quiz", "Em qual frase as duas ações são simultâneas?", "Пока он читал, я писал.", ["Он прочитал, и я написал.", "Пока он читал, я писал.", "Он прочитал книгу и написал другу."]),
+        ex("audio", "Escute e transcreva:", "мы проговорили всю ночь о нашей поездке", audio_text="Мы проговорили всю ночь о нашей поездке."),
+    ],
+    # Módulo 21 — Registro e Estilo — C1
+    "registro-formal-russo": [
+        ex("text", 'Complete a saudação: "___ Мария Ивановна!" (уважаемый)', "уважаемая"),
+        ex("text", 'Complete: "Благодарю ___ за помощь." (вы)', "вас"),
+        ex("quiz", "Qual frase é adequada num e-mail formal?", "Я хотел бы попросить вас о помощи.", ["Я хочу, чтобы ты мне помог.", "Привет, помоги мне!", "Я хотел бы попросить вас о помощи."]),
+        ex("speak", "Repita em voz alta:", "уважаемые коллеги благодарю вас за внимание", audio_text="Уважаемые коллеги, благодарю вас за внимание."),
+    ],
+    "registro-informal-russo": [
+        ex("text", 'Complete (a um amigo só): "___, я опоздал!" (извинить, imperativo; опоздать = atrasar-se)', "извини"),
+        ex("text", 'Complete: "Привет! Что ты ___?" (делать)', "делаешь"),
+        ex("quiz", 'Um amigo pergunta "Как дела?". Qual resposta informal significa "mais ou menos"?', "Так себе.", ["С уважением.", "Так себе.", "Будьте добры."]),
+        ex("audio", "Escute e transcreva:", "привет чё делаешь", audio_text="Привет! Чё делаешь?"),
+    ],
+    "escrito-vs-falado": [
+        ex("text", 'Complete: "Она кажется очень ___." (умный)', "умной"),
+        ex("text", 'Reescreva em registro neutro apenas a palavra coloquial: "___ ты делаешь?" (em vez de "чё")', "что"),
+        ex("quiz", "Qual frase é própria da escrita formal?", "У нас есть множество вопросов.", ["У нас типа куча вопросов.", "Щас будет куча вопросов.", "У нас есть множество вопросов."]),
+        ex("speak", "Repita em voz alta:", "они кажутся очень умными", audio_text="Они кажутся очень умными."),
+    ],
+    "estilo-e-naturalidade": [
+        ex("text", 'Complete (quem fala é uma mulher): "Честно говоря, я не ___." (согласный, forma curta)', "согласна"),
+        ex("text", 'Complete: "На самом деле я согласен с ___." (ты)', "тобой"),
+        ex("quiz", "Qual frase está correta?", "На самом деле мы согласны с вами.", ["На самом деле мы согласны с вами.", "На самом деле мы есть согласны с вами.", "На самом деле мы согласен с вами."]),
+        ex("audio", "Escute e transcreva:", "я хочу сказать что это не так просто", audio_text="Я хочу сказать, что это не так просто."),
+    ],
+    "polidez-avancada": [
+        ex("text", 'Complete: "К сожалению, я не могу помочь ___." (вы)', "вам"),
+        ex("text", 'Complete (favor pontual): "Не могли бы вы ___ мне соль?" (передавать / передать)', "передать"),
+        ex("quiz", 'Complete: "Будьте добры, ___ окно." (открыть)', "откройте", ["открой", "откройте", "открыли"]),
+        ex("speak", "Repita em voz alta:", "с удовольствием помогу вам", audio_text="С удовольствием помогу вам!"),
+    ],
+    # Módulo 22 — Speaking — C1
+    "debates-russo": [
+        ex("text", 'Complete (dirigindo-se a uma só mulher): "Вы ___, однако это дорого." (правый, forma curta; o sujeito é o pronome вы)', "правы"),
+        ex("text", 'Complete: "Я согласен с ___, но это долго." (она)', "ней"),
+        ex("quiz", 'Complete: "Во-первых, это дорого. ___, это долго."', "Во-вторых", ["Во-вторая", "Во-вторых", "Во-вторую"]),
+        ex("audio", "Escute e transcreva:", "с другой стороны вы правы", audio_text="С другой стороны, вы правы."),
+    ],
+    "opinioes-sutis-russo": [
+        ex("text", 'Complete: "___ кажется, что это неправильно." (он)', "ему"),
+        ex("text", 'Complete no passado: "Тогда мне ___, что всё просто." (казаться)', "казалось"),
+        ex("quiz", "Qual resposta discorda de forma suave?", "Я не совсем согласен с вами.", ["Вы совершенно не правы!", "Я не совсем согласен с вами.", "Полностью согласен с вами."]),
+        ex("audio", "Escute e transcreva:", "возможно вы отчасти правы", audio_text="Возможно, вы отчасти правы."),
+    ],
+    "hipoteses": [
+        ex("text", 'Complete (quem fala é uma mulher): "На твоём месте я бы не ___ об этом." (говорить)', "говорила"),
+        ex("text", 'Complete: "Что бы вы сделали на ___ месте?" (мой)', "моём"),
+        ex("quiz", 'Complete: "Если бы у него было время, он бы ___ нам."', "помог", ["поможет", "помочь", "помог"]),
+        ex("speak", "Repita em voz alta:", "на вашем месте я бы согласился", audio_text="На вашем месте я бы согласился."),
+    ],
+    "persuadindo-russo": [
+        ex("text", 'Complete (tratamento por вы): "Приходите, вы не ___!" (пожалеть)', "пожалеете"),
+        ex("text", 'Complete: "Это очень выгодно для ___." (они)', "них"),
+        ex("quiz", "Como pedir a várias pessoas que experimentem este prato?", "Попробуйте это блюдо!", ["Попробуй это блюдо!", "Попробуйте это блюдо!", "Пробовали это блюдо?"]),
+        ex("audio", "Escute e transcreva:", "подумайте об этом это выгодно для вас", audio_text="Подумайте об этом, это выгодно для вас."),
+    ],
+    "conversa-natural-russo": [
+        ex("text", 'Complete com o marcador de "aliás": "___, ты уже прочитал книгу?"', "кстати"),
+        ex("text", 'Complete (ganhei na loteria; fala uma mulher): "Я ___ в лотерею!" (выиграть)', "выиграла"),
+        ex("quiz", 'Um amigo diz "Я нашёл работу!" (encontrei trabalho). Qual é a reação natural?', "Вот это да! Здорово!", ["Ну и что? Пока!", "Вот это да! Здорово!", "Извини, повтори."]),
+        ex("speak", "Repita em voz alta:", "кстати он уже в москве", audio_text="Кстати, он уже в Москве."),
+    ],
+    # Módulo 23 — Listening e Reading — C1
+    "entendendo-fala-nativa": [
+        ex("text", 'Escreva a forma padrão de "тыща":', "тысяча"),
+        ex("text", 'Complete (pedido a uma pessoa tratada por вы): "___, пожалуйста, я не понял." (повторить)', "повторите"),
+        ex("quiz", 'Na fala rápida, "грить" corresponde a qual palavra escrita?', "говорить", ["гореть", "говорить", "гулять"]),
+        ex("audio", "Escute e transcreva:", "я не понял что ты сказал", audio_text="Я не понял, что ты сказал."),
+    ],
+    "noticias-e-artigos": [
+        ex("text", 'Complete no passado perfectivo: "Вчера правительство ___ о новой программе." (сообщить)', "сообщило"),
+        ex("text", 'Complete: "Газета сообщает об ___ страны." (экономика; страна = país)', "экономике"),
+        ex("quiz", 'Complete: "Выборы пройдут в ___." (сентябрь)', "сентябре", ["сентябрь", "сентябре", "сентября"]),
+        ex("speak", "Repita em voz alta:", "в заявлении говорится о выборах", audio_text="В заявлении говорится о выборах."),
+    ],
+    "literatura-russo": [
+        ex("text", 'Complete com o gerúndio (ação anterior): "___ письмо, она позвонила другу." (прочитать)', "прочитав"),
+        ex("text", 'Complete com o gerúndio (ação simultânea): "Он сидел дома, ___ книгу." (читать)', "читая"),
+        ex("quiz", "Qual frase está correta?", "Гуляя по парку, я думал о будущем.", ["Гуляя по парку, начался дождь.", "Гулявший по парку, я думал о будущем.", "Гуляя по парку, я думал о будущем."]),
+        ex("audio", "Escute e transcreva:", "написав письмо он пошёл по улице", audio_text="Написав письмо, он пошёл по улице."),
+    ],
+    "filmes-e-series": [
+        ex("text", 'Complete (impressão após assistir): "Вчера мы смотрели фильм, и мне очень ___ концовка." (понравиться)', "понравилась"),
+        ex("text", 'Complete no presente: "Мне ___ главные герои этого сериала." (нравиться)', "нравятся"),
+        ex("quiz", 'Complete: "Сюжет фильма был очень ___." (интересный)', "интересным", ["интересной", "интересным", "интересную"]),
+        ex("speak", "Repita em voz alta:", "вам понравился новый фильм", audio_text="Вам понравился новый фильм?"),
+    ],
+    "sentido-implicito-russo": [
+        ex("text", 'Complete: "Уже поздно, ___ пора домой." (они)', "им"),
+        ex("text", 'Complete no infinitivo: "Ребята, нам пора ___ работу!" (начинать / начать; o aspecto usual depois de пора)', "начинать"),
+        ex("quiz", "— Пойдём в кино сегодня? — Может быть, как-нибудь потом. O que está implícito?", "Provavelmente não hoje.", ["Sim, com certeza hoje.", "Provavelmente não hoje.", "Já fui ao cinema hoje."]),
+        ex("audio", "Escute e transcreva:", "извините нам уже пора", audio_text="Извините, нам уже пора."),
+    ],
+    # Módulo 24 — Escrita — C1
+    "emails-formais-russo": [
+        ex("text", 'Complete (quem assina é uma mulher): "Буду ___ за быстрый ответ." (благодарный, forma curta)', "благодарна"),
+        ex("text", 'Complete: "Буду благодарен за вашу ___." (помощь)', "помощь"),
+        ex("quiz", 'Complete: "Я пишу, чтобы ___ вас на встречу." (convidar)', "пригласить", ["пригласил", "приглашу", "пригласить"]),
+        ex("audio", "Escute e transcreva:", "мы будем благодарны за ваш ответ", audio_text="Мы будем благодарны за ваш ответ."),
+    ],
+    "textos-narrativos": [
+        ex("text", 'Complete (sequência): "Утром она встала, ___ кофе и пошла на работу." (пить / выпить)', "выпила"),
+        ex("text", 'Complete (cenário): "Когда мы ___ домой, мы говорили о планах." (идти)', "шли"),
+        ex("quiz", 'Complete: "Он прочитал письмо и сразу ___ на него." (отвечать / ответить; ação única concluída)', "ответил", ["отвечать", "ответил", "ответит"]),
+        ex("speak", "Repita em voz alta:", "сначала я прочитал письмо потом позвонил другу", audio_text="Сначала я прочитал письмо, потом позвонил другу."),
+    ],
+    "relatos-com-casos": [
+        ex("text", 'Complete: "Он объяснил ___ причину своего решения." (студенты)', "студентам"),
+        ex("text", 'Complete: "Мы говорили о ___ на работе." (новые планы)', "новых планах"),
+        ex("quiz", 'Complete: "Я не знаю причину ___ решения." (она)', "её", ["ей", "её", "ней"]),
+        ex("audio", "Escute e transcreva:", "она рассказала брату о поездке в москву", audio_text="Она рассказала брату о поездке в Москву."),
+    ],
+    "edicao-e-estilo": [
+        ex("text", 'Complete (corrija o caso): "Вчера я позвонил ___." (учитель = professor)', "учителю"),
+        ex("text", 'Complete (a carta é do próprio sujeito; use o possessivo reflexivo): "Она долго редактировала ___ письмо." (редактировать = revisar)', "своё"),
+        ex("quiz", "Qual é a melhor versão editada?", "Утром она написала письмо и пошла на работу.", ["Утром она написала письмо, и она пошла на работу она.", "Утром она написала письмо и пошла на работу.", "Утром она писала письмо и пошёл на работу."]),
+        ex("speak", "Repita em voz alta:", "он написал это письмо за час", audio_text="Он написал это письмо за час."),
+    ],
+    "escrita-academica-russo": [
+        ex("text", 'Complete no presente: "В данной статье ___ вопросы образования." (рассматриваться)', "рассматриваются"),
+        ex("text", 'Complete: "По ___ учёных, это важный вывод." (мнение; учёный = cientista)', "мнению"),
+        ex("quiz", 'Complete: "Таким образом, следует ___ вывод."', "сделать", ["сделает", "сделать", "сделал"]),
+        ex("audio", "Escute e transcreva:", "следует отметить что это важная проблема", audio_text="Следует отметить, что это важная проблема."),
+    ],
+    # Módulo 25 — Russo para o Trabalho
+    "entrevistas-de-emprego-russo": [
+        ex("text", 'Complete: "Мой опыт работы — три ___." (год)', "года"),
+        ex("text", 'Complete: "Меня интересуют ___ вашей компании." (проект, no plural)', "проекты"),
+        ex("quiz", 'Qual frase significa corretamente "Trabalhei dois anos como programador"?', "Я два года работал программистом.", ["Я два лет работал программистом.", "Я два года работал программистом.", "Я два года работал программист."]),
+        ex("audio", "Escute e transcreva:", "я хотел бы работать в вашей компании", audio_text="Я хотел бы работать в вашей компании."),
+    ],
+    "reunioes-russo": [
+        ex("text", 'Complete: "Теперь перейдём к ___." (новая тема)', "новой теме"),
+        ex("text", 'Complete: "Сначала утвердим ___ дня." (повестка; утвердить = aprovar)', "повестку"),
+        ex("quiz", "Qual frase está correta?", "Давайте обсудим план.", ["Давайте обсудим о плане.", "Давайте обсудим про плане.", "Давайте обсудим план."]),
+        ex("speak", "Repita em voz alta:", "давайте начнём с главного вопроса", audio_text="Давайте начнём с главного вопроса."),
+    ],
+    "emails-profissionais-russo": [
+        ex("text", 'Complete: "Спасибо за ___ ответ." (ваш, быстрый)', "ваш быстрый"),
+        ex("text", 'Complete: "С нетерпением ждём ___." (ваше решение, no Genitivo)', "вашего решения"),
+        ex("quiz", "Qual fecho é adequado para um e-mail formal?", "С уважением", ["Пока!", "С уважением", "Давай, увидимся!"]),
+        ex("audio", "Escute e transcreva:", "прикрепляю отчёт к письму", audio_text="Прикрепляю отчёт к письму."),
+    ],
+    "feedback-russo": [
+        ex("text", 'Complete: "Стоит обратить внимание на ___." (каждая деталь)', "каждую деталь"),
+        ex("text", 'Complete: "Я очень ценю ___." (ваша поддержка)', "вашу поддержку"),
+        ex("quiz", "Qual frase faz uma crítica de forma mais delicada?", "Мне кажется, отчёт стоит доработать.", ["Мне кажется, отчёт стоит доработать.", "Отчёт просто ужасный.", "Переделайте всё немедленно."]),
+        ex("speak", "Repita em voz alta:", "у тебя отлично получается", audio_text="У тебя отлично получается."),
+    ],
+    "negociando-no-trabalho-russo": [
+        ex("text", 'Complete: "Мы можем договориться о ___." (цена)', "цене"),
+        ex("text", 'Complete: "Я согласен на ___." (ваши условия)', "ваши условия"),
+        ex("quiz", 'Como se diz "Posso fazer uma concessão a vocês"?', "Я могу пойти вам навстречу.", ["Я могу пойти вас навстречу.", "Я могу пойти для вас навстречу.", "Я могу пойти вам навстречу."]),
+        ex("audio", "Escute e transcreva:", "для нас особенно важны сроки", audio_text="Для нас особенно важны сроки."),
+    ],
+    # Módulo 26 — Russo para Tecnologia
+    "vocabulario-de-programacao-russo": [
+        ex("text", 'Complete: "Значение хранится в ___." (переменная; o valor fica guardado na...)', "переменной"),
+        ex("text", 'Complete: "Мой проект использует чужую ___." (библиотека)', "библиотеку"),
+        ex("quiz", 'Qual frase significa "Eu executo o programa todos os dias"?', "Я каждый день запускаю программу.", ["Я каждый день запускаю программу.", "Я каждый день запущу программу.", "Я каждый день запускаю программа."]),
+        ex("audio", "Escute e transcreva:", "в этой функции есть ошибка", audio_text="В этой функции есть ошибка."),
+    ],
+    "git-e-github-russo": [
+        ex("text", 'Complete: "Переключись на другую ___." (ветка)', "ветку"),
+        ex("text", 'Complete: "Скачай свежий код из ___." (репозиторий)', "репозитория"),
+        ex("quiz", 'Como se diz "Enviei o commit ao repositório"?', "Я отправил коммит в репозиторий.", ["Я отправил коммит в репозитории.", "Я отправил коммит в репозиторий.", "Я отправил коммит в репозитория."]),
+        ex("speak", "Repita em voz alta:", "слияние веток прошло без конфликтов", audio_text="Слияние веток прошло без конфликтов."),
+    ],
+    "documentacao-tecnica-russo": [
+        ex("text", 'Complete: "Прочитайте инструкцию по ___." (настройка = configuração)', "настройке"),
+        ex("text", 'Complete: "Пожалуйста, строго следуйте ___." (это руководство = este guia)', "этому руководству"),
+        ex("quiz", 'Numa documentação (tratamento вы), como se escreve "Configure o programa"?', "Настройте программу.", ["Настройте программа.", "Настроите программу.", "Настройте программу."]),
+        ex("audio", "Escute e transcreva:", "перед использованием прочитайте документацию", audio_text="Перед использованием прочитайте документацию."),
+    ],
+    "debugging-russo": [
+        ex("text", 'Complete: "Сервер упал из-за ___ в коде." (ошибка)', "ошибки"),
+        ex("text", 'Complete: "Мы всё ещё ищем причину ___." (эта проблема)', "этой проблемы"),
+        ex("quiz", 'Como se diz "Já corrigi este bug" (está resolvido)?', "Я уже исправил этот баг.", ["Я уже исправил этот баг.", "Я уже исправлю этот баг.", "Я уже исправил этого бага."]),
+        ex("speak", "Repita em voz alta:", "я не могу воспроизвести этот сбой", audio_text="Я не могу воспроизвести этот сбой."),
+    ],
+    "conversas-tecnicas": [
+        ex("text", 'Complete: "___ нужно обновить сервер." (наша команда)', "нашей команде"),
+        ex("text", 'Complete: "Какая база данных у ___?" (этот сервис; база данных = banco de dados)', "этого сервиса"),
+        ex("quiz", 'Como perguntar formalmente (вы) "Como você implementou isso?"', "Как вы это реализовали?", ["Как вы это реализовал?", "Как вы это реализовали?", "Как вы это реализовала?"]),
+        ex("audio", "Escute e transcreva:", "почему сервер снова не отвечает", audio_text="Почему сервер снова не отвечает?"),
+    ],
+    # Módulo 27 — Treino de Fluência
+    "pensando-em-russo": [
+        ex("text", 'Complete: "Мне ___ новая клавиатура." (нужен, na forma correta)', "нужна"),
+        ex("text", 'Complete: "Я беру ___ и иду на кухню." (моя чашка)', "мою чашку"),
+        ex("quiz", "Qual frase narra uma ação que você está fazendo agora?", "Я закрываю окно.", ["Я закрою окно.", "Я закрыл окно.", "Я закрываю окно."]),
+        ex("speak", "Repita em voz alta:", "мне срочно нужен мой телефон", audio_text="Мне срочно нужен мой телефон."),
+    ],
+    "evitando-traducao-mental-russo": [
+        ex("text", 'Complete: "Сегодня у меня нет ___." (свободное время)', "свободного времени"),
+        ex("text", 'Complete: "Мне очень ___ эти фильмы." (нравиться, presente)', "нравятся"),
+        ex("quiz", 'Como se diz "Eu gosto de ler"?', "Мне нравится читать.", ["Мне нравится читать.", "Я нравится читать.", "Мне нравятся читать."]),
+        ex("audio", "Escute e transcreva:", "у него есть хорошая идея", audio_text="У него есть хорошая идея."),
+    ],
+    "parafrase-russo": [
+        ex("text", 'Complete: "Иначе ___, у нас нет времени." (говорить; "dito de outro modo")', "говоря"),
+        ex("text", 'Paráfrase de "Я устал": "У меня совсем нет ___." (сила, no plural)', "сил"),
+        ex("quiz", 'Qual é uma paráfrase de "Я забыл это слово"?', "Это слово вылетело у меня из головы.", ["Это слово я хорошо помню.", "Это слово вылетело у меня из головы.", "Это слово мне очень нравится."]),
+        ex("speak", "Repita em voz alta:", "другими словами мне нужен отдых", audio_text="Другими словами, мне нужен отдых."),
+    ],
+    "circunlocucao-russo": [
+        ex("text", 'Complete: "Врач — это человек, ___ лечит людей." (который)', "который"),
+        ex("text", 'Complete: "Стул — это предмет, на ___ сидят." (который)', "котором"),
+        ex("quiz", 'Qual descrição indica "холодильник" sem dizer a palavra?', "Шкаф, в котором продукты хранят в холоде.", ["Вещь, которой режут хлеб.", "Место, где лечат людей.", "Шкаф, в котором продукты хранят в холоде."]),
+        ex("speak", "Repita em voz alta:", "это вещь которой открывают дверь", audio_text="Это вещь, которой открывают дверь."),
+    ],
+    "recall-de-vocabulario-russo": [
+        ex("text", 'Complete: "Вчера я выучил десять новых ___." (слово)', "слов"),
+        ex("text", "Teste-se: escreva o nominativo plural de 'человек'.", "люди"),
+        ex("quiz", "Teste-se: qual é o nominativo plural de 'ребёнок'?", "дети", ["ребёнки", "дети", "детя"]),
+        ex("audio", "Escute e transcreva:", "я повторяю новые слова через несколько дней", audio_text="Я повторяю новые слова через несколько дней."),
+    ],
+    # Módulo 28 — Domínio C1
+    "entendendo-nuance-russo": [
+        ex("text", 'Complete: "Я терпеть не ___ опоздания." (мочь; "não suporto atrasos")', "могу"),
+        ex("text", 'Complete: "Вчерашний спектакль мне не очень ___." (понравиться, passado)', "понравился"),
+        ex("quiz", "Qual avaliação é a mais contida?", "Неплохо.", ["Неплохо.", "Замечательно!", "Великолепно!"]),
+        ex("speak", "Repita em voz alta:", "это было не просто хорошо а великолепно", audio_text="Это было не просто хорошо, а великолепно."),
+    ],
+    "humor-e-sarcasmo-russo": [
+        ex("text", 'Complete: "Только этого не ___!" (хватать, passado)', "хватало"),
+        ex("text", 'Complete com ironia, falando com um homem: "Ну спасибо, ты очень ___!" (помочь, passado)', "помог"),
+        ex("quiz", "Seu voo é cancelado e alguém diz 'Прекрасно, просто прекрасно!'. O sentido é:", "irritação em tom irônico", ["alegria sincera", "um convite para viajar", "irritação em tom irônico"]),
+        ex("audio", "Escute e transcreva:", "ага конечно я так и поверил", audio_text="Ага, конечно, я так и поверил."),
+    ],
+    "linguagem-idiomatica-russo": [
+        ex("text", 'Complete: "Лучше держать язык за ___." (зубы)', "зубами"),
+        ex("text", 'Complete: "Кто заварил эту ___?" (каша)', "кашу"),
+        ex("quiz", "'От офиса до метро рукой подать' significa:", "o metrô fica muito perto do escritório", ["é preciso acenar para chegar ao metrô", "o metrô fica muito perto do escritório", "o metrô fica longe do escritório"]),
+        ex("audio", "Escute e transcreva:", "сам заварил кашу сам и расхлёбывай", audio_text="Сам заварил кашу, сам и расхлёбывай."),
+    ],
+    "registros-diferentes-russo": [
+        ex("text", 'Complete: "Не могли бы вы ___ мне этот документ?" (отправлять ou отправить; um único envio)', "отправить"),
+        ex("text", 'Complete no registro informal: "Можно ___ попросить об одной вещи?" (ты)', "тебя"),
+        ex("quiz", "Qual pedido é adequado para um diretor que você mal conhece?", "Не могли бы вы мне помочь?", ["Не могли бы вы мне помочь?", "Эй, помоги!", "Слушай, помоги мне."]),
+        ex("speak", "Repita em voz alta:", "будьте добры повторите ваш вопрос", audio_text="Будьте добры, повторите ваш вопрос."),
+    ],
+    "comunicacao-precisa-russo": [
+        ex("text", 'Complete: "Пришлите отчёт до ___." (пятница)', "пятницы"),
+        ex("text", 'Complete: "Уточните, пожалуйста, ___." (точная сумма)', "точную сумму"),
+        ex("quiz", 'Como dizer com precisão "até sexta-feira, inclusive"?', "До пятницы включительно.", ["После пятницы.", "Где-то в пятницу.", "До пятницы включительно."]),
+        ex("audio", "Escute e transcreva:", "если я правильно понял встреча переносится на понедельник", audio_text="Если я правильно понял, встреча переносится на понедельник."),
+    ],
+    # Módulo 29 — Imersão Final
+    "ler-livros-em-russo": [
+        ex("text", 'Complete: "Вчера я наконец ___ эту книгу до конца." (читать ou прочитать, passado)', "прочитал"),
+        ex("text", 'Complete: "Попробуй угадать значение по ___." (контекст)', "контексту"),
+        ex("quiz", 'Como se diz "Passei a noite toda lendo" (sem dizer se terminou o livro)?', "Я весь вечер читал книгу.", ["Я весь вечер прочитал книгу.", "Я весь вечер читал книгу.", "Я весь вечер прочитаю книгу."]),
+        ex("speak", "Repita em voz alta:", "незнакомые слова я сначала пытаюсь угадать", audio_text="Незнакомые слова я сначала пытаюсь угадать."),
+    ],
+    "filmes-sem-legenda-russo": [
+        ex("text", 'Complete: "Теперь я смотрю фильмы без ___." (русские субтитры)', "русских субтитров"),
+        ex("text", 'Complete: "Если не поймёшь, ___ эту сцену ещё раз." (пересмотреть, imperativo de ты)', "пересмотри"),
+        ex("quiz", 'Como se diz "Amanhã vou ver o episódio inteiro"?', "Завтра я посмотрю всю серию.", ["Завтра я посмотрю всю серию.", "Завтра я буду посмотреть всю серию.", "Завтра я посмотрел всю серию."]),
+        ex("audio", "Escute e transcreva:", "сначала я смотрел этот сериал с субтитрами", audio_text="Сначала я смотрел этот сериал с субтитрами."),
+    ],
+    "podcasts-em-russo": [
+        ex("text", 'Complete: "Я слушаю подкасты по дороге на ___." (работа)', "работу"),
+        ex("text", 'Complete: "Подкасты можно слушать во время ___." (прогулка = caminhada)', "прогулки"),
+        ex("quiz", 'Como pedir a um amigo "Depois de ouvir, reconte o episódio"?', "Послушай и перескажи выпуск.", ["Послушай и пересказываешь выпуск.", "Послушай и перескажу выпуск.", "Послушай и перескажи выпуск."]),
+        ex("audio", "Escute e transcreva:", "мне удобно слушать подкасты во время тренировки", audio_text="Мне удобно слушать подкасты во время тренировки."),
+    ],
+    "escrever-e-falar-todos-os-dias": [
+        ex("text", 'Complete: "Каждое утро я ___ в семь часов." (вставать ou встать, presente)', "встаю"),
+        ex("text", 'Complete (fala um homem): "Сегодня я ___ в шесть, но ещё час лежал в постели." (проснуться)', "проснулся"),
+        ex("quiz", 'Como se diz "Todo dia escrevo no diário"?', "Каждый день я пишу в дневнике.", ["Каждый день я напишу в дневнике.", "Каждый день я пишу в дневнике.", "Каждый день я пишу в дневнику."]),
+        ex("speak", "Repita em voz alta:", "вечером я записываю всё что сделал за день", audio_text="Вечером я записываю всё, что сделал за день."),
+    ],
+    "pensar-em-russo-imersao": [
+        ex("text", 'Complete: "Вчера мне ___ странный сон." (присниться)', "приснился"),
+        ex("text", 'Complete: "Я веду дневник на русском ___." (язык)', "языке"),
+        ex("quiz", 'Complete: "Я уже пять лет учу ___."', "русский язык", ["русский язык", "по-русски", "на русском"]),
+        ex("audio", "Escute e transcreva:", "иногда мне даже снятся сны на русском", audio_text="Иногда мне даже снятся сны на русском."),
+    ],
+}
+
+ADVANCED_LESSON_EXTRAS = {
+    "relativas-em-todos-os-casos": """## Aprofundando
+
+Para escolher a forma de **который**, olhe para dois lugares: o gênero e o número vêm do substantivo antes da vírgula; o caso vem da função dentro da oração relativa. A preposição nunca fica no fim: ela vai junto do pronome. No neutro usa-se которое, e no plural, которые, которых, которым, которыми.
+
+- Это письмо, которое я получил вчера. (Esta é a carta que recebi ontem.)
+- Город, в котором я живу, очень старый. (A cidade em que moro é muito antiga.)
+- Друзья, которым я пишу, живут в России. (Os amigos a quem escrevo moram na Rússia.)
+
+**Erro comum:** "Девушка, который я знаю" está errado; o certo é "Девушка, которую я знаю", porque o antecedente é feminino e, na relativa, é objeto direto (Acusativo).""",
+    "participios-em-casos": """## Aprofundando
+
+Uma boa estratégia é desfazer o particípio numa oração com **который**: o gênero e o número continuam iguais, mas o caso muda. Em "человека, читающего книгу", o particípio está no Acusativo como человека; já em "человек, который читает книгу", который está no Nominativo, porque é sujeito da própria oração. O objeto do particípio mantém o caso que o verbo pede.
+
+- Я помогаю студенту, читающему эту статью. (Ajudo o estudante que está lendo este artigo.)
+- Мы говорим о девушке, читающей письмо. (Falamos da moça que está lendo a carta.)
+
+**Erro comum:** "Я говорю с человеком, читающий книгу" está errado; o certo é "с человеком, читающим книгу", pois o particípio acompanha o Instrumental de человеком.""",
+    "frases-com-varias-oracoes": """## Aprofundando
+
+Em russo, a oração introduzida por **что** vem sempre separada por vírgula, e o tempo verbal dentro dela é o da fala original: não há "concordância de tempos" como em português. Se a pessoa disse "trabalho", o presente se mantém mesmo depois de um verbo no passado.
+
+- Она сказала, что работает в банке. (Ela disse que trabalhava no banco.)
+- Я знал, что он живёт в Москве. (Eu sabia que ele morava em Moscou.)
+- Он думает, что я занят, хотя я свободен. (Ele acha que estou ocupado, embora eu esteja livre.)
+
+**Erro comum:** "Она сказала, что работала в банке" para dizer "disse que trabalhava (naquele momento)". O certo é "что работает": o passado indicaria um trabalho anterior à fala.""",
+    "conjuncoes-complexas": """## Aprofundando
+
+**Чтобы** muda de construção conforme o sujeito: com o mesmo sujeito, usa-se o infinitivo; com sujeitos diferentes, o verbo vai para o passado, mesmo falando do futuro. Já com **если** e **когда**, um fato futuro pede verbo no futuro nas duas orações.
+
+- Я звоню, чтобы пригласить тебя. (Ligo para convidar você.)
+- Я звоню, чтобы ты не забыл о встрече. (Ligo para que você não esqueça o encontro.)
+- Когда я приду домой, я позвоню. (Quando eu chegar em casa, ligarei.)
+
+**Erro comum:** "Я хочу, чтобы ты позвонишь" está errado; o certo é "чтобы ты позвонил", porque depois de чтобы com outro sujeito o verbo fica no passado.""",
+    "frase-motivo-completa": """## Aprofundando
+
+A peça **о том, что** funciona como uma ponte: a preposição pede um caso, e **то** recebe esse caso, enquanto **что** tem sua própria função na oração seguinte. Mudando o verbo ou a preposição, muda a forma de то, mas a estrutura continua igual.
+
+- Я думаю о том, что ты сказал. (Penso no que você disse.)
+- Я начну с того, что произошло утром. (Começarei pelo que aconteceu de manhã.)
+- Она хотела бы поговорить с ним. (Ela gostaria de conversar com ele.)
+
+Repare em хотел бы / хотела бы / хотели бы: o verbo concorda com o sujeito.
+
+**Erro comum:** "поговорить о что произошло" está errado; o certo é "о том, что произошло", pois a preposição precisa de то no Preposicional.""",
+    "relatando-acontecimentos": """## Aprofundando
+
+Para contar quem fez algo sem nomear a pessoa, o russo usa o verbo na **3ª pessoa do plural sem sujeito**: мне позвонили = "me ligaram". Atenção à regência: позвонить pede Dativo, e não Acusativo. Já **всё**, depois de о, vira обо всём, e a relativa que o acompanha usa что.
+
+- Мне сказали, что магазин закрыт. (Disseram-me que a loja está fechada.)
+- Ей позвонили вечером. (Ligaram para ela à noite.)
+- Я помню всё, что случилось. (Lembro tudo o que aconteceu.)
+
+**Erro comum:** "Меня позвонили" está errado; o certo é "Мне позвонили", porque quem recebe a ligação fica no Dativo.""",
+    "processo-vs-resultado": """## Aprofundando
+
+Uma pista prática está nas expressões de tempo. A duração no Acusativo sem preposição (два часа, весь день) pede o imperfectivo; já **за** + Acusativo mede o prazo em que o resultado foi alcançado e pede o perfectivo.
+
+- Она писала статью весь день. (Ela passou o dia inteiro escrevendo o artigo.)
+- Она написала статью за один день. (Ela escreveu o artigo em um dia.)
+- Я долго читал эту книгу и наконец прочитал её. (Li esse livro por muito tempo e finalmente o terminei.)
+
+**Erro comum:** "Он прочитал книгу два часа" para "leu o livro em duas horas". O certo é "прочитал книгу за два часа"; sem за, a duração combina com читал.""",
+    "repeticao-vs-uma-vez": """## Aprofundando
+
+A repetição também aparece no presente e no futuro. O presente russo é sempre imperfectivo; no futuro, o imperfectivo composto (буду + infinitivo) descreve hábitos, e o futuro perfectivo, uma ação única.
+
+- Каждый вечер он читает газету. (Toda noite ele lê o jornal.)
+- Я буду звонить тебе каждый день. (Vou ligar para você todo dia.)
+- Завтра я позвоню тебе. (Amanhã eu ligo para você.)
+
+Palavras como **каждый день** funcionam como часто: indicam repetição.
+
+**Erro comum:** "Я позвоню тебе каждый день" para um hábito futuro. O certo é "Я буду звонить тебе каждый день", pois o perfectivo позвоню apresenta uma única ligação.""",
+    "prefixos-e-nuance": """## Aprofundando
+
+O mesmo prefixo pede preposições previsíveis: **в-** combina com в + Acusativo (para dentro); **вы-**, com из + Genitivo (de dentro); **пере-**, com через + Acusativo ou só o Acusativo; **у-** e **при-** indicam partida e chegada. O passado de идти nos compostos é -шёл, -шла, -шли.
+
+- Она вошла в комнату. (Ela entrou no quarto.)
+- Мы перешли через улицу. (Atravessamos a rua.)
+- Он уже ушёл с работы. (Ele já saiu do trabalho.)
+
+**Erro comum:** "Он вышел из дом" está errado; o certo é "вышел из дома", porque из sempre pede o Genitivo.""",
+    "aspecto-na-conversa": """## Aprofundando
+
+Nos pedidos, o perfectivo pede um resultado concreto; o imperativo imperfectivo aparece em convites e em "pode ir fazendo". Já a proibição geral usa **не** + imperfectivo.
+
+- Откройте окно, пожалуйста. (Abra a janela, por favor.)
+- Заходите, садитесь! (Entrem, sentem-se!)
+- Не звони мне так поздно. (Não me ligue tão tarde.)
+
+Nas perguntas sobre experiência (когда-нибудь), o imperfectivo pergunta se aquilo já aconteceu alguma vez, sem cobrar um resultado.
+
+**Erro comum:** "Не позвони мне так поздно" está errado como proibição; o certo é "Не звони мне так поздно", porque a negação de um pedido normalmente usa o imperfectivo.""",
+    "aspecto-em-relatos": """## Aprofundando
+
+Duas ações imperfectivas com **пока** correm em paralelo; duas perfectivas em série acontecem uma depois da outra. Trocar o aspecto, portanto, muda a cronologia da história.
+
+- Пока я читал, она писала письмо. (Enquanto eu lia, ela escrevia uma carta.)
+- Я прочитал письмо и позвонил другу. (Li a carta e depois liguei para o amigo.)
+- Мы просидели там всю ночь. (Ficamos sentados lá a noite inteira.)
+
+O prefixo **про-** com uma duração (весь день, два часа) indica que o período foi todo preenchido.
+
+**Erro comum:** "Мы говорили о фильме, и вдруг звонил телефон" está errado; o certo é "вдруг зазвонил телефон", pois o evento repentino pede perfectivo (зазвонить = começar a tocar).""",
+    "registro-formal-russo": """## Aprofundando
+
+Ao se dirigir formalmente a um adulto, o russo usa **nome + patronímico** e o verbo no plural com вы, mesmo para uma só pessoa. Em cartas, Вы pode aparecer com maiúscula como sinal de respeito. O adjetivo da saudação concorda com o destinatário: уважаемый, уважаемая, уважаемые.
+
+- Уважаемая Анна Петровна! (Prezada Anna Petrovna!)
+- Уважаемые коллеги! (Prezados colegas!)
+- Благодарю вас за помощь. (Agradeço-lhe a ajuda.)
+
+Repare: благодарить pede Acusativo da pessoa e **за** + Acusativo do motivo.
+
+**Erro comum:** "Благодарю вам" está errado; o certo é "Благодарю вас", porque благодарить rege Acusativo, ao contrário do português "agradecer a alguém".""",
+    "registro-informal-russo": """## Aprofundando
+
+A informalidade aparece também nas respostas curtas e nas formas de nome: entre amigos, Александр vira Саша, e Мария vira Маша. Com **ты**, o presente termina em -шь e o imperativo não leva -те.
+
+- Как жизнь? — Нормально. (Como vai a vida? — Normal.)
+- Саша, ты где? (Sacha, cadê você?)
+- Извини, я опоздал. (Desculpa, me atrasei.)
+
+Para duas ou mais pessoas, mesmo amigas, usa-se вы e o plural: извините, приходите.
+
+**Erro comum:** "Привет, как вы поживаете?" a um amigo próximo soa distante; o natural é "Привет, как ты?", porque привет já estabelece a relação de ты.""",
+    "escrito-vs-falado": """## Aprofundando
+
+Depois de **кажется** e **казаться**, a qualidade vai para o Instrumental e concorda em gênero e número com o sujeito: умным, умной, умными. Quem tem a impressão fica no Dativo. Na conversa, é mais comum ouvir a oração com "кажется, что" ou só "кажется" entre vírgulas.
+
+- Она кажется мне умной. (Ela me parece inteligente.)
+- Они кажутся усталыми. (Eles parecem cansados.)
+- Кажется, он уже ушёл. (Parece que ele já foi embora.)
+
+**Erro comum:** "Она кажется умная" numa redação formal; o certo é "кажется умной", pois o verbo de ligação казаться pede Instrumental.""",
+    "estilo-e-naturalidade": """## Aprofundando
+
+Os blocos de abertura ficam separados por vírgula (exceto **на самом деле**, que normalmente não leva vírgula) e não mudam de forma, seja quem for o falante. Já **согласен** concorda com o sujeito: согласен, согласна, согласны. Para dizer com o que se concorda, usa-se **с** + Instrumental.
+
+- Честно говоря, она не согласна с нами. (Sinceramente, ela não concorda conosco.)
+- На самом деле мы согласны. (Na verdade, concordamos.)
+- Я хочу сказать, что это не так. (Quero dizer que não é assim.)
+
+**Erro comum:** "Я есть согласен" (cópia de "estou de acordo") está errado; o certo é "Я согласен", porque o russo não usa o verbo ser no presente.""",
+    "polidez-avancada": """## Aprofundando
+
+Depois de **Не могли бы вы** vem o infinitivo, e o aspecto segue o sentido: perfectivo para um favor pontual, imperfectivo para pedir que algo seja feito continuamente. O pedido é uma pergunta negativa, o que o torna mais suave que o imperativo.
+
+- Не могли бы вы помочь мне? (O senhor poderia me ajudar?)
+- Не могли бы вы говорить медленнее? (Poderia falar mais devagar?)
+- Будьте добры, повторите ваш вопрос. (Por favor, repita a sua pergunta.)
+
+**Erro comum:** "Не могли бы вы помочь меня?" está errado; o certo é "помочь мне", porque помогать e помочь pedem Dativo.""",
+    "debates-russo": """## Aprofundando
+
+**Согласен** e **прав** são formas curtas e concordam com o sujeito: согласен, согласна, согласны; прав, права́, правы. Para discordar com elegância, reconheça primeiro o argumento e use **однако** ou **но**. A enumeração segue com во-вторых e в-третьих, sempre com hífen.
+
+- Мы согласны с вами, но это дорого. (Concordamos com o senhor, mas é caro.)
+- Анна, вы правы, однако есть проблема. (Anna, a senhora tem razão, no entanto há um problema.)
+- Во-вторых, это долго. (Em segundo lugar, demora.)
+
+**Erro comum:** "Я согласен с вы" está errado; o certo é "с вами", porque с no sentido de "com" pede Instrumental.""",
+    "opinioes-sutis-russo": """## Aprofundando
+
+Em **мне кажется**, só muda o Dativo conforme quem tem a impressão: тебе, ему, ей, нам, вам, им. O verbo fica na 3ª pessoa do singular quando vem seguido de что; no passado, usa-se казалось.
+
+- Нам кажется, что вы правы. (Parece-nos que o senhor tem razão.)
+- Ей казалось, что это просто. (Parecia-lhe que isso era fácil.)
+- Возможно, мы не совсем правы. (Talvez não tenhamos toda a razão.)
+
+Repare que o russo mantém o presente (просто, sem verbo) mesmo depois de казалось.
+
+**Erro comum:** "Я кажется, что это сложно" está errado; o certo é "Мне кажется", porque quem percebe vai para o Dativo.""",
+    "hipoteses": """## Aprofundando
+
+No condicional, **бы** não muda nunca, e o verbo concorda no passado em gênero e número. A partícula pode vir depois do verbo ou logo após a palavra destacada. Com если бы, as duas orações levam бы, e o contexto diz se a hipótese é presente ou passada.
+
+- Если бы у меня было время, я бы позвонил. (Se eu tivesse tempo, ligaria.)
+- На вашем месте я бы согласился. (No seu lugar, eu aceitaria.)
+- Мы бы поехали в Россию. (Nós iríamos à Rússia.)
+
+**Erro comum:** "Если бы я буду богатым" está errado; o certo é "Если бы я был богатым", pois бы combina com o passado, nunca com o futuro.""",
+    "persuadindo-russo": """## Aprofundando
+
+Para convidar várias pessoas, ou tratar alguém por вы, o imperativo ganha **-те**: подумайте, попробуйте. O futuro perfectivo de пожалеть acompanha o sujeito: пожалеешь (ты), пожалеете (вы). O benefício pode vir com **для** + Genitivo ou, com выгодно e полезно, também no Dativo.
+
+- Подумайте о нашем предложении. (Pensem na nossa proposta.)
+- Это полезно для вашего здоровья. (Isso faz bem à sua saúde.)
+- Вам это будет выгодно. (Isso será vantajoso para o senhor.)
+
+**Erro comum:** "Подумай об это" está errado; o certo é "об этом", porque о/об com o sentido de "sobre" pede o Preposicional.""",
+    "conversa-natural-russo": """## Aprofundando
+
+A entonação decide muito: **Правда?** pede confirmação, e **Правда.** concorda ("é verdade"). Atenção também ao acento: здо́рово é "legal", enquanto здоро́во é um "e aí" bem informal. **Кстати** abre um assunto ligado ao anterior.
+
+- — Он уже в Москве. — Правда? Здорово! (— Ele já está em Moscou. — Sério? Que legal!)
+- Кстати, ты читал эту книгу? (Aliás, você leu esse livro?)
+- Ну и что? Это не проблема. (E daí? Isso não é problema.)
+
+**Erro comum:** responder "Понятно!" a uma ótima notícia soa frio; o natural é "Здорово!", porque понятно só registra que você entendeu.""",
+    "entendendo-fala-nativa": """## Aprofundando
+
+Na fala rápida, palavras muito usadas encolhem: **здравствуйте** soa "здрасьте", **сколько** pode virar "скока" e **вообще**, "ваще". Reconheça essas formas ao ouvir, mas escreva sempre a forma completa fora de mensagens descontraídas. As vogais átonas também mudam: о sem acento soa como а.
+
+- Здрасьте, а сколько сейчас времени? (Oi, que horas são?)
+- Я вообще ничего не понял. (Não entendi absolutamente nada.)
+- Повторите, пожалуйста, помедленнее. (Repita um pouco mais devagar, por favor.)
+
+**Erro comum:** escrever "харашо" porque se ouve assim; o certo é "хорошо", pois a redução das vogais átonas não altera a ortografia.""",
+    "noticias-e-artigos": """## Aprofundando
+
+Nas manchetes, **о** vira **об** antes de а, и, о, у, э (об экономике, mas о ёлке), e os meses no sentido de "em" vão para o Preposicional. Para atribuir a informação, use сообщает ou заявил, concordando com o sujeito: правительство é neutro, por isso o passado é сообщило.
+
+- Правительство сообщило о выборах. (O governo informou sobre as eleições.)
+- В газете пишут об экономике. (No jornal escrevem sobre a economia.)
+- Выборы прошли в апреле. (As eleições aconteceram em abril.)
+
+**Erro comum:** "Правительство сообщил" está errado; o certo é "Правительство сообщило", porque a palavra termina em -о e é neutra.""",
+    "literatura-russo": """## Aprofundando
+
+O gerúndio não declina e só funciona quando tem o **mesmo sujeito** do verbo principal. O imperfectivo (-я/-а) indica ação simultânea; o perfectivo (-в), ação anterior. O particípio, ao contrário, declina e concorda com o substantivo.
+
+- Читая письмо, она думала о нём. (Lendo a carta, ela pensava nele.)
+- Написав письмо, он пошёл домой. (Tendo escrito a carta, ele foi para casa.)
+- Я знаю поэта, читающего свои стихи. (Conheço o poeta que está lendo os seus versos.)
+
+**Erro comum:** "Читая книгу, начался дождь" está errado, pois a chuva não lê; o certo é "Когда я читал книгу, начался дождь".""",
+    "filmes-e-series": """## Aprofundando
+
+Em **мне нравится**, o verbo concorda com aquilo de que se gosta: нравится для o singular, нравятся para o plural; no passado, понравился, понравилась, понравилось, понравились. O perfectivo понравиться expressa a impressão que algo deixou.
+
+- Мне нравятся эти сериалы. (Gosto dessas séries.)
+- Вам понравилась концовка? (O senhor gostou do final?)
+- Главный герой мне не понравился. (Não gostei do protagonista.)
+
+**Erro comum:** "Я нравлюсь этот фильм" está errado; o certo é "Мне нравится этот фильм", porque о filme é o sujeito e quem gosta vai para o Dativo.""",
+    "sentido-implicito-russo": """## Aprofundando
+
+**Пора** costuma vir com o Dativo de quem precisa agir e um infinitivo, em geral imperfectivo: пора идти, пора начинать. No passado, acrescenta-se было. Respostas como "Посмотрим" ou "Может быть" muitas vezes adiam uma recusa sem dizê-la.
+
+- Нам пора начинать. (Está na hora de começarmos.)
+- Им было пора идти домой. (Estava na hora de eles irem para casa.)
+- — Придёшь завтра? — Посмотрим. (— Você vem amanhã? — Vamos ver.)
+
+**Erro comum:** "Я пора идти" está errado; o certo é "Мне пора идти", porque a pessoa vai para o Dativo nessa construção impessoal.""",
+    "emails-formais-russo": """## Aprofundando
+
+A forma **благодарен** concorda com quem escreve: благодарен, благодарна, благодарны. Depois de за, o motivo vai para o Acusativo. O corpo do e-mail começa com letra maiúscula quando a saudação termina em exclamação.
+
+- Мы будем благодарны за вашу помощь. (Ficaremos gratos pela sua ajuda.)
+- Я пишу, чтобы узнать о вакансии. (Escrevo para saber sobre a vaga.)
+- Спасибо за ваше письмо. (Obrigado pela sua carta.)
+
+Note que узнать о pede Preposicional.
+
+**Erro comum:** "Буду благодарен за быстрому ответу" está errado; o certo é "за быстрый ответ", pois за de agradecimento rege Acusativo.""",
+    "textos-narrativos": """## Aprofundando
+
+O passado russo concorda em gênero e número, e **идти** e seus derivados têm formas irregulares: шёл, шла, шли; пошёл, пошла, пошли. Numa narrativa, as palavras **сначала**, **потом** e **наконец** reforçam a sequência de perfectivos.
+
+- Сначала она прочитала письмо, потом позвонила брату. (Primeiro leu a carta, depois ligou para o irmão.)
+- Мы долго шли и наконец пришли домой. (Andamos muito e finalmente chegamos em casa.)
+- Дети сидели дома и читали. (As crianças estavam em casa lendo.)
+
+**Erro comum:** "Она пошёл на работу" está errado; o certo é "Она пошла на работу", pois o verbo no passado concorda com o sujeito.""",
+    "relatos-com-casos": """## Aprofundando
+
+Preste atenção ao **plural**: no Dativo, as terminações são -ам/-ям; no Preposicional, -ах/-ях. Em cadeias como "причина решения директора", cada substantivo que explica o anterior vai para o Genitivo.
+
+- Я рассказал друзьям о новых фильмах. (Contei aos amigos sobre os filmes novos.)
+- Она объяснила студентам тему урока. (Ela explicou aos alunos o tema da aula.)
+- Мы знаем причину решения директора. (Sabemos o motivo da decisão do diretor.)
+
+**Erro comum:** "Он объяснил меня причину" está errado; o certo é "Он объяснил мне причину", porque a pessoa que recebe a explicação fica no Dativo e a coisa explicada, no Acusativo.""",
+    "edicao-e-estilo": """## Aprofundando
+
+Na revisão, elimine repetições: quando duas orações têm o mesmo sujeito, o segundo pronome pode sumir depois de **и**. Confira também a regência: звонить e помогать pedem Dativo; благодарить, Acusativo. O possessivo **свой** evita ambiguidade quando o dono é o próprio sujeito.
+
+- Он прочитал своё письмо и позвонил брату. (Ele leu a própria carta e ligou para o irmão.)
+- Она помогла другу и пошла домой. (Ela ajudou o amigo e foi para casa.)
+
+Compare: "его письмо" indicaria a carta de outra pessoa.
+
+**Erro comum:** "Я помог друга" está errado; o certo é "Я помог другу", pois помочь rege Dativo, diferente de "ajudar" em português.""",
+    "escrita-academica-russo": """## Aprofundando
+
+A passiva com **-ся** concorda com o sujeito paciente, que fica no Nominativo: рассматривается (singular), рассматриваются (plural). Já **следует** e **можно** são impessoais e vêm com infinitivo, em geral perfectivo quando se trata de um resultado.
+
+- В работе рассматриваются проблемы экономики. (No trabalho são examinados os problemas da economia.)
+- Следует сделать вывод. (Deve-se tirar uma conclusão.)
+- По мнению учёных, это важно. (Na opinião dos cientistas, isso é importante.)
+
+**Erro comum:** "В статье рассматривается вопросы" está errado; o certo é "рассматриваются вопросы", porque o sujeito é plural.""",
+    "entrevistas-de-emprego-russo": """## Aprofundando
+
+Depois de números, "ano" muda de forma: **один год**, **два, три, четыре года**, **пять лет** (também de onze a catorze: **двенадцать лет**). O cargo que você ocupa ou quer ocupar vai para o **Instrumental**, sem preposição. Já em "меня интересует", o verbo concorda com aquilo que desperta o interesse.
+
+- Я работаю **программистом**. — Trabalho como programador.
+- Я хочу стать **руководителем**. — Quero me tornar líder.
+- Меня интересуют **ваши задачи**. — Tenho interesse nas suas tarefas.
+
+**Erro comum:** "Мой опыт — пять года" está errado; o certo é "Мой опыт — пять лет", porque a partir de cinco usa-se o Genitivo plural, e "год" usa a forma "лет".""",
+    "reunioes-russo": """## Aprofundando
+
+Com **давайте**, o mais comum é o futuro perfectivo na 1ª pessoa do plural (**обсудим**, **решим**), pois se propõe uma ação com resultado. Repare também na regência: **обсудить** pede objeto direto, enquanto **поговорить** pede **о** + Preposicional. A ideia é parecida, mas a construção muda.
+
+- Давайте обсудим **план**. — Vamos discutir o plano.
+- Давайте поговорим **о плане**. — Vamos falar sobre o plano.
+- Давайте решим **этот вопрос** сегодня. — Vamos resolver esta questão hoje.
+
+**Erro comum:** "обсудить о плане" é errado; o certo é "обсудить план". O verbo "обсуждать/обсудить" não aceita a preposição "о", ao contrário de "говорить".""",
+    "emails-profissionais-russo": """## Aprofundando
+
+Um e-mail formal costuma abrir com **Уважаемый** + nome e patronímico e fechar com **С уважением**. Para pedir algo com polidez, use **Прошу вас** + infinitivo. Para anunciar um anexo, além de "во вложении", é muito comum **Прикрепляю** + Acusativo.
+
+- **Прошу вас** ответить до пятницы. — Peço que responda até sexta.
+- **Прикрепляю** договор. — Anexo o contrato.
+- **С уважением**, Иван. — Atenciosamente, Ivan.
+
+**Erro comum:** "Спасибо за вашего внимания" está errado; o certo é "Спасибо за ваше внимание", porque "за", ao agradecer, pede o Acusativo. O Genitivo aparece em "Жду вашего ответа" por causa do verbo "ждать".""",
+    "feedback-russo": """## Aprofundando
+
+Um bom feedback em russo costuma suavizar a crítica com **Мне кажется** ou com **стоит** + infinitivo. Repare que **ценить** pede Acusativo e que **обратить внимание** pede **на** + Acusativo. Já "получается" combina com um advérbio e com a pessoa em **у** + Genitivo.
+
+- Мне кажется, текст **стоит сократить**. — Acho que vale a pena encurtar o texto.
+- Обратите внимание **на сроки**. — Prestem atenção aos prazos.
+- **У тебя** уже лучше получается. — Você já está se saindo melhor.
+
+**Erro comum:** "обратить внимание к деталям" é errado; o certo é "обратить внимание на детали". A expressão exige "на" + Acusativo, mesmo que em português digamos "atenção a".""",
+    "negociando-no-trabalho-russo": """## Aprofundando
+
+Compare duas construções úteis: **на** + Preposicional diz *em que* condições algo acontece; **согласиться на** + Acusativo diz *com o que* você concorda. Já **пойти навстречу** pode receber a pessoa beneficiada no **Dativo**.
+
+- Мы работаем **на этих условиях**. — Trabalhamos nestas condições.
+- Мы согласны **на эти условия**. — Concordamos com estas condições.
+- Банк пошёл **клиенту** навстречу. — O banco fez uma concessão ao cliente.
+
+**Erro comum:** "Я согласен с вашу цену" está errado; o certo é "Я согласен на вашу цену". Aceitar uma proposta ou um preço se diz com "на" + Acusativo, enquanto "согласен с вами" (Instrumental) significa concordar com uma pessoa.""",
+    "vocabulario-de-programacao-russo": """## Aprofundando
+
+**Переменная** é um adjetivo substantivado, por isso se declina como adjetivo: **переменная, переменную, в переменной**. Os verbos **запускать** (processo ou hábito) e **запустить** (uma execução concluída) formam um par de aspecto.
+
+- Я объявил **новую переменную**. — Declarei uma nova variável.
+- Я **запускал** тесты весь день. — Fiquei rodando testes o dia todo.
+- Я **запустил** программу, и она работает. — Executei o programa e ele está funcionando.
+
+**Erro comum:** "в переменне" está errado; o certo é "в переменной". Como a palavra segue a declinação dos adjetivos femininos, o Preposicional termina em "-ой", e não em "-е" como nos substantivos.""",
+    "git-e-github-russo": """## Aprofundando
+
+Nas operações do Git, a preposição mostra a direção. Para *enviar ao* repositório, use **в** + Acusativo; para *baixar do* repositório, **из** + Genitivo; para *mudar para* um branch, **переключиться на** + Acusativo.
+
+- Отправь изменения **в репозиторий**. — Envie as mudanças ao repositório.
+- Я скачал код **из репозитория**. — Baixei o código do repositório.
+- Переключись **на главную ветку**. — Mude para o branch principal.
+
+**Erro comum:** "отправить в репозитории" está errado quando há movimento; o certo é "отправить в репозиторий". O Preposicional "в репозитории" só indica localização: "Файл уже в репозитории" (o arquivo já está no repositório).""",
+    "documentacao-tecnica-russo": """## Aprofundando
+
+A documentação prefere o imperativo de **вы**, terminado em **-йте** ou **-ите**: **откройте, введите, сохраните**. Também usa muitos substantivos verbais em **-ние** e **-ка** depois de **по** + Dativo ou **перед** + Instrumental.
+
+- **Откройте** настройки. — Abra as configurações.
+- Руководство **по установке** лежит в архиве. — O guia de instalação está no arquivo compactado.
+- **Перед запуском** сохраните файл. — Antes de executar, salve o arquivo.
+
+**Erro comum:** "следуйте инструкции по установку" mistura os casos; o certo é "следуйте инструкции по установке". Depois de "по" com o sentido de "sobre, relativo a", usa-se o Dativo, e o verbo "следовать" também pede Dativo.""",
+    "debugging-russo": """## Aprofundando
+
+Para indicar a causa de um problema, use **из-за** + Genitivo. No par **исправлять / исправить**, o imperfectivo mostra o trabalho em andamento e o perfectivo, a correção já pronta. Depois de **не могу**, o perfectivo indica que não se consegue chegar ao resultado.
+
+- Тесты падают **из-за новой версии**. — Os testes falham por causa da nova versão.
+- Я всё утро **исправлял** этот сбой. — Passei a manhã corrigindo essa falha.
+- Наконец я его **исправил**. — Finalmente a corrigi.
+
+**Erro comum:** "из-за ошибка" está errado; o certo é "из-за ошибки". A preposição "из-за" sempre rege o Genitivo, e depois de "ш", "к", "г" escreve-se "и", nunca "ы".""",
+    "conversas-tecnicas": """## Aprofundando
+
+Em **нужно** + infinitivo, quem precisa vai para o **Dativo**: **мне, нам, команде**. Nas perguntas no passado, o verbo concorda com o sujeito: **ты реализовал** (homem), **ты реализовала** (mulher), **вы реализовали** (formal ou plural).
+
+- **Разработчику** нужно время. — O desenvolvedor precisa de tempo.
+- **Клиентам** нужно обновить приложение. — Os clientes precisam atualizar o aplicativo.
+- Как вы **решили** эту задачу? — Como o senhor resolveu essa tarefa?
+
+**Erro comum:** "Команда нужно тестировать" está errado; o certo é "Команде нужно тестировать". A construção é impessoal: não há sujeito no Nominativo, e a pessoa que tem a necessidade fica no Dativo.""",
+    "pensando-em-russo": """## Aprofundando
+
+Ao narrar em pensamento o que você está fazendo agora, use o presente **imperfectivo**. Para dizer do que precisa, lembre que **нужен, нужна, нужно, нужны** concordam com a coisa necessária, e quem precisa fica no Dativo.
+
+- Я **наливаю** чай. — Estou servindo o chá.
+- Мне **нужен** зонт. — Preciso de um guarda-chuva.
+- Мне **нужно** зеркало. — Preciso de um espelho.
+
+**Erro comum:** "Я нужна ручка" está errado para dizer "preciso de uma caneta"; o certo é "Мне нужна ручка". Em russo, a caneta é o sujeito da frase e a pessoa é apenas quem sente a necessidade, por isso vai para o Dativo.""",
+    "evitando-traducao-mental-russo": """## Aprofundando
+
+Um bloco fica mais útil quando você aprende também as suas variações. **Мне нравится** vira **нравятся** quando a coisa apreciada está no plural. E **у меня есть** vira **у меня нет** + Genitivo na negação.
+
+- Мне **нравятся** эти песни. — Gosto destas músicas.
+- У меня **нет машины**. — Não tenho carro.
+- Мне **нравится** гулять. — Gosto de passear.
+
+**Erro comum:** "У меня нет машина" está errado; o certo é "У меня нет машины". Aprenda o par inteiro como dois blocos ligados: "есть" com Nominativo e "нет" com Genitivo. Assim você não precisa pensar na regra no meio da conversa.""",
+    "parafrase-russo": """## Aprofundando
+
+Para anunciar que vai reformular, diga **иначе говоря** (dito de outro modo) ou **другими словами**. Uma boa paráfrase muitas vezes troca a estrutura inteira, e não só uma palavra: um verbo vira uma expressão, ou um adjetivo vira uma negação do contrário.
+
+- Он **богат**. → Он **не нуждается в деньгах**. — Ele não precisa de dinheiro.
+- Это **легко**. → Это **не составляет труда**. — Isso não dá trabalho.
+- Я **забыл**. → У меня **вылетело из головы**. — Me fugiu da cabeça.
+
+**Erro comum:** "другими слова" está errado; o certo é "другими словами". A expressão está no Instrumental plural, e tanto o adjetivo quanto o substantivo precisam concordar.""",
+    "circunlocucao-russo": """## Aprofundando
+
+A palavra **который** toma o gênero e o número do substantivo que retoma, mas o caso depende da função dentro da oração descritiva. Assim você monta descrições com sujeito, instrumento ou lugar.
+
+- Это человек, **который** учит детей. — É a pessoa que ensina crianças.
+- Это инструмент, **которым** режут бумагу. — É o instrumento com que se corta papel.
+- Это вещь, **на которой** спят. — É a coisa em que se dorme.
+
+**Erro comum:** "вещь, который пишут" está errado; o certo é "вещь, которой пишут". "Вещь" é feminino, e o pronome precisa ir para o Instrumental porque indica o meio com que se escreve.""",
+    "recall-de-vocabulario-russo": """## Aprofundando
+
+Teste não só a forma de dicionário, mas também as formas que costumam escapar: alguns plurais são totalmente diferentes do singular, e depois de números a partir de cinco vem o Genitivo plural.
+
+- **человек → люди** — pessoa, pessoas
+- **ребёнок → дети** — criança, crianças
+- **пять слов** — cinco palavras
+
+Monte seus cartões com uma frase curta, por exemplo: "В парке играют **дети**" (No parque brincam crianças). Assim você recorda palavra e uso ao mesmo tempo.
+
+**Erro comum:** "десять слова" está errado; o certo é "десять слов". A forma "слова" aparece como plural comum ou depois de dois, três e quatro ("три слова"), mas não depois de dez.""",
+    "entendendo-nuance-russo": """## Aprofundando
+
+Entre o elogio e a rejeição há muitos graus. **Неплохо** é um elogio contido; **замечательно** e **великолепно** são bem fortes. No lado negativo, **мне не очень нравится** é delicado, enquanto **терпеть не могу** é uma rejeição intensa.
+
+- Суп **неплохой**. — A sopa não está ruim.
+- Мне **не очень понравился** концерт. — Não gostei muito do show.
+- Я **терпеть не могу** очереди. — Não suporto filas.
+
+**Erro comum:** usar "Я люблю" para uma primeira impressão, como em "Я люблю этот фильм, который посмотрел вчера". O natural é "Мне понравился этот фильм", pois "любить" expressa um afeto duradouro, e "понравиться", uma impressão.""",
+    "humor-e-sarcasmo-russo": """## Aprofundando
+
+Algumas fórmulas russas soam irônicas em certos contextos. **Ага, конечно** expressa descrença; **Только этого не хватало!** reage a mais um problema; **Ну спасибо, помог!** reclama de uma ajuda que só atrapalhou.
+
+- **Ага, конечно**, он придёт вовремя. — Sei, claro que ele vai chegar na hora.
+- Дождь? **Только этого не хватало!** — Chuva? Era só o que faltava!
+- **Ну и погодка!** — Que tempinho, hein!
+
+**Erro comum:** responder "Пожалуйста!" (de nada) a um "Ну спасибо!" irônico. A resposta adequada é pedir desculpas, como "Извини, я не хотел", porque ali o agradecimento é na verdade uma queixa.""",
+    "linguagem-idiomatica-russo": """## Aprofundando
+
+Expressões idiomáticas têm formas preferidas. **Вешать нос** aparece sobretudo na negativa, como um consolo. **Рукой подать** costuma vir com **от... до...**. E **заварить кашу** tem um complemento famoso: quem cria a confusão que a resolva.
+
+- **Не вешайте нос**, всё получится. — Não desanimem, vai dar certo.
+- **От дома до парка** рукой подать. — De casa até o parque é um pulo.
+- Он **держал язык за зубами**. — Ele ficou de bico calado.
+
+**Erro comum:** "держать язык за зубы" está errado; o certo é "держать язык за зубами". Como se trata de posição, e não de movimento, "за" pede o Instrumental.""",
+    "registros-diferentes-russo": """## Aprofundando
+
+Um pedido muito polido usa **Не могли бы вы** + infinitivo; com amigos, diz-se **Ты не мог бы** ou simplesmente o imperativo com **пожалуйста**. Outra fórmula cortês, comum no atendimento, é **Будьте добры**.
+
+- **Не могли бы вы** подождать? — O senhor poderia esperar?
+- **Ты не мог бы** открыть окно? — Você podia abrir a janela?
+- **Подожди** минутку, пожалуйста. — Espera um minutinho, por favor.
+
+**Erro comum:** "Не мог бы вы помочь?" está errado; o certo é "Не могли бы вы помочь?". Com "вы", mesmo dirigido a uma só pessoa, o passado do verbo (usado aqui no condicional) vai para o plural.""",
+    "comunicacao-precisa-russo": """## Aprofundando
+
+Prazos exigem a preposição certa. **До** + Genitivo marca o limite antes do qual algo deve acontecer; **к** + Dativo, o momento para o qual deve estar pronto; **в** + Acusativo, o dia em que acontece. Para evitar dúvida sobre o último dia, acrescente **включительно** (inclusive).
+
+- Ответьте **до среды**. — Responda até quarta.
+- Макет будет готов **к четвергу**. — O layout estará pronto até quinta.
+- Увидимся **в субботу**. — Nos vemos no sábado.
+
+**Erro comum:** "к пятницы" está errado; o certo é "к пятнице". A preposição "к" rege o Dativo, enquanto "до пятницы" usa o Genitivo.""",
+    "ler-livros-em-russo": """## Aprofundando
+
+Na leitura, o aspecto muda o sentido: **читать** descreve o processo ou o hábito, e **прочитать**, a leitura concluída. Para deduzir uma palavra nova, o russo usa **угадать по контексту**, com **по** + Dativo.
+
+- Я **читал** роман всё лето. — Passei o verão lendo o romance.
+- Я **прочитал** рассказ за вечер. — Li o conto inteiro em uma noite.
+- Я понял это слово **по смыслу**. — Entendi essa palavra pelo sentido.
+
+**Erro comum:** "Я весь день прочитал книгу" está errado; o certo é "Я весь день читал книгу". Expressões de duração, como "весь день", pedem o imperfectivo; para indicar em quanto tempo se terminou, diz-se "за день".""",
+    "filmes-sem-legenda-russo": """## Aprofundando
+
+Use **смотреть** para o processo ou o hábito e **посмотреть** para uma sessão vista até o fim. **Пересмотреть** significa rever. Lembre ainda que **без** pede Genitivo e **с**, no sentido de "com", pede Instrumental.
+
+- Я часто **смотрю** советские комедии. — Costumo ver comédias soviéticas.
+- Вчера мы **посмотрели** две серии. — Ontem vimos dois episódios.
+- Этот фильм стоит **пересмотреть**. — Vale a pena rever esse filme.
+
+**Erro comum:** "Я буду посмотреть фильм" está errado; o certo é "Я посмотрю фильм" ou "Я буду смотреть фильм". O futuro com "буду" só aceita infinitivo imperfectivo.""",
+    "podcasts-em-russo": """## Aprofundando
+
+Para situar o momento da escuta, use **по дороге на** + Acusativo (a caminho de) ou **во время** + Genitivo (durante). Depois, **пересказать** (contar com as próprias palavras) é a melhor forma de transformar escuta em fala.
+
+- Я слушаю новости **по дороге домой**. — Ouço as notícias a caminho de casa.
+- Она слушает подкасты **во время уборки**. — Ela ouve podcasts durante a faxina.
+- **Перескажи** мне этот выпуск. — Conte-me esse episódio.
+
+**Erro comum:** "во время тренировка" está errado; o certo é "во время тренировки". A locução "во время" já traz um substantivo no Acusativo, e o que vem depois precisa ir para o Genitivo.""",
+    "escrever-e-falar-todos-os-dias": """## Aprofundando
+
+No diário, diferencie **проснуться** (acordar) de **встать** (levantar-se da cama). Ações habituais pedem o imperfectivo (**просыпаюсь, встаю**); um fato pontual de hoje, o perfectivo (**проснулся, встал**).
+
+- Обычно я **просыпаюсь** в шесть. — Geralmente acordo às seis.
+- Я долго лежал и не хотел **вставать**. — Fiquei deitado muito tempo sem querer levantar.
+- Сегодня я **лёг** поздно. — Hoje fui deitar tarde.
+
+**Erro comum:** "Я проснул в семь" está errado; o certo é "Я проснулся в семь". O verbo é reflexivo, e no passado conserva a partícula "-ся" (ou "-сь" depois de vogal: "проснулась").""",
+    "pensar-em-russo-imersao": """## Aprofundando
+
+Para falar de sonhos, o russo usa **сниться / присниться**: o sonho é o sujeito e quem sonha fica no Dativo. Quanto ao idioma, diz-se **говорить по-русски** ou **на русском языке**, mas **учить русский язык**, com objeto direto.
+
+- Мне часто **снится** море. — Sonho muitas vezes com o mar.
+- Ему **приснилась** Москва. — Ele sonhou com Moscou.
+- Я читаю **на русском**. — Leio em russo.
+
+**Erro comum:** "Я учу по-русски" está errado para dizer "estudo russo"; o certo é "Я учу русский язык". "По-русски" é um advérbio de modo e não funciona como objeto do verbo.""",
+}
+
+
+def _expand_advanced_module(builder):
+    """Completa os módulos 19–29 até 10 exercícios e acrescenta o reforço da lição."""
+    def wrapped():
+        built = builder()
+        for current_topic in built["topics"]:
+            slug = current_topic["slug"]
+            current_topic["exercises"].extend(deepcopy(ADVANCED_EXTRA_EXERCISES[slug]))
+            current_topic["lesson_md"] = (
+                current_topic["lesson_md"].rstrip() + "\n\n" + ADVANCED_LESSON_EXTRAS[slug].strip()
+            )
+        return built
+    return wrapped
+
+
+for _advanced_builder_name in (
+    "build_modulo_19_casos_em_frases_complexas",
+    "build_modulo_20_aspecto_e_nuance",
+    "build_modulo_21_registro_e_estilo",
+    "build_modulo_22_speaking_c1",
+    "build_modulo_23_listening_e_reading_c1",
+    "build_modulo_24_escrita_c1",
+    "build_modulo_25_russo_para_o_trabalho",
+    "build_modulo_26_russo_para_tecnologia",
+    "build_modulo_27_treino_de_fluencia",
+    "build_modulo_28_dominio_c1",
+    "build_modulo_29_imersao_final",
+):
+    globals()[_advanced_builder_name] = _expand_advanced_module(
+        globals()[_advanced_builder_name]
     )
 
 
@@ -8657,7 +9583,7 @@ def main():
     modules = [by_slug[slug] for slug in TARGET_ORDER if slug in by_slug]
     modules = finalize_modules(modules)
 
-    # Os módulos 1–18 têm a meta editorial de exatamente 10 exercícios/tópico;
+    # Os módulos 1–29 têm a meta editorial de exatamente 10 exercícios/tópico;
     # os demais módulos ativos seguem o mínimo de 5 (regra do README).
     active_module_slugs = set(BUILDERS)
     problems = check(modules, active_module_slugs)
@@ -8688,6 +9614,9 @@ def main():
                if e.get("audio_lang") == "pt-BR")
     print(f"OK: {len(data['modules'])} modulos, {n_topics} topicos, {n_ex} exercicios "
           f"({n_pt} com voz pt-BR) -> {OUT_PATH}")
+    if (CONTENT_DIR / "russo-do-zero" / "curso.md").exists():
+        print("AVISO: o app usa a pasta app/content/russo-do-zero/, não este JSON. "
+              "Corrija os .md de lá (ver app/content/COMO-EDITAR.md).")
 
 
 if __name__ == "__main__":

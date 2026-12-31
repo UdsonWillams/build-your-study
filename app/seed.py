@@ -9,6 +9,10 @@ Remover o arquivo .json de um curso NÃO apaga o roadmap do banco — ele só de
 ser atualizado. Para removê-lo de fato, desative o curso pela interface e exclua-o
 definitivamente na Lixeira.
 
+Um curso também pode ser uma pasta com um arquivo Markdown por tópico (ver
+`course_files.py` e `content/COMO-EDITAR.md`). Se existir pasta e .json do mesmo curso,
+vale a pasta; apagar a pasta volta ao .json.
+
 Para adicionar novos roadmaps, basta criar outro arquivo .json em `app/content/`
 seguindo o mesmo formato e reiniciar o app.
 """
@@ -24,6 +28,7 @@ from pathlib import Path
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from .course_files import load_course
 from .database import Base, SessionLocal, engine
 from .models import Exercise, Module, Roadmap, Topic
 
@@ -206,7 +211,8 @@ def seed() -> None:
     _ensure_schema()
 
     files = sorted(CONTENT_DIR.glob("*.json"))
-    if not files:
+    folders = sorted(p.parent for p in CONTENT_DIR.glob("*/curso.md"))
+    if not files and not folders:
         return
 
     with SessionLocal() as db:
@@ -229,7 +235,13 @@ def seed() -> None:
         # arquivo .json ainda exista em content/ (exclusão é para valer).
         deleted_slugs = set(db.scalars(select(DeletedRoadmap.slug)).all())
 
-        parsed = [json.loads(path.read_text(encoding="utf-8")) for path in files]
+        # Um curso em pasta (um .md por tópico) vale no lugar do .json de mesmo slug.
+        parsed = [load_course(folder) for folder in folders]
+        in_folders = {data["slug"] for data in parsed}
+        for path in files:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if data["slug"] not in in_folders:
+                parsed.append(data)
 
         for data in parsed:
             if data["slug"] in deleted_slugs:

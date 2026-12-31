@@ -141,7 +141,8 @@ speechSynthesis.getVoices().map((v) => v.lang + " — " + v.name);
 │     ├─ sql-do-zero.json
 │     ├─ logica-de-programacao.json
 │     ├─ ingles-do-zero.json
-│     └─ russo-do-zero.json
+│     ├─ russo-do-zero/          # um .md por tópico (ver COMO-EDITAR.md); vale no lugar do .json
+│     └─ russo-do-zero.json      # formato antigo, guardado para poder voltar
 ├─ web/
 │  ├─ templates/         # base.html, index.html, roadmap.html, topic.html, lixeira.html
 │  └─ static/
@@ -212,6 +213,9 @@ o formato:
   ],
 }
 ```
+
+O curso de russo já usa o formato novo: uma pasta com um arquivo Markdown por tópico.
+Para corrigi-lo, siga [`app/content/COMO-EDITAR.md`](app/content/COMO-EDITAR.md).
 
 Depois é só reiniciar o app. O conteúdo é recarregado a cada inicialização, e o
 **progresso e o estado ativo/desativado de cada curso são preservados** (religados pelos

@@ -5,6 +5,9 @@ Revisão do curso inteiro (29 módulos, 153 tópicos, 1305 exercícios), pedida 
 O objetivo é caçar **erros**, não reescrever o curso: conteúdo errado, correção
 injusta, voz/teclado trocados, exercícios repetidos e lacunas óbvias nas lições.
 
+> **Desde 2026-12-31** o curso é editado nos arquivos de `app/content/russo-do-zero/`
+> (ver `app/content/COMO-EDITAR.md`). O parágrafo abaixo vale só para o formato antigo.
+
 Toda correção é feita em `tools/build_russo.py` (nunca no JSON), seguida de
 `python tools/build_russo.py` e do seed (`python -m app.seed` com o Python que roda
 o servidor).
@@ -75,12 +78,19 @@ Legenda: [x] revisado e corrigido · notas curtas do que mudou.
 
 ## Pendências observadas (não são erros; ficaram fora desta revisão)
 
-- Expandir os Módulos 19–29 (hoje 5–7 exercícios por tópico e lições curtas) para o
-  padrão de 10 exercícios dos Módulos 1–18. É decisão editorial separada. Adiado em
-  2026-09-13: são ~220 exercícios novos, melhor numa sessão dedicada.
 - Exercícios de tradução aceitam uma única ordem de palavras; o russo tem ordem livre, então
   uma resposta correta em outra ordem é recusada. Resolver exigiria aceitar várias soluções.
 - Termos em inglês que ainda aparecem nos Módulos 21 e 27 ("chunks", "recall").
 - Formas só masculinas em frases-modelo (я хотел бы); uma aluna escreveria хотела бы e
   seria recusada nos exercícios de digitação. Mantido assim por decisão do usuário
   (2026-09-13).
+
+## Segunda revisão (2026-12-31)
+
+Leitura completa dos 29 módulos por agentes Sonnet, com cada apontamento conferido pelo Opus antes de entrar.
+
+- [x] M1–M29 lidos por inteiro; 126 alterações aplicadas em `tools/build_russo.py`.
+- [x] M19–M29 completados: 225 exercícios novos (todos os tópicos têm 10) e um reforço "Aprofundando" em cada lição. `check()` agora exige 10 exercícios também nesses módulos.
+- [x] Traduções com mais de uma resposta natural: nos casos mais prováveis, o enunciado passou a dizer qual forma usar (ты/вы, ordem, verbo). O corretor continua aceitando uma resposta só.
+- [x] M27–M29 aprofundados direto nos `.md`: cada lição ganhou "Na prática" (textos e diálogos em russo com tradução) e "Treine agora". O JSON antigo não tem esse trecho.
+- [x] нравится/нужно deixaram de ser chamadas de "construções impessoais" (M4, M8, M13, M23); "Lacuna de caso/aspecto" virou "Atenção ao caso/aspecto" e "o espiral" virou "a espiral" nas lições.
