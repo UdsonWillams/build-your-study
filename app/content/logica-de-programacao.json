@@ -10,6 +10,7 @@
     {
       "slug": "pensamento-computacional",
       "title": "Módulo 0 — Pensamento Computacional",
+      "level": "Raciocínio — Pensar antes de programar",
       "summary": "Os 4 pilares do pensamento computacional e o que é um algoritmo.",
       "position": 0,
       "topics": [
@@ -46,6 +47,7 @@
     {
       "slug": "logica-proposicional",
       "title": "Módulo 1 — Lógica Proposicional e Tabelas-Verdade",
+      "level": "Raciocínio — Pensar antes de programar",
       "summary": "Proposições, conectivos lógicos (E, OU, NÃO), tabelas-verdade e as leis de De Morgan.",
       "position": 1,
       "topics": [
@@ -120,6 +122,7 @@
     {
       "slug": "fluxogramas-e-pseudocodigo",
       "title": "Módulo 2 — Fluxogramas e Pseudocódigo",
+      "level": "Raciocínio — Pensar antes de programar",
       "summary": "Representar um algoritmo antes de programar: pseudocódigo e símbolos de fluxograma.",
       "position": 2,
       "topics": [
@@ -165,6 +168,7 @@
     {
       "slug": "vetores-e-matrizes",
       "title": "Módulo 3 — Vetores e Matrizes",
+      "level": "Algoritmos — Resolver, buscar e ordenar",
       "summary": "Vetores (arrays) representados por listas, e matrizes como listas de listas.",
       "position": 3,
       "topics": [
@@ -210,6 +214,7 @@
     {
       "slug": "desafios-classicos-de-logica",
       "title": "Módulo 4 — Desafios Clássicos de Lógica",
+      "level": "Algoritmos — Resolver, buscar e ordenar",
       "summary": "A bateria clássica de problemas de raciocínio: fatorial, tabuada, primos, MDC/MMC, palíndromo e ordenação manual.",
       "position": 4,
       "topics": [
@@ -299,6 +304,7 @@
     {
       "slug": "recursao-e-complexidade",
       "title": "Módulo 5 — Recursão e Complexidade",
+      "level": "Algoritmos — Resolver, buscar e ordenar",
       "summary": "O que é recursão, recursão vs iteração, e uma introdução intuitiva a Big-O.",
       "position": 5,
       "topics": [
@@ -380,6 +386,7 @@
     {
       "slug": "busca-e-ordenacao-basica",
       "title": "Módulo 6 — Busca e Ordenação Básica",
+      "level": "Algoritmos — Resolver, buscar e ordenar",
       "summary": "Busca linear, busca binária, bubble sort, insertion sort e selection sort.",
       "position": 6,
       "topics": [
@@ -455,6 +462,7 @@
     {
       "slug": "ordenacao-avancada",
       "title": "Módulo 7 — Ordenação Avançada",
+      "level": "Algoritmos — Resolver, buscar e ordenar",
       "summary": "Merge sort, quick sort e uma comparação entre todos os algoritmos de ordenação vistos.",
       "position": 7,
       "topics": [
@@ -515,6 +523,7 @@
     {
       "slug": "pilhas-e-filas",
       "title": "Módulo 8 — Pilhas e Filas",
+      "level": "Estruturas — Organizar dados",
       "summary": "Pilha (LIFO) e fila (FIFO): conceito, implementação e casos de uso do dia a dia.",
       "position": 8,
       "topics": [
@@ -560,6 +569,7 @@
     {
       "slug": "listas-ligadas",
       "title": "Módulo 9 — Listas Ligadas",
+      "level": "Estruturas — Organizar dados",
       "summary": "Nó, lista ligada simples, inserção no início e percurso.",
       "position": 9,
       "topics": [
@@ -605,6 +615,7 @@
     {
       "slug": "arvores",
       "title": "Módulo 10 — Árvores",
+      "level": "Estruturas — Organizar dados",
       "summary": "Árvore binária, árvore binária de busca (BST) e os três percursos clássicos.",
       "position": 10,
       "topics": [
@@ -658,6 +669,7 @@
     {
       "slug": "tabelas-hash",
       "title": "Módulo 11 — Tabelas Hash",
+      "level": "Estruturas — Organizar dados",
       "summary": "Hashing, colisões e a implementação de uma tabela hash simplificada.",
       "position": 11,
       "topics": [
@@ -703,6 +715,7 @@
     {
       "slug": "grafos",
       "title": "Módulo 12 — Grafos",
+      "level": "Estruturas — Organizar dados",
       "summary": "Representação de grafos com lista de adjacência, busca em largura (BFS) e busca em profundidade (DFS).",
       "position": 12,
       "topics": [
@@ -763,6 +776,7 @@
     {
       "slug": "programacao-dinamica",
       "title": "Módulo 13 — Programação Dinâmica",
+      "level": "Estruturas — Organizar dados",
       "summary": "Memoização e o clássico problema das moedas resolvido com programação dinâmica.",
       "position": 13,
       "topics": [

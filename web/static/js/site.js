@@ -116,6 +116,10 @@ const Progress = (function () {
     card.querySelector(".progress-status").textContent =
       pct === 100 ? "Concluído" : done ? "Em andamento" : "Não iniciado";
     card.querySelector(".progress-pct").textContent = `${pct}% (${done}/${total})`;
+    card.querySelector("[data-medal-counts]").dataset.scores = course.topics
+      .map(([slug]) => saved[slug])
+      .filter((s) => typeof s === "number")
+      .join(",");
     paintContinue(card.querySelector(".btn-course"), course.topics, done);
   });
   const global = document.querySelector(".global-progress-card");
@@ -142,6 +146,10 @@ const Progress = (function () {
     }
     header.querySelector(".progress-label").textContent = label;
     header.querySelector(".progress-bar span").style.width = `${percent(done, total)}%`;
+    document.querySelectorAll(".level-card").forEach((level) => {
+      level.open = !!nextTopic(course.topics) &&
+        !!level.querySelector(`[data-topic="${nextTopic(course.topics)[0]}"]`);
+    });
     paintContinue(header.querySelector(".btn-continue"), course.topics, done);
 
     const next = nextTopic(course.topics);
@@ -151,12 +159,7 @@ const Progress = (function () {
       finished.forEach((item) => {
         item.classList.add("is-done");
         item.querySelector(".check").replaceChildren(icon("ph-check-circle"));
-        const score = saved[item.dataset.topic];
-        if (typeof score !== "number") return;
-        const badge = document.createElement("span");
-        badge.className = `tag badge score-badge${score === 10 ? " is-full" : ""}`;
-        badge.append(icon("ph-medal"), ` ${formatScore(score)}`);
-        item.querySelector(".topic-title").after(badge);
+        item.dataset.score = saved[item.dataset.topic] ?? "";
       });
       card.open = !!next && items.some((item) => item.dataset.topic === next[0]);
       const complete = items.length > 0 && finished.length === items.length;

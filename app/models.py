@@ -2,12 +2,13 @@
 
 Hierarquia do conteúdo:
 
-    Roadmap → Module (etapa) → Topic (lição) → Exercise
+    Roadmap → Module (agrupado por nível) → Topic (lição) → Exercise
 
 E o progresso do aluno (uso local single-user): a presença de uma linha em
 `Progress` para um `topic_id` significa que aquele tópico foi concluído.
 """
 
+import re
 from datetime import datetime, timezone
 
 from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint
@@ -47,8 +48,16 @@ class Module(Base):
     roadmap_id: Mapped[int] = mapped_column(ForeignKey("roadmaps.id"))
     slug: Mapped[str] = mapped_column(String(80), unique=True, index=True)
     title: Mapped[str] = mapped_column(String(160))
+    # Etapa do curso que agrupa módulos seguidos: "A1 — Iniciante". Vazio = sem etapa.
+    level: Mapped[str] = mapped_column(String(80), default="")
     summary: Mapped[str] = mapped_column(Text, default="")
     position: Mapped[int] = mapped_column(Integer, default=0)
+
+    @property
+    def title_parts(self) -> tuple[str, str]:
+        """("Módulo 8", "Casos") de "Módulo 8 — Casos — A2": o nível já aparece no grupo."""
+        match = re.fullmatch(r"(Módulo \d+) — (.+?)(?: — [ABC][12])?", self.title)
+        return (match[1], match[2]) if match else ("", self.title)
 
     roadmap: Mapped["Roadmap"] = relationship(back_populates="modules")
     topics: Mapped[list["Topic"]] = relationship(

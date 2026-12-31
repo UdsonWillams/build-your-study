@@ -1,4 +1,4 @@
-{% extends "base.html" %} {% block title %}{{ topic.title }} — BuildYourStudy{%
+{% extends "base.html" %} {% block title %}{{ topic.title }} — Estudaí{%
 endblock %} {% block head %}
 <!-- Markdown -->
 <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
@@ -54,10 +54,6 @@ endblock %} {% block head %}
     </div>
     <div class="score-text">
       <p class="score-detail" data-score-detail></p>
-      <p class="score-rule">
-        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
-        tente, reveja a explicação e tente novamente.
-      </p>
       <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
         Recomeçar do zero
       </button>
@@ -188,8 +184,7 @@ endblock %} {% block head %}
 <!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
 <section id="lesson-summary" class="lesson-summary" hidden>
   <h2 data-summary-title></h2>
-  <p data-summary-text></p>
-  <ul data-summary-misses hidden></ul>
+  <p class="summary-medal" data-summary-medal hidden></p>
   <div class="summary-actions">
     <button type="button" class="btn btn-primary" data-summary-complete>
       Concluir lição

@@ -10,6 +10,7 @@
     {
       "slug": "introducao-sql",
       "title": "Módulo 0 — Introdução aos Bancos de Dados",
+      "level": "Consultas — Buscar, filtrar e resumir",
       "summary": "O que são bancos de dados relacionais, SELECT, apelidos (AS) e LIMIT.",
       "position": 0,
       "topics": [
@@ -74,6 +75,7 @@
     {
       "slug": "filtrando-dados",
       "title": "Módulo 1 — Filtragem e Ordenação",
+      "level": "Consultas — Buscar, filtrar e resumir",
       "summary": "WHERE, ORDER BY, operadores lógicos, BETWEEN, LIKE, IN e IS NULL.",
       "position": 1,
       "topics": [
@@ -175,6 +177,7 @@
     {
       "slug": "agregacao-sql",
       "title": "Módulo 2 — Agregação",
+      "level": "Consultas — Buscar, filtrar e resumir",
       "summary": "Funções agregadas (COUNT, SUM, AVG, MIN, MAX), GROUP BY e HAVING.",
       "position": 2,
       "topics": [
@@ -253,6 +256,7 @@
     {
       "slug": "joins-sql",
       "title": "Módulo 3 — JOINs",
+      "level": "Além da consulta — Unir tabelas e alterar dados",
       "summary": "Chave primária/estrangeira, INNER JOIN, LEFT JOIN e JOIN combinado com agregação.",
       "position": 3,
       "topics": [
@@ -333,6 +337,7 @@
     {
       "slug": "modificando-dados-sql",
       "title": "Módulo 4 — Modificando Dados",
+      "level": "Além da consulta — Unir tabelas e alterar dados",
       "summary": "INSERT, UPDATE e DELETE — os comandos que alteram o conteúdo das tabelas.",
       "position": 4,
       "topics": [
@@ -396,6 +401,7 @@
     {
       "slug": "topicos-avancados-sql",
       "title": "Módulo 5 — Tópicos Avançados",
+      "level": "Além da consulta — Unir tabelas e alterar dados",
       "summary": "Subconsultas, CASE WHEN, e uma introdução conceitual a views e índices.",
       "position": 5,
       "topics": [

@@ -156,6 +156,7 @@ def load_course(folder: Path) -> dict:
         modules.append({
             "slug": m_meta["slug"],
             "title": m_meta["titulo"],
+            "level": m_meta.get("nivel", ""),
             "summary": "\n".join(m_body).strip(),
             "topics": topics,
             "position": len(modules),

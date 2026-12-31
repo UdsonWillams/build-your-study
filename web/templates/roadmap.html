@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "_icon.html" import course_icon %}
 
-{% block title %}{{ roadmap.title }} — BuildYourStudy{% endblock %}
+{% block title %}{{ roadmap.title }} — Estudaí{% endblock %}
 
 {% block content %}
 <nav class="breadcrumb">
@@ -27,6 +27,15 @@
     <div class="progress-bar"><span style="width: {{ pct }}%"></span></div>
     <span class="progress-label">{{ done }}/{{ total }} lições concluídas ({{ pct }}%){% if average is not none %} · média {{ ("%.1f"|format(average))|replace(".", ",") }} em {{ graded_count }} liç{{ "ões" if graded_count != 1 else "ão" }}{% endif %}</span>
   </div>
+
+  <p class="medal-counts" data-medal-counts hidden></p>
+  {% if levels|length > 1 %}
+  <nav class="level-badges" aria-label="Níveis do curso">
+    {% for level in levels if level.code %}
+    <a href="#nivel-{{ loop.index }}" class="level-badge" data-badge="{{ level.code }}"><i class="ph-duotone ph-circle"></i> {{ level.code }}</a>
+    {% endfor %}
+  </nav>
+  {% endif %}
 
   {% if next_topic %}
   <a href="/topic/{{ next_topic.slug }}" class="btn btn-primary btn-continue">
@@ -65,41 +74,56 @@
 </section>
 
 <div class="modules-toolbar">
-  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir todos os módulos</button>
+  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir tudo</button>
 </div>
 
-<section class="modules-container">
-  {% for module in roadmap.modules %}
+{% macro module_card(module) %}
   {% set m_total = module.topics|length %}
   {% set m_done = module.topics|selectattr('id', 'in', completed)|list|length %}
+  {% set number, name = module.title_parts %}
   <details class="module-card" {% if next_topic and next_topic.module_id == module.id %}open{% endif %}>
     <summary class="module-header">
       <i class="ph-duotone ph-caret-right module-caret"></i>
-      <h2>{{ module.title }}</h2>
+      <h3>{% if number %}<small>{{ number }}</small> {% endif %}{{ name }}</h3>
       <span class="module-count {% if m_total and m_done == m_total %}is-done{% endif %}">{% if m_total and m_done == m_total %}<i class="ph-duotone ph-check-circle"></i> {% endif %}{{ m_done }} de {{ m_total }}</span>
     </summary>
-      {% if module.summary %}<p class="module-summary">{{ module.summary }}</p>{% endif %}
+    {% if module.summary %}<p class="module-summary">{{ module.summary }}</p>{% endif %}
     <ol class="topic-list">
       {% for topic in module.topics %}
-      <li data-topic="{{ topic.slug }}" class="topic-item {% if topic.id in completed %}is-done{% endif %}">
+      <li data-topic="{{ topic.slug }}" data-score="{{ scores.get(topic.id, '') }}" class="topic-item {% if topic.id in completed %}is-done{% endif %}">
         <a href="/topic/{{ topic.slug }}">
           <span class="check">{% if topic.id in completed %}<i class="ph-duotone ph-check-circle"></i>{% else %}<i class="ph-duotone ph-circle"></i>{% endif %}</span>
           <span class="topic-title">{{ topic.title }}</span>
-          {% if topic.id in scores %}
-            <span class="tag badge score-badge {% if scores[topic.id] == 10 %}is-full{% endif %}">
-              <i class="ph-duotone ph-medal"></i> {{ ("%.1f"|format(scores[topic.id]))|replace(".", ",") }}
-            </span>
-          {% endif %}
-          {% if topic.exercises %}
-            <span class="tag tag-accent-2 badge">{{ topic.exercises|length }} ex.</span>
-          {% else %}
-            <span class="tag tag-neutral badge"><i class="ph-duotone ph-book-open"></i> Leitura</span>
-          {% endif %}
         </a>
       </li>
       {% endfor %}
     </ol>
   </details>
+{% endmacro %}
+
+{# Medalhas, badges e contagem de cada nível são preenchidas por medalhas.js. #}
+<section class="modules-container">
+  {% for level in levels %}
+  {% if level.code %}
+  <details class="level-card" id="nivel-{{ loop.index }}" data-level="{{ level.code }}" {% if next_topic and next_topic.module_id in level.modules|map(attribute='id')|list %}open{% endif %}>
+    <summary class="level-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <div class="level-name">
+        <h2>{{ level.code }}</h2>
+        {% if level.name %}<span>{{ level.name }}</span>{% endif %}
+      </div>
+      <div class="level-status">
+        <span class="level-count"></span>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </summary>
+    <div class="level-modules">
+      {% for module in level.modules %}{{ module_card(module) }}{% endfor %}
+    </div>
+  </details>
+  {% else %}
+  {% for module in level.modules %}{{ module_card(module) }}{% endfor %}
+  {% endif %}
   {% endfor %}
 </section>
 {% endblock %}
@@ -108,10 +132,10 @@
 <script>
   (function () {
     const btn = document.getElementById("toggle-modules");
-    const modules = [...document.querySelectorAll(".module-card")];
+    const modules = [...document.querySelectorAll(".level-card, .module-card")];
     const allOpen = () => modules.every((m) => m.open);
     const paint = () => {
-      btn.textContent = allOpen() ? "Recolher todos os módulos" : "Abrir todos os módulos";
+      btn.textContent = allOpen() ? "Recolher tudo" : "Abrir tudo";
     };
     btn.addEventListener("click", () => {
       const open = !allOpen();
@@ -120,6 +144,12 @@
     });
     modules.forEach((m) => m.addEventListener("toggle", paint));
     paint();
+
+    document.querySelectorAll(".level-badge").forEach((badge) => {
+      badge.addEventListener("click", () => {
+        document.querySelector(badge.getAttribute("href")).open = true;
+      });
+    });
 
     // Reiniciar o curso também apaga as respostas guardadas neste navegador.
     const reset = document.getElementById("reset-form");

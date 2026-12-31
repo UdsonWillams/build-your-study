@@ -1,4 +1,4 @@
-# 🚀 BuildYourStudy
+# 🚀 Estudaí
 
 Um app **local** para estudar do seu jeito, com lições interativas no navegador. Você lê
 uma lição curta, resolve um exercício (código, SQL, quiz, digitação, áudio ou fala) **no
@@ -6,7 +6,7 @@ próprio navegador**, e o app corrige na hora. O progresso fica salvo num banco 
 local — sem servidor externo, sem assinatura, sem conta.
 
 O que começou como um treino de Python virou uma plataforma multi-curso: hoje o
-BuildYourStudy tem **5 trilhas completas**, cobrindo programação, banco de dados,
+Estudaí tem **5 trilhas completas**, cobrindo programação, banco de dados,
 fundamentos de ciência da computação e dois idiomas.
 
 ## Cursos disponíveis
@@ -19,7 +19,7 @@ fundamentos de ciência da computação e dois idiomas.
 | 🇬🇧 **Inglês do Zero**                              | Idiomas        | A1 a C1                    |
 | 🇷🇺 **Russo do Zero**                               | Idiomas        | A1 a C1                    |
 
-Cada curso é uma trilha de **Módulos → Tópicos → Exercícios**, com progresso salvo por
+Cada curso é dividido em **Níveis → Módulos → Lições**, com progresso salvo por
 tópico e navegação sequencial (anterior/próximo).
 
 ## Como os exercícios rodam (sem servidor)
@@ -52,8 +52,11 @@ lição e tentar de novo quantas vezes quiser.
   precisa refazer o tópico inteiro nem clicar em nada.
 - Um exercício só entra na conta depois de **respondido**: clicar em "Verificar" com o
   campo vazio, ou tentar gravar a fala e o microfone falhar, não vale zero.
-- Na página do curso, cada lição avaliada mostra sua nota, e o cabeçalho traz a média
+- Na página do curso, cada lição avaliada mostra sua medalha, e o cabeçalho traz a média
   das lições avaliadas.
+- Cada lição avaliada rende uma medalha pela melhor nota: **ouro** com 10, **prata** de 9 a
+  9,9 e **bronze** de 6 a 8,9. Concluir todas as lições de um nível rende o badge do nível,
+  na cor da média. As faixas ficam em `web/static/js/medalhas.js`.
 
 Tópicos só de leitura (sem exercícios) não têm nota — só o "Marcar como lido".
 
@@ -247,6 +250,12 @@ Depois é só reiniciar o app. O conteúdo é recarregado a cada inicialização
 **progresso e o estado ativo/desativado de cada curso são preservados** (religados pelos
 `slug`).
 
+### Níveis do curso
+
+O campo opcional `"level"` de cada módulo (`nivel:` no `_modulo.md`) agrupa módulos
+seguidos: `"A1 — Iniciante"` vira o nível **A1**, com o nome ao lado. Use exatamente o mesmo
+texto em todos os módulos do grupo. Curso sem esse campo mostra os módulos sem níveis.
+
 ### Slugs precisam ser únicos entre TODOS os cursos
 
 `slug` de módulo e de tópico são identificadores globais (usados nas URLs `/topic/{slug}`
@@ -298,3 +307,7 @@ FastAPI · Uvicorn · SQLAlchemy · Jinja2 · SQLite · Pyodide · sql.js · Cod
 
 - [gto76/python-cheatsheet](https://github.com/gto76/python-cheatsheet) (referência — licença CC BY-NC-SA)
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) (referência de algoritmos — licença MIT)
+
+## Nome
+
+O projeto se chama **Estudaí** desde 31/12/2026. O registro está em [NOME.md](NOME.md).

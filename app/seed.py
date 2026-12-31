@@ -117,6 +117,7 @@ def _load_roadmap(db: Session, data: dict, active: bool = True) -> None:
         module = Module(
             slug=m["slug"],
             title=m["title"],
+            level=m.get("level", ""),
             summary=m.get("summary", ""),
             position=m.get("position", 0),
         )
@@ -194,6 +195,12 @@ def _ensure_schema() -> None:
             cols_topics = {row[1] for row in res_topics}
             if cols_topics and "setup_sql" not in cols_topics:
                 conn.execute(text("ALTER TABLE topics ADD COLUMN setup_sql TEXT DEFAULT ''"))
+                conn.commit()
+
+            res_modules = conn.execute(text("PRAGMA table_info(modules);")).fetchall()
+            cols_modules = {row[1] for row in res_modules}
+            if cols_modules and "level" not in cols_modules:
+                conn.execute(text("ALTER TABLE modules ADD COLUMN level VARCHAR(80) DEFAULT ''"))
                 conn.commit()
 
             res_progress = conn.execute(text("PRAGMA table_info(progress);")).fetchall()

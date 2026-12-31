@@ -4,6 +4,7 @@ Roda com:  uvicorn app.main:app --reload
 """
 
 from contextlib import asynccontextmanager
+from itertools import groupby
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, HTTPException, Request
@@ -29,7 +30,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="BuildYourStudy", lifespan=lifespan)
+app = FastAPI(title="Estudaí", lifespan=lifespan)
 app.mount("/static", StaticFiles(directory=WEB_DIR / "static"), name="static")
 templates = Jinja2Templates(directory=str(WEB_DIR / "templates"))
 
@@ -59,6 +60,15 @@ def _next_topic(topics: list[Topic], completed: set[int]) -> Topic | None:
     last = max((i for i, t in enumerate(topics) if t.id in completed), default=-1)
     pending = [t for t in topics[last + 1:] + topics[:last + 1] if t.id not in completed]
     return pending[0] if pending else None
+
+
+def _levels(modules: list[Module]) -> list[dict]:
+    """Junta módulos seguidos do mesmo nível: "A1 — Iniciante" vira código e nome."""
+    levels = []
+    for level, group in groupby(modules, key=lambda m: m.level or ""):
+        code, _, name = level.partition(" — ")
+        levels.append({"code": code, "name": name, "modules": list(group)})
+    return levels
 
 
 def _course_languages(db: Session) -> list[dict]:
@@ -106,6 +116,7 @@ def index(request: Request, db: Session = Depends(get_db)):
         .order_by(Roadmap.position)
     ).all()
     completed = _completed_topic_ids(db)
+    scores = _scores_by_topic_id(db)
 
     # Lista de categorias únicas
     categories = list(dict.fromkeys([rm.category for rm in roadmaps if rm.category]))
@@ -125,6 +136,7 @@ def index(request: Request, db: Session = Depends(get_db)):
             "done": done,
             "pct": round(100 * done / len(topics)) if topics else 0,
             "next": _next_topic(topics, completed),
+            "scores": [scores[t.id] for t in topics if t.id in scores],
         }
 
     global_pct = (
@@ -172,6 +184,7 @@ def roadmap_page(slug: str, request: Request, db: Session = Depends(get_db)):
         {
             "request": request,
             "roadmap": roadmap,
+            "levels": _levels(roadmap.modules),
             "completed": completed,
             "done": done,
             "total": len(topics),

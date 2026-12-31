@@ -10,6 +10,7 @@
     {
       "slug": "modulo-01-primeiros-passos",
       "title": "Módulo 1 — Primeiros Passos (Sobrevivência) — A1",
+      "level": "A1 — Iniciante",
       "summary": "Ponto de partida absoluto: alfabeto e pronúncia, cumprimentos, apresentações, informações pessoais, números, datas e horas, países, família, cores, objetos e lugares, rotina, perguntas e respostas básicas, e o inglês essencial de sala de aula e de sobrevivência.",
       "topics": [
         {
@@ -1533,6 +1534,7 @@
     {
       "slug": "modulo-02-gramatica-essencial-a1",
       "title": "Módulo 2 — Gramática Essencial — A1",
+      "level": "A1 — Iniciante",
       "summary": "A base do sistema do inglês, explicada em português: pronomes, verbo to be, possessivos, artigos, plural, demonstrativos, there is/are, have/have got, presente simples, advérbios de frequência, imperativo, can/can't, preposições, question words e a ordem das palavras na frase.",
       "topics": [
         {
@@ -3136,6 +3138,7 @@
     {
       "slug": "modulo-03-vocabulario-basico",
       "title": "Módulo 3 — Vocabulário Básico — A1",
+      "level": "A1 — Iniciante",
       "summary": "As palavras do dia a dia para começar a se virar: família, casa, comida, roupas, escola, trabalho, transporte, clima, hobbies, compras, lugares, corpo, e os verbos, adjetivos e expressões mais comuns.",
       "topics": [
         {
@@ -4728,6 +4731,7 @@
     {
       "slug": "modulo-04-comunicacao-a1",
       "title": "Módulo 4 — Comunicação — A1",
+      "level": "A1 — Iniciante",
       "summary": "Frase pronta para a vida real: apresentar-se, pedir informações e direções, pedir comida, fazer compras, falar da família e da rotina, expressar gostos, fazer pedidos e entender conversas simples.",
       "topics": [
         {
@@ -5743,6 +5747,7 @@
     {
       "slug": "modulo-05-gramatica-essencial-a2",
       "title": "Módulo 5 — Gramática Essencial — A2",
+      "level": "A2 — Básico",
       "summary": "O segundo tijolo do sistema: revisão do presente, presente contínuo, passado simples, futuro (going to e will), contáveis/incontáveis, some/any, much/many, a lot of, must/have to, comparativo/superlativo, advérbios de modo, pronomes objeto e possessivos, e conjunções.",
       "topics": [
         {
@@ -7345,6 +7350,7 @@
     {
       "slug": "modulo-06-vocabulario-a2",
       "title": "Módulo 6 — Ampliação de Vocabulário — A2",
+      "level": "A2 — Básico",
       "summary": "Vocabulário para o mundo real: viagem, profissões, educação, saúde, tecnologia, entretenimento, relacionamentos, dinheiro, compras, restaurante, hotel, transporte, natureza, cidade e problemas do dia a dia.",
       "topics": [
         {
@@ -8943,6 +8949,7 @@
     {
       "slug": "modulo-07-comunicacao-a2",
       "title": "Módulo 7 — Comunicação — A2",
+      "level": "A2 — Básico",
       "summary": "Conversar de verdade: falar do passado e de planos, descrever pessoas e lugares, convidar, aceitar, recusar, sugerir, aconselhar, pedir ajuda, reclamar, contar experiências e dar opiniões.",
       "topics": [
         {
@@ -10304,6 +10311,7 @@
     {
       "slug": "modulo-08-gramatica-essencial-b1",
       "title": "Módulo 8 — Gramática Essencial — B1",
+      "level": "B1 — Intermediário",
       "summary": "O salto para o intermediário: presente perfeito, contrastes com o passado, passado contínuo e perfeito, formas de futuro, condicionais zero/primeiro/segundo, modais should/may/might, relativas, gerúndio, infinitivo, voz passiva, discurso indireto, question tags e phrasal verbs.",
       "topics": [
         {
@@ -11902,6 +11910,7 @@
     {
       "slug": "modulo-09-vocabulario-b1",
       "title": "Módulo 9 — Vocabulário — B1",
+      "level": "B1 — Intermediário",
       "summary": "Vocabulário para temas do mundo real: trabalho, carreira, mundo digital, ciência, política, sociedade, meio ambiente, educação, cultura, mídia, negócios, emoções, personalidade, relações e conceitos abstratos.",
       "topics": [
         {
@@ -13500,6 +13509,7 @@
     {
       "slug": "modulo-10-speaking-b1",
       "title": "Módulo 10 — Speaking — B1",
+      "level": "B1 — Intermediário",
       "summary": "Falar com desenvoltura: opinar, concordar, discordar, explicar ideias, contar histórias, descrever experiências, dar razões, comparar, argumentar, aconselhar, discutir problemas e falar de planos e objetivos.",
       "topics": [
         {
@@ -14882,6 +14892,7 @@
     {
       "slug": "modulo-11-listening-b1",
       "title": "Módulo 11 — Listening — B1",
+      "level": "B1 — Intermediário",
       "summary": "Treinar o ouvido: entender fala natural, sotaques, fala reduzida e conectada, contrações, palavras-chave, contexto, conversas, podcasts e vídeos.",
       "topics": [
         {
@@ -15956,6 +15967,7 @@
     {
       "slug": "modulo-12-gramatica-essencial-b2",
       "title": "Módulo 12 — Gramática Essencial — B2",
+      "level": "B2 — Intermediário avançado",
       "summary": "A gramática do intermediário avançado: presente perfeito contínuo, terceiro condicional, condicionais mistas, modais compostos, passiva com modais, causativo, discurso indireto avançado, inversão, relativas reduzidas, gerúndio/infinitivo avançados e frases complexas.",
       "topics": [
         {
@@ -17130,6 +17142,7 @@
     {
       "slug": "modulo-13-vocabulario-b2",
       "title": "Módulo 13 — Vocabulário Avançado — B2",
+      "level": "B2 — Intermediário avançado",
       "summary": "Precisão e naturalidade: collocations, phrasal verbs, expressões idiomáticas, sinônimos, antônimos, formação de palavras, prefixos, sufixos, vocabulário acadêmico e profissional, e registro formal e informal.",
       "topics": [
         {
@@ -18410,6 +18423,7 @@
     {
       "slug": "modulo-14-ingles-natural-b2",
       "title": "Módulo 14 — Inglês Natural — B2",
+      "level": "B2 — Intermediário avançado",
       "summary": "Soar como nativo: contrações naturais, fala conectada, reduções, entonação, acentuação, ritmo, preenchedores, marcadores de conversa, expressões informais, gírias, idioms e fraseado natural.",
       "topics": [
         {
@@ -19698,6 +19712,7 @@
     {
       "slug": "modulo-15-speaking-b2",
       "title": "Módulo 15 — Speaking — B2",
+      "level": "B2 — Intermediário avançado",
       "summary": "Falar com precisão e persuasão: debates, apresentações, discussões, negociações, explicações complexas, defesa e contestação de argumentos, exemplos, especulação, hipóteses, persuasão e esclarecimento de mal-entendidos.",
       "topics": [
         {
@@ -20978,6 +20993,7 @@
     {
       "slug": "modulo-16-writing-b2",
       "title": "Módulo 16 — Writing — B2",
+      "level": "B2 — Intermediário avançado",
       "summary": "Escrever com estrutura e propósito: e-mails formais e informais, relatórios, redações, argumentação, resenhas, resumos, propostas, comunicação profissional e escrita acadêmica.",
       "topics": [
         {
@@ -22046,6 +22062,7 @@
     {
       "slug": "modulo-17-gramatica-avancada-c1",
       "title": "Módulo 17 — Gramática Avançada — C1",
+      "level": "C1 — Avançado",
       "summary": "Precisão no nível avançado: condicionais invertidos, inversão formal, ênfase e cleft sentences, elipse, substituição, passivas de relato, nominalização, orações e relativas avançadas, subjuntivo, hedging e nuance modal.",
       "topics": [
         {
@@ -22977,6 +22994,7 @@
     {
       "slug": "modulo-18-vocabulario-c1",
       "title": "Módulo 18 — Vocabulário Avançado — C1",
+      "level": "C1 — Avançado",
       "summary": "Vocabulário de precisão: acadêmico e profissional avançados, abstrações, collocations e idioms avançados, linguagem metafórica, sinônimos com nuance, registro, formal vs informal, precisão, famílias de palavras e vocabulário contextual.",
       "topics": [
         {
@@ -23837,6 +23855,7 @@
     {
       "slug": "modulo-19-speaking-c1",
       "title": "Módulo 19 — Speaking — C1",
+      "level": "C1 — Avançado",
       "summary": "Falar em alto nível: discussões complexas, debates, apresentações, entrevistas, negociações, persuasão, pensamento crítico, temas abstratos/políticos/sociais, discussões técnicas, explicações simples, opiniões sutis, discordância e espontaneidade.",
       "topics": [
         {
@@ -24910,6 +24929,7 @@
     {
       "slug": "modulo-20-listening-c1",
       "title": "Módulo 20 — Listening — C1",
+      "level": "C1 — Avançado",
       "summary": "Ouvido avançado: conversas nativas, fala rápida, sotaques, podcasts, entrevistas, palestras, notícias, filmes, séries, conteúdo técnico, humor, sarcasmo, sentido implícito e tom.",
       "topics": [
         {
@@ -25844,6 +25864,7 @@
     {
       "slug": "modulo-21-reading-c1",
       "title": "Módulo 21 — Reading — C1",
+      "level": "C1 — Avançado",
       "summary": "Leitura avançada: notícias, ensaios, artigos de opinião, textos acadêmicos, documentação técnica, literatura, jornalismo long-form, documentação profissional, e as habilidades de identificar argumentos, viés, sentido implícito e tom.",
       "topics": [
         {
@@ -26704,6 +26725,7 @@
     {
       "slug": "modulo-22-writing-c1",
       "title": "Módulo 22 — Writing — C1",
+      "level": "C1 — Avançado",
       "summary": "Escrita avançada: e-mails, relatórios, redações, propostas, artigos, resenhas, escrita técnica/acadêmica/persuasiva/argumentativa, edição, estilo, coesão, precisão e registro.",
       "topics": [
         {
@@ -27777,6 +27799,7 @@
     {
       "slug": "modulo-23-ingles-trabalho",
       "title": "Módulo 23 — Inglês para o Trabalho",
+      "level": "Prática — Trabalho, fluência e imersão",
       "summary": "O inglês do dia a dia profissional: entrevistas, currículo, LinkedIn, reuniões, apresentações, e-mails, Slack/Teams, discussões técnicas, status updates, esclarecimentos, problemas, prazos, feedback e negociação.",
       "topics": [
         {
@@ -28850,6 +28873,7 @@
     {
       "slug": "modulo-24-ingles-tecnologia",
       "title": "Módulo 24 — Inglês para Tecnologia",
+      "level": "Prática — Trabalho, fluência e imersão",
       "summary": "O inglês do mundo tech: programação, desenvolvimento de software, documentação, GitHub, Stack Overflow, artigos técnicos, code review, pull requests, arquitetura, system design, debugging, IA, cloud e DevOps.",
       "topics": [
         {
@@ -29852,6 +29876,7 @@
     {
       "slug": "modulo-25-treino-fluencia",
       "title": "Módulo 25 — Treino de Fluência",
+      "level": "Prática — Trabalho, fluência e imersão",
       "summary": "Falar sem travar: pensar em inglês, evitar a tradução mental, parafrasear, circunlocução, espontaneidade, recall de vocabulário, frases automáticas, velocidade, pronúncia, entonação, escuta rápida e alternância de contexto.",
       "topics": [
         {
@@ -30712,6 +30737,7 @@
     {
       "slug": "modulo-26-dominio-c1",
       "title": "Módulo 26 — Domínio C1 (C1 Mastery)",
+      "level": "Prática — Trabalho, fluência e imersão",
       "summary": "O acabamento final: nuance, sentido implícito, humor, sarcasmo, linguagem idiomática, referências culturais, registros, linguagem formal/informal/profissional/acadêmica/persuasiva, precisão e conversa natural.",
       "topics": [
         {
@@ -31714,6 +31740,7 @@
     {
       "slug": "modulo-27-imersao-final",
       "title": "Módulo 27 — Imersão Final",
+      "level": "Prática — Trabalho, fluência e imersão",
       "summary": "O fechamento do curso: ler livros, assistir filmes sem legenda, consumir conteúdo técnico, ouvir podcasts, escrever e falar todos os dias, participar de discussões, ler documentação, trabalhar em inglês e pensar em inglês.",
       "topics": [
         {

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{% block title %}BuildYourStudy — Estude o que quiser{% endblock %}</title>
+  <title>{% block title %}Estudaí — Estude o que quiser{% endblock %}</title>
   <script>
     // Antes do CSS, para a página não piscar clara no modo escuro.
     (function () {
@@ -23,7 +23,7 @@
 </head>
 <body>
   <nav class="nav">
-    <a class="nav-brand" href="/" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a class="nav-brand" href="/" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Estud<span style="color:var(--color-accent-700)">aí</span></a>
     <a href="/">Catálogo</a>
     {% if not site %}<a href="/lixeira"><i class="ph-duotone ph-trash"></i> Lixeira</a>{% endif %}
     <a href="/configuracoes" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
@@ -38,7 +38,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+      <p>Estudaí — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
     </div>
   </footer>
 
@@ -64,6 +64,7 @@
   {% else %}
   <script src="/static/js/progress.js?v={{ static_mtime('js/progress.js') }}"></script>
   {% endif %}
+  <script src="/static/js/medalhas.js?v={{ static_mtime('js/medalhas.js') }}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {% from "_icon.html" import course_icon %}
 
-{% block title %}BuildYourStudy — Estude o que quiser{% endblock %}
+{% block title %}Estudaí — Estude o que quiser{% endblock %}
 
 {% block content %}
 <section class="hero">
   <span class="hero-badge"><i class="ph-duotone ph-sparkle"></i> Plataforma de Estudos Interativa</span>
   <h1 class="hero-title">O que você quer aprender hoje?</h1>
-  <p class="hero-subtitle">Escolha seu roadmap, aprenda conceitos direto no navegador e acompanhe seu progresso em tempo real.</p>
+  <p class="hero-subtitle">Escolha um curso, aprenda conceitos direto no navegador e acompanhe seu progresso em tempo real.</p>
 
   {% if total_all_topics > 0 %}
   <div class="global-progress-card">
@@ -24,7 +24,7 @@
 
 <section class="catalog-section">
   <div class="catalog-header">
-    <h2>Trilhas disponíveis</h2>
+    <h2>Cursos disponíveis</h2>
     <div class="category-filters">
       <button class="filter-btn active" data-filter="all">Todos</button>
       {% for cat in categories %}
@@ -63,6 +63,7 @@
           <span class="progress-status">{% if s.pct == 100 %}Concluído{% elif s.done > 0 %}Em andamento{% else %}Não iniciado{% endif %}</span>
           <span class="progress-pct">{{ s.pct }}% ({{ s.done }}/{{ s.total }})</span>
         </div>
+        <p class="medal-counts" data-medal-counts data-scores="{{ s.scores|join(',') }}" hidden></p>
       </div>
 
       <div class="course-card-action">

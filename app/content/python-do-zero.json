@@ -6,6 +6,7 @@
         {
             "slug": "hello-world",
             "title": "Módulo 0 — Hello World: bem-vindo ao mundo da programação",
+            "level": "Começo — Lógica e ambiente",
             "summary": "Antes do código: o que é programar, como é o mundo de TI, o mercado de trabalho e o papel da IA. Termina com seu primeiro programa rodando.",
             "position": 0,
             "topics": [
@@ -53,6 +54,7 @@
         {
             "slug": "logica-de-programacao-hero",
             "title": "Módulo 1 — Lógica de Programação",
+            "level": "Começo — Lógica e ambiente",
             "summary": "Pensar como um programador antes de escrever a primeira linha de Python: algoritmos, como o computador executa instruções, os 3 pilares da lógica e pseudocódigo.",
             "topics": [
                 {
@@ -570,6 +572,7 @@
         {
             "slug": "preparando-o-ambiente",
             "title": "Módulo 2 — Preparando o Ambiente",
+            "level": "Começo — Lógica e ambiente",
             "summary": "Colocar o Python de pé na sua máquina: o que é a linguagem, instalação, terminal, REPL e a escolha de um editor de código.",
             "topics": [
                 {
@@ -846,6 +849,7 @@
         {
             "slug": "fundamentos",
             "title": "Módulo 3 — Fundamentos do Python",
+            "level": "Fundamentos — A base da linguagem",
             "summary": "Os tijolos da linguagem: variáveis, tipos, números, textos, booleanos, entrada do usuário e boas práticas de nomes.",
             "topics": [
                 {
@@ -1276,6 +1280,7 @@
         {
             "slug": "controle-de-fluxo",
             "title": "Módulo 4 — Estruturas de Controle",
+            "level": "Fundamentos — A base da linguagem",
             "summary": "Decidir e repetir: if/elif/else, for, while e o controle fino de um laço com break e continue.",
             "topics": [
                 {
@@ -1540,6 +1545,7 @@
         {
             "slug": "estruturas-de-dados",
             "title": "Módulo 5 — Estruturas de Dados",
+            "level": "Fundamentos — A base da linguagem",
             "summary": "Guardar e organizar valores: listas, tuplas, sets, dicionários e comprehensions — as coleções que o Python usa no dia a dia.",
             "topics": [
                 {
@@ -1799,6 +1805,7 @@
         {
             "slug": "funcoes",
             "title": "Módulo 6 — Funções",
+            "level": "Fundamentos — A base da linguagem",
             "summary": "Empacotar lógica reutilizável: definir e chamar funções, parâmetros, escopo, retorno e argumentos variáveis.",
             "topics": [
                 {
@@ -2117,6 +2124,7 @@
         {
             "slug": "tratamento-de-erros",
             "title": "Módulo 7 — Tratamento de Erros",
+            "level": "Fundamentos — A base da linguagem",
             "summary": "Erros não precisam derrubar o programa: conhecer as exceções, capturá-las com try/except, e levantá-las quando algo dá errado.",
             "topics": [
                 {
@@ -2376,6 +2384,7 @@
         {
             "slug": "modulos-e-imports",
             "title": "Módulo 8 — Módulos e Pacotes",
+            "level": "Intermediário — Objetos, arquivos e bibliotecas",
             "summary": "Organizar e reutilizar código: importar módulos, usar a biblioteca padrão, criar módulos próprios e instalar pacotes.",
             "topics": [
                 {
@@ -2667,6 +2676,7 @@
         {
             "slug": "poo",
             "title": "Módulo 9 — Programação Orientada a Objetos",
+            "level": "Intermediário — Objetos, arquivos e bibliotecas",
             "summary": "Modelar o mundo em objetos: classes, instâncias, métodos, encapsulamento, herança, polimorfismo, métodos mágicos e dataclasses.",
             "topics": [
                 {
@@ -3110,6 +3120,7 @@
         {
             "slug": "python-avancado",
             "title": "Módulo 10 — Python Avançado",
+            "level": "Intermediário — Objetos, arquivos e bibliotecas",
             "summary": "Ferramentas de poder: lambdas, map/filter, generators com yield, decorators e context managers.",
             "topics": [
                 {
@@ -3376,6 +3387,7 @@
         {
             "slug": "type-hints",
             "title": "Módulo 11 — Type Hints",
+            "level": "Intermediário — Objetos, arquivos e bibliotecas",
             "summary": "Documentar e validar tipos com anotações: variáveis, coleções, funções e boas práticas de uso.",
             "topics": [
                 {
@@ -3635,6 +3647,7 @@
         {
             "slug": "arquivos-e-dados",
             "title": "Módulo 12 — Arquivos e Dados",
+            "level": "Intermediário — Objetos, arquivos e bibliotecas",
             "summary": "Guardar e ler dados de verdade: ler e escrever arquivos de texto, e trabalhar com CSV e JSON.",
             "topics": [
                 {
@@ -3901,6 +3914,7 @@
         {
             "slug": "bibliotecas-e-dependencias",
             "title": "Módulo 13 — Bibliotecas e Dependências",
+            "level": "Intermediário — Objetos, arquivos e bibliotecas",
             "summary": "Não reinventar a roda: o que são bibliotecas, como o pip instala pacotes, ambientes virtuais e o ecossistema Python.",
             "topics": [
                 {
@@ -4183,6 +4197,7 @@
         {
             "slug": "git-e-github",
             "title": "Módulo 14 — Git e GitHub",
+            "level": "Profissional — Git, qualidade e testes",
             "summary": "Versionar código e colaborar: o que é Git, comandos essenciais, branches, GitHub e o fluxo de trabalho com pull requests.",
             "topics": [
                 {
@@ -4468,6 +4483,7 @@
         {
             "slug": "qualidade-de-codigo",
             "title": "Módulo 15 — Qualidade de Código",
+            "level": "Profissional — Git, qualidade e testes",
             "summary": "Escrever código que outros (e você) entendem: PEP 8, bons nomes, docstrings, linters, formatters e refatoração.",
             "topics": [
                 {
@@ -4796,6 +4812,7 @@
         {
             "slug": "testes-automatizados",
             "title": "Módulo 16 — Testes Automatizados",
+            "level": "Profissional — Git, qualidade e testes",
             "summary": "Código que verifica código: por que testar, assert, pytest, fixtures, mocks e o ciclo TDD.",
             "topics": [
                 {
@@ -5097,6 +5114,7 @@
         {
             "slug": "programacao-web",
             "title": "Módulo 17 — Programação Web",
+            "level": "Web e IA — APIs, concorrência e IA",
             "summary": "Como a web funciona por baixo: HTTP, HTML/CSS/JS, frontend vs backend, APIs com JSON e como colocar um site no ar.",
             "topics": [
                 {
@@ -5382,6 +5400,7 @@
         {
             "slug": "fastapi",
             "title": "Módulo 18 — FastAPI",
+            "level": "Web e IA — APIs, concorrência e IA",
             "summary": "Criar APIs modernas com Python: o framework, rotas, parâmetros, validação com pydantic e a documentação automática.",
             "topics": [
                 {
@@ -5664,6 +5683,7 @@
         {
             "slug": "programacao-assincrona",
             "title": "Módulo 19 — Programação Assíncrona",
+            "level": "Web e IA — APIs, concorrência e IA",
             "summary": "Esperar sem travar: o problema do I/O, a sintaxe async/await, asyncio e quando a assincronia vale a pena.",
             "topics": [
                 {
@@ -5908,6 +5928,7 @@
         {
             "slug": "concorrencia-e-paralelismo",
             "title": "Módulo 20 — Concorrência e Paralelismo",
+            "level": "Web e IA — APIs, concorrência e IA",
             "summary": "Threads, processos e o GIL: as diferenças entre lidar com muitas tarefas ao mesmo tempo e rodar em paralelo de verdade.",
             "topics": [
                 {
@@ -6202,6 +6223,7 @@
         {
             "slug": "python-para-ia",
             "title": "Módulo 21 — Python para IA",
+            "level": "Web e IA — APIs, concorrência e IA",
             "summary": "Fechando o ciclo: inteligência artificial, machine learning, as bibliotecas de IA, LLMs e o fluxo de um projeto real.",
             "topics": [
                 {
