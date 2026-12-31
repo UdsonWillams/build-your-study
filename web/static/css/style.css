@@ -616,6 +616,8 @@ a.btn-primary, a.btn-primary:visited, a.btn-primary:hover { color: var(--color-b
 .video-player { background: #000; }
 .markdown-body .video-block > p { margin: 2px 0 0; text-align: left; color: var(--ink-70); font-size: 15px; }
 .markdown-body .video-block > .video-title { margin-top: 12px; color: inherit; font-size: inherit; font-weight: 700; }
+.markdown-body .video-block > .video-lang { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0 8px; padding: 8px 14px; border-radius: 12px; background: color-mix(in srgb, var(--band) 9%, var(--color-panel)); color: inherit; font-weight: 600; }
+.video-lang svg { flex: none; width: 34px; height: 18px; border-radius: 3px; box-shadow: 0 0 0 1px var(--color-divider); }
 .video-meta a { white-space: nowrap; }
 .markdown-body .video-block > .video-rights { margin-top: 10px; font-size: 13px; }
 .markdown-body h3 { margin: var(--leading) 0 var(--half); font-size: 18px; }

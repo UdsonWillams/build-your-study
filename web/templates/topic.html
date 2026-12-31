@@ -52,6 +52,9 @@ endblock %} {% block head %}
         <span><i class="ph-duotone ph-play"></i></span>
       </button>
       <p class="video-title">{{ video.title }}</p>
+      {% if video.lang == 'en' %}
+      <p class="video-lang">Vídeo em inglês <svg viewBox="0 0 38 20" aria-hidden="true"><path fill="#fff" d="M0 0h38v20H0z"/><path stroke="#b22234" stroke-width="1.54" d="M0 .77h38M0 3.85h38M0 6.92h38M0 10h38M0 13.08h38M0 16.15h38M0 19.23h38"/><path fill="#3c3b6e" d="M0 0h15.2v10.77H0z"/><path stroke="#fff" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="0 2.4" d="M1.7 2h12M1.7 5.4h12M1.7 8.8h12"/></svg></p>
+      {% endif %}
       <p class="video-meta">{{ video.channel }}{% if video.duration %} · {{ video.duration }}{% endif %} · <a href="https://www.youtube.com/watch?v={{ video.id }}" target="_blank" rel="noopener">Ver no YouTube</a></p>
       <p class="video-rights">Complemento da lição. Todos os direitos reservados ao criador do vídeo.</p>
       <p class="video-offline" role="status" hidden>O vídeo precisa de internet.</p>

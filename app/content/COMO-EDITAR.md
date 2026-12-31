@@ -99,6 +99,7 @@ Os vídeos ficam em `videos/`, um arquivo por curso e uma linha por vídeo:
 
 `- lição | link do YouTube | duração | canal | título`
 
-A lição é o `slug` dela e aceita um vídeo só. A duração pode ficar vazia. O vídeo toca direto do
+A lição é o `slug` dela e aceita um vídeo só. A duração pode ficar vazia. Se o vídeo
+for em inglês, ponha `en` depois da duração (`12:30 en`): a lição mostra a bandeira. O vídeo toca direto do
 YouTube, com o nome do canal; nada é baixado. Para trocar, mude a linha e reinicie o app.
 `python tools/conferir_videos.py` avisa se algum saiu do ar.

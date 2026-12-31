@@ -7,6 +7,7 @@ from typing import NamedTuple
 
 VIDEOS_DIR = Path(__file__).resolve().parent / "content" / "videos"
 LINK = re.compile(r"(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})")
+TIME = re.compile(r"([\d:]*) ?(en)?")  # "12:30 en": em inglês, ganha a bandeira
 
 
 class Video(NamedTuple):
@@ -14,6 +15,7 @@ class Video(NamedTuple):
     duration: str
     channel: str
     title: str
+    lang: str  # "" quando é em português
 
 
 @cache
@@ -27,11 +29,12 @@ def load_videos() -> dict[str, Video]:
             # O título fica por último porque pode ter "|".
             parts = [p.strip() for p in line[2:].split("|", 4)]
             link = LINK.search(parts[1]) if len(parts) == 5 else None
-            if not link:
+            time = TIME.fullmatch(parts[2]) if link else None
+            if not time:
                 raise ValueError(
                     f"{file.name}, linha {number}: use '- lição | link | duração | canal | título'"
                 )
             if parts[0] in videos:
                 raise ValueError(f"{file.name}, linha {number}: a lição '{parts[0]}' já tem vídeo")
-            videos[parts[0]] = Video(link[1], *parts[2:])
+            videos[parts[0]] = Video(link[1], time[1], *parts[3:], time[2] or "")
     return videos
