@@ -35,6 +35,9 @@ No condicional, **бы** não muda nunca, e o verbo concorda no passado em gêne
 ## text
 P: Traduza: Se eu fosse rico, eu viajaria. (Если бы + я + был + богатым + я + бы + путешествовал)
 R: если бы я был богатым я бы путешествовал
+Aceita: если бы я был богатым я путешествовал бы
+Aceita: если бы я была богатой я бы путешествовала
+Aceita: если бы я был богат я бы путешествовал
 
 ## quiz
 P: Em "на моём месте", o caso é:

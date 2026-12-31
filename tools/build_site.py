@@ -99,6 +99,7 @@ def build() -> None:
             newline="\n",
         )
         _write("", main.index(request, db))
+        _write("revisar", main.revisar_page(request, db))
         _write("configuracoes", main.configuracoes_page(request, db))
         for course in courses:
             _write(f"roadmap/{course['slug']}", main.roadmap_page(course["slug"], request, db))

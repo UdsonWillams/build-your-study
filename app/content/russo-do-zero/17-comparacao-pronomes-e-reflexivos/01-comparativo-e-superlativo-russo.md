@@ -94,6 +94,7 @@ R: самый
 ## text
 P: Complete: "Этот тест ___, чем предыдущий." (mais fácil, de лёгкий)
 R: легче
+Aceita: полегче
 
 ## quiz
 P: Qual é o superlativo feminino de "красивый"?

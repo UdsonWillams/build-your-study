@@ -71,6 +71,7 @@ P: Em "У неё есть брат", a forma "неё" pertence ao:
 ## text
 P: Traduza: Ele tem um carro.
 R: у него есть машина
+Aceita: у него есть автомобиль
 
 ## audio
 P: Escute e transcreva:

@@ -39,6 +39,9 @@ Repare: благодарить pede Acusativo da pessoa e **за** + Acusativo d
 ## text
 P: Traduza (formal): Gostaria de pedir-lhe... (я + хотел бы + попросить + вас)
 R: я хотел бы попросить вас
+Aceita: я бы хотел попросить вас
+Aceita: я хотела бы попросить вас
+Aceita: я хотел бы вас попросить
 
 ## quiz
 P: Qual é o "obrigado" FORMAL?

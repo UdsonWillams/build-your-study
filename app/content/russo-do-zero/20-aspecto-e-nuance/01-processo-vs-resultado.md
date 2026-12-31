@@ -38,6 +38,8 @@ P: Qual frase destaca a DURAÇÃO/processo?
 ## text
 P: Complete com o perfectivo no passado: "Я ___ статью до конца." (ler — прочитать)
 R: прочитал
+Aceita: прочитала
+Aceita: прочёл
 
 ## quiz
 P: Em "Он писал письмо час", o aspecto é:

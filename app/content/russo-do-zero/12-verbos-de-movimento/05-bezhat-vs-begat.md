@@ -69,6 +69,8 @@ P: Qual verbo indica correr AGORA, numa direção?
 ## text
 P: Traduza: Eu corro de manhã. (я + бегаю + по утрам)
 R: я бегаю по утрам
+Aceita: по утрам я бегаю
+Aceita: я по утрам бегаю
 
 ## quiz
 P: Qual é o par unidirecional/multidirecional para VOAR?
@@ -93,6 +95,7 @@ R: я бегаю по утрам
 ## text
 P: Traduza: A criança está correndo até a mãe.
 R: ребёнок бежит к маме
+Aceita: ребёнок бежит к матери
 
 ## quiz
 P: Para um hábito, complete: "Она ___ по утрам."

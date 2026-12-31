@@ -34,6 +34,7 @@ Compare duas construções úteis: **на** + Preposicional diz *em que* condiç
 ## text
 P: Traduza: Vamos encontrar um meio-termo. (Давайте + найдём + компромисс)
 R: давайте найдём компромисс
+Aceita: давай найдём компромисс
 
 ## quiz
 P: Em "Это важно для нас", o caso de "для нас" é:

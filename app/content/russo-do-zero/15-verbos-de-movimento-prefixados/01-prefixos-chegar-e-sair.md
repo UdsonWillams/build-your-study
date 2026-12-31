@@ -86,6 +86,7 @@ R: он ушёл с работы
 ## text
 P: Traduza: Nós chegamos à cidade à noite. (de veículo; comece por Мы e termine com "à noite")
 R: мы приехали в город вечером
+Aceita: мы приехали в город ночью
 
 ## quiz
 P: Qual verbo significa "ir embora de veículo"?

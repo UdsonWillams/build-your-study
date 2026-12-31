@@ -65,6 +65,7 @@ const Progress = (function () {
       Object.keys(localStorage)
         .filter((k) => k.startsWith(`respostas:${course.slug}:`))
         .forEach((k) => localStorage.removeItem(k));
+      Revisao.forgetCourse(course.slug);
     },
   };
 })();

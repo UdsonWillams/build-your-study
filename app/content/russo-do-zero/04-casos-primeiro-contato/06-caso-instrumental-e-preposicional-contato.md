@@ -85,6 +85,7 @@ P: Em "Я говорю с мамой", qual caso aparece depois de "с"?
 ## text
 P: Traduza: Eu penso no livro.
 R: я думаю о книге
+Aceita: я думаю про книгу
 
 ## audio
 P: Escute e transcreva:

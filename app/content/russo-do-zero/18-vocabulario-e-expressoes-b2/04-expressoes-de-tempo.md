@@ -58,6 +58,7 @@ Identifique o tipo de expressão, aplique a preposição e só então flexione a
 ## text
 P: Traduza: Eu trabalho na segunda. (я + работаю + в + понедельник)
 R: я работаю в понедельник
+Aceita: в понедельник я работаю
 
 ## quiz
 P: Em "в понедельник", o caso é:

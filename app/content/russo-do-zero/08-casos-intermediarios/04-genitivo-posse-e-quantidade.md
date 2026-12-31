@@ -82,6 +82,7 @@ R: у меня есть книга
 ## text
 P: Traduza: Eu não tenho um livro. (у + меня + нет + книги)
 R: у меня нет книги
+Aceita: книги у меня нет
 
 ## quiz
 P: Depois do número 5, o substantivo vai para:
@@ -112,6 +113,7 @@ R: у него есть машина
 ## text
 P: Traduza: Ela não tem tempo.
 R: у неё нет времени
+Aceita: времени у неё нет
 
 ## quiz
 P: Em "две книги", qual forma aparece depois de 2?

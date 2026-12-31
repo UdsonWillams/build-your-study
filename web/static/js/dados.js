@@ -38,6 +38,7 @@
         exported_at: now.toISOString(),
         topics,
         answers: savedAnswers(),
+        study: Estudo.exportData(),
       };
       const day = [now.getFullYear(), now.getMonth() + 1, now.getDate()]
         .map((n) => String(n).padStart(2, "0"))
@@ -96,7 +97,7 @@
     const isObject = (x) => x && typeof x === "object" && !Array.isArray(x);
     if (!isObject(file) || file.app !== APP_ID || !isObject(file.topics))
       throw new Error("format");
-    return { topics: file.topics, answers: isObject(file.answers) ? file.answers : {} };
+    return { topics: file.topics, answers: isObject(file.answers) ? file.answers : {}, study: file.study };
   }
 
   const validScore = (s) =>
@@ -129,12 +130,15 @@
       if (!Object.values(data.topics).every(validScore)) throw new Error("format");
 
       const result = await Progress.importTopics(data.topics);
+      // Antes das respostas: sem isto, a revisão seria montada de novo a partir delas.
+      const studyChanged = Estudo.importData(data.study);
       restoreAnswers(data.answers);
 
       const parts = [];
       if (result.added) parts.push(count(result.added, "lição nova", "lições novas"));
       if (result.improved)
         parts.push(count(result.improved, "nota melhorada", "notas melhoradas"));
+      if (studyChanged) parts.push("revisão e dias de estudo");
       let text = parts.length
         ? `Importado: ${parts.join(" e ")}.`
         : "Nada novo: você já tinha todo esse progresso aqui.";

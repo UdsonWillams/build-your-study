@@ -50,6 +50,8 @@ Aprenda a colocação como bloco, nomeie o caso que aparece dentro dela e reutil
 ## text
 P: Traduza: Não tenho tempo. (у + меня + нет + времени)
 R: у меня нет времени
+Aceita: времени у меня нет
+Aceita: у меня времени нет
 
 ## quiz
 P: Em "Мне всё равно", o caso de "мне" é:
@@ -82,6 +84,7 @@ R: мне надо работать
 ## text
 P: Traduza: Para mim tanto faz.
 R: мне всё равно
+Aceita: мне без разницы
 
 ## quiz
 P: Em "У меня нет времени", a forma времени está no:

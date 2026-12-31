@@ -39,6 +39,7 @@ A passiva com **-ся** concorda com o sujeito paciente, que fica no Nominativo:
 ## text
 P: Traduza: Neste artigo é examinado o problema da educação. (В + данной + статье + рассматривается + проблема + образования)
 R: в данной статье рассматривается проблема образования
+Aceita: в этой статье рассматривается проблема образования
 
 ## quiz
 P: Em "по мнению автора", o caso é:

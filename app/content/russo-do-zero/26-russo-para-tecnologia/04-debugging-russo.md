@@ -36,6 +36,9 @@ Para indicar a causa de um problema, use **из-за** + Genitivo. No par **ис
 ## text
 P: Traduza: Você consegue reproduzir o erro? (Можешь + воспроизвести + ошибку)
 R: можешь воспроизвести ошибку
+Aceita: ты можешь воспроизвести ошибку
+Aceita: можете воспроизвести ошибку
+Aceita: вы можете воспроизвести ошибку
 
 ## quiz
 P: Em "причину сбоя", o caso de "сбоя" é:

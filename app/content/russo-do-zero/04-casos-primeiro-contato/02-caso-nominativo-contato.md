@@ -69,6 +69,7 @@ P: Qual palavra é o sujeito em "Девушка читает"?
 ## text
 P: Traduza: Moscou é a capital da Rússia.
 R: москва столица россии
+Aceita: москва это столица россии
 
 ## audio
 P: Escute e transcreva:

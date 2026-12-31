@@ -38,6 +38,7 @@ titulo: Vocabulário de programação
 ## text
 P: Traduza: No código há um erro. (В + коде + есть + ошибка)
 R: в коде есть ошибка
+Aceita: в коде ошибка
 
 ## quiz
 P: Em "в коде", o caso é:

@@ -35,6 +35,7 @@ Um bom feedback em russo costuma suavizar a crítica com **Мне кажется
 ## text
 P: Traduza: Obrigado pelo seu trabalho. (Спасибо + за + вашу + работу)
 R: спасибо за вашу работу
+Aceita: спасибо за твою работу
 
 ## quiz
 P: Em "у вас хорошо получается", o caso de "у вас" é:

@@ -40,6 +40,7 @@ P: Com "часто" (frequentemente), usamos:
 ## text
 P: Traduza: Eu lia esse livro com frequência. (я + часто + читал + эту + книгу)
 R: я часто читал эту книгу
+Aceita: эту книгу я часто читал
 
 ## quiz
 P: Em "Он позвонил мне вчера", o aspecto é:

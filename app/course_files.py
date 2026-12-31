@@ -20,7 +20,7 @@ EXERCISES_MARK = "# Exercícios"
 TYPES = ("quiz", "text", "audio", "speak")
 CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 OPTION = re.compile(r"- \[( |x|X)\] (.+)")
-FIELD = re.compile(r"(P|R|Áudio|Voz): ?(.*)")
+FIELD = re.compile(r"(P|R|Aceita|Áudio|Voz): ?(.*)")
 
 
 def _normalize(s: str) -> str:
@@ -107,10 +107,14 @@ def _exercises(lines: list[str], first: int, path: Path, lang: str) -> list[dict
             if option[1] != " ":
                 ex["marked"] = ex.get("marked", 0) + 1
                 ex["solution"] = option[2]
+        elif field[1] == "Aceita":
+            if ex["type"] not in ("text", "audio") or not field[2]:
+                raise ValueError(f"{here}: 'Aceita:' é uma outra resposta certa de um text ou audio")
+            ex.setdefault("accept", []).append(field[2])
         else:
             key = names[field[1]]
             if key in ex:
-                raise ValueError(f"{here}: '{field[1]}:' repetido (só uma resposta é aceita por exercício)")
+                raise ValueError(f"{here}: '{field[1]}:' repetido (para outra resposta certa, use 'Aceita:')")
             ex[key] = field[2]
     if ex is not None:
         result.append(_finish(ex, where, lang))

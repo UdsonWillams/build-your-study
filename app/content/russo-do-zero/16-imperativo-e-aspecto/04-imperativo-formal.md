@@ -56,6 +56,7 @@ Use o imperativo de вы em situações formais, acrescente пожалуйста
 ## text
 P: Traduza: Diga-me, por favor, onde fica a estação? (Скажите + пожалуйста + где + вокзал)
 R: скажите пожалуйста где вокзал
+Aceita: скажите пожалуйста где находится вокзал
 
 ## quiz
 P: Complete no Dativo: "Помогите ___ , пожалуйста!" (eu)
@@ -88,6 +89,7 @@ P: A forma formal do imperativo termina em:
 ## text
 P: Traduza (formal; "por favor" no fim): Aguarde, por favor.
 R: подождите пожалуйста
+Aceita: ждите пожалуйста
 
 ## quiz
 P: Em "Дайте мне воды", o caso de воды é:

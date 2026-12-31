@@ -157,6 +157,7 @@ def _load_roadmap(db: Session, data: dict, active: bool = True) -> None:
                         audio_text=ex.get("audio_text", ""),
                         audio_lang=ex.get("audio_lang", "en-US"),
                         options=options,
+                        accept=json.dumps(ex["accept"], ensure_ascii=False) if ex.get("accept") else "",
                     )
                 )
             module.topics.append(topic)
@@ -189,6 +190,10 @@ def _ensure_schema() -> None:
                 conn.execute(text("ALTER TABLE exercises ADD COLUMN audio_text TEXT DEFAULT ''"))
                 conn.execute(text("ALTER TABLE exercises ADD COLUMN audio_lang VARCHAR(20) DEFAULT 'en-US'"))
                 conn.execute(text("ALTER TABLE exercises ADD COLUMN options TEXT DEFAULT ''"))
+                conn.commit()
+
+            if cols_exercises and "accept" not in cols_exercises:
+                conn.execute(text("ALTER TABLE exercises ADD COLUMN accept TEXT DEFAULT ''"))
                 conn.commit()
 
             res_topics = conn.execute(text("PRAGMA table_info(topics);")).fetchall()

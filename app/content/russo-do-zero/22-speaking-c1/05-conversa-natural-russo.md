@@ -38,6 +38,8 @@ A entonação decide muito: **Правда?** pede confirmação, e **Правд
 ## text
 P: Traduza: Sério?! (Правда)
 R: правда
+Aceita: серьёзно
+Aceita: неужели
 
 ## quiz
 P: Como se diz "Nossa!" (surpresa)?

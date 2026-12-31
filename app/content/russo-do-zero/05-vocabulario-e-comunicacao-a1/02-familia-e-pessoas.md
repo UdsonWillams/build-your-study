@@ -50,6 +50,7 @@ Pratique cada membro da família em três moldes: это + posse, у меня е
 ## text
 P: Traduza: Esta é a minha mãe. (это + моя + мама)
 R: это моя мама
+Aceita: это моя мать
 
 ## quiz
 P: Como se diz "irmã"?

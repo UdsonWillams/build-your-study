@@ -96,6 +96,9 @@ R: буду
 ## text
 P: Traduza: Eles vão ler o artigo até o fim.
 R: они прочитают статью
+Aceita: они прочтут статью
+Aceita: они прочитают статью до конца
+Aceita: они дочитают статью
 
 ## quiz
 P: Complete o futuro composto: "Вы ___ работать завтра." (быть)

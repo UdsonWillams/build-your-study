@@ -74,6 +74,8 @@ P: Entre amigos, o registro é:
 ## text
 P: Complete no registro formal: "___ вас попросить..." (gostaria; 2 palavras, sem o pronome)
 R: хотел бы
+Aceita: хотела бы
+Aceita: хотелось бы
 
 ## audio
 P: Escute e transcreva:

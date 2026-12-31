@@ -184,6 +184,10 @@
               "type": "text",
               "prompt": "Traduza: Até amanhã.",
               "solution": "see you tomorrow",
+              "accept": [
+                "till tomorrow",
+                "until tomorrow"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -227,6 +231,11 @@
               "type": "text",
               "prompt": "Traduza: Meu nome é Ana.",
               "solution": "my name is ana",
+              "accept": [
+                "my name's ana",
+                "i'm ana",
+                "i am called ana"
+              ],
               "audio_lang": "en-US",
               "position": 0
             },
@@ -274,6 +283,9 @@
               "type": "text",
               "prompt": "Traduza: Eu sou do Brasil.",
               "solution": "i'm from brazil",
+              "accept": [
+                "i come from brazil"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -329,6 +341,11 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho 20 anos.",
               "solution": "i am 20 years old",
+              "accept": [
+                "i am 20",
+                "i'm twenty",
+                "i'm twenty years old"
+              ],
               "audio_lang": "en-US",
               "position": 0
             },
@@ -469,6 +486,9 @@
               "type": "text",
               "prompt": "Escreva por extenso, em inglês: 100",
               "solution": "one hundred",
+              "accept": [
+                "a hundred"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -543,6 +563,11 @@
               "type": "text",
               "prompt": "Traduza: Que horas são?",
               "solution": "what time is it",
+              "accept": [
+                "what's the time",
+                "what time is it now",
+                "do you know what time it is"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -640,6 +665,9 @@
               "type": "text",
               "prompt": "Traduza: De onde você é?",
               "solution": "where are you from",
+              "accept": [
+                "where do you come from"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -667,6 +695,9 @@
               "type": "text",
               "prompt": "Traduza: Eu sou brasileiro.",
               "solution": "i am brazilian",
+              "accept": [
+                "i'm a brazilian"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -686,6 +717,9 @@
               "type": "text",
               "prompt": "Traduza: Ela é americana.",
               "solution": "she is american",
+              "accept": [
+                "she's an american"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -741,6 +775,9 @@
               "type": "text",
               "prompt": "Traduza: Este é meu pai.",
               "solution": "this is my father",
+              "accept": [
+                "this is my dad"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -768,6 +805,10 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho dois irmãos.",
               "solution": "i have two brothers",
+              "accept": [
+                "i have 2 brothers",
+                "i have got two brothers"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -970,6 +1011,9 @@
               "type": "text",
               "prompt": "Traduza: Eu estou em casa.",
               "solution": "i am at home",
+              "accept": [
+                "i'm home"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -1044,6 +1088,17 @@
               "type": "text",
               "prompt": "Traduza: Eu como café da manhã às 7.",
               "solution": "i eat breakfast at 7",
+              "accept": [
+                "i eat breakfast at 7 o'clock",
+                "i eat breakfast at seven",
+                "i eat breakfast at seven o'clock",
+                "i have breakfast at 7",
+                "i have breakfast at 7 o'clock",
+                "i have breakfast at seven",
+                "i have breakfast at seven o'clock",
+                "i eat breakfast at 7 am",
+                "i have breakfast at 7 am"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -1071,6 +1126,10 @@
               "type": "text",
               "prompt": "Traduza: Ela trabalha todos os dias.",
               "solution": "she works every day",
+              "accept": [
+                "she works daily",
+                "every day she works"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -1090,6 +1149,10 @@
               "type": "text",
               "prompt": "Traduza: Eu vou para a escola todos os dias.",
               "solution": "i go to school every day",
+              "accept": [
+                "i go to school daily",
+                "every day i go to school"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -1145,6 +1208,9 @@
               "type": "text",
               "prompt": "Traduza: O que é isso?",
               "solution": "what is this",
+              "accept": [
+                "what's that"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -1172,6 +1238,10 @@
               "type": "text",
               "prompt": "Traduza: Como você está?",
               "solution": "how are you",
+              "accept": [
+                "how are you doing",
+                "how do you do"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -1179,6 +1249,9 @@
               "type": "text",
               "prompt": "Traduza: Quem é ela?",
               "solution": "who is she",
+              "accept": [
+                "who's that"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -1246,6 +1319,9 @@
               "type": "text",
               "prompt": "Traduza: Obrigado.",
               "solution": "thank you",
+              "accept": [
+                "thanks"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -1273,6 +1349,11 @@
               "type": "text",
               "prompt": "Traduza: Desculpe.",
               "solution": "sorry",
+              "accept": [
+                "i'm sorry",
+                "excuse me",
+                "pardon me"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -1374,6 +1455,9 @@
               "type": "text",
               "prompt": "Traduza: Você pode me ajudar?",
               "solution": "can you help me",
+              "accept": [
+                "could you help me"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -1393,6 +1477,17 @@
               "type": "text",
               "prompt": "Traduza: Como se diz isso em inglês?",
               "solution": "how do you say this in english",
+              "accept": [
+                "how do i say this in english",
+                "how do i say that in english",
+                "how do i say it in english",
+                "how do we say this in english",
+                "how do we say that in english",
+                "how do we say it in english",
+                "how do you say that in english",
+                "how do you say it in english",
+                "how is this said in english"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -1448,6 +1543,11 @@
               "type": "text",
               "prompt": "Traduza: Onde fica o banheiro?",
               "solution": "where is the bathroom",
+              "accept": [
+                "where is the toilet",
+                "where is the restroom",
+                "where is the washroom"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -1494,6 +1594,9 @@
               "type": "text",
               "prompt": "Traduza: Preciso de água.",
               "solution": "i need water",
+              "accept": [
+                "i need some water"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -1675,6 +1778,9 @@
               "type": "text",
               "prompt": "Traduza: Nós não estamos em casa.",
               "solution": "we are not at home",
+              "accept": [
+                "we're not home"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -1714,6 +1820,9 @@
               "type": "text",
               "prompt": "Traduza: Ela está em casa.",
               "solution": "she is at home",
+              "accept": [
+                "she's home"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2203,6 +2312,9 @@
               "type": "text",
               "prompt": "Traduza: Há um gato no jardim.",
               "solution": "there is a cat in the garden",
+              "accept": [
+                "there is a cat in the yard"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -2242,6 +2354,10 @@
               "type": "text",
               "prompt": "Traduza: Há dois livros na mesa.",
               "solution": "there are two books on the table",
+              "accept": [
+                "there are 2 books on the table",
+                "two books are on the table"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2313,6 +2429,10 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho um irmão.",
               "solution": "i have a brother",
+              "accept": [
+                "i've got a brother",
+                "i have one brother"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -2352,6 +2472,17 @@
               "type": "text",
               "prompt": "Traduza: Ela tem dois filhos.",
               "solution": "she has two children",
+              "accept": [
+                "she has two kids",
+                "she has two sons",
+                "she's got two kids",
+                "she's got two children",
+                "she's got two sons",
+                "she has 2 kids",
+                "she has 2 children",
+                "she has 2 sons",
+                "she has got two children"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2458,6 +2589,10 @@
               "type": "text",
               "prompt": "Traduza: Ele trabalha todos os dias.",
               "solution": "he works every day",
+              "accept": [
+                "he works daily",
+                "every day he works"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2564,6 +2699,14 @@
               "type": "text",
               "prompt": "Traduza: Ele geralmente chega cedo.",
               "solution": "he usually arrives early",
+              "accept": [
+                "he usually comes early",
+                "he usually gets here early",
+                "he usually gets there early",
+                "usually he arrives early",
+                "he generally arrives early",
+                "he normally arrives early"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2623,6 +2766,11 @@
               "type": "text",
               "prompt": "Traduza: Feche a janela, por favor.",
               "solution": "close the window please",
+              "accept": [
+                "please close the window",
+                "shut the window please",
+                "please shut the window"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -2737,6 +2885,9 @@
               "type": "text",
               "prompt": "Traduza: Você pode me ajudar?",
               "solution": "can you help me",
+              "accept": [
+                "could you help me"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -2776,6 +2927,10 @@
               "type": "text",
               "prompt": "Traduza: Ele sabe nadar.",
               "solution": "he can swim",
+              "accept": [
+                "he knows how to swim",
+                "he is able to swim"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2843,6 +2998,11 @@
               "type": "text",
               "prompt": "Traduza: O livro está embaixo da cadeira.",
               "solution": "the book is under the chair",
+              "accept": [
+                "the book is below the chair",
+                "the book is beneath the chair",
+                "the book is underneath the chair"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -2882,6 +3042,10 @@
               "type": "text",
               "prompt": "Traduza: As chaves estão na bolsa.",
               "solution": "the keys are in the bag",
+              "accept": [
+                "the keys are in the purse",
+                "the keys are in the handbag"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -2992,6 +3156,9 @@
               "type": "text",
               "prompt": "Traduza: Quando é a festa?",
               "solution": "when is the party",
+              "accept": [
+                "when's the party"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -3186,6 +3353,11 @@
               "type": "text",
               "prompt": "Traduza: Minha avó.",
               "solution": "my grandmother",
+              "accept": [
+                "my grandma",
+                "my granny",
+                "my grandmom"
+              ],
               "audio_lang": "en-US",
               "position": 3
             },
@@ -3201,6 +3373,10 @@
               "type": "text",
               "prompt": "Traduza: Minha prima é médica.",
               "solution": "my cousin is a doctor",
+              "accept": [
+                "my cousin is a physician",
+                "my cousin is a medical doctor"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -3275,6 +3451,9 @@
               "type": "text",
               "prompt": "Traduza: A sala de estar.",
               "solution": "the living room",
+              "accept": [
+                "the lounge"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3302,6 +3481,11 @@
               "type": "text",
               "prompt": "Traduza: O jardim é grande.",
               "solution": "the garden is big",
+              "accept": [
+                "the garden is large",
+                "the yard is big",
+                "the yard is large"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -3321,6 +3505,10 @@
               "type": "text",
               "prompt": "Traduza: Nós jantamos na sala de jantar.",
               "solution": "we eat dinner in the dining room",
+              "accept": [
+                "we have dinner in the dining room",
+                "we dine in the dining room"
+              ],
               "audio_lang": "en-US",
               "position": 7
             },
@@ -3380,6 +3568,9 @@
               "type": "text",
               "prompt": "Traduza: Eu gosto de café.",
               "solution": "i like coffee",
+              "accept": [
+                "i enjoy coffee"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3419,6 +3610,10 @@
               "type": "text",
               "prompt": "Traduza: Eu bebo água todos os dias.",
               "solution": "i drink water every day",
+              "accept": [
+                "every day i drink water",
+                "i drink water daily"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -3486,6 +3681,11 @@
               "type": "text",
               "prompt": "Traduza: O vestido é bonito.",
               "solution": "the dress is beautiful",
+              "accept": [
+                "the dress is pretty",
+                "the dress is lovely",
+                "the dress is nice"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3525,6 +3725,9 @@
               "type": "text",
               "prompt": "Traduza: Eu preciso de uma jaqueta.",
               "solution": "i need a jacket",
+              "accept": [
+                "i need a coat"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -3592,6 +3795,9 @@
               "type": "text",
               "prompt": "Traduza: O dever de casa.",
               "solution": "the homework",
+              "accept": [
+                "homework"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3631,6 +3837,9 @@
               "type": "text",
               "prompt": "Traduza: Minha professora está na sala de aula.",
               "solution": "my teacher is in the classroom",
+              "accept": [
+                "my teacher is in class"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -3698,6 +3907,9 @@
               "type": "text",
               "prompt": "Traduza: Eu trabalho em um hospital.",
               "solution": "i work in a hospital",
+              "accept": [
+                "i work at a hospital"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3804,6 +4016,9 @@
               "type": "text",
               "prompt": "Traduza: Eu vou de ônibus.",
               "solution": "i go by bus",
+              "accept": [
+                "i take the bus"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3843,6 +4058,11 @@
               "type": "text",
               "prompt": "Traduza: Ela vai de bicicleta.",
               "solution": "she goes by bike",
+              "accept": [
+                "she goes by bicycle",
+                "she is going by bike",
+                "she is going by bicycle"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -3910,6 +4130,9 @@
               "type": "text",
               "prompt": "Traduza: Está frio hoje.",
               "solution": "it is cold today",
+              "accept": [
+                "today it is cold"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -3949,6 +4172,10 @@
               "type": "text",
               "prompt": "Traduza: Hoje está ensolarado.",
               "solution": "it is sunny today",
+              "accept": [
+                "today it is sunny",
+                "it's a sunny day today"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4055,6 +4282,10 @@
               "type": "text",
               "prompt": "Traduza: Eu gosto de ler.",
               "solution": "i like to read",
+              "accept": [
+                "i like reading",
+                "i enjoy reading"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4122,6 +4353,13 @@
               "type": "text",
               "prompt": "Traduza: Quanto custa isso?",
               "solution": "how much is this",
+              "accept": [
+                "how much does this cost",
+                "how much does it cost",
+                "how much does that cost",
+                "how much is it",
+                "how much is that"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -4161,6 +4399,9 @@
               "type": "text",
               "prompt": "Traduza: Eu quero comprar um livro.",
               "solution": "i want to buy a book",
+              "accept": [
+                "i'd like to buy a book"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4267,6 +4508,10 @@
               "type": "text",
               "prompt": "Traduza: O hospital fica ao lado do banco.",
               "solution": "the hospital is next to the bank",
+              "accept": [
+                "the hospital is beside the bank",
+                "the hospital is by the bank"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4440,6 +4685,9 @@
               "type": "text",
               "prompt": "Traduza: Eu preciso de ajuda.",
               "solution": "i need help",
+              "accept": [
+                "i need some help"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -4479,6 +4727,9 @@
               "type": "text",
               "prompt": "Traduza: Eu vejo meus amigos.",
               "solution": "i see my friends",
+              "accept": [
+                "i am seeing my friends"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4585,6 +4836,11 @@
               "type": "text",
               "prompt": "Traduza: A casa é grande e bonita.",
               "solution": "the house is big and beautiful",
+              "accept": [
+                "the house is big and pretty",
+                "the house is large and beautiful",
+                "the house is large and pretty"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4652,6 +4908,10 @@
               "type": "text",
               "prompt": "Traduza: Tenha um bom dia!",
               "solution": "have a nice day",
+              "accept": [
+                "have a good day",
+                "have a great day"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -4691,6 +4951,11 @@
               "type": "text",
               "prompt": "Traduza: Desculpe, estou atrasado.",
               "solution": "i'm sorry i'm late",
+              "accept": [
+                "sorry i'm late",
+                "i'm sorry for being late",
+                "sorry for being late"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -4782,6 +5047,10 @@
               "type": "text",
               "prompt": "Traduza: Eu trabalho em um banco.",
               "solution": "i work in a bank",
+              "accept": [
+                "i work at a bank",
+                "i work for a bank"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -4879,6 +5148,13 @@
               "type": "text",
               "prompt": "Traduza: A que horas abre a loja?",
               "solution": "what time does the store open",
+              "accept": [
+                "what time does the shop open",
+                "at what time does the shop open",
+                "at what time does the store open",
+                "when does the shop open",
+                "when does the store open"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -4953,6 +5229,10 @@
               "type": "text",
               "prompt": "Traduza: Vire à direita.",
               "solution": "turn right",
+              "accept": [
+                "turn to the right",
+                "take a right"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -4980,6 +5260,12 @@
               "type": "text",
               "prompt": "Traduza: O banco fica perto.",
               "solution": "the bank is near",
+              "accept": [
+                "the bank is nearby",
+                "the bank is close",
+                "the bank is close by",
+                "the bank is not far"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -4999,6 +5285,12 @@
               "type": "text",
               "prompt": "Traduza: Siga em frente e vire à esquerda.",
               "solution": "go straight and turn left",
+              "accept": [
+                "go straight ahead and turn left",
+                "go straight on and turn left",
+                "go straight and take a left",
+                "keep going straight and turn left"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5054,6 +5346,10 @@
               "type": "text",
               "prompt": "Traduza: O cardápio, por favor.",
               "solution": "the menu please",
+              "accept": [
+                "menu please",
+                "please the menu"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -5081,6 +5377,12 @@
               "type": "text",
               "prompt": "Traduza: Eu gostaria de um suco.",
               "solution": "i would like a juice",
+              "accept": [
+                "i'd like some juice",
+                "i would like a juice please",
+                "i would like some juice please",
+                "i would like a glass of juice please"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -5100,6 +5402,12 @@
               "type": "text",
               "prompt": "Traduza: Posso ter o cardápio, por favor?",
               "solution": "can i have the menu please",
+              "accept": [
+                "may i have the menu please",
+                "could i have the menu please",
+                "can i get the menu please",
+                "can i please have the menu"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5194,6 +5502,13 @@
               "type": "text",
               "prompt": "Traduza: Quanto custa isso?",
               "solution": "how much is this",
+              "accept": [
+                "how much does this cost",
+                "how much does it cost",
+                "how much does that cost",
+                "how much is it",
+                "how much is that"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -5201,6 +5516,9 @@
               "type": "text",
               "prompt": "Traduza: Você tem esta camisa em azul?",
               "solution": "do you have this shirt in blue",
+              "accept": [
+                "have you got this shirt in blue"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5256,6 +5574,9 @@
               "type": "text",
               "prompt": "Traduza: Minha irmã é médica.",
               "solution": "my sister is a doctor",
+              "accept": [
+                "my sister is a physician"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -5295,6 +5616,10 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho uma irmã.",
               "solution": "i have a sister",
+              "accept": [
+                "i've got a sister",
+                "i have one sister"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -5302,6 +5627,13 @@
               "type": "text",
               "prompt": "Traduza: Minha mãe trabalha em um hospital.",
               "solution": "my mother works in a hospital",
+              "accept": [
+                "my mom works in a hospital",
+                "my mom works at a hospital",
+                "my mum works in a hospital",
+                "my mum works at a hospital",
+                "my mother works at a hospital"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5357,6 +5689,16 @@
               "type": "text",
               "prompt": "Traduza: Eu almoço ao meio-dia.",
               "solution": "i have lunch at noon",
+              "accept": [
+                "i have lunch at midday",
+                "i have lunch at 12",
+                "i have lunch at twelve",
+                "i eat lunch at noon",
+                "i eat lunch at midday",
+                "i eat lunch at 12",
+                "i eat lunch at twelve",
+                "i have lunch at 12 pm"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -5396,6 +5738,17 @@
               "type": "text",
               "prompt": "Traduza: Eu como café da manhã às 7.",
               "solution": "i eat breakfast at 7",
+              "accept": [
+                "i eat breakfast at 7 o'clock",
+                "i eat breakfast at seven",
+                "i eat breakfast at seven o'clock",
+                "i have breakfast at 7",
+                "i have breakfast at 7 o'clock",
+                "i have breakfast at seven",
+                "i have breakfast at seven o'clock",
+                "i eat breakfast at 7 am",
+                "i have breakfast at 7 am"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -5403,6 +5756,15 @@
               "type": "text",
               "prompt": "Traduza: Ela acorda às seis.",
               "solution": "she wakes up at six",
+              "accept": [
+                "she wakes up at six o'clock",
+                "she wakes up at 6",
+                "she wakes up at 6 o'clock",
+                "she gets up at six",
+                "she gets up at six o'clock",
+                "she gets up at 6",
+                "she gets up at 6 o'clock"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5504,6 +5866,11 @@
               "type": "text",
               "prompt": "Traduza: Eu prefiro chá a café.",
               "solution": "i prefer tea to coffee",
+              "accept": [
+                "i prefer tea over coffee",
+                "i'd rather have tea than coffee",
+                "i like tea more than coffee"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5559,6 +5926,17 @@
               "type": "text",
               "prompt": "Traduza: Você pode repetir, por favor?",
               "solution": "can you repeat please",
+              "accept": [
+                "can you repeat that please",
+                "can you repeat it please",
+                "can you say that again please",
+                "could you repeat please",
+                "could you repeat that please",
+                "could you repeat it please",
+                "could you say that again please",
+                "can you please repeat",
+                "could you please repeat"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -5586,6 +5964,10 @@
               "type": "text",
               "prompt": "Traduza: Um café, por favor.",
               "solution": "a coffee please",
+              "accept": [
+                "coffee please",
+                "one coffee please"
+              ],
               "audio_lang": "en-US",
               "position": 4
             },
@@ -5605,6 +5987,9 @@
               "type": "text",
               "prompt": "Traduza: Você pode me ajudar?",
               "solution": "can you help me",
+              "accept": [
+                "could you help me"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5719,6 +6104,17 @@
               "type": "text",
               "prompt": "Traduza: Você pode repetir, por favor?",
               "solution": "can you repeat please",
+              "accept": [
+                "can you repeat that please",
+                "can you repeat it please",
+                "can you say that again please",
+                "could you repeat please",
+                "could you repeat that please",
+                "could you repeat it please",
+                "could you say that again please",
+                "can you please repeat",
+                "could you please repeat"
+              ],
               "audio_lang": "en-US",
               "position": 7
             },
@@ -5783,6 +6179,10 @@
               "type": "text",
               "prompt": "Traduza: Você trabalha aos domingos?",
               "solution": "do you work on sundays",
+              "accept": [
+                "do you work sundays",
+                "do you work on sunday"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -5822,6 +6222,10 @@
               "type": "text",
               "prompt": "Traduza: Ela não trabalha aos domingos.",
               "solution": "she doesn't work on sundays",
+              "accept": [
+                "she doesn't work sundays",
+                "she doesn't work on sunday"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -5889,6 +6293,9 @@
               "type": "text",
               "prompt": "Traduza: Eles estão jogando futebol.",
               "solution": "they are playing football",
+              "accept": [
+                "they are playing soccer"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -5928,6 +6335,12 @@
               "type": "text",
               "prompt": "Traduza: Estou estudando agora.",
               "solution": "i am studying now",
+              "accept": [
+                "i am studying right now",
+                "i'm studying at the moment",
+                "now i am studying",
+                "right now i'm studying"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6034,6 +6447,15 @@
               "type": "text",
               "prompt": "Traduza: Ela viu o filme ontem.",
               "solution": "she saw the movie yesterday",
+              "accept": [
+                "she saw the film yesterday",
+                "she watched the movie yesterday",
+                "she watched the film yesterday",
+                "yesterday she saw the movie",
+                "yesterday she saw the film",
+                "yesterday she watched the movie",
+                "yesterday she watched the film"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6101,6 +6523,13 @@
               "type": "text",
               "prompt": "Traduza: Nós vamos viajar amanhã.",
               "solution": "we are going to travel tomorrow",
+              "accept": [
+                "we will travel tomorrow",
+                "we are traveling tomorrow",
+                "we are travelling tomorrow",
+                "tomorrow we are going to travel",
+                "we're gonna travel tomorrow"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -6140,6 +6569,12 @@
               "type": "text",
               "prompt": "Traduza: Ela vai estudar hoje à noite.",
               "solution": "she is going to study tonight",
+              "accept": [
+                "she will study tonight",
+                "she is gonna study tonight",
+                "she is studying tonight",
+                "tonight she is going to study"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6207,6 +6642,10 @@
               "type": "text",
               "prompt": "Traduza: Eu vou ajudar você.",
               "solution": "i will help you",
+              "accept": [
+                "i am going to help you",
+                "i'll help you out"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -6246,6 +6685,10 @@
               "type": "text",
               "prompt": "Traduza: Acho que vai chover.",
               "solution": "i think it will rain",
+              "accept": [
+                "i think it is going to rain",
+                "i think that it will rain"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6352,6 +6795,9 @@
               "type": "text",
               "prompt": "Traduza: Duas garrafas de água.",
               "solution": "two bottles of water",
+              "accept": [
+                "2 bottles of water"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6419,6 +6865,9 @@
               "type": "text",
               "prompt": "Complete: 'There isn't ___ milk.'",
               "solution": "any",
+              "accept": [
+                "much"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -6458,6 +6907,11 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho algumas perguntas.",
               "solution": "i have some questions",
+              "accept": [
+                "i have a few questions",
+                "i have several questions",
+                "i've got some questions"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6529,6 +6983,10 @@
               "type": "text",
               "prompt": "Complete: 'I don't have ___ friends.' (muitos, contável)",
               "solution": "many",
+              "accept": [
+                "a lot of",
+                "lots of"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -6568,6 +7026,14 @@
               "type": "text",
               "prompt": "Traduza: Quantos alunos há na sala?",
               "solution": "how many students are there",
+              "accept": [
+                "how many students are there in the room",
+                "how many students are there in the classroom",
+                "how many students are there in the class",
+                "how many students are in the room",
+                "how many students are in the classroom",
+                "how many students are in the class"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6635,6 +7101,12 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho muito trabalho.",
               "solution": "i have a lot of work",
+              "accept": [
+                "i have lots of work",
+                "i have plenty of work",
+                "i have a lot of work to do",
+                "i've got a lot of work"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -6674,6 +7146,19 @@
               "type": "text",
               "prompt": "Traduza: Há muitas lojas nesta cidade.",
               "solution": "there are a lot of shops in this city",
+              "accept": [
+                "there are many shops in this city",
+                "there are many shops in this town",
+                "there are many stores in this city",
+                "there are many stores in this town",
+                "there are lots of shops in this city",
+                "there are lots of shops in this town",
+                "there are lots of stores in this city",
+                "there are lots of stores in this town",
+                "there are a lot of shops in this town",
+                "there are a lot of stores in this city",
+                "there are a lot of stores in this town"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6741,6 +7226,11 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho que estudar mais.",
               "solution": "i have to study more",
+              "accept": [
+                "i need to study more",
+                "i must study more",
+                "i've got to study more"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -6780,6 +7270,10 @@
               "type": "text",
               "prompt": "Traduza: Você não precisa vir amanhã.",
               "solution": "you don't have to come tomorrow",
+              "accept": [
+                "you don't need to come tomorrow",
+                "you needn't come tomorrow"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6886,6 +7380,10 @@
               "type": "text",
               "prompt": "Traduza: Este livro é melhor que aquele.",
               "solution": "this book is better than that one",
+              "accept": [
+                "this book is better than that",
+                "this book is better than that book"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -6992,6 +7490,10 @@
               "type": "text",
               "prompt": "Traduza: Ela fala inglês bem.",
               "solution": "she speaks english well",
+              "accept": [
+                "she speaks good english",
+                "she speaks english very well"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7204,6 +7706,10 @@
               "type": "text",
               "prompt": "Traduza: Esta caneta é minha.",
               "solution": "this pen is mine",
+              "accept": [
+                "this pen belongs to me",
+                "this pen's mine"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7271,6 +7777,12 @@
               "type": "text",
               "prompt": "Traduza: Estou cansado, então vou dormir.",
               "solution": "i am tired so i will sleep",
+              "accept": [
+                "i am tired so i am going to sleep",
+                "i'm tired so i'm going to bed",
+                "i'm tired so i'll go to bed",
+                "i'm tired so i'll go to sleep"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -7310,6 +7822,9 @@
               "type": "text",
               "prompt": "Traduza: Eu gosto de chá, mas não gosto de café.",
               "solution": "i like tea but i don't like coffee",
+              "accept": [
+                "i like tea but not coffee"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7386,6 +7901,14 @@
               "type": "text",
               "prompt": "Traduza: Eu gosto de viajar.",
               "solution": "i like to travel",
+              "accept": [
+                "i like traveling",
+                "i like travelling",
+                "i enjoy traveling",
+                "i enjoy travelling",
+                "i love traveling",
+                "i love travelling"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -7425,6 +7948,15 @@
               "type": "text",
               "prompt": "Traduza: Meu voo sai às oito.",
               "solution": "my flight leaves at eight",
+              "accept": [
+                "my flight leaves at eight o'clock",
+                "my flight leaves at 8",
+                "my flight leaves at 8 o'clock",
+                "my flight departs at eight",
+                "my flight departs at eight o'clock",
+                "my flight departs at 8",
+                "my flight departs at 8 o'clock"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7598,6 +8130,12 @@
               "type": "text",
               "prompt": "Traduza: Eu estudo na universidade.",
               "solution": "i study at the university",
+              "accept": [
+                "i study at university",
+                "i study at a university",
+                "i study in the university",
+                "i study at college"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -7637,6 +8175,13 @@
               "type": "text",
               "prompt": "Traduza: Tenho uma prova amanhã.",
               "solution": "i have an exam tomorrow",
+              "accept": [
+                "i have a test tomorrow",
+                "tomorrow i have an exam",
+                "tomorrow i have a test",
+                "i've got an exam tomorrow",
+                "i've got a test tomorrow"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7704,6 +8249,12 @@
               "type": "text",
               "prompt": "Traduza: Eu estou com dor de cabeça.",
               "solution": "i have a headache",
+              "accept": [
+                "i've got a headache",
+                "my head hurts",
+                "my head aches",
+                "i am having a headache"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -7743,6 +8294,12 @@
               "type": "text",
               "prompt": "Traduza: Preciso marcar uma consulta.",
               "solution": "i need an appointment",
+              "accept": [
+                "i need to make an appointment",
+                "i need to schedule an appointment",
+                "i need to book an appointment",
+                "i have to make an appointment"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7810,6 +8367,11 @@
               "type": "text",
               "prompt": "Traduza: Eu uso o computador no trabalho.",
               "solution": "i use the computer at work",
+              "accept": [
+                "i use a computer at work",
+                "i use my computer at work",
+                "at work i use the computer"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -7849,6 +8411,11 @@
               "type": "text",
               "prompt": "Traduza: A bateria está fraca.",
               "solution": "the battery is low",
+              "accept": [
+                "the battery is weak",
+                "the battery is running low",
+                "battery is low"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -7916,6 +8483,10 @@
               "type": "text",
               "prompt": "Traduza: Eu gosto de filmes de ação.",
               "solution": "i like action movies",
+              "accept": [
+                "i like action films",
+                "i enjoy action movies"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -7955,6 +8526,11 @@
               "type": "text",
               "prompt": "Traduza: Vamos assistir a um filme.",
               "solution": "let's watch a movie",
+              "accept": [
+                "let's watch a film",
+                "let's see a movie",
+                "let's see a film"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8061,6 +8637,11 @@
               "type": "text",
               "prompt": "Traduza: Ele é meu colega de trabalho.",
               "solution": "he is my colleague",
+              "accept": [
+                "he is my coworker",
+                "he is my workmate",
+                "he is my work colleague"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8128,6 +8709,12 @@
               "type": "text",
               "prompt": "Traduza: Você pode pagar com cartão?",
               "solution": "can you pay by card",
+              "accept": [
+                "can you pay with card",
+                "can you pay with a card",
+                "can you pay by a card",
+                "can you pay with a credit card"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8167,6 +8754,9 @@
               "type": "text",
               "prompt": "Traduza: Eu preciso de dinheiro em espécie.",
               "solution": "i need some cash",
+              "accept": [
+                "i need cash"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8234,6 +8824,13 @@
               "type": "text",
               "prompt": "Traduza: Posso experimentar?",
               "solution": "can i try it on",
+              "accept": [
+                "can i try this on",
+                "may i try it on",
+                "may i try this on",
+                "could i try it on",
+                "could i try this on"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8273,6 +8870,10 @@
               "type": "text",
               "prompt": "Traduza: Esta camisa é pequena demais.",
               "solution": "this shirt is too small",
+              "accept": [
+                "this shirt is too tight",
+                "this shirt is too little"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8340,6 +8941,13 @@
               "type": "text",
               "prompt": "Traduza: Eu quero fazer uma reserva.",
               "solution": "i want to make a reservation",
+              "accept": [
+                "i want to make a booking",
+                "i want to book",
+                "i would like to make a reservation",
+                "i would like to make a booking",
+                "i would like to book"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8379,6 +8987,12 @@
               "type": "text",
               "prompt": "Traduza: A sobremesa está deliciosa.",
               "solution": "the dessert is delicious",
+              "accept": [
+                "dessert is delicious",
+                "the dessert is tasty",
+                "the pudding is delicious",
+                "the pudding is tasty"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8446,6 +9060,11 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho uma reserva.",
               "solution": "i have a reservation",
+              "accept": [
+                "i have a booking",
+                "i've got a reservation",
+                "i've got a booking"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8485,6 +9104,10 @@
               "type": "text",
               "prompt": "Traduza: O café da manhã está incluído.",
               "solution": "breakfast is included",
+              "accept": [
+                "the breakfast is included",
+                "breakfast's included"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8552,6 +9175,10 @@
               "type": "text",
               "prompt": "Traduza: O trem está atrasado.",
               "solution": "the train is delayed",
+              "accept": [
+                "the train is late",
+                "the train is running late"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8591,6 +9218,15 @@
               "type": "text",
               "prompt": "Traduza: O voo chega às dez.",
               "solution": "the flight arrives at ten",
+              "accept": [
+                "the flight arrives at ten o'clock",
+                "the flight arrives at 10",
+                "the flight arrives at 10 o'clock",
+                "the plane arrives at ten",
+                "the plane arrives at ten o'clock",
+                "the plane arrives at 10",
+                "the plane arrives at 10 o'clock"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8764,6 +9400,10 @@
               "type": "text",
               "prompt": "Traduza: Eu moro no interior.",
               "solution": "i live in the countryside",
+              "accept": [
+                "i live in the country",
+                "i live in the interior"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8803,6 +9443,17 @@
               "type": "text",
               "prompt": "Traduza: O centro é movimentado.",
               "solution": "downtown is busy",
+              "accept": [
+                "the center is busy",
+                "the centre is busy",
+                "the city center is busy",
+                "the city centre is busy",
+                "the center is crowded",
+                "the centre is crowded",
+                "the city center is crowded",
+                "the city centre is crowded",
+                "downtown is crowded"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8870,6 +9521,11 @@
               "type": "text",
               "prompt": "Traduza: Meu carro está quebrado.",
               "solution": "my car is broken",
+              "accept": [
+                "my car broke down",
+                "my car has broken down",
+                "my car's broken"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -8909,6 +9565,9 @@
               "type": "text",
               "prompt": "Traduza: Perdi minha carteira.",
               "solution": "i lost my wallet",
+              "accept": [
+                "i've lost my wallet"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -8973,6 +9632,9 @@
               "type": "text",
               "prompt": "Traduza: No fim de semana passado eu trabalhei.",
               "solution": "last weekend i worked",
+              "accept": [
+                "i worked last weekend"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9012,6 +9674,15 @@
               "type": "text",
               "prompt": "Traduza: Eu almocei às 12.",
               "solution": "i had lunch at 12",
+              "accept": [
+                "i had lunch at twelve",
+                "i had lunch at noon",
+                "i had lunch at midday",
+                "i ate lunch at 12",
+                "i ate lunch at twelve",
+                "i ate lunch at noon",
+                "i ate lunch at midday"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -9019,6 +9690,9 @@
               "type": "text",
               "prompt": "Traduza: Eu visitei meus amigos ontem.",
               "solution": "i visited my friends yesterday",
+              "accept": [
+                "yesterday i visited my friends"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9074,6 +9748,12 @@
               "type": "text",
               "prompt": "Traduza: Mês que vem eu vou começar um curso.",
               "solution": "next month i am going to start a course",
+              "accept": [
+                "next month i'll start a course",
+                "i am going to start a course next month",
+                "i will start a course next month",
+                "next month i'm starting a course"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9113,6 +9793,12 @@
               "type": "text",
               "prompt": "Traduza: Nós vamos fazer uma festa neste fim de semana.",
               "solution": "we are going to have a party this weekend",
+              "accept": [
+                "we are going to throw a party this weekend",
+                "we will have a party this weekend",
+                "we're having a party this weekend",
+                "this weekend we are going to have a party"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -9120,6 +9806,12 @@
               "type": "text",
               "prompt": "Traduza: Vou visitar minha família no próximo mês.",
               "solution": "i am going to visit my family next month",
+              "accept": [
+                "i'll visit my family next month",
+                "next month i will visit my family",
+                "next month i am going to visit my family",
+                "i'm visiting my family next month"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9187,6 +9879,11 @@
               "type": "text",
               "prompt": "Traduza: Ele é simpático.",
               "solution": "he is friendly",
+              "accept": [
+                "he is nice",
+                "he is kind",
+                "he is likeable"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -9226,6 +9923,10 @@
               "type": "text",
               "prompt": "Traduza: Ela é baixa e simpática.",
               "solution": "she is short and friendly",
+              "accept": [
+                "she is short and nice",
+                "she is short and kind"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9293,6 +9994,11 @@
               "type": "text",
               "prompt": "Traduza: A praia é linda.",
               "solution": "the beach is beautiful",
+              "accept": [
+                "the beach is gorgeous",
+                "the beach is lovely",
+                "the beach is pretty"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -9332,6 +10038,10 @@
               "type": "text",
               "prompt": "Traduza: A cidade é segura e limpa.",
               "solution": "the city is safe and clean",
+              "accept": [
+                "the city is clean and safe",
+                "the town is safe and clean"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9387,6 +10097,10 @@
               "type": "text",
               "prompt": "Traduza: Você quer dançar?",
               "solution": "do you want to dance",
+              "accept": [
+                "do you wanna dance",
+                "would you like to dance"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9438,6 +10152,10 @@
               "type": "text",
               "prompt": "Traduza: Você gostaria de jantar comigo?",
               "solution": "would you like to have dinner with me",
+              "accept": [
+                "would you like to eat dinner with me",
+                "would you like to dine with me"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9493,6 +10211,12 @@
               "type": "text",
               "prompt": "Traduza: Claro!",
               "solution": "sure",
+              "accept": [
+                "of course",
+                "certainly",
+                "absolutely",
+                "sure thing"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9532,6 +10256,11 @@
               "type": "text",
               "prompt": "Traduza: Ótima ideia!",
               "solution": "great idea",
+              "accept": [
+                "excellent idea",
+                "that's a great idea",
+                "good idea"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -9539,6 +10268,11 @@
               "type": "text",
               "prompt": "Traduza: Isso parece bom.",
               "solution": "that sounds good",
+              "accept": [
+                "sounds good",
+                "this sounds good",
+                "that sounds nice"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9594,6 +10328,9 @@
               "type": "text",
               "prompt": "Traduza: Desculpe, estou ocupado.",
               "solution": "sorry i am busy",
+              "accept": [
+                "i'm sorry i'm busy"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9645,6 +10382,10 @@
               "type": "text",
               "prompt": "Traduza: Talvez na próxima.",
               "solution": "maybe next time",
+              "accept": [
+                "maybe another time",
+                "perhaps next time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9700,6 +10441,11 @@
               "type": "text",
               "prompt": "Traduza: Que tal pizza?",
               "solution": "how about pizza",
+              "accept": [
+                "what about pizza",
+                "how about a pizza",
+                "what about a pizza"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9751,6 +10497,11 @@
               "type": "text",
               "prompt": "Traduza: Que tal um filme?",
               "solution": "what about a movie",
+              "accept": [
+                "how about a movie",
+                "how about a film",
+                "what about a film"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9806,6 +10557,10 @@
               "type": "text",
               "prompt": "Traduza: Você deveria descansar.",
               "solution": "you should rest",
+              "accept": [
+                "you ought to rest",
+                "you should get some rest"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9857,6 +10612,9 @@
               "type": "text",
               "prompt": "Traduza: Você deveria beber mais água.",
               "solution": "you should drink more water",
+              "accept": [
+                "you ought to drink more water"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -9912,6 +10670,15 @@
               "type": "text",
               "prompt": "Traduza: Eu preciso de ajuda com a lição.",
               "solution": "i need help with the homework",
+              "accept": [
+                "i need help with the lesson",
+                "i need help with my homework",
+                "i need help with my lesson",
+                "i need some help with the homework",
+                "i need some help with the lesson",
+                "i need some help with my homework",
+                "i need some help with my lesson"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -9951,6 +10718,13 @@
               "type": "text",
               "prompt": "Traduza: Obrigado pela ajuda.",
               "solution": "thank you for your help",
+              "accept": [
+                "thanks for the help",
+                "thanks for your help",
+                "thank you for the help",
+                "thanks for helping",
+                "thank you for helping me"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -9958,6 +10732,10 @@
               "type": "text",
               "prompt": "Traduza: Você poderia abrir a porta?",
               "solution": "could you open the door",
+              "accept": [
+                "can you open the door",
+                "would you open the door"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10013,6 +10791,9 @@
               "type": "text",
               "prompt": "Traduza: O quarto está sujo.",
               "solution": "the room is dirty",
+              "accept": [
+                "the bedroom is dirty"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -10064,6 +10845,9 @@
               "type": "text",
               "prompt": "Traduza: A sopa está fria.",
               "solution": "the soup is cold",
+              "accept": [
+                "the soup's cold"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10119,6 +10903,10 @@
               "type": "text",
               "prompt": "Traduza: Eu provei comida japonesa.",
               "solution": "i tried japanese food",
+              "accept": [
+                "i tasted japanese food",
+                "i've tried japanese food"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -10158,6 +10946,13 @@
               "type": "text",
               "prompt": "Traduza: Quando eu era criança, eu nadava no rio.",
               "solution": "when i was a child i swam in the river",
+              "accept": [
+                "when i was a child i used to swim in the river",
+                "when i was a kid i swam in the river",
+                "when i was a kid i used to swim in the river",
+                "i swam in the river when i was a child",
+                "i swam in the river when i was a kid"
+              ],
               "audio_lang": "en-US",
               "position": 5
             },
@@ -10165,6 +10960,10 @@
               "type": "text",
               "prompt": "Traduza: Eu visitei o Rio no ano passado.",
               "solution": "i visited rio last year",
+              "accept": [
+                "last year i visited rio",
+                "i went to rio last year"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10220,6 +11019,10 @@
               "type": "text",
               "prompt": "Traduza: Na minha opinião, é muito bom.",
               "solution": "in my opinion it is very good",
+              "accept": [
+                "in my opinion it is really good",
+                "in my view it is very good"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -10271,6 +11074,9 @@
               "type": "text",
               "prompt": "Traduza: Eu não acho que seja uma boa ideia.",
               "solution": "i don't think it's a good idea",
+              "accept": [
+                "i don't think that it is a good idea"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10347,6 +11153,13 @@
               "type": "text",
               "prompt": "Traduza: Você já comeu sushi?",
               "solution": "have you ever eaten sushi",
+              "accept": [
+                "have you eaten sushi",
+                "have you eaten sushi before",
+                "have you ever had sushi",
+                "have you ever tried sushi",
+                "did you ever eat sushi"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -10386,6 +11199,11 @@
               "type": "text",
               "prompt": "Traduza: Eu já terminei o relatório.",
               "solution": "i have already finished the report",
+              "accept": [
+                "i have already completed the report",
+                "i already finished the report",
+                "i've finished the report already"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10492,6 +11310,10 @@
               "type": "text",
               "prompt": "Traduza: Nós visitamos Londres em 2022.",
               "solution": "we visited london in 2022",
+              "accept": [
+                "we went to london in 2022",
+                "in 2022 we visited london"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10559,6 +11381,11 @@
               "type": "text",
               "prompt": "Traduza: Eu estava lendo quando ele chegou.",
               "solution": "i was reading when he arrived",
+              "accept": [
+                "when he arrived i was reading",
+                "i was reading when he came",
+                "i was reading when he got here"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -10598,6 +11425,16 @@
               "type": "text",
               "prompt": "Traduza: Enquanto eu estudava, meu irmão assistia TV.",
               "solution": "while i was studying my brother was watching tv",
+              "accept": [
+                "while i was studying my brother was watching television",
+                "while i was studying my brother watched tv",
+                "while i was studying my brother watched television",
+                "while i studied my brother was watching tv",
+                "while i studied my brother was watching television",
+                "while i studied my brother watched tv",
+                "while i studied my brother watched television",
+                "my brother was watching tv while i was studying"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10665,6 +11502,20 @@
               "type": "text",
               "prompt": "Traduza: Quando chegamos, o filme já tinha começado.",
               "solution": "when we arrived the movie had already started",
+              "accept": [
+                "when we arrived the movie had already begun",
+                "when we arrived the film had already started",
+                "when we arrived the film had already begun",
+                "when we got there the movie had already started",
+                "when we got there the movie had already begun",
+                "when we got there the film had already started",
+                "when we got there the film had already begun",
+                "the movie had already started when we arrived",
+                "the movie had already begun when we arrived",
+                "the film had already started when we arrived",
+                "the film had already begun when we arrived",
+                "by the time we arrived the movie had already started"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -10704,6 +11555,12 @@
               "type": "text",
               "prompt": "Traduza: Quando cheguei, eles já tinham saído.",
               "solution": "when i arrived they had already left",
+              "accept": [
+                "when i arrived they had already gone",
+                "when i got there they had already left",
+                "when i got there they had already gone",
+                "they had already left when i arrived"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10771,6 +11628,15 @@
               "type": "text",
               "prompt": "Traduza: O trem parte às 7.",
               "solution": "the train leaves at 7",
+              "accept": [
+                "the train leaves at 7 o'clock",
+                "the train leaves at seven",
+                "the train leaves at seven o'clock",
+                "the train departs at 7",
+                "the train departs at 7 o'clock",
+                "the train departs at seven",
+                "the train departs at seven o'clock"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -10810,6 +11676,11 @@
               "type": "text",
               "prompt": "Traduza: Eu vou visitar meus pais no sábado.",
               "solution": "i am going to visit my parents on saturday",
+              "accept": [
+                "i will visit my parents on saturday",
+                "i am visiting my parents on saturday",
+                "on saturday i am going to visit my parents"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -10916,6 +11787,11 @@
               "type": "text",
               "prompt": "Traduza: Se você aquecer gelo, ele derrete.",
               "solution": "if you heat ice it melts",
+              "accept": [
+                "ice melts if you heat it",
+                "if you heat ice it will melt",
+                "when you heat ice it melts"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11022,6 +11898,10 @@
               "type": "text",
               "prompt": "Traduza: Se eu tivesse mais tempo, aprenderia francês.",
               "solution": "if i had more time i would learn french",
+              "accept": [
+                "i would learn french if i had more time",
+                "if i had more time i would study french"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11089,6 +11969,13 @@
               "type": "text",
               "prompt": "Traduza: Ele pode estar em casa.",
               "solution": "he may be at home",
+              "accept": [
+                "he might be home",
+                "he might be at home",
+                "he could be home",
+                "he could be at home",
+                "he may be home"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11128,6 +12015,15 @@
               "type": "text",
               "prompt": "Traduza: Talvez ela esteja em casa.",
               "solution": "she might be at home",
+              "accept": [
+                "she may be home",
+                "she may be at home",
+                "she might be home",
+                "maybe she is home",
+                "maybe she is at home",
+                "perhaps she is home",
+                "perhaps she is at home"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11195,6 +12091,9 @@
               "type": "text",
               "prompt": "Complete: 'The man ___ lives next door is my uncle.' (pessoa)",
               "solution": "who",
+              "accept": [
+                "that"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11234,6 +12133,11 @@
               "type": "text",
               "prompt": "Traduza: A mulher que mora ao lado é médica.",
               "solution": "the woman who lives next door is a doctor",
+              "accept": [
+                "the woman that lives next door is a doctor",
+                "the woman that lives next door is a physician",
+                "the woman who lives next door is a physician"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11301,6 +12205,10 @@
               "type": "text",
               "prompt": "Traduza usando o gerúndio: Eu gosto de nadar.",
               "solution": "i like swimming",
+              "accept": [
+                "i enjoy swimming",
+                "i love swimming"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11340,6 +12248,9 @@
               "type": "text",
               "prompt": "Traduza: Eu evito dirigir à noite.",
               "solution": "i avoid driving at night",
+              "accept": [
+                "i avoid driving during the night"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11407,6 +12318,10 @@
               "type": "text",
               "prompt": "Traduza: Eu preciso aprender inglês.",
               "solution": "i need to learn english",
+              "accept": [
+                "i have to learn english",
+                "i must learn english"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11446,6 +12361,14 @@
               "type": "text",
               "prompt": "Traduza: Eles decidiram mudar de cidade.",
               "solution": "they decided to move to another city",
+              "accept": [
+                "they decided to move",
+                "they decided to move to a different city",
+                "they decided to move to a new city",
+                "they decided to move cities",
+                "they decided to change cities",
+                "they've decided to move to another city"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11513,6 +12436,12 @@
               "type": "text",
               "prompt": "Traduza: O livro foi escrito por um brasileiro.",
               "solution": "the book was written by a brazilian",
+              "accept": [
+                "the book was written by a brazilian author",
+                "the book was written by a brazilian writer",
+                "the book was written by a brazilian person",
+                "the book was written by a brazilian man"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11552,6 +12481,10 @@
               "type": "text",
               "prompt": "Traduza: As cartas são entregues todos os dias.",
               "solution": "the letters are delivered every day",
+              "accept": [
+                "letters are delivered every day",
+                "the letters are delivered daily"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11658,6 +12591,11 @@
               "type": "text",
               "prompt": "Traduza: Ele disse que estava cansado.",
               "solution": "he said that he was tired",
+              "accept": [
+                "he said he was tired",
+                "he told me he was tired",
+                "he told me that he was tired"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11764,6 +12702,9 @@
               "type": "text",
               "prompt": "Traduza: Você gosta de música, não gosta?",
               "solution": "you like music don't you",
+              "accept": [
+                "you like music right"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11831,6 +12772,9 @@
               "type": "text",
               "prompt": "Traduza: Eu estou procurando minhas chaves.",
               "solution": "i am looking for my keys",
+              "accept": [
+                "i'm searching for my keys"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11870,6 +12814,11 @@
               "type": "text",
               "prompt": "Traduza: Por favor, cuide do meu cachorro.",
               "solution": "please look after my dog",
+              "accept": [
+                "please take care of my dog",
+                "look after my dog please",
+                "take care of my dog please"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -11946,6 +12895,13 @@
               "type": "text",
               "prompt": "Traduza: Eu tenho uma reunião às 10.",
               "solution": "i have a meeting at 10",
+              "accept": [
+                "i have a meeting at 10 o'clock",
+                "i have a meeting at ten",
+                "i have a meeting at ten o'clock",
+                "i've got a meeting at 10",
+                "i've got a meeting at ten"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -11985,6 +12941,10 @@
               "type": "text",
               "prompt": "Traduza: Temos um prazo amanhã.",
               "solution": "we have a deadline tomorrow",
+              "accept": [
+                "we've got a deadline tomorrow",
+                "tomorrow we have a deadline"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12052,6 +13012,12 @@
               "type": "text",
               "prompt": "Traduza: Eu quero alcançar meus objetivos.",
               "solution": "i want to achieve my goals",
+              "accept": [
+                "i want to reach my goals",
+                "i want to accomplish my goals",
+                "i want to meet my goals",
+                "i want to achieve my objectives"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -12091,6 +13057,12 @@
               "type": "text",
               "prompt": "Traduza: Ela se candidatou a um emprego.",
               "solution": "she applied for a job",
+              "accept": [
+                "she has applied for a job",
+                "she applied to a job",
+                "she applied to a position",
+                "she applied for a position"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12158,6 +13130,11 @@
               "type": "text",
               "prompt": "Traduza: Eu preciso atualizar o aplicativo.",
               "solution": "i need to update the app",
+              "accept": [
+                "i have to update the app",
+                "i have to update the application",
+                "i need to update the application"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -12197,6 +13174,9 @@
               "type": "text",
               "prompt": "Traduza: Esqueci minha senha.",
               "solution": "i forgot my password",
+              "accept": [
+                "i've forgotten my password"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12303,6 +13283,10 @@
               "type": "text",
               "prompt": "Traduza: O cientista fez uma descoberta importante.",
               "solution": "the scientist made an important discovery",
+              "accept": [
+                "the scientist made a major discovery",
+                "the scientist made a significant discovery"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12370,6 +13354,10 @@
               "type": "text",
               "prompt": "Traduza: A eleição será em novembro.",
               "solution": "the election will be in november",
+              "accept": [
+                "the election will take place in november",
+                "the election is in november"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -12409,6 +13397,10 @@
               "type": "text",
               "prompt": "Traduza: Todo cidadão tem o direito de votar.",
               "solution": "every citizen has the right to vote",
+              "accept": [
+                "each citizen has the right to vote",
+                "all citizens have the right to vote"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12582,6 +13574,12 @@
               "type": "text",
               "prompt": "Traduza: Nós precisamos proteger o planeta.",
               "solution": "we need to protect the planet",
+              "accept": [
+                "we must protect the planet",
+                "we have to protect the planet",
+                "we need to protect the earth",
+                "we need to protect our planet"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -12621,6 +13619,9 @@
               "type": "text",
               "prompt": "Traduza: Deveríamos reciclar mais plástico.",
               "solution": "we should recycle more plastic",
+              "accept": [
+                "we ought to recycle more plastic"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12727,6 +13728,12 @@
               "type": "text",
               "prompt": "Traduza: A prática me ajuda a melhorar meu inglês.",
               "solution": "practice helps me improve my english",
+              "accept": [
+                "practice helps improve my english",
+                "practice helps me to improve my english",
+                "practicing helps me improve my english",
+                "practicing helps me to improve my english"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -12794,6 +13801,9 @@
               "type": "text",
               "prompt": "Traduza: Eu gosto de arte moderna.",
               "solution": "i like modern art",
+              "accept": [
+                "i enjoy modern art"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -12900,6 +13910,10 @@
               "type": "text",
               "prompt": "Traduza: Eu leio as notícias todos os dias.",
               "solution": "i read the news every day",
+              "accept": [
+                "every day i read the news",
+                "i read the news daily"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -13006,6 +14020,10 @@
               "type": "text",
               "prompt": "Traduza: A empresa cresceu este ano.",
               "solution": "the company grew this year",
+              "accept": [
+                "the company has grown this year",
+                "this year the company grew"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -13045,6 +14063,11 @@
               "type": "text",
               "prompt": "Traduza: O lucro foi alto este ano.",
               "solution": "the profit was high this year",
+              "accept": [
+                "profits were high this year",
+                "profit was high this year",
+                "this year the profit was high"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13112,6 +14135,9 @@
               "type": "text",
               "prompt": "Traduza: Eu estou preocupado com a prova.",
               "solution": "i am worried about the exam",
+              "accept": [
+                "i'm worried about the test"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -13151,6 +14177,9 @@
               "type": "text",
               "prompt": "Traduza: Ela está com raiva.",
               "solution": "she is angry",
+              "accept": [
+                "she is mad"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13257,6 +14286,13 @@
               "type": "text",
               "prompt": "Traduza: Ela é confiável e sempre cumpre suas promessas.",
               "solution": "she is reliable and always keeps her promises",
+              "accept": [
+                "she's reliable and always keeps her word",
+                "she's trustworthy and always keeps her promises",
+                "she's trustworthy and always keeps her word",
+                "she's dependable and always keeps her promises",
+                "she's dependable and always keeps her word"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13324,6 +14360,10 @@
               "type": "text",
               "prompt": "Traduza: É importante respeitar os outros.",
               "solution": "it is important to respect others",
+              "accept": [
+                "it's important to respect other people",
+                "respecting others is important"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -13363,6 +14403,13 @@
               "type": "text",
               "prompt": "Traduza: Eles pediram desculpas e chegaram a um acordo.",
               "solution": "they apologized and reached a compromise",
+              "accept": [
+                "they apologized and reached an agreement",
+                "they apologized and came to an agreement",
+                "they apologized and came to a compromise",
+                "they apologised and reached an agreement",
+                "they apologised and reached a compromise"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13430,6 +14477,9 @@
               "type": "text",
               "prompt": "Traduza: A liberdade é importante.",
               "solution": "freedom is important",
+              "accept": [
+                "liberty is important"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -13469,6 +14519,9 @@
               "type": "text",
               "prompt": "Traduza: O significado da ideia é claro.",
               "solution": "the meaning of the idea is clear",
+              "accept": [
+                "the idea's meaning is clear"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13533,6 +14586,11 @@
               "type": "text",
               "prompt": "Traduza: Do meu ponto de vista, está certo.",
               "solution": "from my point of view it is right",
+              "accept": [
+                "from my point of view it is correct",
+                "from my perspective it is right",
+                "from my perspective it is correct"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -13580,6 +14638,10 @@
               "type": "text",
               "prompt": "Traduza: Do meu ponto de vista, precisamos de mais tempo.",
               "solution": "from my point of view we need more time",
+              "accept": [
+                "from my perspective we need more time",
+                "in my view we need more time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13686,6 +14748,10 @@
               "type": "text",
               "prompt": "Traduza: Concordo com você sobre o prazo.",
               "solution": "i agree with you about the deadline",
+              "accept": [
+                "i agree with you on the deadline",
+                "i agree with you regarding the deadline"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13792,6 +14858,12 @@
               "type": "text",
               "prompt": "Traduza: Entendo seu ponto, mas discordo.",
               "solution": "i see your point but i disagree",
+              "accept": [
+                "i understand your point but i disagree",
+                "i get your point but i disagree",
+                "i understand your point but i don't agree",
+                "i see your point but i don't agree"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -13847,6 +14919,10 @@
               "type": "text",
               "prompt": "Traduza: Deixe-me explicar.",
               "solution": "let me explain",
+              "accept": [
+                "let me explain it",
+                "let me explain this"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -13898,6 +14974,11 @@
               "type": "text",
               "prompt": "Traduza: O que quero dizer é que precisamos de mais tempo.",
               "solution": "what i mean is that we need more time",
+              "accept": [
+                "what i mean is we need more time",
+                "what i want to say is we need more time",
+                "what i want to say is that we need more time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14004,6 +15085,12 @@
               "type": "text",
               "prompt": "Traduza: De repente, o telefone tocou.",
               "solution": "suddenly the phone rang",
+              "accept": [
+                "all of a sudden the phone rang",
+                "all of a sudden the telephone rang",
+                "suddenly the telephone rang",
+                "the phone suddenly rang"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14059,6 +15146,13 @@
               "type": "text",
               "prompt": "Traduza: Foi incrível.",
               "solution": "it was amazing",
+              "accept": [
+                "it was incredible",
+                "it was awesome",
+                "it was wonderful",
+                "that was amazing",
+                "that was incredible"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14110,6 +15204,9 @@
               "type": "text",
               "prompt": "Traduza: A viagem foi desafiadora, mas gratificante.",
               "solution": "the trip was challenging but rewarding",
+              "accept": [
+                "the journey was challenging but rewarding"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14165,6 +15262,10 @@
               "type": "text",
               "prompt": "Traduza: Eu fiquei em casa porque estava chovendo.",
               "solution": "i stayed home because it was raining",
+              "accept": [
+                "i stayed at home because it was raining",
+                "because it was raining i stayed home"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14216,6 +15317,16 @@
               "type": "text",
               "prompt": "Traduza: Chegamos atrasados por causa do trânsito.",
               "solution": "we were late because of the traffic",
+              "accept": [
+                "we were late because of traffic",
+                "we were late due to traffic",
+                "we were late due to the traffic",
+                "we arrived late because of traffic",
+                "we arrived late because of the traffic",
+                "we arrived late due to traffic",
+                "we arrived late due to the traffic",
+                "we got there late because of the traffic"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14271,6 +15382,9 @@
               "type": "text",
               "prompt": "Traduza: Este carro é mais rápido que aquele.",
               "solution": "this car is faster than that one",
+              "accept": [
+                "this car is faster than that"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14322,6 +15436,17 @@
               "type": "text",
               "prompt": "Traduza: Este celular é mais caro que o outro.",
               "solution": "this phone is more expensive than the other one",
+              "accept": [
+                "this phone is more expensive than the other",
+                "this cell phone is more expensive than the other",
+                "this cell phone is more expensive than the other one",
+                "this cellphone is more expensive than the other",
+                "this cellphone is more expensive than the other one",
+                "this mobile phone is more expensive than the other",
+                "this mobile phone is more expensive than the other one",
+                "this mobile is more expensive than the other",
+                "this mobile is more expensive than the other one"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14377,6 +15502,15 @@
               "type": "text",
               "prompt": "Traduza: Além disso, é barato.",
               "solution": "moreover it is cheap",
+              "accept": [
+                "besides it is cheap",
+                "furthermore it is cheap",
+                "in addition it is cheap",
+                "also it is cheap",
+                "additionally it is cheap",
+                "what's more it is cheap",
+                "moreover it is inexpensive"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14428,6 +15562,10 @@
               "type": "text",
               "prompt": "Traduza: Primeiramente, o plano é acessível.",
               "solution": "first of all the plan is affordable",
+              "accept": [
+                "first the plan is affordable",
+                "firstly the plan is affordable"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14483,6 +15621,11 @@
               "type": "text",
               "prompt": "Traduza: Você não deveria trabalhar tanto.",
               "solution": "you shouldn't work so much",
+              "accept": [
+                "you shouldn't work so hard",
+                "you shouldn't work that much",
+                "you shouldn't work that hard"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14534,6 +15677,9 @@
               "type": "text",
               "prompt": "Traduza: Se eu fosse você, faria uma pausa.",
               "solution": "if i were you i would take a break",
+              "accept": [
+                "i would take a break if i were you"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14589,6 +15735,10 @@
               "type": "text",
               "prompt": "Traduza: O que devemos fazer?",
               "solution": "what should we do",
+              "accept": [
+                "what must we do",
+                "what are we supposed to do"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14640,6 +15790,9 @@
               "type": "text",
               "prompt": "Traduza: Poderíamos tentar uma abordagem diferente.",
               "solution": "we could try a different approach",
+              "accept": [
+                "we could try another approach"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14695,6 +15848,11 @@
               "type": "text",
               "prompt": "Traduza: Eu estou pensando em mudar de emprego.",
               "solution": "i am thinking of changing jobs",
+              "accept": [
+                "i'm thinking of switching jobs",
+                "i'm thinking about changing jobs",
+                "i'm thinking about switching jobs"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14746,6 +15904,11 @@
               "type": "text",
               "prompt": "Traduza: Eu pretendo estudar mais.",
               "solution": "i intend to study more",
+              "accept": [
+                "i plan to study more",
+                "i am planning to study more",
+                "i mean to study more"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14801,6 +15964,12 @@
               "type": "text",
               "prompt": "Traduza: Eu quero alcançar meus objetivos.",
               "solution": "i want to achieve my goals",
+              "accept": [
+                "i want to reach my goals",
+                "i want to accomplish my goals",
+                "i want to meet my goals",
+                "i want to achieve my objectives"
+              ],
               "audio_lang": "en-US",
               "position": 1
             },
@@ -14852,6 +16021,11 @@
               "type": "text",
               "prompt": "Traduza: Meu objetivo é melhorar meu inglês.",
               "solution": "my goal is to improve my english",
+              "accept": [
+                "my aim is to improve my english",
+                "my objective is to improve my english",
+                "my goal is improving my english"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -14964,6 +16138,13 @@
               "type": "text",
               "prompt": "Traduza: Não entendi a última parte.",
               "solution": "i didn't catch the last part",
+              "accept": [
+                "i didn't understand the last part",
+                "i didn't understand the last bit",
+                "i didn't get the last part",
+                "i didn't get the last bit",
+                "i didn't catch the last bit"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15178,6 +16359,11 @@
               "type": "text",
               "prompt": "Traduza usando a forma reduzida informal (gotta): Temos que sair agora.",
               "solution": "we gotta leave now",
+              "accept": [
+                "we've gotta leave now",
+                "we gotta go now",
+                "we've gotta go now"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15285,6 +16471,11 @@
               "type": "text",
               "prompt": "Traduza: Desligue antes de sair.",
               "solution": "turn it off before you leave",
+              "accept": [
+                "turn it off before leaving",
+                "turn it off before you go",
+                "turn it off before going out"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15392,6 +16583,9 @@
               "type": "text",
               "prompt": "Traduza: Eles estão esperando lá fora.",
               "solution": "they are waiting outside",
+              "accept": [
+                "they are waiting out there"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15499,6 +16693,12 @@
               "type": "text",
               "prompt": "Traduza: A reunião é às três na sexta-feira.",
               "solution": "the meeting is at three on friday",
+              "accept": [
+                "the meeting is on friday at three",
+                "the meeting is at 3 on friday",
+                "the meeting is on friday at 3",
+                "the meeting's at three on friday"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15606,6 +16806,9 @@
               "type": "text",
               "prompt": "Traduza: Eu gostaria do cardápio, por favor.",
               "solution": "i would like the menu please",
+              "accept": [
+                "i would like to have the menu please"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15820,6 +17023,25 @@
               "type": "text",
               "prompt": "Traduza: Hoje falamos sobre viagens.",
               "solution": "today we talk about travel",
+              "accept": [
+                "today we talked about travel",
+                "today we talked about traveling",
+                "today we talked about travelling",
+                "today we talked about trips",
+                "today we spoke about travel",
+                "today we spoke about traveling",
+                "today we spoke about travelling",
+                "today we spoke about trips",
+                "today we are talking about travel",
+                "today we are talking about traveling",
+                "today we are talking about travelling",
+                "today we are talking about trips",
+                "today we will talk about travel",
+                "today we will talk about traveling",
+                "today we will talk about travelling",
+                "today we will talk about trips",
+                "today we speak about travel"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -15927,6 +17149,10 @@
               "type": "text",
               "prompt": "Traduza: Assista a este vídeo novamente sem legendas.",
               "solution": "watch this video again without subtitles",
+              "accept": [
+                "watch this video again with no subtitles",
+                "rewatch this video without subtitles"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16003,6 +17229,17 @@
               "type": "text",
               "prompt": "Traduza: Ele tem trabalhado muito ultimamente.",
               "solution": "he has been working a lot lately",
+              "accept": [
+                "he has worked a lot lately",
+                "he has worked a lot recently",
+                "he's been working a lot lately",
+                "he's been working a lot recently",
+                "he's been working hard lately",
+                "he's been working hard recently",
+                "he has been working a lot recently",
+                "he has been working hard lately",
+                "he has been working hard recently"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -16042,6 +17279,9 @@
               "type": "text",
               "prompt": "Traduza: Estou estudando há três horas.",
               "solution": "i have been studying for three hours",
+              "accept": [
+                "i've been studying for 3 hours"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16148,6 +17388,9 @@
               "type": "text",
               "prompt": "Traduza: Se ela tivesse estudado, teria passado.",
               "solution": "if she had studied she would have passed",
+              "accept": [
+                "she would have passed if she had studied"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16254,6 +17497,11 @@
               "type": "text",
               "prompt": "Traduza: Se eu tivesse aceitado o emprego, estaria mais feliz agora.",
               "solution": "if i had taken the job i would be happier now",
+              "accept": [
+                "if i had accepted the job i would be happier now",
+                "i would be happier now if i had taken the job",
+                "i would be happier now if i had accepted the job"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16427,6 +17675,16 @@
               "type": "text",
               "prompt": "Traduza: O projeto deve ser terminado até sexta.",
               "solution": "the project should be finished by friday",
+              "accept": [
+                "the project should be completed by friday",
+                "the project should be done by friday",
+                "the project must be finished by friday",
+                "the project must be completed by friday",
+                "the project must be done by friday",
+                "the project has to be finished by friday",
+                "the project has to be completed by friday",
+                "the project has to be done by friday"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -16466,6 +17724,9 @@
               "type": "text",
               "prompt": "Traduza: O e-mail pode ser enviado hoje.",
               "solution": "the email can be sent today",
+              "accept": [
+                "the email may be sent today"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16533,6 +17794,9 @@
               "type": "text",
               "prompt": "Traduza: Eu cortei o cabelo (mandando cortar).",
               "solution": "i had my hair cut",
+              "accept": [
+                "i got my hair cut"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -16572,6 +17836,15 @@
               "type": "text",
               "prompt": "Traduza: Ela mandou consertar o computador.",
               "solution": "she got her computer repaired",
+              "accept": [
+                "she had the computer repaired",
+                "she had the computer fixed",
+                "she had her computer repaired",
+                "she had her computer fixed",
+                "she got the computer repaired",
+                "she got the computer fixed",
+                "she got her computer fixed"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16678,6 +17951,9 @@
               "type": "text",
               "prompt": "Traduza: Ele me perguntou onde eu morava.",
               "solution": "he asked me where i lived",
+              "accept": [
+                "he asked me where i was living"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16890,6 +18166,11 @@
               "type": "text",
               "prompt": "Traduza: A mulher sentada ali é minha professora.",
               "solution": "the woman sitting there is my teacher",
+              "accept": [
+                "the woman who is sitting there is my teacher",
+                "the woman that is sitting there is my teacher",
+                "the woman sitting over there is my teacher"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -16996,6 +18277,13 @@
               "type": "text",
               "prompt": "Traduza: Ela parou para atender o telefone.",
               "solution": "she stopped to answer the phone",
+              "accept": [
+                "she stopped to answer the telephone",
+                "she stopped to pick up the phone",
+                "she stopped to pick up the telephone",
+                "she stopped to get the phone",
+                "she stopped to get the telephone"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17063,6 +18351,20 @@
               "type": "text",
               "prompt": "Traduza: Embora estivesse cansado, ele terminou o trabalho.",
               "solution": "although he was tired he finished the work",
+              "accept": [
+                "although he was tired he finished the job",
+                "although he was tired he completed the work",
+                "although he was tired he completed the job",
+                "though he was tired he finished the work",
+                "though he was tired he finished the job",
+                "though he was tired he completed the work",
+                "though he was tired he completed the job",
+                "even though he was tired he finished the work",
+                "even though he was tired he finished the job",
+                "even though he was tired he completed the work",
+                "even though he was tired he completed the job",
+                "he finished the work although he was tired"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -17102,6 +18404,13 @@
               "type": "text",
               "prompt": "Traduza: Portanto, precisamos de mais tempo.",
               "solution": "therefore we need more time",
+              "accept": [
+                "thus we need more time",
+                "so we need more time",
+                "hence we need more time",
+                "consequently we need more time",
+                "we therefore need more time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17217,6 +18526,11 @@
               "type": "text",
               "prompt": "Traduza: Preciso tomar uma decisão.",
               "solution": "i need to make a decision",
+              "accept": [
+                "i have to make a decision",
+                "i must make a decision",
+                "i need to take a decision"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17284,6 +18598,9 @@
               "type": "text",
               "prompt": "Traduza: Estou ansioso para te ver.",
               "solution": "i am looking forward to seeing you",
+              "accept": [
+                "i can't wait to see you"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -17323,6 +18640,9 @@
               "type": "text",
               "prompt": "Traduza: Ficamos sem tempo.",
               "solution": "we ran out of time",
+              "accept": [
+                "we've run out of time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17429,6 +18749,17 @@
               "type": "text",
               "prompt": "Traduza: A prova foi muito fácil.",
               "solution": "the exam was a piece of cake",
+              "accept": [
+                "the exam was very easy",
+                "the exam was really easy",
+                "the exam was so easy",
+                "the exam was super easy",
+                "the test was very easy",
+                "the test was really easy",
+                "the test was so easy",
+                "the test was super easy",
+                "the test was a piece of cake"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17496,6 +18827,11 @@
               "type": "text",
               "prompt": "Escreva um sinônimo de 'start'.",
               "solution": "begin",
+              "accept": [
+                "commence",
+                "initiate",
+                "launch"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -17535,6 +18871,10 @@
               "type": "text",
               "prompt": "Traduza usando uma palavra mais formal: Compramos um laptop novo.",
               "solution": "we purchased a new laptop",
+              "accept": [
+                "we purchased a new notebook",
+                "we acquired a new laptop"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17641,6 +18981,31 @@
               "type": "text",
               "prompt": "Traduza: As vendas aumentaram e depois diminuíram.",
               "solution": "sales increased then decreased",
+              "accept": [
+                "sales increased then fell",
+                "sales increased then went down",
+                "sales increased then dropped",
+                "sales increased and then decreased",
+                "sales increased and then fell",
+                "sales increased and then went down",
+                "sales increased and then dropped",
+                "sales rose then decreased",
+                "sales rose then fell",
+                "sales rose then went down",
+                "sales rose then dropped",
+                "sales rose and then decreased",
+                "sales rose and then fell",
+                "sales rose and then went down",
+                "sales rose and then dropped",
+                "sales went up then decreased",
+                "sales went up then fell",
+                "sales went up then went down",
+                "sales went up then dropped",
+                "sales went up and then decreased",
+                "sales went up and then fell",
+                "sales went up and then went down",
+                "sales went up and then dropped"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17747,6 +19112,13 @@
               "type": "text",
               "prompt": "Traduza: A decisão foi difícil.",
               "solution": "the decision was difficult",
+              "accept": [
+                "it was a difficult decision",
+                "it was a hard decision",
+                "it was a tough decision",
+                "the decision was hard",
+                "the decision was tough"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17853,6 +19225,10 @@
               "type": "text",
               "prompt": "Traduza: Por favor, releia as instruções.",
               "solution": "please reread the instructions",
+              "accept": [
+                "please read the instructions again",
+                "reread the instructions please"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -17959,6 +19335,9 @@
               "type": "text",
               "prompt": "Traduza: Ela é uma motorista cuidadosa.",
               "solution": "she is a careful driver",
+              "accept": [
+                "she's a cautious driver"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18026,6 +19405,9 @@
               "type": "text",
               "prompt": "Traduza: A conclusão do estudo é clara.",
               "solution": "the conclusion of the study is clear",
+              "accept": [
+                "the study's conclusion is clear"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -18065,6 +19447,9 @@
               "type": "text",
               "prompt": "Traduza: As evidências apoiam a hipótese.",
               "solution": "the evidence supports the hypothesis",
+              "accept": [
+                "the evidence backs the hypothesis"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18171,6 +19556,9 @@
               "type": "text",
               "prompt": "Traduza: Precisamos de retorno antes de implementar o plano.",
               "solution": "we need feedback before we implement the plan",
+              "accept": [
+                "we need feedback before implementing the plan"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18238,6 +19626,11 @@
               "type": "text",
               "prompt": "Traduza: Gostaria de agendar uma reunião.",
               "solution": "i would like to schedule a meeting",
+              "accept": [
+                "i'd like to arrange a meeting",
+                "i'd like to set up a meeting",
+                "i'd like to book a meeting"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -18277,6 +19670,10 @@
               "type": "text",
               "prompt": "Traduza em registro formal: Gostaria de solicitar mais informações.",
               "solution": "i would like to request further information",
+              "accept": [
+                "i would like to request more information",
+                "i would like to request additional information"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18344,6 +19741,13 @@
               "type": "text",
               "prompt": "Traduza (informal): Até mais!",
               "solution": "catch you later",
+              "accept": [
+                "see you later",
+                "see ya later",
+                "see you",
+                "see ya",
+                "later"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -18383,6 +19787,14 @@
               "type": "text",
               "prompt": "Traduza em registro informal: E aí! Como vai?",
               "solution": "hey how's it going",
+              "accept": [
+                "hey how are you",
+                "hey how are you doing",
+                "hi how's it going",
+                "yo how's it going",
+                "hey what's up",
+                "hey how are things"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18498,6 +19910,10 @@
               "type": "text",
               "prompt": "Traduza: Eles já foram embora.",
               "solution": "they have already left",
+              "accept": [
+                "they've already gone",
+                "they already left"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18605,6 +20021,19 @@
               "type": "text",
               "prompt": "Traduza: Pegue isso do chão.",
               "solution": "pick it up from the floor",
+              "accept": [
+                "pick it up from the ground",
+                "pick it up off the floor",
+                "pick it up off the ground",
+                "pick this up from the floor",
+                "pick this up from the ground",
+                "pick this up off the floor",
+                "pick this up off the ground",
+                "pick that up from the floor",
+                "pick that up from the ground",
+                "pick that up off the floor",
+                "pick that up off the ground"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18711,6 +20140,11 @@
               "type": "text",
               "prompt": "Traduza usando a forma reduzida gonna: Vou ligar para você mais tarde.",
               "solution": "i am gonna call you later",
+              "accept": [
+                "i'm gonna give you a call later",
+                "i'm gonna ring you later",
+                "i'm gonna phone you later"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18818,6 +20252,9 @@
               "type": "text",
               "prompt": "Traduza: Você está pronto?",
               "solution": "are you ready",
+              "accept": [
+                "you ready"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -18929,6 +20366,9 @@
               "type": "text",
               "prompt": "Traduza: Eu queria o azul.",
               "solution": "i wanted the blue one",
+              "accept": [
+                "i wanted the blue"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19036,6 +20476,15 @@
               "type": "text",
               "prompt": "Traduza: O trem sai às oito.",
               "solution": "the train leaves at eight",
+              "accept": [
+                "the train leaves at eight o'clock",
+                "the train leaves at 8",
+                "the train leaves at 8 o'clock",
+                "the train departs at eight",
+                "the train departs at eight o'clock",
+                "the train departs at 8",
+                "the train departs at 8 o'clock"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19142,6 +20591,13 @@
               "type": "text",
               "prompt": "Traduza: Bem, preciso pensar nisso.",
               "solution": "well i need to think about it",
+              "accept": [
+                "well i have to think about it",
+                "well i have to think about this",
+                "well i have to think about that",
+                "well i need to think about this",
+                "well i need to think about that"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19248,6 +20704,11 @@
               "type": "text",
               "prompt": "Traduza: A propósito, você ligou para Anna?",
               "solution": "by the way did you call anna",
+              "accept": [
+                "by the way did you phone anna",
+                "by the way did you ring anna",
+                "by the way have you called anna"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19315,6 +20776,9 @@
               "type": "text",
               "prompt": "Traduza de forma natural, com a expressão 'up to': A decisão é sua.",
               "solution": "it's up to you",
+              "accept": [
+                "the decision is up to you"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -19354,6 +20818,13 @@
               "type": "text",
               "prompt": "Traduza: Você quer passar um tempo comigo neste fim de semana?",
               "solution": "do you want to hang out this weekend",
+              "accept": [
+                "do you wanna hang out this weekend",
+                "do you want to hang out with me this weekend",
+                "do you want to spend some time with me this weekend",
+                "do you want to spend time with me this weekend",
+                "wanna hang out this weekend"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19460,6 +20931,19 @@
               "type": "text",
               "prompt": "Traduza: Aquele show foi incrível!",
               "solution": "that concert was awesome",
+              "accept": [
+                "that concert was amazing",
+                "that concert was incredible",
+                "that concert was great",
+                "that show was awesome",
+                "that show was amazing",
+                "that show was incredible",
+                "that show was great",
+                "that gig was awesome",
+                "that gig was amazing",
+                "that gig was incredible",
+                "that gig was great"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19527,6 +21011,10 @@
               "type": "text",
               "prompt": "Complete: 'I'm feeling ___ today.' (triste)",
               "solution": "blue",
+              "accept": [
+                "sad",
+                "down"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -19566,6 +21054,9 @@
               "type": "text",
               "prompt": "Traduza: O jogo ajudou a quebrar o gelo.",
               "solution": "the game helped break the ice",
+              "accept": [
+                "the game helped to break the ice"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19633,6 +21124,11 @@
               "type": "text",
               "prompt": "Traduza: O que eu quis dizer foi...",
               "solution": "what i meant was",
+              "accept": [
+                "what i wanted to say was",
+                "what i was trying to say was",
+                "what i meant to say was"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -19672,6 +21168,10 @@
               "type": "text",
               "prompt": "Traduza de forma natural: Eu queria saber se você poderia me ajudar.",
               "solution": "i was wondering if you could help me",
+              "accept": [
+                "i wonder if you could help me",
+                "i was wondering whether you could help me"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19748,6 +21248,14 @@
               "type": "text",
               "prompt": "Traduza: Gostaria de responder a isso.",
               "solution": "i would like to respond to that",
+              "accept": [
+                "i'd like to respond to this",
+                "i'd like to respond to it",
+                "i'd like to reply to that",
+                "i'd like to reply to this",
+                "i'd like to reply to it",
+                "i'd like to answer that"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -19787,6 +21295,12 @@
               "type": "text",
               "prompt": "Traduza: É um ponto válido, mas as evidências são limitadas.",
               "solution": "that's a valid point but the evidence is limited",
+              "accept": [
+                "that is a fair point but the evidence is limited",
+                "it is a valid point but the evidence is limited",
+                "it is a fair point but the evidence is limited",
+                "this is a valid point but the evidence is limited"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19854,6 +21368,14 @@
               "type": "text",
               "prompt": "Traduza: Para resumir...",
               "solution": "to sum up",
+              "accept": [
+                "to summarize",
+                "to summarise",
+                "in summary",
+                "in short",
+                "to sum it up",
+                "summing up"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -19893,6 +21415,19 @@
               "type": "text",
               "prompt": "Traduza: Gostaria de começar apresentando o tema.",
               "solution": "i'd like to start by introducing the topic",
+              "accept": [
+                "i would like to start by introducing the subject",
+                "i would like to start by introducing the theme",
+                "i would like to start by presenting the topic",
+                "i would like to start by presenting the subject",
+                "i would like to start by presenting the theme",
+                "i would like to begin by introducing the topic",
+                "i would like to begin by introducing the subject",
+                "i would like to begin by introducing the theme",
+                "i would like to begin by presenting the topic",
+                "i would like to begin by presenting the subject",
+                "i would like to begin by presenting the theme"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -19960,6 +21495,13 @@
               "type": "text",
               "prompt": "Traduza: Vamos discutir isso.",
               "solution": "let's discuss this",
+              "accept": [
+                "let's discuss that",
+                "let's discuss it",
+                "let's talk about this",
+                "let's talk about that",
+                "let's talk about it"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -19999,6 +21541,13 @@
               "type": "text",
               "prompt": "Traduza: Vamos avaliar os prós e os contras primeiro.",
               "solution": "let's weigh the pros and cons first",
+              "accept": [
+                "let's evaluate the pros and cons first",
+                "let's assess the pros and cons first",
+                "let's consider the pros and cons first",
+                "first let's weigh the pros and cons",
+                "first let's evaluate the pros and cons"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20066,6 +21615,10 @@
               "type": "text",
               "prompt": "Traduza: Estou disposto a ceder.",
               "solution": "i am willing to compromise",
+              "accept": [
+                "i'm prepared to compromise",
+                "i'm ready to compromise"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -20105,6 +21658,10 @@
               "type": "text",
               "prompt": "Traduza: Estou disposto a ceder quanto à data de entrega.",
               "solution": "i am willing to compromise on the delivery date",
+              "accept": [
+                "i'm willing to compromise about the delivery date",
+                "i'm willing to compromise regarding the delivery date"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20172,6 +21729,9 @@
               "type": "text",
               "prompt": "Traduza: O ponto-chave é...",
               "solution": "the key point is",
+              "accept": [
+                "the main point is"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -20211,6 +21771,11 @@
               "type": "text",
               "prompt": "Traduza: Em termos simples, o sistema economiza tempo.",
               "solution": "to put it simply the system saves time",
+              "accept": [
+                "simply put the system saves time",
+                "put simply the system saves time",
+                "in simple terms the system saves time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20278,6 +21843,15 @@
               "type": "text",
               "prompt": "Traduza: Tenho razões para acreditar nisso.",
               "solution": "i have reasons to believe that",
+              "accept": [
+                "i have reason to believe that",
+                "i have reason to believe this",
+                "i have reason to believe it",
+                "i have reason to believe so",
+                "i have reasons to believe this",
+                "i have reasons to believe it",
+                "i have reasons to believe so"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -20317,6 +21891,10 @@
               "type": "text",
               "prompt": "Traduza: Mantenho minha opinião porque as evidências são claras.",
               "solution": "i stand by my opinion because the evidence is clear",
+              "accept": [
+                "i maintain my opinion because the evidence is clear",
+                "i stick to my opinion because the evidence is clear"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20384,6 +21962,13 @@
               "type": "text",
               "prompt": "Traduza: Isso não se sustenta.",
               "solution": "that doesn't hold up",
+              "accept": [
+                "that doesn't hold water",
+                "this doesn't hold up",
+                "this doesn't hold water",
+                "it doesn't hold up",
+                "it doesn't hold water"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -20423,6 +22008,9 @@
               "type": "text",
               "prompt": "Traduza: Há uma falha nesse argumento.",
               "solution": "there is a flaw in that argument",
+              "accept": [
+                "there's a flaw in this argument"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20529,6 +22117,11 @@
               "type": "text",
               "prompt": "Traduza: Muitas cidades, como Londres, têm transporte público confiável.",
               "solution": "many cities such as london have reliable public transport",
+              "accept": [
+                "many cities like london have reliable public transport",
+                "many cities like london have reliable public transportation",
+                "many cities such as london have reliable public transportation"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20635,6 +22228,14 @@
               "type": "text",
               "prompt": "Traduza: Pode ser que eles estejam atrasados.",
               "solution": "it could be that they are late",
+              "accept": [
+                "they might be late",
+                "they may be late",
+                "they could be late",
+                "it may be that they are late",
+                "it might be that they are late",
+                "it could be they are late"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20741,6 +22342,9 @@
               "type": "text",
               "prompt": "Traduza: O que aconteceria se mudássemos o plano?",
               "solution": "what would happen if we changed the plan",
+              "accept": [
+                "what would happen if we changed our plan"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20808,6 +22412,19 @@
               "type": "text",
               "prompt": "Traduza: Isso é do seu interesse.",
               "solution": "this is in your best interest",
+              "accept": [
+                "this is in your interest",
+                "this is in your best interests",
+                "this is in your interests",
+                "that is in your best interest",
+                "that is in your interest",
+                "that is in your best interests",
+                "that is in your interests",
+                "it is in your best interest",
+                "it is in your interest",
+                "it is in your best interests",
+                "it is in your interests"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -20847,6 +22464,11 @@
               "type": "text",
               "prompt": "Traduza: Considere as vantagens antes de decidir.",
               "solution": "consider the benefits before you decide",
+              "accept": [
+                "consider the benefits before deciding",
+                "consider the advantages before deciding",
+                "consider the advantages before you decide"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -20914,6 +22536,10 @@
               "type": "text",
               "prompt": "Traduza: Acho que houve um mal-entendido.",
               "solution": "i think there was a misunderstanding",
+              "accept": [
+                "i think there has been a misunderstanding",
+                "i think there's been a misunderstanding"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -20953,6 +22579,9 @@
               "type": "text",
               "prompt": "Traduza: Não foi isso que eu quis dizer.",
               "solution": "that's not what i meant",
+              "accept": [
+                "this is not what i meant"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21068,6 +22697,11 @@
               "type": "text",
               "prompt": "Escreva uma abertura formal para solicitar uma reunião.",
               "solution": "i am writing to request a meeting",
+              "accept": [
+                "i am writing to arrange a meeting",
+                "i am writing to schedule a meeting",
+                "i would like to request a meeting"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21135,6 +22769,9 @@
               "type": "text",
               "prompt": "Complete: 'Hope you're ___!' (bem)",
               "solution": "well",
+              "accept": [
+                "doing well"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -21174,6 +22811,14 @@
               "type": "text",
               "prompt": "Escreva uma frase informal avisando que você vai se atrasar.",
               "solution": "just letting you know i'll be late",
+              "accept": [
+                "just letting you know i'm gonna be late",
+                "just letting you know i'm going to be late",
+                "just letting you know i'm running late",
+                "i'm gonna be late",
+                "i'll be late",
+                "i'm running late"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21280,6 +22925,13 @@
               "type": "text",
               "prompt": "Escreva a frase de recomendação: Recomenda-se que a equipe revise o processo.",
               "solution": "it is recommended that the team review the process",
+              "accept": [
+                "it is recommended the team review the process",
+                "it is recommended the team reviews the process",
+                "it is recommended the team should review the process",
+                "it is recommended that the team reviews the process",
+                "it is recommended that the team should review the process"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21347,6 +22999,9 @@
               "type": "text",
               "prompt": "Complete: 'In ___ , I believe that...' (conclusão)",
               "solution": "conclusion",
+              "accept": [
+                "closing"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -21386,6 +23041,15 @@
               "type": "text",
               "prompt": "Escreva uma tese sobre trabalho remoto: ele pode melhorar a produtividade.",
               "solution": "remote work can improve productivity",
+              "accept": [
+                "remote work can increase productivity",
+                "remote work can boost productivity",
+                "remote work may improve productivity",
+                "remote work may increase productivity",
+                "remote work may boost productivity",
+                "working remotely can improve productivity",
+                "remote working can improve productivity"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21492,6 +23156,12 @@
               "type": "text",
               "prompt": "Escreva a concessão: Embora o plano custe mais, ele economiza tempo.",
               "solution": "while it is true that the plan costs more it saves time",
+              "accept": [
+                "although the plan costs more it saves time",
+                "though the plan costs more it saves time",
+                "even though the plan costs more it saves time",
+                "while the plan costs more it saves time"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21598,6 +23268,9 @@
               "type": "text",
               "prompt": "Escreva uma crítica moderada: O final poderia ser melhor.",
               "solution": "the ending could be better",
+              "accept": [
+                "the ending could have been better"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21665,6 +23338,10 @@
               "type": "text",
               "prompt": "Complete: 'In ___ , the main point is...' (resumo)",
               "solution": "summary",
+              "accept": [
+                "short",
+                "brief"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -21704,6 +23381,9 @@
               "type": "text",
               "prompt": "Escreva uma abertura de resumo: O artigo se concentra no acesso à educação.",
               "solution": "the article focuses on access to education",
+              "accept": [
+                "this article focuses on access to education"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21771,6 +23451,12 @@
               "type": "text",
               "prompt": "Complete: 'The ___ is to increase sales.' (objetivo)",
               "solution": "goal",
+              "accept": [
+                "objective",
+                "aim",
+                "target",
+                "purpose"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -21810,6 +23496,13 @@
               "type": "text",
               "prompt": "Escreva uma frase de objetivo: Esta proposta visa reduzir os tempos de espera.",
               "solution": "this proposal aims to reduce waiting times",
+              "accept": [
+                "this proposal aims to reduce wait times",
+                "this proposal seeks to reduce waiting times",
+                "this proposal seeks to reduce wait times",
+                "this proposal aims at reducing waiting times",
+                "this proposal aims at reducing wait times"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21877,6 +23570,9 @@
               "type": "text",
               "prompt": "Complete: 'Please find ___ the report.' (em anexo)",
               "solution": "attached",
+              "accept": [
+                "enclosed"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -21916,6 +23612,11 @@
               "type": "text",
               "prompt": "Escreva uma frase para enviar um relatório revisado em anexo.",
               "solution": "please find attached the revised report",
+              "accept": [
+                "please find the revised report attached",
+                "attached is the revised report",
+                "please see the attached revised report"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -21983,6 +23684,13 @@
               "type": "text",
               "prompt": "Complete: 'This study ___ the effects of sleep.' (examina)",
               "solution": "examines",
+              "accept": [
+                "investigates",
+                "explores",
+                "analyzes",
+                "analyses",
+                "studies"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -22022,6 +23730,23 @@
               "type": "text",
               "prompt": "Escreva uma formulação cautelosa: Os resultados sugerem uma possível relação.",
               "solution": "the results suggest a possible relationship",
+              "accept": [
+                "the results suggest a possible link",
+                "the results suggest a possible connection",
+                "the results suggest a possible correlation",
+                "the results suggest a potential relationship",
+                "the results suggest a potential link",
+                "the results suggest a potential connection",
+                "the results suggest a potential correlation",
+                "the findings suggest a possible relationship",
+                "the findings suggest a possible link",
+                "the findings suggest a possible connection",
+                "the findings suggest a possible correlation",
+                "the findings suggest a potential relationship",
+                "the findings suggest a potential link",
+                "the findings suggest a potential connection",
+                "the findings suggest a potential correlation"
+              ],
               "audio_lang": "en-US",
               "position": 6
             },
@@ -22879,6 +24604,9 @@
               "type": "text",
               "prompt": "Complete: 'It ___ to me that this is a good idea.' (parece)",
               "solution": "seems",
+              "accept": [
+                "appears"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -23030,6 +24758,11 @@
               "type": "text",
               "prompt": "Traduza: Portanto, os resultados são claros.",
               "solution": "hence the results are clear",
+              "accept": [
+                "therefore the results are clear",
+                "thus the results are clear",
+                "consequently the results are clear"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -23172,6 +24905,10 @@
               "type": "text",
               "prompt": "Traduza: É um dilema difícil.",
               "solution": "it is a difficult dilemma",
+              "accept": [
+                "it's a hard dilemma",
+                "it's a tough dilemma"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -23456,6 +25193,10 @@
               "type": "text",
               "prompt": "Complete: 'This is absolutely ___ to the project.' (essencial)",
               "solution": "crucial",
+              "accept": [
+                "essential",
+                "vital"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -23598,6 +25339,10 @@
               "type": "text",
               "prompt": "Escreva a versão formal de 'start'.",
               "solution": "begin",
+              "accept": [
+                "commence",
+                "initiate"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -23891,6 +25636,13 @@
               "type": "text",
               "prompt": "Traduza: Isso levanta uma questão importante.",
               "solution": "that raises an important question",
+              "accept": [
+                "that raises an important issue",
+                "this raises an important question",
+                "this raises an important issue",
+                "it raises an important question",
+                "it raises an important issue"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -23962,6 +25714,9 @@
               "type": "text",
               "prompt": "Complete: 'Let me offer a ___ .' (contraponto)",
               "solution": "counterpoint",
+              "accept": [
+                "counter-argument"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -24175,6 +25930,10 @@
               "type": "text",
               "prompt": "Complete: 'Can we ___ the terms?' (revisar)",
               "solution": "revisit",
+              "accept": [
+                "review",
+                "revise"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -24530,6 +26289,10 @@
               "type": "text",
               "prompt": "Complete: 'We need to ___ the root cause.' (tratar)",
               "solution": "address",
+              "accept": [
+                "tackle",
+                "deal with"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -24743,6 +26506,9 @@
               "type": "text",
               "prompt": "Complete: 'I'm inclined to ___ that...' (pensar)",
               "solution": "think",
+              "accept": [
+                "believe"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -24885,6 +26651,10 @@
               "type": "text",
               "prompt": "Complete: 'That's a ___ question.' (ótima)",
               "solution": "great",
+              "accept": [
+                "good",
+                "excellent"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -25536,6 +27306,9 @@
               "type": "text",
               "prompt": "Complete: 'I'm on season three of this ___ .' (série)",
               "solution": "series",
+              "accept": [
+                "show"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -25971,6 +27744,11 @@
               "type": "text",
               "prompt": "Complete: 'The author ___ that...' (argumenta)",
               "solution": "argues",
+              "accept": [
+                "claims",
+                "contends",
+                "maintains"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26042,6 +27820,9 @@
               "type": "text",
               "prompt": "Complete: 'In my ___ , the policy is unfair.' (opinião)",
               "solution": "opinion",
+              "accept": [
+                "view"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26113,6 +27894,10 @@
               "type": "text",
               "prompt": "Complete: 'The study ___ a positive effect.' (sugere)",
               "solution": "suggests",
+              "accept": [
+                "indicates",
+                "shows"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26184,6 +27969,9 @@
               "type": "text",
               "prompt": "Complete: 'For more info, see the ___ below.' (documentação)",
               "solution": "docs",
+              "accept": [
+                "documentation"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26255,6 +28043,9 @@
               "type": "text",
               "prompt": "Complete: 'The novel ___ in the 19th century.' (se passa)",
               "solution": "is set",
+              "accept": [
+                "takes place"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26326,6 +28117,10 @@
               "type": "text",
               "prompt": "Complete: 'The investigation ___ corruption.' (revelou)",
               "solution": "exposed",
+              "accept": [
+                "revealed",
+                "uncovered"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26397,6 +28192,10 @@
               "type": "text",
               "prompt": "Complete: 'The report ___ the results.' (resume)",
               "solution": "summarizes",
+              "accept": [
+                "summarises",
+                "sums up"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26539,6 +28338,9 @@
               "type": "text",
               "prompt": "Complete: 'The article is ___ toward one side.' (parcial)",
               "solution": "biased",
+              "accept": [
+                "slanted"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26610,6 +28412,10 @@
               "type": "text",
               "prompt": "Complete: 'The tone ___ irony.' (sugere)",
               "solution": "suggests",
+              "accept": [
+                "implies",
+                "hints at"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -26903,6 +28709,11 @@
               "type": "text",
               "prompt": "Complete: 'This essay will ___ the arguments.' (examinar)",
               "solution": "examine",
+              "accept": [
+                "analyze",
+                "analyse",
+                "explore"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27045,6 +28856,9 @@
               "type": "text",
               "prompt": "Complete: 'The ___ grabbed my attention.' (manchete/título)",
               "solution": "headline",
+              "accept": [
+                "title"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27116,6 +28930,10 @@
               "type": "text",
               "prompt": "Complete: 'The author's ___ is evident throughout.' (habilidade)",
               "solution": "skill",
+              "accept": [
+                "talent",
+                "ability"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27258,6 +29076,10 @@
               "type": "text",
               "prompt": "Complete: 'The findings ___ further investigation.' (exigem)",
               "solution": "require",
+              "accept": [
+                "demand",
+                "call for"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27400,6 +29222,10 @@
               "type": "text",
               "prompt": "Complete: 'Critics ___ that it is too costly.' (argumentam)",
               "solution": "argue",
+              "accept": [
+                "claim",
+                "contend"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27471,6 +29297,9 @@
               "type": "text",
               "prompt": "Complete: 'Cut the ___ words.' (redundantes)",
               "solution": "redundant",
+              "accept": [
+                "unnecessary"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27613,6 +29442,12 @@
               "type": "text",
               "prompt": "Complete: 'The results were strong. ___ , the team celebrated.' (portanto)",
               "solution": "therefore",
+              "accept": [
+                "thus",
+                "so",
+                "hence",
+                "consequently"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -27684,6 +29519,11 @@
               "type": "text",
               "prompt": "Complete: 'The report covers ___ topics.' (vários)",
               "solution": "several",
+              "accept": [
+                "various",
+                "many",
+                "multiple"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -28119,6 +29959,9 @@
               "type": "text",
               "prompt": "Complete: 'The ___ takeaway is...' (principal)",
               "solution": "key",
+              "accept": [
+                "main"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -29193,6 +31036,10 @@
               "type": "text",
               "prompt": "Complete: 'Has anyone ___ this problem?' (resolveu)",
               "solution": "solved",
+              "accept": [
+                "fixed",
+                "resolved"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -29335,6 +31182,9 @@
               "type": "text",
               "prompt": "Complete: 'This looks ___ to me.' (bom)",
               "solution": "good",
+              "accept": [
+                "fine"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -29477,6 +31327,11 @@
               "type": "text",
               "prompt": "Complete: 'The ___ of this approach is complexity.' (desvantagem)",
               "solution": "trade-off",
+              "accept": [
+                "downside",
+                "drawback",
+                "disadvantage"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -30054,6 +31909,11 @@
               "type": "text",
               "prompt": "Complete com sinônimo: 'I'm tired' -> 'I'm ___ .' (cansadíssimo)",
               "solution": "exhausted",
+              "accept": [
+                "worn out",
+                "shattered",
+                "drained"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -30196,6 +32056,10 @@
               "type": "text",
               "prompt": "Complete: 'That's a ___ question.' (ótima)",
               "solution": "great",
+              "accept": [
+                "good",
+                "excellent"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -30267,6 +32131,9 @@
               "type": "text",
               "prompt": "Complete: 'Test yourself to ___ words.' (recordar)",
               "solution": "recall",
+              "accept": [
+                "remember"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -30480,6 +32347,10 @@
               "type": "text",
               "prompt": "Complete: 'Practice the ___ sounds.' (difíceis)",
               "solution": "difficult",
+              "accept": [
+                "hard",
+                "tricky"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -30915,6 +32786,9 @@
               "type": "text",
               "prompt": "Complete: 'He has a great sense of ___ .' (o que faz rir)",
               "solution": "humor",
+              "accept": [
+                "humour"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -31128,6 +33002,9 @@
               "type": "text",
               "prompt": "Complete: 'That's a reference to a famous ___ .' (filme)",
               "solution": "movie",
+              "accept": [
+                "film"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -31341,6 +33218,9 @@
               "type": "text",
               "prompt": "Complete: 'No ___ !' (problema, informal)",
               "solution": "worries",
+              "accept": [
+                "problem"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -31483,6 +33363,13 @@
               "type": "text",
               "prompt": "Complete: 'The data ___ that...' (sugere)",
               "solution": "suggests",
+              "accept": [
+                "indicates",
+                "shows",
+                "suggest",
+                "indicate",
+                "show"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -31918,6 +33805,9 @@
               "type": "text",
               "prompt": "Complete: 'Watch technical ___ in English.' (palestras)",
               "solution": "talks",
+              "accept": [
+                "lectures"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -32060,6 +33950,9 @@
               "type": "text",
               "prompt": "Complete: 'Write a ___ entry every day.' (diário)",
               "solution": "journal",
+              "accept": [
+                "diary"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -32131,6 +34024,9 @@
               "type": "text",
               "prompt": "Complete: 'Speak ___ , even alone.' (em voz alta)",
               "solution": "aloud",
+              "accept": [
+                "out loud"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },
@@ -32273,6 +34169,9 @@
               "type": "text",
               "prompt": "Complete: 'Read the ___ of your tools.' (documentação)",
               "solution": "docs",
+              "accept": [
+                "documentation"
+              ],
               "audio_lang": "en-US",
               "position": 2
             },

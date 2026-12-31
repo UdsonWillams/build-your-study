@@ -95,10 +95,17 @@ R: он сказал что он устал
 ## text
 P: Traduza: Ele disse para eu ler o livro. (он + сказал + чтобы + я + читал + книгу)
 R: он сказал чтобы я читал книгу
+Aceita: он сказал чтобы я прочитал книгу
+Aceita: он сказал чтобы я прочёл книгу
+Aceita: он сказал чтобы я прочитала книгу
+Aceita: он сказал чтобы я читала книгу
 
 ## text
 P: Traduza: Ela disse que virá amanhã. (sem repetir o pronome depois de что)
 R: она сказала что придёт завтра
+Aceita: она сказала что завтра придёт
+Aceita: она сказала что приедет завтра
+Aceita: она сказала что завтра приедет
 
 ## quiz
 P: Complete a pergunta indireta: "Он спросил, приду ___ я."

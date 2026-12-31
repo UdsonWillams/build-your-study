@@ -39,6 +39,8 @@ Para construir frases complexas, use as conjunções certas:
 ## text
 P: Traduza: Embora esteja cansado, ele trabalha. (Хотя + он + устал + он + работает)
 R: хотя он устал он работает
+Aceita: хоть он и устал он работает
+Aceita: хотя он и устал он работает
 
 ## quiz
 P: Qual conjunção significa "para que"?

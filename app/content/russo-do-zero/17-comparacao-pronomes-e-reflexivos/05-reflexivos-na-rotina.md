@@ -59,6 +59,9 @@ Conjugue o reflexivo como verbo normal, use imperfectivo para a rotina e diferen
 ## text
 P: Traduza: Eu acordo às sete. (я + просыпаюсь + в + семь + часов)
 R: я просыпаюсь в семь часов
+Aceita: я просыпаюсь в 7
+Aceita: я просыпаюсь в 7 часов
+Aceita: я просыпаюсь в семь
 
 ## quiz
 P: Como se diz "vestir-se"?

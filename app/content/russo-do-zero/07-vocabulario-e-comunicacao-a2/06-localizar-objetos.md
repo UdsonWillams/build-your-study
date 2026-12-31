@@ -50,6 +50,7 @@ Pergunte Где...? para localização, escolha в/на/под pelo espaço e co
 ## text
 P: Traduza: O telefone está sobre a mesa. (телефон + на + столе)
 R: телефон на столе
+Aceita: телефон лежит на столе
 
 ## quiz
 P: Complete no Preposicional: "Ключи в ___." (bolsa)
@@ -82,6 +83,7 @@ P: Como se diz "na bolsa"?
 ## text
 P: Traduza: As chaves estão na bolsa.
 R: ключи в сумке
+Aceita: ключи лежат в сумке
 
 ## quiz
 P: Em "под столом", qual caso aparece depois de "под"?

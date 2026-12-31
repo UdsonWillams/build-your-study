@@ -79,6 +79,7 @@ R: это книга
 ## text
 P: Traduza: Isto é uma janela.
 R: это окно
+Aceita: это окошко
 
 ## quiz
 P: Na frase "Это мой город", o que apresenta o objeto?

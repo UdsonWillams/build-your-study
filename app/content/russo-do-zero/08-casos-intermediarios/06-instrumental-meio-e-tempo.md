@@ -89,6 +89,8 @@ P: Como se diz "no inverno" em russo?
 ## text
 P: Traduza: De manhã eu tomo café. (утром + я + пью + кофе)
 R: утром я пью кофе
+Aceita: я пью кофе утром
+Aceita: я утром пью кофе
 
 ## quiz
 P: No plural, qual terminação o Instrumental usa (para todos os gêneros)?
@@ -107,6 +109,9 @@ R: я пишу ручкой
 ## text
 P: Traduza: Ela fala com a mãe.
 R: она говорит с мамой
+Aceita: она разговаривает с мамой
+Aceita: она говорит с матерью
+Aceita: она разговаривает с матерью
 
 ## quiz
 P: Em "Он пишет карандашом", qual relação o Instrumental expressa?

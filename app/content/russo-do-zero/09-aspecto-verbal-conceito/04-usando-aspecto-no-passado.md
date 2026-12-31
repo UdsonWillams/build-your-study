@@ -81,6 +81,7 @@ P: Qual frase indica PROCESSO, talvez não terminado?
 ## text
 P: Traduza usando o imperfectivo: Ela estava escrevendo uma carta.
 R: она писала письмо
+Aceita: она письмо писала
 
 ## quiz
 P: Qual frase afirma que o trabalho foi concluído?

@@ -58,6 +58,9 @@ Memorize verbo + caso + exemplo curto. Quando houver mais de uma regência poss�
 ## text
 P: Traduza: Eu ajudo minha mãe. (я + помогаю + маме)
 R: я помогаю маме
+Aceita: я помогаю своей маме
+Aceita: я помогаю моей маме
+Aceita: я помогаю матери
 
 ## quiz
 P: Complete no Instrumental: "Он интересуется ___." (música)

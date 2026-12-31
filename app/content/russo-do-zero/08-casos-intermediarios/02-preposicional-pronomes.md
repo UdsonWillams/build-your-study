@@ -55,6 +55,7 @@ P: Qual a forma de "я" (eu) depois de "о" no Preposicional?
 ## text
 P: Traduza: Nós falamos sobre eles. (мы + говорим + о + них)
 R: мы говорим о них
+Aceita: мы говорим про них
 
 ## quiz
 P: Qual a forma de "она" (ela) no Preposicional?
@@ -79,6 +80,7 @@ R: о тебе
 ## text
 P: Traduza: Ela pensa nele.
 R: она думает о нём
+Aceita: она думает про него
 
 ## quiz
 P: Qual é a forma de "мы" depois de "о"?

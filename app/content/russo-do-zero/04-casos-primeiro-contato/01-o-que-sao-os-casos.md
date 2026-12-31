@@ -73,6 +73,8 @@ R: мне нравится музыка
 ## text
 P: Complete: os casos mudam a ___ (o final) das palavras conforme a função na frase.
 R: terminação
+Aceita: final
+Aceita: desinência
 
 ## quiz
 P: Qual caso marca normalmente o objeto direto?

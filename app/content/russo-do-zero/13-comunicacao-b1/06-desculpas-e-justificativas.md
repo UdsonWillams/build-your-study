@@ -59,6 +59,7 @@ Use a expressão fixa da desculpa, escolha o aspecto conforme possibilidade vers
 ## text
 P: Traduza: Desculpe o atraso! (Извините + за + опоздание)
 R: извините за опоздание
+Aceita: простите за опоздание
 
 ## quiz
 P: Complete com o perfectivo: "Я не ___ прийти." (consegui — смочь)
@@ -91,6 +92,9 @@ R: я не смог прийти
 ## text
 P: Traduza: Eu não podia vir.
 R: я не мог прийти
+Aceita: я не могла прийти
+Aceita: я не мог приехать
+Aceita: я не могла приехать
 
 ## quiz
 P: Qual forma indica que a pessoa não conseguiu chegar a tempo?

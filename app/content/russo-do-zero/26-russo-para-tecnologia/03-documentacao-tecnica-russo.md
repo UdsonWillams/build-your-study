@@ -36,6 +36,7 @@ A documentação prefere o imperativo de **вы**, terminado em **-йте** ou *
 ## text
 P: Traduza: Execute o aplicativo. (Запустите + приложение)
 R: запустите приложение
+Aceita: запусти приложение
 
 ## quiz
 P: Em "инструкция по установке", o caso é:

@@ -18,6 +18,7 @@ Aqui vai a lição, em Markdown normal.
 ## text
 P: Traduza (use ты): Para onde você vai?
 R: куда ты идёшь
+Aceita: ты куда идёшь
 
 ## quiz
 P: Complete: "___ ты живёшь?"
@@ -32,7 +33,9 @@ R: где ты
 
 - **Tipos:** `text` (digitar), `quiz` (escolher), `audio` (ouvir e escrever), `speak` (falar).
 - `P:` é o enunciado e `R:` a resposta, cada um em uma linha só. O corretor ignora maiúsculas,
-  pontuação e a diferença entre е e ё. Por enquanto só uma resposta é aceita.
+  pontuação e a diferença entre е e ё.
+- `Aceita:` (opcional) é outra resposta certa de um `text` ou `audio`. Pode repetir, uma por linha,
+  logo depois de `R:`.
 - No quiz, marque com `[x]` a única alternativa certa.
 - `Áudio:` (opcional) é o texto lido em voz alta, quando a pontuação difere de `R:`.
 - `Voz:` (opcional) força a voz, como `pt-BR`. Sem ela, o app escolhe pelo alfabeto.

@@ -9,6 +9,17 @@
   <h1 class="hero-title">O que você quer aprender hoje?</h1>
   <p class="hero-subtitle">Escolha um curso, aprenda conceitos direto no navegador e acompanhe seu progresso em tempo real.</p>
 
+  {% if roadmaps %}
+  <div class="today-card" data-today="{{ roadmaps|map(attribute='slug')|join(',') }}">
+    <span class="today-streak" title="Dias seguidos"><i class="ph-duotone ph-fire"></i> <strong data-today-streak>0 dias</strong></span>
+    <a class="today-goal" href="/configuracoes#meta" title="Meta de hoje">
+      <span>Hoje <strong data-today-count>0</strong></span>
+      <span class="progress-bar"><span data-today-bar></span></span>
+    </a>
+    <a class="btn btn-primary" href="/revisar" data-today-review hidden>Revisar <span class="today-review-count" data-today-review-count></span></a>
+  </div>
+  {% endif %}
+
   {% if total_all_topics > 0 %}
   <div class="global-progress-card">
     <div class="global-progress-info">

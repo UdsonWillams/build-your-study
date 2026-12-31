@@ -21,7 +21,8 @@
       <h1>{{ roadmap.title }}</h1>
     </div>
   </div>
-  <p class="roadmap-desc">{{ roadmap.description }}</p>
+  <p class="roadmap-desc is-short" id="course-desc">{{ roadmap.description }}</p>
+  <button type="button" class="desc-more" id="desc-more" hidden>Ler mais</button>
 
   <div class="progress-wrap">
     <div class="progress-bar"><span style="width: {{ pct }}%"></span></div>
@@ -151,6 +152,15 @@
       });
     });
 
+    // No celular a descrição abre cortada: só mostra o botão se faltou texto.
+    const desc = document.getElementById("course-desc");
+    const descMore = document.getElementById("desc-more");
+    descMore.hidden = desc.scrollHeight <= desc.clientHeight + 1;
+    descMore.addEventListener("click", () => {
+      desc.classList.remove("is-short");
+      descMore.hidden = true;
+    });
+
     // Reiniciar o curso também apaga as respostas guardadas neste navegador.
     const reset = document.getElementById("reset-form");
     if (reset) reset.addEventListener("submit", (e) => {
@@ -159,6 +169,7 @@
         Object.keys(localStorage)
           .filter((k) => k.startsWith("respostas:{{ roadmap.slug }}:"))
           .forEach((k) => localStorage.removeItem(k));
+        Revisao.forgetCourse("{{ roadmap.slug }}");
       } catch (err) {}
     });
   })();

@@ -71,6 +71,7 @@ R: ним
 ## text
 P: Complete (ela disse que, naquele momento, morava lá; use жить): "Она сказала, что ___ в Москве."
 R: живёт
+Aceita: там живёт
 
 ## quiz
 P: Qual frase significa "Ele disse que trabalha muito"?

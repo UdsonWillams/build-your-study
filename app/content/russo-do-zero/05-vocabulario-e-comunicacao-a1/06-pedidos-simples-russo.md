@@ -48,6 +48,7 @@ Escolha Можно para pedir permissão ou oferta, Дайте para solicitar e 
 ## text
 P: Traduza (comece por Спасибо): Muito obrigado!
 R: спасибо большое
+Aceita: большое спасибо
 
 ## quiz
 P: Como pedir educadamente "Posso [ter] água?"

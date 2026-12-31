@@ -35,6 +35,8 @@ Com **давайте**, o mais comum é o futuro perfectivo na 1ª pessoa do plu
 ## text
 P: Traduza: Vamos começar. (Давайте + начнём)
 R: давайте начнём
+Aceita: начнём
+Aceita: давай начнём
 
 ## quiz
 P: Em "к вопросу о бюджете", o caso de "к вопросу" é:

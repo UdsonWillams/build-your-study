@@ -59,6 +59,7 @@ P: Qual verbo indica nadar AGORA, numa direção?
 ## text
 P: Traduza: Ele nada bem. (он + хорошо + плавает)
 R: он хорошо плавает
+Aceita: он плавает хорошо
 
 ## quiz
 P: Qual verbo indica "saber nadar" (habilidade geral)?
@@ -83,6 +84,9 @@ R: он хорошо плавает
 ## text
 P: Traduza: O barco está indo para a margem.
 R: лодка плывёт к берегу
+Aceita: лодка идёт к берегу
+Aceita: корабль плывёт к берегу
+Aceita: корабль идёт к берегу
 
 ## quiz
 P: Para habilidade geral, complete: "Он хорошо ___."

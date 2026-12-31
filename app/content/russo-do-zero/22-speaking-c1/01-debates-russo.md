@@ -40,6 +40,7 @@ Primeiramente, é barato. Por outro lado, é lento.
 ## text
 P: Traduza: Eu considero que esta é a decisão certa. (я + считаю + что + это + правильное + решение)
 R: я считаю что это правильное решение
+Aceita: я считаю что это верное решение
 
 ## quiz
 P: Em "Согласен с тобой", o caso de "с тобой" é:

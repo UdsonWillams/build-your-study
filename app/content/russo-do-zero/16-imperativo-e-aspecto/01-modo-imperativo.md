@@ -86,6 +86,7 @@ R: читай книгу
 ## text
 P: Traduza no formal: Fale mais devagar. (use медленнее)
 R: говорите медленнее
+Aceita: говорите помедленнее
 
 ## quiz
 P: Qual é o imperativo informal de "писать"?

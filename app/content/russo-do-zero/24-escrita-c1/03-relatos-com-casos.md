@@ -38,6 +38,7 @@ Preste atenção ao **plural**: no Dativo, as terminações são -ам/-ям; no
 ## text
 P: Traduza: Eu contei ao amigo sobre a viagem à Rússia. (я + рассказал + другу + о + поездке + в + Россию)
 R: я рассказал другу о поездке в россию
+Aceita: я рассказала другу о поездке в россию
 
 ## quiz
 P: Em "рассказал другу", o caso de "другу" é:

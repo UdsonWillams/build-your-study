@@ -50,6 +50,7 @@ Separe local e destino, identifique atividade versus resultado e escolha o aspec
 ## text
 P: Traduza: Eu quero viajar para a Rússia. (я + хочу + поехать + в + Россию)
 R: я хочу поехать в россию
+Aceita: я хочу съездить в россию
 
 ## quiz
 P: Complete no futuro composto: "Я ___ работать в Москве." (быть, 1ª pessoa)

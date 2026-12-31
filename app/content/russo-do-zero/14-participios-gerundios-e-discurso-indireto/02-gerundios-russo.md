@@ -92,6 +92,9 @@ P: Na frase "Прочитав книгу, он уснул", quem pratica as duas
 ## text
 P: Traduza: Tendo terminado o trabalho, ela foi para casa.
 R: закончив работу она пошла домой
+Aceita: закончив работу она ушла домой
+Aceita: закончив работу она поехала домой
+Aceita: она пошла домой закончив работу
 
 ## audio
 P: Escute e transcreva:

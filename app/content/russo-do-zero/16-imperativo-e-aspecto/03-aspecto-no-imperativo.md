@@ -62,6 +62,7 @@ P: Para um pedido pontual ("ligue uma vez"), usamos:
 ## text
 P: Traduza: Ligue-me toda semana! (Звони + мне + каждую + неделю)
 R: звони мне каждую неделю
+Aceita: каждую неделю звони мне
 
 ## quiz
 P: Em "Открой окно!", o aspecto é:

@@ -62,6 +62,7 @@ P: Qual o passado masculino de "идти" (ir)?
 ## text
 P: Traduza: Ela ia para casa. (она + шла + домой)
 R: она шла домой
+Aceita: она домой шла
 
 ## quiz
 P: Qual o passado masculino de "мочь" (poder)?

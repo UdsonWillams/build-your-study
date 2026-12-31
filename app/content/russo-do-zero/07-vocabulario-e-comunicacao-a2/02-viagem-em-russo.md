@@ -82,6 +82,7 @@ R: я покупаю билет
 ## text
 P: Traduza: Ele vai de trem.
 R: он едет на поезде
+Aceita: он едет поездом
 
 ## quiz
 P: Em "на поезде", qual caso indica o meio de transporte?

@@ -88,6 +88,7 @@ R: дай мне пожалуйста воды
 ## text
 P: Traduza (formal): Mostre-me o caminho.
 R: покажите мне дорогу
+Aceita: покажите мне путь
 
 ## quiz
 P: Em "Принеси мне чашку чая", мне está no:

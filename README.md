@@ -59,7 +59,19 @@ ganha o ponto refazendo o exercício.
   9,9 e **bronze** de 6 a 8,9. Concluir todas as lições de um nível rende o badge do nível,
   na cor da média. As faixas ficam em `web/static/js/medalhas.js`.
 
+- Ver a solução, ou errar um quiz (que destaca a certa), tira o ponto daquele exercício até
+  ele ser refeito em "Refazer o que errei".
+
 Tópicos só de leitura (sem exercícios) não têm nota — só o "Marcar como lido".
+
+## Revisão e meta diária
+
+- Todo exercício errado entra na revisão, de qualquer curso. Ele volta em 1 dia e, a cada
+  acerto, em 3, 7 e 15 dias; depois sai da lista. Errar de novo recomeça a contagem.
+- A página inicial mostra quantos exercícios estão na hora de revisar, a meta do dia
+  (escolhida em Configurações) e os dias seguidos com pelo menos um acerto.
+- Isso fica no navegador, como as respostas, e vai junto em "Exportar progresso". O código
+  está em `web/static/js/estudo.js` e `web/static/js/revisar.js`.
 
 ## Progresso e Lixeira
 
@@ -152,8 +164,8 @@ um curso ou uma tela, é só rodar o comando de novo. A pasta `site/` não é ve
 `study.db` não entra nela. No site, o progresso de cada pessoa fica no navegador dela, e
 não existem Lixeira nem "Desativar curso".
 
-A publicação ainda não está configurada: falta um workflow em `.github/workflows/` que rode o
-comando acima e envie a pasta `site/` ao GitHub Pages.
+A publicação é manual: o conteúdo de `site/` vai para a branch `gh-pages`, que o GitHub Pages
+serve. Enviar mudanças à `main` não atualiza o site.
 
 ## Estrutura do projeto
 
@@ -235,6 +247,7 @@ o formato:
               "starter_code": "# código inicial\n",
               "test_code": "assert resultado == 42, 'mensagem de erro'",
               "solution": "resultado = 42",
+              "accept": ["outra resposta certa"], // opcional, só em text e audio
             },
           ],
         },
@@ -245,6 +258,7 @@ o formato:
 ```
 
 O curso de russo já usa o formato novo: uma pasta com um arquivo Markdown por tópico.
+Nele, cada outra resposta certa vai em uma linha `Aceita:` logo depois de `R:`.
 Para corrigi-lo, siga [`app/content/COMO-EDITAR.md`](app/content/COMO-EDITAR.md).
 
 Depois é só reiniciar o app. O conteúdo é recarregado a cada inicialização, e o

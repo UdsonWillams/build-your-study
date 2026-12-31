@@ -37,6 +37,7 @@ Nas operações do Git, a preposição mostra a direção. Para *enviar ao* repo
 ## text
 P: Traduza: Crie um novo branch. (Создай + новую + ветку)
 R: создай новую ветку
+Aceita: создайте новую ветку
 
 ## quiz
 P: Em "создай новую ветку", o caso é:

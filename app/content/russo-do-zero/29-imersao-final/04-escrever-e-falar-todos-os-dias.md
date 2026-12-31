@@ -69,6 +69,7 @@ P: Um bom início de diário:
 ## text
 P: Complete: "Сегодня я ___ рано." (levantei — встать)
 R: встал
+Aceita: встала
 
 ## audio
 P: Escute e transcreva:

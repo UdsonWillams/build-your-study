@@ -35,6 +35,9 @@ Para contar quem fez algo sem nomear a pessoa, o russo usa o verbo na **3ª pess
 ## text
 P: Traduza: Eu contei ao amigo o que aconteceu. (я + рассказал + другу + о том + что + случилось)
 R: я рассказал другу о том что случилось
+Aceita: я рассказала другу о том что случилось
+Aceita: я рассказал другу что случилось
+Aceita: я рассказал другу о том что произошло
 
 ## quiz
 P: Em "на работе", o caso é:

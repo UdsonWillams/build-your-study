@@ -89,6 +89,7 @@ R: не читай эту книгу
 ## text
 P: Traduza (formal): Não fale assim!
 R: не говорите так
+Aceita: так не говорите
 
 ## quiz
 P: Complete a proibição formal: "Не ___ дверь!" (abrir — открывать)

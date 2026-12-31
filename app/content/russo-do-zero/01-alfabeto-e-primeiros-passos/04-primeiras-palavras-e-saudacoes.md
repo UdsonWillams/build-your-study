@@ -56,6 +56,7 @@ Escolha a saudação pelo grau de formalidade, memorize pares de pergunta e resp
 ## text
 P: Traduza para o russo (em cirílico): Obrigado(a)
 R: спасибо
+Aceita: большое спасибо
 
 ## quiz
 P: Como se diz "Olá" de forma FORMAL?
@@ -75,10 +76,13 @@ R: здравствуйте
 ## text
 P: Traduza: Como vai? (Как + дела)
 R: как дела
+Aceita: как у тебя дела
+Aceita: как ты
 
 ## text
 P: Traduza para o russo: "Oi" (informal).
 R: привет
+Aceita: здравствуй
 
 ## quiz
 P: Qual despedida é formal?

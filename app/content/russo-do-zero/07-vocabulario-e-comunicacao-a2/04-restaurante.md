@@ -81,6 +81,7 @@ P: Como se diz "gostoso"?
 ## text
 P: Traduza: A conta, por favor.
 R: счёт пожалуйста
+Aceita: пожалуйста счёт
 
 ## quiz
 P: Em "Я хочу заказать салат", o caso de "салат" é:

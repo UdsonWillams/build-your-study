@@ -85,6 +85,7 @@ P: O par "говорить/сказать" mostra:
 ## text
 P: Complete com o perfectivo: "Я ___ домашнее задание." (сделать)
 R: сделал
+Aceita: сделала
 
 ## quiz
 P: Qual é o imperfectivo de "сказать" (dizer)?
@@ -95,6 +96,8 @@ P: Qual é o imperfectivo de "сказать" (dizer)?
 ## text
 P: Traduza: Eu normalmente leio antes de dormir. (comece por Я; use перед сном)
 R: я обычно читаю перед сном
+Aceita: обычно я читаю перед сном
+Aceita: я обычно перед сном читаю
 
 ## audio
 P: Escute e transcreva:

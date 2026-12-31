@@ -34,6 +34,8 @@ Depois de números, "ano" muda de forma: **один год**, **два, три, 
 ## text
 P: Traduza: Conte sobre você. (Расскажите + о + себе)
 R: расскажите о себе
+Aceita: расскажи о себе
+Aceita: расскажите про себя
 
 ## quiz
 P: Em "о себе", o caso é:

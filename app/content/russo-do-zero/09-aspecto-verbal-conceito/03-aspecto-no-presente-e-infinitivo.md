@@ -87,6 +87,10 @@ P: Em "Я читаю", o sentido é:
 ## text
 P: Traduza: Amanhã vou ler o livro até o fim. (comece por Завтра; use прочитать)
 R: завтра я прочитаю книгу
+Aceita: завтра прочитаю книгу
+Aceita: завтра я прочту книгу
+Aceita: завтра я прочитаю книгу до конца
+Aceita: завтра я дочитаю книгу
 
 ## quiz
 P: Em "Я буду читать", o infinitivo читать é:

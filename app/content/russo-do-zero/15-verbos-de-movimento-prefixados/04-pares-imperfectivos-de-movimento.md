@@ -65,6 +65,9 @@ P: Qual é o imperfectivo de "прийти" (chegar a pé)?
 ## text
 P: Traduza: Ele chega às 9. (он + приходит + в + 9 + часов)
 R: он приходит в 9 часов
+Aceita: он приходит в девять
+Aceita: он приходит в девять часов
+Aceita: он приходит в 9
 
 ## quiz
 P: Em "Он часто приходит", o aspecto é:
@@ -91,6 +94,7 @@ R: он приходит в 9 часов
 ## text
 P: Traduza: Ela chega frequentemente às nove. (a pé; "nove" por extenso, sem часов)
 R: она часто приходит в девять
+Aceita: часто она приходит в девять
 
 ## quiz
 P: Qual é o imperfectivo de "выйти"?

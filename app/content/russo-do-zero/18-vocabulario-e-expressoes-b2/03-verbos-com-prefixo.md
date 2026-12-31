@@ -63,6 +63,10 @@ P: Qual é o perfectivo de "звонить" (ligar)?
 ## text
 P: Traduza: Ele ligou ontem. (он + позвонил + вчера)
 R: он позвонил вчера
+Aceita: вчера он позвонил
+Aceita: он вчера позвонил
+Aceita: он звонил вчера
+Aceita: он вчера звонил
 
 ## quiz
 P: Em "Я понял!", qual é o aspecto de понял?
@@ -89,6 +93,9 @@ R: он позвонил вчера
 ## text
 P: Traduza: Eu entendi imediatamente. (ponha o advérbio antes do verbo)
 R: я сразу понял
+Aceita: я сразу поняла
+Aceita: я тут же понял
+Aceita: я сразу же понял
 
 ## quiz
 P: Qual é o imperfectivo correspondente a "позвонить"?

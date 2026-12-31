@@ -59,6 +59,10 @@ Memorize o bloco, identifique sua função conversacional e depois analise separ
 ## text
 P: Traduza: Aliás, eu o vi ontem. (Кстати + я + видел + его + вчера)
 R: кстати я видел его вчера
+Aceita: кстати вчера я видел его
+Aceita: кстати я его вчера видел
+Aceita: кстати я вчера видел его
+Aceita: кстати я его видел вчера
 
 ## quiz
 P: Como se diz "Infelizmente, ..."?
@@ -91,6 +95,9 @@ R: кстати я видел его вчера
 ## text
 P: Traduza: Infelizmente, não posso vir. (use o pronome я)
 R: к сожалению я не могу прийти
+Aceita: к сожалению я не смогу прийти
+Aceita: к сожалению я не могу приехать
+Aceita: к сожалению прийти я не могу
 
 ## quiz
 P: O que significa "Кстати"?

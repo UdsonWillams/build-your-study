@@ -89,6 +89,7 @@ R: я люблю чай
 ## text
 P: Traduza: Eu gosto de música clássica. (use нравиться)
 R: мне нравится классическая музыка
+Aceita: классическая музыка мне нравится
 
 ## quiz
 P: Complete no Acusativo: "Я люблю ___ книгу." (nova)

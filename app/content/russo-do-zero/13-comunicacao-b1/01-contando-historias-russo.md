@@ -59,6 +59,10 @@ P: Numa história, qual aspecto descreve o CENÁRIO/processo em andamento?
 ## text
 P: Traduza: Ontem eu li o livro até o fim. (вчера + я + прочитал + книгу)
 R: вчера я прочитал книгу
+Aceita: вчера я прочитала книгу
+Aceita: я вчера прочитал книгу
+Aceita: вчера я прочёл книгу
+Aceita: я прочитал книгу вчера
 
 ## quiz
 P: Em "Он шёл домой и увидел друга", qual verbo é o EVENTO pontual?
@@ -85,6 +89,8 @@ R: вчера я прочитал книгу
 ## text
 P: Traduza: Enquanto ela cozinhava, ele chegou.
 R: пока она готовила он пришёл
+Aceita: пока она готовила он приехал
+Aceita: он пришёл пока она готовила
 
 ## quiz
 P: Qual combinação apresenta cenário + evento pontual?

@@ -47,6 +47,9 @@ Use Помогите/Дайте para pedidos diretos, мне para o destinatári
 ## text
 P: Traduza: Ajude-me, por favor! (Помогите + мне + пожалуйста)
 R: помогите мне пожалуйста
+Aceita: пожалуйста помогите мне
+Aceita: помогите пожалуйста
+Aceita: помогите мне
 
 ## quiz
 P: Complete no Dativo: "Помогите ___ , пожалуйста!" (eu)
@@ -79,6 +82,7 @@ P: Qual é um pedido educado?
 ## text
 P: Traduza: Posso tomar café? (use Можно + мне)
 R: можно мне кофе
+Aceita: можно мне выпить кофе
 
 ## quiz
 P: Em "Можно мне воды?", qual caso é "мне"?

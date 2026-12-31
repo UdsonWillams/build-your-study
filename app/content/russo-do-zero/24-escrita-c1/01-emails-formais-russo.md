@@ -42,6 +42,8 @@ Note que узнать о pede Preposicional.
 ## text
 P: Traduza: Escrevo para confirmar a reunião. (я + пишу + чтобы + подтвердить + встречу)
 R: я пишу чтобы подтвердить встречу
+Aceita: я пишу чтоб подтвердить встречу
+Aceita: пишу чтобы подтвердить встречу
 
 ## quiz
 P: Em "за быстрый ответ", o caso é:

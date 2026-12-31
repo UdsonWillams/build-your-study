@@ -90,6 +90,8 @@ P: Qual é o particípio ativo presente de "работать"?
 ## text
 P: Traduza: O documento assinado pelo diretor está na mesa. (comece por Документ; o particípio vem depois dele; sem verbo)
 R: документ подписанный директором на столе
+Aceita: документ подписанный директором лежит на столе
+Aceita: документ подписанный директором находится на столе
 
 ## quiz
 P: Para o resultado concluído "livro lido", escolha:

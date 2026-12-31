@@ -58,6 +58,9 @@ Escolha a fórmula pelo grau de polidez, use Dativo para quem recebe a ajuda e c
 ## text
 P: Traduza: Eu gostaria de conversar com você. (я + хотел бы + поговорить + с + тобой)
 R: я хотел бы поговорить с тобой
+Aceita: я хотела бы поговорить с тобой
+Aceita: я бы хотел поговорить с тобой
+Aceita: я бы хотела поговорить с тобой
 
 ## quiz
 P: Complete no Dativo: "Не могли бы вы помочь ___ ?" (eu)
@@ -90,6 +93,8 @@ R: не могли бы вы помочь мне
 ## text
 P: Traduza: Você poderia repetir, por favor? (comece por Не могли бы)
 R: не могли бы вы повторить пожалуйста
+Aceita: не могли бы вы повторить
+Aceita: не могли бы вы пожалуйста повторить
 
 ## quiz
 P: Complete no Genitivo de quantidade: "Можно мне ещё ___?" (água: вода)

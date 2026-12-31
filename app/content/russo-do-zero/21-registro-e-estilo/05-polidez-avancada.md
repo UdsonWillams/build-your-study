@@ -35,6 +35,7 @@ Depois de **Не могли бы вы** vem o infinitivo, e o aspecto segue o se
 ## text
 P: Traduza: O senhor poderia abrir a janela? (Не могли бы вы + открыть + окно)
 R: не могли бы вы открыть окно
+Aceita: вы не могли бы открыть окно
 
 ## quiz
 P: Como se diz "Com prazer!"?

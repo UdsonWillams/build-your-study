@@ -73,6 +73,7 @@ P: Como se pergunta "De onde você é?" (informal)?
 ## text
 P: Traduza (informal, com ты): De onde você é?
 R: откуда ты
+Aceita: ты откуда
 
 ## quiz
 P: Em "Я из Бразилии", o grupo "из Бразилии" expressa:

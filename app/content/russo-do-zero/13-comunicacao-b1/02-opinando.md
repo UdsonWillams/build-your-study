@@ -57,6 +57,7 @@ Escolha primeiro entre uma opinião com что e um assunto com о + Preposicion
 ## text
 P: Traduza: Eu acho que é uma boa ideia. (я + думаю + что + это + хорошая + идея)
 R: я думаю что это хорошая идея
+Aceita: я думаю это хорошая идея
 
 ## quiz
 P: Como se diz "na minha opinião"?
@@ -89,6 +90,9 @@ R: по-моему этот фильм скучный
 ## text
 P: Traduza: Na minha opinião, esta é uma decisão importante. (decisão = решение)
 R: по-моему это важное решение
+Aceita: я думаю это важное решение
+Aceita: на мой взгляд это важное решение
+Aceita: по моему мнению это важное решение
 
 ## quiz
 P: Em "Я думаю о нём", o pronome está no:

@@ -34,6 +34,7 @@ Em **нужно** + infinitivo, quem precisa vai para o **Dativo**: **мне, н
 ## text
 P: Traduza: Precisamos aumentar a velocidade. (Нам + нужно + увеличить + скорость)
 R: нам нужно увеличить скорость
+Aceita: нам надо увеличить скорость
 
 ## quiz
 P: Em "архитектура у проекта", o caso de "у проекта" é:

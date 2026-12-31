@@ -34,6 +34,9 @@ O passado russo concorda em gênero e número, e **идти** e seus derivados t
 ## text
 P: Traduza: Ontem acordei cedo e fui ao trabalho. (Вчера + я + встал + рано + и + пошёл + на + работу)
 R: вчера я встал рано и пошёл на работу
+Aceita: вчера я встала рано и пошла на работу
+Aceita: вчера я рано встал и пошёл на работу
+Aceita: вчера я рано встала и пошла на работу
 
 ## quiz
 P: Em "я встал, выпил, пошёл", os verbos são:

@@ -85,6 +85,7 @@ P: Como se pergunta "o que você lê?"
 ## text
 P: Traduza: Você trabalha hoje? (informal: ты; сегодня no fim)
 R: ты работаешь сегодня
+Aceita: ты сегодня работаешь
 
 ## quiz
 P: Como se nega "Я знаю"?

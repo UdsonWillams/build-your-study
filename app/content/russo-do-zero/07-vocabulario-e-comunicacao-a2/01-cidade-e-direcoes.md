@@ -49,6 +49,7 @@ Pergunte onde fica, escolha a direção e lembre que рядом с puxa Instrume
 ## text
 P: Traduza: Onde fica a estação? (где + находится + вокзал)
 R: где находится вокзал
+Aceita: где вокзал
 
 ## quiz
 P: Complete no Instrumental: "Магазин рядом с ___." (дом)
@@ -81,6 +82,7 @@ P: Complete no Instrumental: "Я иду с ___." (você: ты)
 ## text
 P: Traduza: A loja fica perto de casa. (use рядом с; sem находится)
 R: магазин рядом с домом
+Aceita: магазин рядом с моим домом
 
 ## quiz
 P: Em "рядом с домом", qual caso aparece depois de "с"?

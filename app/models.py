@@ -109,6 +109,8 @@ class Exercise(Base):
     audio_text: Mapped[str] = mapped_column(Text, default="")
     audio_lang: Mapped[str] = mapped_column(String(20), default="en-US")
     options: Mapped[str] = mapped_column(Text, default="")
+    # Outras respostas certas além de `solution`: lista em JSON, vazia se não há.
+    accept: Mapped[str] = mapped_column(Text, default="")
 
     topic: Mapped["Topic"] = relationship(back_populates="exercises")
 

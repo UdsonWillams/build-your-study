@@ -50,6 +50,7 @@ Decida primeiro entre ir para um lugar e estar em um lugar. Depois, escolha Acus
 ## text
 P: Traduza: Eu estou na loja. (я + в + магазине)
 R: я в магазине
+Aceita: я нахожусь в магазине
 
 ## quiz
 P: Em "Я иду в школу", o caso é (direção):

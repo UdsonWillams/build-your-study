@@ -36,6 +36,7 @@ Os blocos de abertura ficam separados por vírgula (exceto **на самом д�
 ## text
 P: Traduza: Falando honestamente, eu não concordo. (Честно + говоря + я + не + согласен)
 R: честно говоря я не согласен
+Aceita: честно говоря я не согласна
 
 ## quiz
 P: Como se diz "Na verdade, ..."?

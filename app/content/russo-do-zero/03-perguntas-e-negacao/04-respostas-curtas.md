@@ -55,6 +55,7 @@ Use да ou нет como resposta inicial; repita apenas a informação necessár
 ## text
 P: Traduza a resposta curta (só да + o substantivo, sem это): Sim, é um livro.
 R: да книга
+Aceita: да это книга
 
 ## quiz
 P: Como responder "sim" em russo?

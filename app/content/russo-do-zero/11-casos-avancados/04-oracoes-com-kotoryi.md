@@ -62,6 +62,7 @@ P: Para descrever uma mulher, qual forma de "который" usamos?
 ## text
 P: Traduza: A mulher que trabalha aqui é médica. (женщина + которая + работает + здесь + врач)
 R: женщина которая работает здесь врач
+Aceita: женщина которая здесь работает врач
 
 ## quiz
 P: Para descrever uma coisa neutra (ex: окно), usamos:

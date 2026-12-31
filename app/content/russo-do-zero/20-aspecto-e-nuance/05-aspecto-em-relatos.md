@@ -46,6 +46,9 @@ P: Em "Я шёл домой, когда начался дождь", qual verbo �
 ## text
 P: Traduza: Eu já tinha lido o livro. (я + уже + прочитал + книгу)
 R: я уже прочитал книгу
+Aceita: я уже прочёл книгу
+Aceita: я уже прочёл эту книгу
+Aceita: я уже прочитала книгу
 
 ## quiz
 P: O prefixo "про-" em "проговорили" pode indicar:

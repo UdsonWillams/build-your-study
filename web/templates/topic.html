@@ -175,6 +175,7 @@ endblock %} {% block head %}
     {% endif %}
     <script type="text/plain" data-test-code>{{ ex.test_code | safe }}</script>
     <script type="text/plain" data-solution-code>{{ ex.solution | safe }}</script>
+    {% if ex.accept %}<script type="text/plain" data-accept>{{ ex.accept | safe }}</script>{% endif %}
   </div>
   {% endfor %}
 </section>

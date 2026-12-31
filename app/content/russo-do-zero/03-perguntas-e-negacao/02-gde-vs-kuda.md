@@ -48,6 +48,7 @@ P: Qual palavra pergunta o DESTINO ("para onde")?
 ## text
 P: Traduza: Onde você está? (где + ты)
 R: где ты
+Aceita: где ты находишься
 
 ## quiz
 P: Qual é a diferença entre "где" e "куда"?

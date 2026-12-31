@@ -88,6 +88,8 @@ P: Qual caso tem o plural mais irregular (mais formas diferentes)?
 ## text
 P: Traduza: Nós falamos sobre os amigos.
 R: мы говорим о друзьях
+Aceita: мы говорим о наших друзьях
+Aceita: мы говорим про друзей
 
 ## quiz
 P: Complete no Dativo plural: "Я пишу ___" (amigos).

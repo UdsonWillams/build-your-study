@@ -38,6 +38,9 @@ Repare que o russo mantém o presente (просто, sem verbo) mesmo depois de 
 ## text
 P: Traduza: Parece-me que isso é difícil. (Мне + кажется + что + это + сложно)
 R: мне кажется что это сложно
+Aceita: мне кажется это сложно
+Aceita: мне кажется что это трудно
+Aceita: мне кажется это трудно
 
 ## quiz
 P: Em "Мне кажется", o caso de "мне" é:

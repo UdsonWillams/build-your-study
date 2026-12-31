@@ -77,6 +77,7 @@ P: Complete: "Они ___ по-русски." (eles falam russo)
 ## text
 P: Traduza: Ela gosta de música.
 R: она любит музыку
+Aceita: ей нравится музыка
 
 ## quiz
 P: Na 2ª conjugação, a terminação de "ты" em "говорить" é:

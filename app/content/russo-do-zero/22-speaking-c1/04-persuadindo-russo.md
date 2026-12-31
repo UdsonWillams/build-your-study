@@ -36,6 +36,7 @@ Para convidar várias pessoas, ou tratar alguém por вы, o imperativo ganha **
 ## text
 P: Traduza: Pense nisso! (Подумай + об + этом)
 R: подумай об этом
+Aceita: подумайте об этом
 
 ## quiz
 P: Em "об этом", o caso é:

@@ -79,6 +79,7 @@ P: Qual forma de "о" se usa antes de palavra iniciada por som de vogal?
 ## text
 P: Traduza: Nós falamos sobre o livro. (мы + говорим + о + книге)
 R: мы говорим о книге
+Aceita: мы говорим про книгу
 
 ## audio
 P: Escute e transcreva:
@@ -91,6 +92,7 @@ R: книга на столе
 ## text
 P: Traduza: Ela fala sobre o trabalho. (use говорить)
 R: она говорит о работе
+Aceita: она говорит про работу
 
 ## quiz
 P: Em "в Москве", qual caso aparece?

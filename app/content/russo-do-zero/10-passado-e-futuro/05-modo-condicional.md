@@ -59,6 +59,9 @@ P: Como se forma o condicional em russo?
 ## text
 P: Traduza: Eu iria. (я + бы + пошёл)
 R: я бы пошёл
+Aceita: я пошёл бы
+Aceita: я бы пошла
+Aceita: я бы поехал
 
 ## quiz
 P: O russo usa formas diferentes de condicional para presente, passado e futuro hipotéticos?
@@ -79,10 +82,15 @@ P: A partícula "бы" pode mudar de posição na frase?
 ## text
 P: Traduza: Se eu tivesse tempo, eu leria. (если бы + у меня + было + время + я бы + читал)
 R: если бы у меня было время я бы читал
+Aceita: если бы у меня было время я читал бы
+Aceita: я бы читал если бы у меня было время
+Aceita: если бы у меня было время я бы читала
 
 ## text
 P: Traduza: Se eu soubesse a resposta, responderia. (comece por Если бы; na segunda parte use «я бы» + ответить)
 R: если бы я знал ответ я бы ответил
+Aceita: если бы я знала ответ я бы ответила
+Aceita: если бы я знал ответ я ответил бы
 
 ## quiz
 P: Em "Если бы у меня было время", a forma verbal vem no:

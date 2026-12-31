@@ -214,6 +214,13 @@ def roadmap_page(slug: str, request: Request, db: Session = Depends(get_db)):
     )
 
 
+@app.get("/revisar", response_class=HTMLResponse)
+def revisar_page(request: Request, db: Session = Depends(get_db)):
+    """Exercícios errados de todos os cursos ativos; revisar.js monta a lista."""
+    courses = db.scalars(select(Roadmap.slug).where(Roadmap.active.is_(True))).all()
+    return templates.TemplateResponse(request, "revisar.html", {"courses": courses})
+
+
 @app.get("/lixeira", response_class=HTMLResponse)
 def lixeira_page(request: Request, db: Session = Depends(get_db)):
     roadmaps = db.scalars(

@@ -83,6 +83,7 @@ R: я еду в москву
 ## text
 P: Traduza: Eles estão indo para São Petersburgo agora, de veículo. (use Санкт-Петербург; termine com сейчас)
 R: они едут в санкт-петербург сейчас
+Aceita: они едут в петербург сейчас
 
 ## quiz
 P: Para uma rotina de carro, escolha: "Он ___ на работу каждый день."

@@ -39,6 +39,8 @@ Para duas ou mais pessoas, mesmo amigas, usa-se вы e o plural: извинит�
 ## text
 P: Traduza (informal): Oi! Como vai? (Привет + как + дела)
 R: привет как дела
+Aceita: привет как ты
+Aceita: привет как у тебя дела
 
 ## quiz
 P: Qual saudação é INFORMAL?
@@ -71,6 +73,7 @@ R: привет как дела
 ## text
 P: Complete (a um amigo só): "___, я опоздал!" (извинить, imperativo; опоздать = atrasar-se)
 R: извини
+Aceita: извини меня
 
 ## text
 P: Complete: "Привет! Что ты ___?" (делать)
