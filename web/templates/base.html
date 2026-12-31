@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{% block title %}Estudaí — Estude o que quiser{% endblock %}</title>
+  <meta name="theme-color" content="#f3f2f2" />
   <script>
     // Antes do CSS, para a página não piscar clara no modo escuro.
     (function () {
@@ -11,9 +12,14 @@
       try { theme = localStorage.getItem("tema"); } catch (e) {}
       if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       document.documentElement.dataset.theme = theme;
+      document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#1b1a1a" : "#f3f2f2";
     })();
   </script>
   <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  {% if site %}
+  <link rel="manifest" href="/static/estudai.webmanifest" />
+  <link rel="apple-touch-icon" href="/static/icons/apple-180.png" />
+  {% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -54,6 +60,7 @@
       btn.addEventListener("click", () => {
         root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
         try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        document.querySelector("meta[name=theme-color]").content = root.dataset.theme === "dark" ? "#1b1a1a" : "#f3f2f2";
         paint();
       });
       paint();
@@ -66,6 +73,7 @@
   {% else %}
   <script src="/static/js/progress.js?v={{ static_mtime('js/progress.js') }}"></script>
   {% endif %}
+  {% if site %}<script src="/static/js/app.js?v={{ static_mtime('js/app.js') }}"></script>{% endif %}
   <script src="/static/js/medalhas.js?v={{ static_mtime('js/medalhas.js') }}"></script>
   {% block scripts %}{% endblock %}
 </body>

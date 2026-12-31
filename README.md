@@ -164,6 +164,14 @@ um curso ou uma tela, é só rodar o comando de novo. A pasta `site/` não é ve
 `study.db` não entra nela. No site, o progresso de cada pessoa fica no navegador dela, e
 não existem Lixeira nem "Desativar curso".
 
+O site também instala como aplicativo no celular e funciona sem internet:
+
+- `tools/build_site.py` gera o manifesto, o `pacote.json` (todas as páginas em um arquivo) e o
+  `sw.js`, a partir de `web/pwa/sw.js`. Editor, SQL, fontes e ícones são guardados na
+  instalação; o Python, na primeira lição de Python aberta com internet.
+- Quando uma versão nova é publicada, quem já usa vê "Tem versão nova" e escolhe quando
+  atualizar. O progresso não muda. A parte da tela está em `web/static/js/app.js`.
+
 A publicação é manual: o conteúdo de `site/` vai para a branch `gh-pages`, que o GitHub Pages
 serve. Enviar mudanças à `main` não atualiza o site.
 

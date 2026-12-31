@@ -12,6 +12,16 @@
 <h1 class="settings-title">Configurações</h1>
 <p class="roadmap-desc">O app usa a voz e o reconhecimento de fala do próprio navegador. É de graça, mas o que funciona depende do navegador e do aparelho. Os testes abaixo usam os idiomas dos seus cursos.</p>
 
+{% if site %}
+<section class="settings-section" id="aplicativo">
+  <h2>Aplicativo</h2>
+  <p class="check-status" data-app-offline role="status"></p>
+  <p data-app-installed hidden>Instalado neste aparelho.</p>
+  <button type="button" class="btn btn-primary" data-install hidden>Instalar app <i class="ph-duotone ph-download-simple"></i></button>
+  <p data-app-help hidden>Para instalar, abra o menu do Chrome (⋮) e toque em <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>. No iPhone, abra no Safari, toque em Compartilhar e em <strong>Adicionar à Tela de Início</strong>.</p>
+</section>
+{% endif %}
+
 <section class="settings-section" id="meta">
   <h2>Meta diária</h2>
   <p>Exercícios certos por dia:</p>

@@ -20,6 +20,10 @@
   </div>
   {% endif %}
 
+  {% if site %}
+  <button type="button" class="btn btn-secondary install-btn" data-install hidden>Instalar app <i class="ph-duotone ph-download-simple"></i></button>
+  {% endif %}
+
   {% if total_all_topics > 0 %}
   <div class="global-progress-card">
     <div class="global-progress-info">
