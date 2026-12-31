@@ -296,7 +296,7 @@
         }
         body.append(...quote.childNodes);
         quote.className = `callout callout-${kind}`;
-        quote.append(badge, body);
+        quote.append(body, badge);
     }
 
     // Cada parte da lição (título com a abertura, depois cada "##") vira um bloco.
