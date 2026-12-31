@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entendendo fala natural — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/ingles-do-zero/">Inglês do Zero</a>
+  <span>/</span> Entendendo fala natural
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:ingles-do-zero:entendendo-fala-natural"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Entendendo fala natural
+
+## Objetivo
+Desenvolver estratégias para compreender fala contínua sem tentar decodificar cada som isoladamente.
+
+## Conceito
+Na fala natural, palavras pequenas podem ser reduzidas e palavras vizinhas podem se ligar. Primeiro procure verbos, substantivos e números; depois use o contexto e uma segunda escuta para reconstruir a frase.
+
+## Exemplos traduzidos
+- **I didn't catch the last part.** — Não entendi a última parte.
+- **Could you say that again, please?** — Você poderia dizer isso novamente, por favor?
+
+## Contraste e erro comum
+Não conclua que uma frase é impossível só porque não ouviu cada palavra. **Gonna** é comum na fala informal, mas em texto formal prefira **going to**.
+
+## Resumo
+Capte a ideia geral, identifique palavras-chave, peça repetição quando necessário e só então confira os detalhes.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="2941"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Por que a fala nativa parece rápida demais?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["porque h\u00e1 redu\u00e7\u00f5es, jun\u00e7\u00f5es e contra\u00e7\u00f5es", "porque os falantes gritam", "porque n\u00e3o usam gram\u00e1tica"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>porque há reduções, junções e contrações</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2942"
+    data-type="audio"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="What are you doing?"
+        data-audio-lang="en-US"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="What are you doing?"
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>what are you doing</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2943"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>A melhor estratégia para fala rápida é:</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["focar nas palavras-chave e no contexto", "tentar ouvir cada letra", "pausar a cada palavra"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>focar nas palavras-chave e no contexto</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2944"
+    data-type="audio"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="I&#39;m going to the store."
+        data-audio-lang="en-US"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="I&#39;m going to the store."
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>i'm going to the store</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2945"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O que 'gonna' significa (muito usado na fala)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["going to", "want to", "have to"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>going to</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2946"
+    data-type="audio"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="Where are you from?"
+        data-audio-lang="en-US"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="Where are you from?"
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>where are you from</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2947"
+    data-type="text"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza: Não entendi a última parte.</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="i didn&#39;t catch the last part"
+        data-audio-lang="en-US"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>i didn't catch the last part</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2948"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual frase pede que a pessoa repita?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Could you say that again, please?", "I caught everything.", "Say nothing."]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Could you say that again, please?</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2949"
+    data-type="audio"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva a frase:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="what are you doing after work"
+        data-audio-lang="en-US"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="what are you doing after work"
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>what are you doing after work</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2950"
+    data-type="speak"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Peça educadamente para a pessoa repetir.</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">could you say that again please</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="could you say that again please"
+        data-audio-lang="en-US"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="could you say that again please"
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>could you say that again please</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/sotaques-diferentes/"
+      ><span class="btn-course-label">Próxima: Sotaques diferentes</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/ingles-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="295"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/falando-de-objetivos/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/sotaques-diferentes/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

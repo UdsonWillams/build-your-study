@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuildYourStudy — Estude o que quiser</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="static/css/style.css?v=77fcd89" />
+  
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="./" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="./">Catálogo</a>
+    
+    <a href="configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap ">
+    
+<section class="hero">
+  <span class="hero-badge"><i class="ph-duotone ph-sparkle"></i> Plataforma de Estudos Interativa</span>
+  <h1 class="hero-title">O que você quer aprender hoje?</h1>
+  <p class="hero-subtitle">Escolha seu roadmap, aprenda conceitos direto no navegador e acompanhe seu progresso em tempo real.</p>
+
+  
+  <div class="global-progress-card">
+    <div class="global-progress-info">
+      <span class="global-progress-title">Seu progresso global</span>
+      <span class="global-progress-stats">0 de 673 lições (0%)</span>
+    </div>
+    <div class="progress-bar">
+      <span style="width: 0%"></span>
+    </div>
+  </div>
+  
+</section>
+
+<section class="catalog-section">
+  <div class="catalog-header">
+    <h2>Trilhas disponíveis</h2>
+    <div class="category-filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      
+      <button class="filter-btn" data-filter="Geral">Geral</button>
+      
+      <button class="filter-btn" data-filter="Banco de Dados">Banco de Dados</button>
+      
+      <button class="filter-btn" data-filter="Lógica">Lógica</button>
+      
+      <button class="filter-btn" data-filter="Idiomas">Idiomas</button>
+      
+    </div>
+  </div>
+
+  <div class="courses-grid">
+    
+    
+    <article class="course-card card" data-course="python-do-zero" data-category="Geral">
+      <div class="course-card-header">
+        <span class="course-icon"><i class="ph-duotone ph-code"></i></span>
+        <div class="course-card-header-right">
+          <div class="course-badges">
+            <span class="tag tag-accent">Geral</span>
+            <span class="tag tag-neutral">Iniciante</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="course-title card-title"><a href="roadmap/python-do-zero/">Python do Zero</a></h3>
+      <p class="course-description card-body">Do primeiro programa ao Python profissional: lógica, funções, orientação a objetos, arquivos, testes, web com FastAPI e uma introdução à IA. O código roda direto no seu navegador.</p>
+
+      <div class="course-meta">
+        <span class="meta-item"><i class="ph-duotone ph-package"></i> 22 Módulos</span>
+        <span class="meta-item"><i class="ph-duotone ph-list-bullets"></i> 110 Lições</span>
+      </div>
+
+      <div class="course-progress">
+        <div class="progress-bar">
+          <span style="width: 0%"></span>
+        </div>
+        <div class="progress-label-wrap">
+          <span class="progress-status">Não iniciado</span>
+          <span class="progress-pct">0% (0/110)</span>
+        </div>
+      </div>
+
+      <div class="course-card-action">
+        
+        <a href="topic/o-que-e-programacao/" class="btn btn-primary btn-block btn-course">
+          <span class="btn-course-label">Começar: O que é programação?</span>
+          <i class="ph-duotone ph-arrow-right"></i>
+        </a>
+        
+        <a href="roadmap/python-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
+      </div>
+    </article>
+    
+    
+    <article class="course-card card" data-course="sql-do-zero" data-category="Banco de Dados">
+      <div class="course-card-header">
+        <span class="course-icon"><i class="ph-duotone ph-database"></i></span>
+        <div class="course-card-header-right">
+          <div class="course-badges">
+            <span class="tag tag-accent">Banco de Dados</span>
+            <span class="tag tag-neutral">Iniciante ao Intermediário</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="course-title card-title"><a href="roadmap/sql-do-zero/">SQL &amp; Banco de Dados</a></h3>
+      <p class="course-description card-body">Aprenda a consultar, filtrar, agregar e modificar bancos de dados relacionais com SQL — do primeiro SELECT a JOINs e subconsultas. As consultas rodam de verdade no seu navegador, comparando o resultado com o esperado.</p>
+
+      <div class="course-meta">
+        <span class="meta-item"><i class="ph-duotone ph-package"></i> 6 Módulos</span>
+        <span class="meta-item"><i class="ph-duotone ph-list-bullets"></i> 20 Lições</span>
+      </div>
+
+      <div class="course-progress">
+        <div class="progress-bar">
+          <span style="width: 0%"></span>
+        </div>
+        <div class="progress-label-wrap">
+          <span class="progress-status">Não iniciado</span>
+          <span class="progress-pct">0% (0/20)</span>
+        </div>
+      </div>
+
+      <div class="course-card-action">
+        
+        <a href="topic/o-que-e-sql/" class="btn btn-primary btn-block btn-course">
+          <span class="btn-course-label">Começar: O que é SQL e Banco de Dados Relacional?</span>
+          <i class="ph-duotone ph-arrow-right"></i>
+        </a>
+        
+        <a href="roadmap/sql-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
+      </div>
+    </article>
+    
+    
+    <article class="course-card card" data-course="logica-de-programacao" data-category="Lógica">
+      <div class="course-card-header">
+        <span class="course-icon"><i class="ph-duotone ph-tree-structure"></i></span>
+        <div class="course-card-header-right">
+          <div class="course-badges">
+            <span class="tag tag-accent">Lógica</span>
+            <span class="tag tag-neutral">Iniciante ao Avançado</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="course-title card-title"><a href="roadmap/logica-de-programacao/">Lógica de Programação &amp; Estruturas de Dados</a></h3>
+      <p class="course-description card-body">Uma trilha completa de fundamentos de ciência da computação usando Python: lógica proposicional, fluxogramas, desafios clássicos de raciocínio, recursão e complexidade — e depois as estruturas de dados clássicas: busca, ordenação, pilhas, filas, listas ligadas, árvores, hashing, grafos e programação dinâmica.</p>
+
+      <div class="course-meta">
+        <span class="meta-item"><i class="ph-duotone ph-package"></i> 14 Módulos</span>
+        <span class="meta-item"><i class="ph-duotone ph-list-bullets"></i> 37 Lições</span>
+      </div>
+
+      <div class="course-progress">
+        <div class="progress-bar">
+          <span style="width: 0%"></span>
+        </div>
+        <div class="progress-label-wrap">
+          <span class="progress-status">Não iniciado</span>
+          <span class="progress-pct">0% (0/37)</span>
+        </div>
+      </div>
+
+      <div class="course-card-action">
+        
+        <a href="topic/pilares-do-pensamento-computacional/" class="btn btn-primary btn-block btn-course">
+          <span class="btn-course-label">Começar: Os 4 Pilares da Lógica</span>
+          <i class="ph-duotone ph-arrow-right"></i>
+        </a>
+        
+        <a href="roadmap/logica-de-programacao/" class="btn btn-ghost btn-block">Ver todas as lições</a>
+      </div>
+    </article>
+    
+    
+    <article class="course-card card" data-course="ingles-do-zero" data-category="Idiomas">
+      <div class="course-card-header">
+        <span class="course-icon"><span class="icon-letters" aria-hidden="true">Aa</span></span>
+        <div class="course-card-header-right">
+          <div class="course-badges">
+            <span class="tag tag-accent">Idiomas</span>
+            <span class="tag tag-neutral">Do zero ao avançado (A1–C1)</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="course-title card-title"><a href="roadmap/ingles-do-zero/">Inglês do Zero</a></h3>
+      <p class="course-description card-body">Uma trilha completa de inglês, do absoluto zero (A1) até um nível avançado (C1), organizada em 27 módulos por nível e habilidade (gramática, vocabulário, comunicação, speaking, listening, writing), mais uma trilha aplicada de trabalho, tecnologia e fluência. Cada tópico explica o conteúdo em português, com bastante exemplo em inglês, e você pratica digitando, ouvindo, falando e respondendo quizzes direto no navegador — clique em qualquer opção de quiz ou frase de exemplo para ouvir a pronúncia.</p>
+
+      <div class="course-meta">
+        <span class="meta-item"><i class="ph-duotone ph-package"></i> 27 Módulos</span>
+        <span class="meta-item"><i class="ph-duotone ph-list-bullets"></i> 353 Lições</span>
+      </div>
+
+      <div class="course-progress">
+        <div class="progress-bar">
+          <span style="width: 0%"></span>
+        </div>
+        <div class="progress-label-wrap">
+          <span class="progress-status">Não iniciado</span>
+          <span class="progress-pct">0% (0/353)</span>
+        </div>
+      </div>
+
+      <div class="course-card-action">
+        
+        <a href="topic/alfabeto-e-pronuncia/" class="btn btn-primary btn-block btn-course">
+          <span class="btn-course-label">Começar: Alfabeto e pronúncia</span>
+          <i class="ph-duotone ph-arrow-right"></i>
+        </a>
+        
+        <a href="roadmap/ingles-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
+      </div>
+    </article>
+    
+    
+    <article class="course-card card" data-course="russo-do-zero" data-category="Idiomas">
+      <div class="course-card-header">
+        <span class="course-icon"><span class="icon-letters" aria-hidden="true">Яя</span></span>
+        <div class="course-card-header-right">
+          <div class="course-badges">
+            <span class="tag tag-accent">Idiomas</span>
+            <span class="tag tag-neutral">Do zero ao avançado (A1–C1)</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="course-title card-title"><a href="roadmap/russo-do-zero/">Russo do Zero</a></h3>
+      <p class="course-description card-body">Uma trilha completa de russo em espiral, do alfabeto cirílico (A1) até particípios, gerúndios e discurso indireto (C1) — com os 6 casos gramaticais, o aspecto verbal e os verbos de movimento revisitados em vários níveis. Pratica digitando (com teclado cirílico virtual e ouvindo a pronúncia com um clique em qualquer palavra em russo), ouvindo, falando e respondendo quizzes.</p>
+
+      <div class="course-meta">
+        <span class="meta-item"><i class="ph-duotone ph-package"></i> 29 Módulos</span>
+        <span class="meta-item"><i class="ph-duotone ph-list-bullets"></i> 153 Lições</span>
+      </div>
+
+      <div class="course-progress">
+        <div class="progress-bar">
+          <span style="width: 0%"></span>
+        </div>
+        <div class="progress-label-wrap">
+          <span class="progress-status">Não iniciado</span>
+          <span class="progress-pct">0% (0/153)</span>
+        </div>
+      </div>
+
+      <div class="course-card-action">
+        
+        <a href="topic/como-o-curso-funciona/" class="btn btn-primary btn-block btn-course">
+          <span class="btn-course-label">Começar: Como este curso funciona: CEFR e currículo em espiral</span>
+          <i class="ph-duotone ph-arrow-right"></i>
+        </a>
+        
+        <a href="roadmap/russo-do-zero/" class="btn btn-ghost btn-block">Ver todas as lições</a>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="static/js/cursos.js?v=cbc4979a"></script>
+  <script src="static/js/site.js?v=13d568be"></script>
+  
+  
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const courseCards = document.querySelectorAll('.course-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+
+        courseCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

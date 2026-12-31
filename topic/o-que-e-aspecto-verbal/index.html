@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O que é aspecto verbal? — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/russo-do-zero/">Russo do Zero</a>
+  <span>/</span> O que é aspecto verbal?
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:russo-do-zero:o-que-e-aspecto-verbal"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># O que é aspecto verbal?
+
+Esse é o conceito mais difícil (e mais importante) da gramática russa: quase todo verbo tem **dois aspectos** — **imperfectivo** e **perfectivo** — que descrevem COMO a ação acontece, não QUANDO.
+
+| Aspecto | Uso | Exemplo |
+|---|---|---|
+| Imperfectivo | ação em andamento, repetida, ou o processo em si | читать (ler / estar lendo / ler várias vezes) |
+| Perfectivo | ação completa, com resultado, uma vez só | прочитать (ler até o fim, terminar de ler) |
+
+```
+Я читал книгу.          (imperfectivo) Eu estava lendo o livro / lia o livro. (processo, sem garantia de ter terminado)
+Я прочитал книгу.       (perfectivo)   Eu li o livro (até o fim, terminei).
+```
+
+> 🎯 Isso NÃO é a mesma coisa que tempo verbal (presente/passado/futuro) — é uma camada extra. A maioria dos verbos tem uma versão de cada aspecto (alguns, como знать ou жить no sentido básico, não formam um par comum), e você escolhe qual usar dependendo do que quer dizer.
+
+## Por que isso é tão importante
+
+Escolher o aspecto errado não é só um "erro de gramática" pequeno — muitas vezes muda completamente o sentido da frase (ver o tópico 4 deste módulo) ou soa muito estranho para um falante nativo. É um dos poucos pontos em que vale mais a pena "sentir" o padrão com muito exemplo do que decorar uma regra fixa.
+
+## Aprofundamento guiado
+
+Aspecto não informa se a ação ocorreu ontem ou amanhã; ele enquadra a ação por dentro. O imperfectivo apresenta processo, hábito ou repetição. O perfectivo apresenta uma ação vista como unidade, normalmente com limite ou resultado. A tradução portuguesa pode ser igual nos dois casos, por isso o contexto é decisivo.
+
+### Quadro de decisão
+
+| Pergunta do contexto | Imperfectivo | Perfectivo |
+|---|---|---|
+| O foco é o desenvolvimento? | читать | — |
+| O foco é o resultado alcançado? | — | прочитать |
+| A ação se repete? | читать | — (repetição pede, em regra, o imperfectivo) |
+
+### Exemplos em contexto
+
+```text
+Вчера я читал статью, когда ты позвонил. — Ontem eu estava lendo um artigo quando você ligou.
+Вчера я прочитал статью до конца. — Ontem li o artigo até o fim.
+Я часто готовлю дома. — Eu cozinho em casa com frequência.
+```
+
+### Erro comum
+
+Não escolha o perfectivo apenas porque a frase está no passado: читал e прочитал são ambos passado, mas só o segundo afirma a conclusão. Também não trate imperfectivo como “incompleto” em todos os sentidos; ele pode relatar um fato sem destacar o resultado.
+
+### Resumo
+
+Primeiro pergunte qual é o foco, processo/repetição ou limite/resultado; só depois escolha o par de aspecto. O tempo verbal e o aspecto são decisões independentes.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="441"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O aspecto PERFECTIVO indica:</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["uma a\u00e7\u00e3o completa, com resultado", "uma a\u00e7\u00e3o repetida", "uma a\u00e7\u00e3o no futuro"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>uma ação completa, com resultado</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="442"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O aspecto IMPERFECTIVO indica:</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["processo, a\u00e7\u00e3o em andamento ou repetida", "s\u00f3 o futuro", "s\u00f3 o passado"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>processo, ação em andamento ou repetida</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="443"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Aspecto verbal é a mesma coisa que tempo verbal (presente/passado/futuro)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["N\u00e3o, \u00e9 uma categoria independente do tempo", "Sim, s\u00e3o sin\u00f4nimos", "S\u00f3 existe no futuro"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Não, é uma categoria independente do tempo</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="444"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="я прочитал книгу"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="я прочитал книгу"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>я прочитал книгу</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="445"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual frase indica PROCESSO (sem garantir que terminou)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u042f \u0447\u0438\u0442\u0430\u043b \u043a\u043d\u0438\u0433\u0443.", "\u042f \u043f\u0440\u043e\u0447\u0438\u0442\u0430\u043b \u043a\u043d\u0438\u0433\u0443.", "\u042f \u043f\u0440\u043e\u0447\u0438\u0442\u0430\u044e \u043a\u043d\u0438\u0433\u0443."]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Я читал книгу.</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="446"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza destacando o processo, sem afirmar o resultado: Eu estava lendo um artigo.</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="я читал статью"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>я читал статью</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="447"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Em "Вчера я прочитал статью до конца", o aspecto de прочитал é:</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["perfectivo", "imperfectivo", "tempo verbal"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>perfectivo</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="448"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Complete: "Она ___ письмо весь вечер." (estava escrevendo — писать)</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="писала"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>писала</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="449"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="я читал статью весь вечер"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="я читал статью весь вечер"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>я читал статью весь вечер</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="450"
+    data-type="speak"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Repita em voz alta:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">я прочитал статью до конца</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="я прочитал статью до конца"
+        data-audio-lang="ru-RU"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="я прочитал статью до конца"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>я прочитал статью до конца</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/formando-o-perfectivo/"
+      ><span class="btn-course-label">Próxima: Formando o perfectivo</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/russo-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="45"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/plural-nos-casos/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/formando-o-perfectivo/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

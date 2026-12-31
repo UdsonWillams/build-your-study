@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preposicional: lugar (в/на) e assunto (о/об) — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/russo-do-zero/">Russo do Zero</a>
+  <span>/</span> Preposicional: lugar (в/на) e assunto (о/об)
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:russo-do-zero:preposicional-lugar-e-assunto"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Preposicional: lugar (в/на) e assunto (о/об)
+
+O **Preposicional** é o caso de **lugar** (com в/на) e de **assunto** (com о/об). Ele só existe **depois de uma preposição** — por isso o nome.
+
+## Terminações no Preposicional (singular)
+
+| Gênero | Terminação | Exemplo (Nominativo -> Preposicional) |
+|---|---|---|
+| Masculino/Neutro | -е | стол -> столе, окно -> окне |
+| Feminino (-а) | -е | комната -> комнате |
+| Feminino (-ь) | -и | дверь -> двери |
+| Terminadas em -ия/-ие | -ии | Россия -> России, здание -> здании |
+
+## Lugar: в (dentro de) e на (sobre; também lugares abertos e eventos: на улице, на работе)
+
+```
+Книга на столе.         O livro está na mesa.
+Я в комнате.             Eu estou no quarto.
+Он живёт в Москве.       Ele mora em Moscou.
+```
+
+## Assunto: о/об (sobre)
+
+```
+Я думаю о тебе.             Eu penso em você.
+Мы говорим о книге.         Nós falamos sobre o livro.
+Она рассказывает об Америке. Ela fala sobre a América. (об antes de vogal)
+```
+
+> 🎯 Repare: о vira **об** antes de palavra iniciada por som de vogal. E "я в комнате" já significa "eu estou no quarto", sem verbo "estar".
+
+## Explicação consolidada
+
+O Preposicional singular apresenta dois usos centrais: lugar com в/на e assunto com о/об. A terminação mais comum é -е; palavras femininas em -ь usam -и, e о vira об diante de vogal quando isso facilita a pronúncia.
+
+## Exemplos guiados
+
+Она говорит о работе. — Ela fala sobre o trabalho.
+Мы живём в городе. — Nós moramos na cidade.
+Она рассказывает об Америке. — Ela fala sobre a América.
+
+## Erros comuns
+
+- Usar Acusativo em в Москве quando o verbo indica permanência, não destino.
+- Escrever о Америке sem observar a combinação natural об Америке.
+- Tratar -е como uma terminação universal; дверь vira двери.
+
+## Resumo prático
+
+Identifique lugar ou assunto, escolha в/на/о(б) e aplique a forma singular correspondente. Preposicional precisa de preposição.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="371"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Complete a frase com a forma correta de "стол" no Preposicional: "Книга на ___."</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="столе"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>столе</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="372"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual preposição indica "dentro de" + Preposicional?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u0432", "\u043d\u0430", "\u043e"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>в</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="373"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza: Ele mora em Moscou. (он + живёт + в + Москве)</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="он живёт в москве"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>он живёт в москве</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="374"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual forma de "о" se usa antes de palavra iniciada por som de vogal?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u043e\u0431", "\u043e", "\u043d\u0430"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>об</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="375"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza: Nós falamos sobre o livro. (мы + говорим + о + книге)</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="мы говорим о книге"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>мы говорим о книге</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="376"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="я в комнате"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="я в комнате"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>я в комнате</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="377"
+    data-type="speak"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Repita em voz alta:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">книга на столе</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="книга на столе"
+        data-audio-lang="ru-RU"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="книга на столе"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>книга на столе</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="378"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza: Ela fala sobre o trabalho. (use говорить)</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="она говорит о работе"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>она говорит о работе</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="379"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Em "в Москве", qual caso aparece?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Preposicional", "Acusativo", "Genitivo"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Preposicional</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="380"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="мы живём в городе"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="мы живём в городе"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>мы живём в городе</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/preposicional-pronomes/"
+      ><span class="btn-course-label">Próxima: Preposicional dos pronomes pessoais</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/russo-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="38"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/localizar-objetos/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/preposicional-pronomes/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

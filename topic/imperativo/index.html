@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imperativo (ordens e pedidos) — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/ingles-do-zero/">Inglês do Zero</a>
+  <span>/</span> Imperativo (ordens e pedidos)
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:ingles-do-zero:imperativo"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Imperativo (ordens e pedidos)
+
+O **imperativo** é a forma do verbo para dar ordens, fazer pedidos e dar
+instruções. Usa a forma base do verbo, sem sujeito.
+
+## Afirmativo
+
+```
+Open the door.            Abra a porta.
+Please sit down.          Sente-se, por favor.
+Listen to me.             Escute-me.
+```
+
+## Negativo: Don't
+
+Para dizer "não faça isso", coloque **Don't** na frente:
+
+```
+Don't close the door.     Não feche a porta.
+Don't worry.              Não se preocupe.
+```
+
+## Sugestões: Let's
+
+Para sugerir fazermos algo juntos, use **Let's** (= vamos):
+
+```
+Let's go to the park.     Vamos ao parque.
+Let's eat.                Vamos comer.
+```
+
+> 💡 Para ser educado, junte com **please**: "Close the door, please." ou
+> "Please, close the door."
+
+## Explicação prática
+O imperativo usa o verbo na forma base e normalmente não mostra o sujeito. **Please** suaviza o pedido; **Don't** forma a negativa; **Let's** inclui quem fala em uma sugestão conjunta.
+
+## Exemplos naturais
+- **Turn off the light, please.** — Apague a luz, por favor.
+- **Let's study together.** — Vamos estudar juntos.
+
+## Erros comuns
+- Não acrescente **to** ao imperativo: diga **Open the door**, não *To open the door*.
+- Para proibir uma ação, use **Don't + verbo base**, não *No close the door*.
+
+## Resumo prático
+Ordem ou pedido: **verbo base**; negativa: **Don't**; sugestão conjunta: **Let's**.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="1781"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual dessas frases é um imperativo (uma ordem)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Open the door.", "I open the door.", "I'm opening the door."]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Open the door.</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1782"
+    data-type="text"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza: Feche a janela, por favor.</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="close the window please"
+        data-audio-lang="en-US"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>close the window please</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1783"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual é a forma negativa de 'Close the door'?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Don't close the door", "No close the door", "Not close the door"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Don't close the door</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1784"
+    data-type="audio"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="Please sit down."
+        data-audio-lang="en-US"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="Please sit down."
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>please sit down</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1785"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O que 'Let's go!' expressa?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["uma sugest\u00e3o (vamos)", "uma ordem", "uma pergunta"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>uma sugestão (vamos)</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1786"
+    data-type="speak"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Diga em voz alta:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">Don&#39;t worry.</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="Don&#39;t worry."
+        data-audio-lang="en-US"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="Don&#39;t worry."
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>don't worry</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1787"
+    data-type="text"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Traduza: Não abra a janela.</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="don&#39;t open the window"
+        data-audio-lang="en-US"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>don't open the window</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1788"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O que 'Let's study!' expressa?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["uma sugest\u00e3o para estudarmos", "uma pergunta sobre estudo", "uma a\u00e7\u00e3o passada"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>uma sugestão para estudarmos</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1789"
+    data-type="audio"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="Turn off the light, please."
+        data-audio-lang="en-US"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="Turn off the light, please."
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>turn off the light please</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="1790"
+    data-type="speak"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Dê uma instrução educada:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">Please listen.</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="Please listen."
+        data-audio-lang="en-US"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="Please listen."
+        data-audio-lang="en-US"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>please listen</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/can-cant/"
+      ><span class="btn-course-label">Próxima: Can / Can&#39;t (habilidade e permissão)</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/ingles-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="179"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/adverbios-de-frequencia/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/can-cant/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

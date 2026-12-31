@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formando o perfectivo — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/russo-do-zero/">Russo do Zero</a>
+  <span>/</span> Formando o perfectivo
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:russo-do-zero:formando-o-perfectivo"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Formando o perfectivo
+
+Não existe uma regra única — mas dois padrões comuns:
+
+## 1. Adicionando um prefixo
+
+```
+читать -> прочитать        (ler -> ler até o fim)
+делать -> сделать          (fazer -> terminar de fazer)
+писать -> написать         (escrever -> terminar de escrever)
+```
+
+## 2. Trocando um sufixo
+
+```
+решать -> решить           (resolver, no processo -> resolver, concluído)
+покупать -> купить         (comprar, no processo -> comprar, concluído)
+```
+
+> 💡 Não tem jeito: os pares de aspecto precisam ser decorados verbo por verbo, como "vocabulário duplo". Com o tempo, os padrões vão ficando mais intuitivos.
+
+## Aprofundamento guiado
+
+O perfectivo não é formado por uma regra mecânica única. Prefixos como про-, с-, на- e по- são frequentes, mas podem alterar o sentido lexical; pares como решать/решить e покупать/купить exigem memorização. Aprenda o verbo em par e observe também a conjugação resultante.
+
+### Quadro de decisão
+
+| Relação | Imperfectivo | Perfectivo | Foco comum |
+|---|---|---|---|
+| Prefixo | читать | прочитать | concluir a leitura |
+| Prefixo | делать | сделать | concluir/fazer |
+| Alternância | решать | решить | chegar à solução |
+| Par lexical | покупать | купить | efetuar a compra |
+
+### Exemplos em contexto
+
+```text
+Я решал задачу час. — Eu fiquei resolvendo o problema por uma hora.
+Я решил задачу. — Eu resolvi o problema, chegando à solução.
+Она написала письмо за час. — Ela escreveu a carta em uma hora, concluindo-a.
+```
+
+### Erro comum
+
+Não se deve acrescentar qualquer prefixo para “fabricar” um perfectivo. прочитать é o par de читать, mas *порешать não significa simplesmente “resolver” como решил; consulte o par lexical e o sentido do prefixo.
+
+### Resumo
+
+Memorize infinitivo imperfectivo + infinitivo perfectivo + uma frase-modelo. Prefixo ajuda, mas o par e o significado precisam ser confirmados juntos.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="451"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual é o perfectivo de "читать" (ler)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u043f\u0440\u043e\u0447\u0438\u0442\u0430\u0442\u044c", "\u0447\u0438\u0442\u0430\u0442\u044c", "\u0447\u0438\u0442\u0430\u043b"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>прочитать</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="452"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escreva o perfectivo de "делать" (fazer), formado com o prefixo с-.</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="сделать"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>сделать</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="453"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual é o perfectivo de "покупать" (comprar, processo)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u043a\u0443\u043f\u0438\u0442\u044c", "\u043f\u043e\u043a\u0443\u043f\u0430\u043b", "\u043f\u043e\u043a\u0443\u043f\u0430\u0435\u0442"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>купить</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="454"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="написать"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="написать"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>написать</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="455"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual é o perfectivo de "писать" (escrever)?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u043d\u0430\u043f\u0438\u0441\u0430\u0442\u044c", "\u043f\u0438\u0441\u0430\u0442\u044c", "\u043f\u0438\u0441\u0430\u043b"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>написать</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="456"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escreva o perfectivo de "смотреть" (assistir/olhar), com по-.</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="посмотреть"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>посмотреть</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="457"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual par mostra processo versus ação concluída?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u043f\u0438\u0441\u0430\u0442\u044c / \u043d\u0430\u043f\u0438\u0441\u0430\u0442\u044c", "\u043f\u0438\u0441\u0430\u043b / \u043f\u0438\u0448\u0435\u0442", "\u043f\u0438\u0448\u0443 / \u043f\u0438\u0441\u0430\u043b"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>писать / написать</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="458"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Complete com o perfectivo: "Она ___ письмо за час." (написать)</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="написала"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>написала</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="459"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="он решил задачу"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="он решил задачу"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>он решил задачу</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="460"
+    data-type="speak"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Repita em voz alta:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">мы сделали проект</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="мы сделали проект"
+        data-audio-lang="ru-RU"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="мы сделали проект"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>мы сделали проект</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/aspecto-no-presente-e-infinitivo/"
+      ><span class="btn-course-label">Próxima: Aspecto no presente e no infinitivo</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/russo-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="46"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/o-que-e-aspecto-verbal/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/aspecto-no-presente-e-infinitivo/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

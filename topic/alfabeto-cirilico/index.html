@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O alfabeto cirílico — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/russo-do-zero/">Russo do Zero</a>
+  <span>/</span> O alfabeto cirílico
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:russo-do-zero:alfabeto-cirilico"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># O alfabeto cirílico
+
+O alfabeto russo tem **33 letras**: 10 vogais, 21 consoantes e 2 sinais sem som próprio. Muitas parecem letras latinas, mas têm sons diferentes — preste atenção nisso!
+
+Abaixo as 33 letras estão separadas em quatro grupos, do mais fácil ao mais novo. No fim da lição há a tabela completa, na ordem do alfabeto.
+
+## 1. Letras que já soam como no português (5)
+
+| Letra | Som | Exemplo |
+|---|---|---|
+| А а | "a" | мама (mama) — mamãe |
+| К к | "k" | кот (kot) — gato |
+| М м | "m" | мама (mama) — mamãe |
+| О о | "o" (quando tônico; átono soa como "a" — veja a próxima lição) | дом (dom) — casa |
+| Т т | "t" (sempre como em "tatu", nunca "tchi") | там (tam) — lá |
+
+## 2. Falsas amigas: parecem uma coisa, soam outra (7)
+
+| Letra | Soa como | Não confunda com | Exemplo |
+|---|---|---|---|
+| В в | "v" | não é "b" | вода (voda) — água |
+| Е е | "ie" (como em "piedade") | não é um "e" puro | есть (yest') — há, tem |
+| Н н | "n" | não é "h" | нос (nos) — nariz |
+| Р р | "r" vibrante (como em "caro") | não é "p" | рыба (ryba) — peixe |
+| С с | "s" (sempre, como em "sapo") | não é "c" | сок (sok) — suco |
+| У у | "u" | não é "y" | суп (sup) — sopa |
+| Х х | "rr" gutural (como o "r" de "rato") | não é "x" | хлеб (khleb) — pão |
+
+## 3. Letras totalmente novas (19)
+
+**Consoantes:**
+
+| Letra | Som aproximado | Exemplo |
+|---|---|---|
+| Б б | "b" | банк (bank) — banco |
+| Г г | "g" sempre duro, como em "gato" (nunca como em "gente") | год (god) — ano |
+| Д д | "d" (sempre como em "dado", nunca "dji") | да (da) — sim |
+| Ж ж | "j" como em "já" ou no francês "jour" (um pouco mais duro) | жук (zhuk) — besouro |
+| З з | "z" (como em "zero") | зонт (zont) — guarda-chuva |
+| Й й | "i" curto, semivogal (como o "i" de "pai") | мой (moy) — meu |
+| Л л | "l" (um pouco mais "escuro" que o nosso) | лампа (lampa) — lâmpada |
+| П п | "p" | папа (papa) — papai |
+| Ф ф | "f" | фото (foto) — foto |
+| Ц ц | "ts" (como em "tsunami") | цирк (tsirk) — circo |
+| Ч ч | "tch" (como em "tchau") | чай (chay) — chá |
+| Ш ш | "ch" duro (como em "chuva", com a língua mais recuada) | школа (shkola) — escola |
+| Щ щ | "ch" longo e suave, mais comprido que ш (há quem ouça "chtch") | борщ (borshch) — borsch |
+
+**Vogais:**
+
+| Letra | Som aproximado | Exemplo |
+|---|---|---|
+| И и | "i" (como em "vida") | мир (mir) — paz, mundo |
+| Ы ы | "i" gutural, sem equivalente: diga "i" com a língua recuada | сыр (syr) — queijo |
+| Э э | "é" aberto (como em "café") | это (eto) — isto |
+| Ю ю | "iu" | юг (yug) — sul |
+| Я я | "ia" | я (ya) — eu |
+| Ё ё | "io" — é sempre tônica | ёлка (yolka) — pinheiro |
+
+> 💡 Em livros e sites, **ё** costuma ser escrita sem os dois pontos, como **е**. O contexto (e o áudio) mostra qual é.
+
+## 4. Os dois sinais: não têm som próprio (2)
+
+| Letra | Nome | Função | Exemplo |
+|---|---|---|---|
+| Ъ ъ | sinal duro (твёрдый знак) | separa a consoante da vogal iotizada seguinte | объект (obyekt) — objeto |
+| Ь ь | sinal mole (мягкий знак) | "amolece" (palataliza) a consoante anterior | мать (mat') — mãe |
+
+Os dois sinais são explicados com calma na próxima lição.
+
+## O alfabeto completo, em ordem
+
+| # | Letra | Nome | Som |
+|---|---|---|---|
+| 1 | А а | а | "a" |
+| 2 | Б б | бэ | "b" |
+| 3 | В в | вэ | "v" |
+| 4 | Г г | гэ | "g" duro |
+| 5 | Д д | дэ | "d" |
+| 6 | Е е | е | "ie" |
+| 7 | Ё ё | ё | "io" |
+| 8 | Ж ж | жэ | "j" |
+| 9 | З з | зэ | "z" |
+| 10 | И и | и | "i" |
+| 11 | Й й | и краткое | "i" curto |
+| 12 | К к | ка | "k" |
+| 13 | Л л | эль | "l" |
+| 14 | М м | эм | "m" |
+| 15 | Н н | эн | "n" |
+| 16 | О о | о | "o" |
+| 17 | П п | пэ | "p" |
+| 18 | Р р | эр | "r" vibrante |
+| 19 | С с | эс | "s" |
+| 20 | Т т | тэ | "t" |
+| 21 | У у | у | "u" |
+| 22 | Ф ф | эф | "f" |
+| 23 | Х х | ха | "rr" gutural |
+| 24 | Ц ц | цэ | "ts" |
+| 25 | Ч ч | че | "tch" |
+| 26 | Ш ш | ша | "ch" duro |
+| 27 | Щ щ | ща | "ch" longo e suave |
+| 28 | Ъ ъ | твёрдый знак | sem som (sinal duro) |
+| 29 | Ы ы | ы | "i" gutural |
+| 30 | Ь ь | мягкий знак | sem som (sinal mole) |
+| 31 | Э э | э | "é" aberto |
+| 32 | Ю ю | ю | "iu" |
+| 33 | Я я | я | "ia" |
+
+## Um truque para memorizar mais rápido
+
+Estude um grupo de cada vez: (1) as que já soam como no português (А, К, М, О, Т), (2) as "falsas amigas" que soam diferente do que parecem (В, Е, Н, Р, С, У, Х), (3) as totalmente novas e (4) os dois sinais. O grupo (2) é o que mais confunde iniciantes — revise-o com calma antes de seguir em frente.
+
+> 🎧 Não se preocupe em decorar tudo de uma vez — os exercícios abaixo já começam a fixar isso.
+
+## Explicação consolidada
+
+O alfabeto deve ser aprendido pelo som e pela forma da palavra, não por semelhança visual isolada. As falsas amigas В, Е, Н, Р, С, У e Х são especialmente importantes porque parecem latinas, mas representam outros sons.
+
+## Exemplos guiados
+
+Вино (vino) — vinho.
+Нос (nos) — nariz.
+Школа (shkola) — escola.
+
+## Erros comuns
+
+- Ler В como b, Н como h, Р como p, С como c ou Х como x; essas letras precisam ser associadas ao som russo.
+- Escrever letras maiúsculas quando a palavra pede minúsculas; a forma muda, mas o som continua o mesmo.
+- Tentar pronunciar uma palavra inteira pelo português sem ouvir o modelo.
+
+## Resumo prático
+
+Reconheça as 33 letras em grupos, leia palavras curtas e confirme a pronúncia no áudio. A meta inicial é decodificar, não dominar todos os detalhes fonéticos.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="11"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual letra russa soa como "v" (e não "b")?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u0412", "\u0411", "\u041d"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>В</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="12"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual letra russa soa como "n" (e não "h")?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u041d", "\u041f", "\u0418"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Н</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="13"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva em cirílico:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="мама"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="мама"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>мама</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="14"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual letra soa como o "j" do francês (ex: "jour")?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u0416", "\u0428", "\u0427"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Ж</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="15"
+    data-type="speak"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Repita a palavra em voz alta:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">кот</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="кот"
+        data-audio-lang="ru-RU"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="кот"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>кот</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="16"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual letra representa o som "ts"?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u0426", "\u0427", "\u0429"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Ц</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="17"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escreva em cirílico "escola".</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="школа"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>школа</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="18"
+    data-type="audio"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escute e transcreva:</script>
+
+    
+    <div class="audio-controls">
+      <button
+        class="btn btn-secondary btn-audio"
+        data-audio-text="школа"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="школа"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+      </button>
+    </div>
+    <input
+      type="text"
+      class="text-input"
+      placeholder="O que você ouviu?"
+      autocomplete="off"
+    />
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>школа</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="19"
+    data-type="speak"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Repita a palavra em voz alta:</script>
+
+    
+    <div class="speak-target">
+      <span class="speak-label"
+        ><i class="ph-duotone ph-megaphone-simple"></i> Diga em voz alta:</span
+      >
+      <span class="speak-phrase">рыба</span>
+    </div>
+    <div class="audio-controls">
+      <button
+        class="btn btn-primary btn-speak"
+        data-audio-text="рыба"
+        data-audio-lang="ru-RU"
+      >
+        <i class="ph-duotone ph-microphone"></i> Gravar fala
+      </button>
+      <button
+        class="btn btn-ghost btn-audio"
+        data-audio-text="рыба"
+        data-audio-lang="ru-RU"
+        data-speed="0.5"
+      >
+        <i class="ph-duotone ph-speaker-high"></i> Ouvir exemplo
+      </button>
+    </div>
+    <div class="speak-result" hidden></div>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>рыба</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="20"
+    data-type="quiz"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual falsa amiga visual tem som de "s"?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["\u0421", "\u0420", "\u0412"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>С</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/sons-dificeis-do-russo/"
+      ><span class="btn-course-label">Próxima: Sons difíceis do russo</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/russo-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="2"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/como-o-curso-funciona/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/sons-dificeis-do-russo/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

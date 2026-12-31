@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Como este curso funciona: CEFR e currículo em espiral — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/russo-do-zero/">Russo do Zero</a>
+  <span>/</span> Como este curso funciona: CEFR e currículo em espiral
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Idiomas"
+  data-storage-key="respostas:russo-do-zero:como-o-curso-funciona"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Como este curso funciona: CEFR e currículo em espiral
+
+Este curso segue o **CEFR** (Common European Framework of Reference for Languages) — a mesma escala usada no curso de inglês:
+
+| Nível | Nome | Você já consegue... |
+|---|---|---|
+| **A1** | Iniciante | Ler o alfabeto, frases simples, se apresentar |
+| **A2** | Básico | Declinar os casos mais comuns, falar da rotina |
+| **B1** | Intermediário | Usar os 6 casos com segurança, escolher o aspecto verbal |
+| **B2** | Intermediário avançado | Verbos de movimento com prefixo, particípios e gerúndios |
+| **C1** | Avançado | Nuance, registro, fluência real |
+
+## O currículo em espiral
+
+Os três temas mais difíceis do russo — os **6 casos gramaticais**, o
+**aspecto verbal** e os **verbos de movimento** — não são aprendidos uma vez
+só. Eles aparecem **cedo** (os casos já no Módulo 4, ainda no A1) e são
+**revisitados em vários níveis** até o C1. A cada volta, você aprofunda um
+pouco mais.
+
+**O objetivo do curso** é você conseguir falar uma frase como:
+
+> **Я хотел бы поговорить с тобой о том, что произошло вчера.**
+> ("Eu gostaria de conversar com você sobre o que aconteceu ontem.")
+
+...no B1/B2, **sem travar pensando em qual caso é qual**. Cada pedaço dessa
+frase exige a espiral: "с тобой" (Instrumental), "о том" (Preposicional),
+"что произошло" (aspecto perfectivo no passado). Quando essa frase sair de
+cabeça erguida, o curso cumpriu seu papel.
+
+## Um aviso importante sobre o russo
+
+Russo é uma língua **muito mais distante do português** do que o inglês:
+
+- Um **alfabeto novo** (cirílico) — calma, são só 33 letras.
+- **6 casos gramaticais**: substantivos e adjetivos mudam de terminação
+  conforme a função na frase (sujeito, objeto, posse...). É o coração da
+  gramática russa.
+- **Gênero gramatical** (masculino/feminino/neutro), afetando muito mais
+  coisas que no português.
+- **Aspecto verbal**: a maioria das ações tem dois verbos — um para "ação completa" e
+  outro para "ação em andamento/repetida".
+
+> 💡 Nos **dois primeiros módulos** vamos usar **cirílico + romanização** (a
+> pronúncia escrita em letras latinas, tipo "privet"). A partir do Módulo 3,
+> o curso passa a ser 100% em cirílico — é assim que se aprende a ler russo
+> de verdade.
+
+## Como aproveitar bem este curso
+
+- **Clique nas palavras em russo** ao longo das lições para ouvir a
+  pronúncia — todo texto em cirílico do curso é clicável.
+- Use o **teclado cirílico virtual** nos exercícios de digitação.
+- Não pule os exercícios de escuta e fala — russo tem sons que não existem
+  em português, e só treinar o ouvido resolve isso.
+
+## Explicação consolidada
+
+O curso alterna compreensão e produção: primeiro você identifica a forma, depois a digita ou fala. O CEFR descreve a autonomia esperada; o currículo em espiral retoma casos, aspecto e movimento em níveis diferentes, sem fingir que uma explicação inicial basta.
+
+## Exemplos guiados
+
+Я учу русский. (Ya uchu russkiy.) — Eu estudo russo.
+Я возвращаюсь к теме. (Ya vozvrashchayus' k teme.) — Eu volto ao tema.
+
+## Erros comuns
+
+- Confundir o nível A1 com domínio da gramática: A1 significa conseguir lidar com mensagens simples.
+- Pular o áudio porque a tradução parece óbvia; reconhecimento visual não substitui compreensão oral.
+- Esperar aprender os seis casos em uma única tabela, em vez de reconhecer os blocos primeiro.
+
+## Resumo prático
+
+Use a sequência ouvir → reconhecer → produzir. M4 apresenta os casos; M8 ensina as declinações; as revisões posteriores refinam escolha e naturalidade.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="1"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual escala este curso usa para medir seu nível?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["CEFR (A1 a C1)", "TOEFL", "ENEM"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>CEFR (A1 a C1)</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="2"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Por que o russo costuma ser mais desafiador para falantes de português do que o inglês?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Tem alfabeto novo, 6 casos gramaticais e aspecto verbal", "N\u00e3o tem nenhuma diferen\u00e7a relevante", "\u00c9 quase id\u00eantico ao portugu\u00eas"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Tem alfabeto novo, 6 casos gramaticais e aspecto verbal</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="3"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>A partir de qual módulo o curso passa a ser 100% em cirílico, sem romanização?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["A partir do M\u00f3dulo 3", "Nunca, sempre haver\u00e1 romaniza\u00e7\u00e3o", "S\u00f3 no \u00faltimo m\u00f3dulo (C1)"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>A partir do Módulo 3</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O que é o 'currículo em espiral' deste curso?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Os casos, o aspecto e os verbos de movimento s\u00e3o revisitados em v\u00e1rios n\u00edveis", "Cada tema \u00e9 visto uma \u00fanica vez", "N\u00e3o h\u00e1 revis\u00f5es, tudo \u00e9 novo o tempo todo"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Os casos, o aspecto e os verbos de movimento são revisitados em vários níveis</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="5"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Segundo a lição, qual é a melhor forma de treinar os sons novos do russo?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Fazer os exerc\u00edcios de escuta e fala, sem pular", "Ler s\u00f3 em sil\u00eancio, sem ouvir nada", "Decorar o alfabeto latino primeiro"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Fazer os exercícios de escuta e fala, sem pular</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="6"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Qual nível corresponde ao iniciante que está começando a ler frases simples?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["A1", "B1", "C1"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>A1</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="7"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Em qual módulo aparece o primeiro contato com os seis casos?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["M\u00f3dulo 2", "M\u00f3dulo 4", "M\u00f3dulo 8"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Módulo 4</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="8"
+    data-type="text"
+    data-audio-lang="ru-RU"
+  >
+    <span class="kicker">Exercício 8</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Escreva em cirílico a forma masculina de "russo".</script>
+
+    
+    <div class="text-input-row">
+      <input
+        type="text"
+        class="text-input"
+        placeholder="Digite sua resposta..."
+        autocomplete="off"
+      />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon btn-audio"
+        data-reveals-answer
+        hidden
+        data-audio-text="русский"
+        data-audio-lang="ru-RU"
+        data-speed="1"
+        aria-label="Ouvir pronúncia"
+      >
+        <i class="ph-duotone ph-speaker-high"></i>
+      </button>
+    </div>
+    
+    <div class="cyrillic-keyboard" data-cyrillic-keyboard></div>
+     
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>русский</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="9"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 9</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O que fazer quando uma palavra russa nova aparece na lição?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Ouvir a pron\u00fancia e depois praticar", "Ignorar o \u00e1udio e decorar s\u00f3 a tradu\u00e7\u00e3o", "Trocar a palavra por uma translitera\u00e7\u00e3o"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Ouvir a pronúncia e depois praticar</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="10"
+    data-type="quiz"
+    data-audio-lang="pt-BR"
+  >
+    <span class="kicker">Exercício 10</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Na frase-objetivo do curso, em qual caso está "с тобой"?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Instrumental", "Preposicional", "Nominativo"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Instrumental</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/alfabeto-cirilico/"
+      ><span class="btn-course-label">Próxima: O alfabeto cirílico</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/russo-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="1"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+     <a
+      class="btn btn-ghost"
+      href="../../topic/alfabeto-cirilico/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>

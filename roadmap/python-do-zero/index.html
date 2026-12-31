@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python do Zero — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap ">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a>
+  <span>/</span>
+  <strong>Python do Zero</strong>
+</nav>
+
+<section class="roadmap-detail-header" data-course="python-do-zero">
+  <div class="roadmap-title-row">
+    <span class="roadmap-icon-lg"><i class="ph-duotone ph-code"></i></span>
+    <div>
+      <div class="course-badges">
+        <span class="tag tag-accent">Geral</span>
+        <span class="tag tag-neutral">Iniciante</span>
+      </div>
+      <h1>Python do Zero</h1>
+    </div>
+  </div>
+  <p class="roadmap-desc">Do primeiro programa ao Python profissional: lógica, funções, orientação a objetos, arquivos, testes, web com FastAPI e uma introdução à IA. O código roda direto no seu navegador.</p>
+
+  <div class="progress-wrap">
+    <div class="progress-bar"><span style="width: 0%"></span></div>
+    <span class="progress-label">0/110 lições concluídas (0%)</span>
+  </div>
+
+  
+  <a href="../../topic/o-que-e-programacao/" class="btn btn-primary btn-continue">
+    <span class="btn-course-label">Começar: O que é programação?</span>
+    <i class="ph-duotone ph-arrow-right"></i>
+  </a>
+  
+
+  
+  <details class="course-options">
+  <summary>Opções do curso</summary>
+  <div class="roadmap-admin-form">
+    
+    <form method="post" action="../../roadmap/python-do-zero/reset-progress/" id="reset-form"
+          onsubmit="return confirm('Reiniciar o progresso deste curso? Isso apaga todas as lições concluídas, notas e respostas salvas. Essa ação não pode ser desfeita.');">
+      <button type="submit" class="btn btn-ghost btn-sm btn-danger"><i class="ph-duotone ph-arrow-counter-clockwise"></i> Reiniciar progresso</button>
+    </form>
+    
+    
+  </div>
+  </details>
+  
+  
+</section>
+
+<div class="modules-toolbar">
+  <button type="button" class="btn btn-ghost btn-sm" id="toggle-modules">Abrir todos os módulos</button>
+</div>
+
+<section class="modules-container">
+  
+  
+  
+  <details class="module-card" open>
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 0 — Hello World: bem-vindo ao mundo da programação</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Antes do código: o que é programar, como é o mundo de TI, o mercado de trabalho e o papel da IA. Termina com seu primeiro programa rodando.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="o-que-e-programacao" class="topic-item ">
+        <a href="../../topic/o-que-e-programacao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que é programação?</span>
+          
+          
+            <span class="tag tag-neutral badge"><i class="ph-duotone ph-book-open"></i> Leitura</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="mundo-de-ti" class="topic-item ">
+        <a href="../../topic/mundo-de-ti/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O mundo de TI: áreas e carreiras</span>
+          
+          
+            <span class="tag tag-neutral badge"><i class="ph-duotone ph-book-open"></i> Leitura</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="mercado-de-trabalho" class="topic-item ">
+        <a href="../../topic/mercado-de-trabalho/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Mercado de trabalho e o dia a dia</span>
+          
+          
+            <span class="tag tag-neutral badge"><i class="ph-duotone ph-book-open"></i> Leitura</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="programar-na-era-da-ia" class="topic-item ">
+        <a href="../../topic/programar-na-era-da-ia/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Programar na era da IA</span>
+          
+          
+            <span class="tag tag-neutral badge"><i class="ph-duotone ph-book-open"></i> Leitura</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="por-que-python-e-hello-world" class="topic-item ">
+        <a href="../../topic/por-que-python-e-hello-world/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Por que Python? + seu primeiro código</span>
+          
+          
+            <span class="tag tag-accent-2 badge">1 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 1 — Lógica de Programação</h2>
+      <span class="module-count ">0 de 9</span>
+    </summary>
+      <p class="module-summary">Pensar como um programador antes de escrever a primeira linha de Python: algoritmos, como o computador executa instruções, os 3 pilares da lógica e pseudocódigo.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="algoritmos-passo-a-passo" class="topic-item ">
+        <a href="../../topic/algoritmos-passo-a-passo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que é um algoritmo?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="como-o-computador-executa" class="topic-item ">
+        <a href="../../topic/como-o-computador-executa/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Como o computador executa um programa</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="sequencia-decisao-repeticao" class="topic-item ">
+        <a href="../../topic/sequencia-decisao-repeticao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Os 3 pilares da lógica: sequência, decisão e repetição</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="variaveis-e-dados-conceito" class="topic-item ">
+        <a href="../../topic/variaveis-e-dados-conceito/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Variáveis e dados (o conceito, antes da sintaxe)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="entrada-e-saida-conceito" class="topic-item ">
+        <a href="../../topic/entrada-e-saida-conceito/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Entrada e saída (o conceito)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="operadores-conceito" class="topic-item ">
+        <a href="../../topic/operadores-conceito/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Operadores (o conceito)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="condicionais-em-pseudocodigo" class="topic-item ">
+        <a href="../../topic/condicionais-em-pseudocodigo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Estruturas condicionais em pseudocódigo</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="repeticao-em-pseudocodigo" class="topic-item ">
+        <a href="../../topic/repeticao-em-pseudocodigo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Estruturas de repetição em pseudocódigo</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="funcoes-conceito-e-desafios" class="topic-item ">
+        <a href="../../topic/funcoes-conceito-e-desafios/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Funções (o conceito) e desafios de lógica</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 2 — Preparando o Ambiente</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Colocar o Python de pé na sua máquina: o que é a linguagem, instalação, terminal, REPL e a escolha de um editor de código.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="o-que-e-python" class="topic-item ">
+        <a href="../../topic/o-que-e-python/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que é Python?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="instalando-o-python" class="topic-item ">
+        <a href="../../topic/instalando-o-python/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Instalando o Python</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="terminal-e-comandos-basicos" class="topic-item ">
+        <a href="../../topic/terminal-e-comandos-basicos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Terminal e linha de comando</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="repl-e-primeiros-passos" class="topic-item ">
+        <a href="../../topic/repl-e-primeiros-passos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">REPL e seus primeiros comandos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="editores-e-ides" class="topic-item ">
+        <a href="../../topic/editores-e-ides/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Editores e IDEs</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 3 — Fundamentos do Python</h2>
+      <span class="module-count ">0 de 6</span>
+    </summary>
+      <p class="module-summary">Os tijolos da linguagem: variáveis, tipos, números, textos, booleanos, entrada do usuário e boas práticas de nomes.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="variaveis-e-tipos" class="topic-item ">
+        <a href="../../topic/variaveis-e-tipos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Variáveis e tipos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="numeros-e-operadores" class="topic-item ">
+        <a href="../../topic/numeros-e-operadores/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Números e operadores</span>
+          
+          
+            <span class="tag tag-accent-2 badge">8 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="strings" class="topic-item ">
+        <a href="../../topic/strings/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Strings (textos)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">8 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="booleanos-e-comparacoes" class="topic-item ">
+        <a href="../../topic/booleanos-e-comparacoes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Booleanos e comparações</span>
+          
+          
+            <span class="tag tag-accent-2 badge">8 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="entrada-do-usuario" class="topic-item ">
+        <a href="../../topic/entrada-do-usuario/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Entrada do usuário (input)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="comentarios-e-nomes" class="topic-item ">
+        <a href="../../topic/comentarios-e-nomes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Comentários e boas práticas de nomes</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 4 — Estruturas de Controle</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Decidir e repetir: if/elif/else, for, while e o controle fino de um laço com break e continue.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="condicionais" class="topic-item ">
+        <a href="../../topic/condicionais/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Condicionais (if / elif / else)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="loops" class="topic-item ">
+        <a href="../../topic/loops/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Repetição com for</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="loops-while" class="topic-item ">
+        <a href="../../topic/loops-while/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Repetição com while</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="break-e-continue" class="topic-item ">
+        <a href="../../topic/break-e-continue/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">break e continue</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 5 — Estruturas de Dados</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Guardar e organizar valores: listas, tuplas, sets, dicionários e comprehensions — as coleções que o Python usa no dia a dia.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="listas" class="topic-item ">
+        <a href="../../topic/listas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Listas</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="tuplas-e-sets" class="topic-item ">
+        <a href="../../topic/tuplas-e-sets/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Tuplas e sets</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="dicionarios" class="topic-item ">
+        <a href="../../topic/dicionarios/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Dicionários</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="comprehensions" class="topic-item ">
+        <a href="../../topic/comprehensions/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Comprehensions</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 6 — Funções</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Empacotar lógica reutilizável: definir e chamar funções, parâmetros, escopo, retorno e argumentos variáveis.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="definindo-funcoes" class="topic-item ">
+        <a href="../../topic/definindo-funcoes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Definindo funções</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="parametros-e-argumentos" class="topic-item ">
+        <a href="../../topic/parametros-e-argumentos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Parâmetros e argumentos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="escopo-de-variaveis" class="topic-item ">
+        <a href="../../topic/escopo-de-variaveis/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Escopo de variáveis</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="retornando-valores" class="topic-item ">
+        <a href="../../topic/retornando-valores/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Retornando valores</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="args-e-kwargs" class="topic-item ">
+        <a href="../../topic/args-e-kwargs/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">*args e **kwargs</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 7 — Tratamento de Erros</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Erros não precisam derrubar o programa: conhecer as exceções, capturá-las com try/except, e levantá-las quando algo dá errado.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="tipos-de-erro" class="topic-item ">
+        <a href="../../topic/tipos-de-erro/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Tipos de erro (exceções)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="try-except" class="topic-item ">
+        <a href="../../topic/try-except/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Capturando erros com try / except</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="else-e-finally" class="topic-item ">
+        <a href="../../topic/else-e-finally/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">else e finally</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="levantando-erros" class="topic-item ">
+        <a href="../../topic/levantando-erros/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Levantando erros com raise</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 8 — Módulos e Pacotes</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Organizar e reutilizar código: importar módulos, usar a biblioteca padrão, criar módulos próprios e instalar pacotes.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="importando-modulos" class="topic-item ">
+        <a href="../../topic/importando-modulos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Importando módulos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="biblioteca-padrao" class="topic-item ">
+        <a href="../../topic/biblioteca-padrao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Biblioteca padrão</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="criando-modulos" class="topic-item ">
+        <a href="../../topic/criando-modulos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Criando seus próprios módulos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="name-main" class="topic-item ">
+        <a href="../../topic/name-main/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O bloco if __name__ == &#34;__main__&#34;</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="pacotes-e-pypi" class="topic-item ">
+        <a href="../../topic/pacotes-e-pypi/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Pacotes e o PyPI</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 9 — Programação Orientada a Objetos</h2>
+      <span class="module-count ">0 de 7</span>
+    </summary>
+      <p class="module-summary">Modelar o mundo em objetos: classes, instâncias, métodos, encapsulamento, herança, polimorfismo, métodos mágicos e dataclasses.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="classes-e-objetos" class="topic-item ">
+        <a href="../../topic/classes-e-objetos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Classes e objetos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="metodos" class="topic-item ">
+        <a href="../../topic/metodos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Métodos de instância</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="encapsulamento-e-properties" class="topic-item ">
+        <a href="../../topic/encapsulamento-e-properties/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Encapsulamento e properties</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="heranca" class="topic-item ">
+        <a href="../../topic/heranca/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Herança</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="polimorfismo" class="topic-item ">
+        <a href="../../topic/polimorfismo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Polimorfismo</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="dunder-methods" class="topic-item ">
+        <a href="../../topic/dunder-methods/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Métodos mágicos (dunder)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="dataclasses" class="topic-item ">
+        <a href="../../topic/dataclasses/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Dataclasses</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 10 — Python Avançado</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Ferramentas de poder: lambdas, map/filter, generators com yield, decorators e context managers.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="funcoes-lambda" class="topic-item ">
+        <a href="../../topic/funcoes-lambda/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Funções lambda, map e filter</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="generators" class="topic-item ">
+        <a href="../../topic/generators/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Generators (yield)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="decorators" class="topic-item ">
+        <a href="../../topic/decorators/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Decorators</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="context-managers" class="topic-item ">
+        <a href="../../topic/context-managers/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Context managers (with)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 11 — Type Hints</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Documentar e validar tipos com anotações: variáveis, coleções, funções e boas práticas de uso.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="anotacoes-basicas" class="topic-item ">
+        <a href="../../topic/anotacoes-basicas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Anotações de tipo básicas</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="tipos-para-colecoes" class="topic-item ">
+        <a href="../../topic/tipos-para-colecoes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Tipos para coleções</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="anotacoes-em-funcoes" class="topic-item ">
+        <a href="../../topic/anotacoes-em-funcoes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Anotações em funções</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="quando-usar" class="topic-item ">
+        <a href="../../topic/quando-usar/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Quando e por que usar type hints</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 12 — Arquivos e Dados</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Guardar e ler dados de verdade: ler e escrever arquivos de texto, e trabalhar com CSV e JSON.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="lendo-arquivos" class="topic-item ">
+        <a href="../../topic/lendo-arquivos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Lendo arquivos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="escrevendo-arquivos" class="topic-item ">
+        <a href="../../topic/escrevendo-arquivos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Escrevendo arquivos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="trabalhando-com-csv" class="topic-item ">
+        <a href="../../topic/trabalhando-com-csv/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Trabalhando com CSV</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="trabalhando-com-json" class="topic-item ">
+        <a href="../../topic/trabalhando-com-json/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Trabalhando com JSON</span>
+          
+          
+            <span class="tag tag-accent-2 badge">7 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 13 — Bibliotecas e Dependências</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Não reinventar a roda: o que são bibliotecas, como o pip instala pacotes, ambientes virtuais e o ecossistema Python.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="o-que-sao-bibliotecas" class="topic-item ">
+        <a href="../../topic/o-que-sao-bibliotecas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que são bibliotecas?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="pip-e-instalacao" class="topic-item ">
+        <a href="../../topic/pip-e-instalacao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O pip e a instalação de pacotes</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="ambientes-virtuais" class="topic-item ">
+        <a href="../../topic/ambientes-virtuais/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Ambientes virtuais (venv)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="requirements-e-pyproject" class="topic-item ">
+        <a href="../../topic/requirements-e-pyproject/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Requirements e pyproject.toml</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="ecossistema-python" class="topic-item ">
+        <a href="../../topic/ecossistema-python/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O ecossistema Python</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 14 — Git e GitHub</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Versionar código e colaborar: o que é Git, comandos essenciais, branches, GitHub e o fluxo de trabalho com pull requests.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="o-que-e-git" class="topic-item ">
+        <a href="../../topic/o-que-e-git/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que é o Git?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="comandos-basicos" class="topic-item ">
+        <a href="../../topic/comandos-basicos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Comandos básicos do Git</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="branches" class="topic-item ">
+        <a href="../../topic/branches/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Branches (ramificações)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="github-e-remotes" class="topic-item ">
+        <a href="../../topic/github-e-remotes/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">GitHub e repositórios remotos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="fluxo-de-trabalho" class="topic-item ">
+        <a href="../../topic/fluxo-de-trabalho/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Fluxo de trabalho: pull requests e issues</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 15 — Qualidade de Código</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Escrever código que outros (e você) entendem: PEP 8, bons nomes, docstrings, linters, formatters e refatoração.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="pep8-e-estilo" class="topic-item ">
+        <a href="../../topic/pep8-e-estilo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">PEP 8 e o estilo do código</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="nomes-e-legibilidade" class="topic-item ">
+        <a href="../../topic/nomes-e-legibilidade/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Nomes e legibilidade</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="docstrings-e-comentarios" class="topic-item ">
+        <a href="../../topic/docstrings-e-comentarios/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Docstrings e comentários</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="linters-e-formatters" class="topic-item ">
+        <a href="../../topic/linters-e-formatters/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Linters e formatters</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="refatoracao-e-dry" class="topic-item ">
+        <a href="../../topic/refatoracao-e-dry/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Refatoração e o princípio DRY</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 16 — Testes Automatizados</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Código que verifica código: por que testar, assert, pytest, fixtures, mocks e o ciclo TDD.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="por-que-testar" class="topic-item ">
+        <a href="../../topic/por-que-testar/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Por que testar?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="assert" class="topic-item ">
+        <a href="../../topic/assert/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Testando com assert</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="pytest-basico" class="topic-item ">
+        <a href="../../topic/pytest-basico/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Pytest básico</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="fixtures-e-mocks" class="topic-item ">
+        <a href="../../topic/fixtures-e-mocks/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Fixtures e mocks</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="tdd" class="topic-item ">
+        <a href="../../topic/tdd/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">TDD: Test-Driven Development</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 17 — Programação Web</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Como a web funciona por baixo: HTTP, HTML/CSS/JS, frontend vs backend, APIs com JSON e como colocar um site no ar.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="como-a-web-funciona" class="topic-item ">
+        <a href="../../topic/como-a-web-funciona/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Como a web funciona</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="html-css-javascript" class="topic-item ">
+        <a href="../../topic/html-css-javascript/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">HTML, CSS e JavaScript</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="frontend-vs-backend" class="topic-item ">
+        <a href="../../topic/frontend-vs-backend/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Frontend vs backend</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="apis-e-json" class="topic-item ">
+        <a href="../../topic/apis-e-json/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">APIs e JSON</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="servidores-e-deploy" class="topic-item ">
+        <a href="../../topic/servidores-e-deploy/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Servidores e deploy</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 18 — FastAPI</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Criar APIs modernas com Python: o framework, rotas, parâmetros, validação com pydantic e a documentação automática.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="o-que-e-fastapi" class="topic-item ">
+        <a href="../../topic/o-que-e-fastapi/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que é o FastAPI?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="primeira-api" class="topic-item ">
+        <a href="../../topic/primeira-api/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Sua primeira API</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="rotas-e-parametros" class="topic-item ">
+        <a href="../../topic/rotas-e-parametros/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Rotas e parâmetros</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="schemas-e-validacao" class="topic-item ">
+        <a href="../../topic/schemas-e-validacao/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Schemas e validação (pydantic)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="documentacao-e-deploy" class="topic-item ">
+        <a href="../../topic/documentacao-e-deploy/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Documentação automática e deploy</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 19 — Programação Assíncrona</h2>
+      <span class="module-count ">0 de 4</span>
+    </summary>
+      <p class="module-summary">Esperar sem travar: o problema do I/O, a sintaxe async/await, asyncio e quando a assincronia vale a pena.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="io-e-bloqueio" class="topic-item ">
+        <a href="../../topic/io-e-bloqueio/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">I/O e o problema do bloqueio</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="async-e-await" class="topic-item ">
+        <a href="../../topic/async-e-await/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">A sintaxe async / await</span>
+          
+          
+            <span class="tag tag-accent-2 badge">6 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="asyncio-e-tarefas" class="topic-item ">
+        <a href="../../topic/asyncio-e-tarefas/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">asyncio e tarefas simultâneas</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="quando-usar-assincronia" class="topic-item ">
+        <a href="../../topic/quando-usar-assincronia/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Quando usar assincronia</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 20 — Concorrência e Paralelismo</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Threads, processos e o GIL: as diferenças entre lidar com muitas tarefas ao mesmo tempo e rodar em paralelo de verdade.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="concorrencia-vs-paralelismo" class="topic-item ">
+        <a href="../../topic/concorrencia-vs-paralelismo/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Concorrência vs paralelismo</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="threads" class="topic-item ">
+        <a href="../../topic/threads/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Threads</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="processos" class="topic-item ">
+        <a href="../../topic/processos/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Processos</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="gil" class="topic-item ">
+        <a href="../../topic/gil/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O GIL (Global Interpreter Lock)</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="escolhendo-a-ferramenta" class="topic-item ">
+        <a href="../../topic/escolhendo-a-ferramenta/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Escolhendo a ferramenta certa</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+  
+  
+  <details class="module-card" >
+    <summary class="module-header">
+      <i class="ph-duotone ph-caret-right module-caret"></i>
+      <h2>Módulo 21 — Python para IA</h2>
+      <span class="module-count ">0 de 5</span>
+    </summary>
+      <p class="module-summary">Fechando o ciclo: inteligência artificial, machine learning, as bibliotecas de IA, LLMs e o fluxo de um projeto real.</p>
+    <ol class="topic-list">
+      
+      <li data-topic="o-que-e-inteligencia-artificial" class="topic-item ">
+        <a href="../../topic/o-que-e-inteligencia-artificial/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O que é inteligência artificial?</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="machine-learning-basico" class="topic-item ">
+        <a href="../../topic/machine-learning-basico/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">Machine learning na prática</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="bibliotecas-de-ia" class="topic-item ">
+        <a href="../../topic/bibliotecas-de-ia/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">As bibliotecas de IA</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="llms-e-prompts" class="topic-item ">
+        <a href="../../topic/llms-e-prompts/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">LLMs e engenharia de prompt</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+      <li data-topic="fluxo-de-um-projeto-de-ia" class="topic-item ">
+        <a href="../../topic/fluxo-de-um-projeto-de-ia/">
+          <span class="check"><i class="ph-duotone ph-circle"></i></span>
+          <span class="topic-title">O fluxo de um projeto de IA</span>
+          
+          
+            <span class="tag tag-accent-2 badge">5 ex.</span>
+          
+        </a>
+      </li>
+      
+    </ol>
+  </details>
+  
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script>
+  (function () {
+    const btn = document.getElementById("toggle-modules");
+    const modules = [...document.querySelectorAll(".module-card")];
+    const allOpen = () => modules.every((m) => m.open);
+    const paint = () => {
+      btn.textContent = allOpen() ? "Recolher todos os módulos" : "Abrir todos os módulos";
+    };
+    btn.addEventListener("click", () => {
+      const open = !allOpen();
+      modules.forEach((m) => { m.open = open; });
+      paint();
+    });
+    modules.forEach((m) => m.addEventListener("toggle", paint));
+    paint();
+
+    // Reiniciar o curso também apaga as respostas guardadas neste navegador.
+    const reset = document.getElementById("reset-form");
+    if (reset) reset.addEventListener("submit", (e) => {
+      if (e.defaultPrevented) return;
+      try {
+        Object.keys(localStorage)
+          .filter((k) => k.startsWith("respostas:python-do-zero:"))
+          .forEach((k) => localStorage.removeItem(k));
+      } catch (err) {}
+    });
+  })();
+</script>
+
+</body>
+</html>

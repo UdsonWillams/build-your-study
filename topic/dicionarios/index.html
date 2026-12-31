@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.BASE = "../../";</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dicionários — BuildYourStudy</title>
+  <script>
+    // Antes do CSS, para a página não piscar clara no modo escuro.
+    (function () {
+      let theme = null;
+      try { theme = localStorage.getItem("tema"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=77fcd89" />
+  
+<!-- Markdown -->
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<!-- CodeMirror (editor) -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<!-- Pyodide -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+ 
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="../../" style="text-decoration:none;color:inherit"><i class="ph-duotone ph-rocket-launch"></i>Build<span style="color:var(--color-accent-700)">Your</span>Study</a>
+    <a href="../../">Catálogo</a>
+    
+    <a href="../../configuracoes/" title="Configurações"><i class="ph-duotone ph-gear-six"></i> <span class="nav-label">Configurações</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+      <i class="ph-duotone ph-moon"></i>
+    </button>
+  </nav>
+
+  <main class="wrap wrap-lesson">
+    
+<nav class="breadcrumb">
+  <a href="../../">Catálogo</a> <span>/</span>
+  <a href="../../roadmap/python-do-zero/">Python do Zero</a>
+  <span>/</span> Dicionários
+</nav>
+
+<div class="lesson-layout">
+<article
+  class="lesson"
+  data-category="Geral"
+  data-storage-key="respostas:python-do-zero:dicionarios"
+>
+  <div id="lesson-content" class="markdown-body"></div>
+  <script id="lesson-md" type="text/plain"># Dicionários
+
+Um **dicionário** guarda pares **chave: valor** — como uma lista telefônica,
+onde o nome (chave) aponta para o número (valor). Usa chaves e dois-pontos:
+
+```python
+aluno = {"nome": "Ana", "idade": 20}
+```
+
+## Acessando e modificando
+
+```python
+aluno["nome"]            # "Ana"
+aluno["cidade"] = "SP"   # adiciona uma chave nova
+aluno["idade"] = 21      # atualiza um valor
+```
+
+## Métodos úteis
+
+```python
+aluno.keys()      # as chaves
+aluno.values()    # os valores
+aluno.items()     # pares (chave, valor)
+aluno.get("nome", "não informado")   # valor com padrão
+```
+
+A chave é usada como **índice** — diferente da lista, que usa posições.
+
+## Percorrendo um dicionário
+
+```python
+for chave, valor in aluno.items():
+    print(chave, "->", valor)
+```
+
+> 💡 O `get()` evita o erro `KeyError` quando a chave pode não existir: em vez
+> de quebrar, ele devolve o valor padrão.</script>
+</article>
+
+
+<section class="exercises">
+  <h2>Exercícios</h2>
+  <p id="pyodide-status" class="pyodide-status">
+    <i class="ph-duotone ph-hourglass-simple"></i> Preparando o ambiente Python…
+  </p>
+
+  <div
+    id="score-panel"
+    class="score-panel"
+    data-saved-score=""
+    hidden
+  >
+    <div class="score-value">
+      <strong data-score>—</strong><span>/ 10</span>
+    </div>
+    <div class="score-text">
+      <p class="score-detail" data-score-detail></p>
+      <p class="score-rule">
+        Cada exercício vale 1 ponto quando você acerta. Erros não tiram pontos;
+        tente, reveja a explicação e tente novamente.
+      </p>
+      <button type="button" class="btn btn-ghost btn-sm" id="restart-btn" hidden>
+        Recomeçar do zero
+      </button>
+    </div>
+  </div>
+
+  <script type="text/plain" id="topic-setup-sql"></script>
+
+  
+  <div
+    class="exercise"
+    data-exercise-id="4691"
+    data-type="code"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 1</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Crie um dicionário `usuario` com chave `"nome"` valendo `"Ana"` e chave `"idade"` valendo `20`.</script>
+
+    
+    <textarea class="code-editor"># escreva seu código aqui
+</textarea>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code>assert 'usuario' in dir(), 'Crie o dicionário usuario'
+assert usuario['nome'] == 'Ana', f'nome deveria ser Ana, mas é {usuario["nome"]!r}'
+assert usuario['idade'] == 20, f'idade deveria ser 20, mas é {usuario["idade"]!r}'</script>
+    <script type="text/plain" data-solution-code>usuario = {"nome": "Ana", "idade": 20}</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4692"
+    data-type="code"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 2</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Dado o dicionário `aluno`, adicione a chave `"curso"` com o valor `"Python"`.</script>
+
+    
+    <textarea class="code-editor">aluno = {&#34;nome&#34;: &#34;Ana&#34;}
+# adicione a chave curso
+</textarea>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code>assert 'aluno' in dir(), 'Crie o dicionário aluno'
+assert aluno.get('curso') == 'Python', f'curso deveria ser Python, mas é {aluno.get("curso")!r}'</script>
+    <script type="text/plain" data-solution-code>aluno = {"nome": "Ana"}
+aluno["curso"] = "Python"</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4693"
+    data-type="code"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 3</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Dado o dicionário `produto`, crie `preco` usando `get` para a chave `"preco"`, e `desconhecido` usando `get` para a chave `"cor"` com padrão `"sem cor"`.</script>
+
+    
+    <textarea class="code-editor">produto = {&#34;nome&#34;: &#34;Camiseta&#34;, &#34;preco&#34;: 29.9}
+# crie preco e desconhecido com get
+</textarea>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code>assert 'preco' in dir(), 'Crie a variável preco'
+assert preco == 29.9, f'preco deveria ser 29.9, mas é {preco!r}'
+assert 'desconhecido' in dir(), 'Crie a variável desconhecido'
+assert desconhecido == 'sem cor', f'desconhecido deveria ser sem cor, mas é {desconhecido!r}'</script>
+    <script type="text/plain" data-solution-code>produto = {"nome": "Camiseta", "preco": 29.9}
+preco = produto.get("preco")
+desconhecido = produto.get("cor", "sem cor")</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4694"
+    data-type="code"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 4</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Dado o dicionário `aluno`, crie a variável `total_chaves` com a quantidade de chaves (use `len`).</script>
+
+    
+    <textarea class="code-editor">aluno = {&#34;nome&#34;: &#34;Ana&#34;, &#34;idade&#34;: 20, &#34;curso&#34;: &#34;Python&#34;}
+# crie total_chaves
+</textarea>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code>assert 'total_chaves' in dir(), 'Crie a variável total_chaves'
+assert total_chaves == 3, f'total_chaves deveria ser 3, mas é {total_chaves!r}'</script>
+    <script type="text/plain" data-solution-code>aluno = {"nome": "Ana", "idade": 20, "curso": "Python"}
+total_chaves = len(aluno)</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4695"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 5</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Num dicionário, o acesso é feito por:</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["chave", "posi\u00e7\u00e3o (\u00edndice)", "endere\u00e7o de mem\u00f3ria"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>chave</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4696"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 6</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>Para que serve `dicionario.get("chave", "padrão")`?</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["Devolver o valor da chave ou um padr\u00e3o se ela n\u00e3o existir", "Adicionar a chave com o padr\u00e3o", "Apagar a chave"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>Devolver o valor da chave ou um padrão se ela não existir</script>
+  </div>
+  
+  <div
+    class="exercise"
+    data-exercise-id="4697"
+    data-type="quiz"
+    data-audio-lang="en-US"
+  >
+    <span class="kicker">Exercício 7</span>
+    <div class="exercise-prompt markdown-body" data-prompt></div>
+    <script type="text/plain" data-prompt-md>O método `items()` de um dicionário devolve:</script>
+
+    
+    <div class="quiz-options" data-quiz-options></div>
+    <script type="text/plain" data-quiz-options-data>["pares (chave, valor)", "apenas as chaves", "apenas os valores"]</script>
+    
+
+    <div class="exercise-actions">
+      
+      <button class="btn btn-primary" data-run>Verificar</button>
+      
+      <button class="btn btn-ghost" data-solution>Ver solução</button>
+    </div>
+
+    <pre class="output" data-output hidden></pre>
+    
+    <script type="text/plain" data-test-code></script>
+    <script type="text/plain" data-solution-code>pares (chave, valor)</script>
+  </div>
+  
+</section>
+
+</div>
+
+<!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
+<section id="lesson-summary" class="lesson-summary" hidden>
+  <h2 data-summary-title></h2>
+  <p data-summary-text></p>
+  <ul data-summary-misses hidden></ul>
+  <div class="summary-actions">
+    <button type="button" class="btn btn-primary" data-summary-complete>
+      Concluir lição
+    </button>
+    
+    <a class="btn btn-primary" data-summary-next href="../../topic/comprehensions/"
+      ><span class="btn-course-label">Próxima: Comprehensions</span>
+      <i class="ph-duotone ph-arrow-right"></i
+    ></a>
+    
+    <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
+    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+      Mostrar todos os exercícios
+    </button>
+  </div>
+</section>
+
+<section class="topic-footer">
+  <div class="footer-left">
+    <a href="../../roadmap/python-do-zero/" class="btn btn-ghost"
+      ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
+    >
+  </div>
+
+  <div class="footer-center">
+    <button
+      id="complete-btn"
+      class="btn btn-primary "
+      data-topic-id="575"
+      data-has-exercises="true"
+    >
+      Responda os exercícios
+    </button>
+  </div>
+
+  <div class="nav-buttons">
+    <a
+      class="btn btn-ghost"
+      href="../../topic/tuplas-e-sets/"
+      ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
+    > <a
+      class="btn btn-ghost"
+      href="../../topic/comprehensions/"
+      >Próximo <i class="ph-duotone ph-arrow-right"></i></a
+    >
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BuildYourStudy — aprenda o que quiser no seu próprio ritmo, com lições interativas no navegador.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const paint = () => {
+        btn.querySelector("i").className =
+          "ph-duotone " + (root.dataset.theme === "dark" ? "ph-sun" : "ph-moon");
+      };
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  
+  <script src="../../static/js/cursos.js?v=cbc4979a"></script>
+  <script src="../../static/js/site.js?v=13d568be"></script>
+  
+  
+<script src="../../static/js/voz.js?v=cd214bb"></script>
+<script src="../../static/js/runner.js?v=2363d1c3"></script>
+
+</body>
+</html>
