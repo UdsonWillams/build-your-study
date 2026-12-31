@@ -344,7 +344,7 @@
 
                     const audioBtn = document.createElement("button");
                     audioBtn.type = "button";
-                    audioBtn.className = "btn btn-ghost btn-icon btn-audio";
+                    audioBtn.className = "btn btn-secondary btn-icon btn-audio";
                     audioBtn.innerHTML =
                         '<i class="ph-duotone ph-speaker-high"></i>';
                     audioBtn.setAttribute("aria-label", "Ouvir");
@@ -644,7 +644,7 @@
     const allExercises = [...document.querySelectorAll(".exercise")];
     const exIdOf = (ex) => parseInt(ex.dataset.exerciseId, 10);
     // Exercícios de fala que o aluno não pode responder agora (microfone negado
-    // ou "Não posso falar agora").
+    // ou "Pular fala").
     const skipped = new Set();
     // Sem reconhecimento de voz (Firefox, Safari) não há como responder um
     // exercício de fala — ele sai da conta da nota em vez de valer um zero injusto.
@@ -656,6 +656,7 @@
         );
     }
     const passed = new Set();
+    const seenSolution = new Set(); // viu a solução: só vale ponto depois de refazer
     const attempted = new Set(); // Rastreia exercícios que o aluno já tentou
     const completeBtn = document.getElementById("complete-btn");
 
@@ -706,6 +707,18 @@
     function registerMiss(exId) {
         if (!passed.has(exId) || reviewing.has(exId))
             wrongTries.set(exId, (wrongTries.get(exId) || 0) + 1);
+    }
+
+    // Copiar a solução à vista não vale ponto: o exercício fica para refazer.
+    function acceptAnswer(ex, output) {
+        const exId = exIdOf(ex);
+        if (!seenSolution.has(exId)) {
+            passed.add(exId);
+            return;
+        }
+        output.classList.remove("ok");
+        output.textContent = "Certo, mas com a solução. Refaça para valer ponto.";
+        registerMiss(exId);
     }
 
     function exercisePoints(exId) {
@@ -843,6 +856,7 @@
             if (passed.has(exId)) item.ok = true;
             if (wrongTries.has(exId)) item.misses = wrongTries.get(exId);
             if (skipped.has(exId)) item.skipped = true;
+            if (seenSolution.has(exId)) item.seen = true;
             // Só refaz a correção ao reabrir se a resposta à vista já foi verificada.
             const output = ex.querySelector("[data-output]");
             if (output && !output.hidden) item.checked = true;
@@ -873,6 +887,7 @@
             const type = ex.dataset.type || "code";
             if (item.answer) writeAnswer(ex, item.answer);
             if (item.skipped) skipExercise(ex);
+            if (item.seen) seenSolution.add(exId);
             if (["text", "audio", "quiz"].includes(type) && item.checked && item.answer)
                 runExercise(ex);
             else if (item.ok) {
@@ -919,17 +934,16 @@
         part("title").textContent = isDone
             ? "Lição concluída"
             : "Você respondeu tudo";
-        // A medalha é da melhor nota: só aparece depois de concluir a lição.
-        const medal = isDone && total
-            ? Medalhas.of(Math.max(savedScore ?? 0, currentScore()))
-            : "";
+        // Nota e medalha são da melhor tentativa: só aparecem depois de concluir.
+        const best = isDone && total ? Math.max(savedScore ?? 0, currentScore()) : null;
+        const medal = best === null ? "" : Medalhas.of(best);
+        part("result").hidden = best === null;
+        if (best !== null)
+            part("result").textContent =
+                (medal ? `Medalha de ${medal} · ` : "") +
+                `Nota ${best.toFixed(1).replace(".", ",")}`;
         part("medal").hidden = !medal;
-        if (medal) {
-            part("medal").replaceChildren(
-                Medalhas.icon(medal),
-                ` Medalha de ${medal}`,
-            );
-        }
+        if (medal) part("medal").replaceChildren(Medalhas.icon(medal));
 
         part("complete").hidden = isDone;
         part("next").hidden = !isDone;
@@ -959,6 +973,7 @@
         });
         misses.forEach((ex) => {
             reviewing.add(exIdOf(ex));
+            seenSolution.delete(exIdOf(ex));
             const starter = ex.querySelector(".code-editor");
             writeAnswer(ex, starter ? starter.defaultValue : "");
             ex.querySelectorAll(".quiz-option").forEach((b) =>
@@ -1094,7 +1109,7 @@
             if (sameAnswer(studentAnswer, solution)) {
                 output.classList.add("ok");
                 output.textContent = "Correto! Muito bem.";
-                passed.add(exId);
+                acceptAnswer(ex, output);
             } else {
                 output.classList.add("err");
                 output.textContent = buildTextErrorFeedback(
@@ -1125,7 +1140,7 @@
                 selected.classList.add("is-correct");
                 output.classList.add("ok");
                 output.textContent = "Correto! Muito bem.";
-                passed.add(exId);
+                acceptAnswer(ex, output);
             } else {
                 selected.classList.add("is-wrong");
                 options.forEach((b) => {
@@ -1205,7 +1220,7 @@
                 output.textContent = verifyQuery
                     ? "Correto! O estado da tabela depois do seu comando bate com o esperado."
                     : "Correto! O resultado da sua consulta bate com o esperado.";
-                passed.add(exId);
+                acceptAnswer(ex, output);
             } else {
                 output.classList.add("err");
                 output.textContent = verifyQuery
@@ -1246,7 +1261,7 @@ exec(_test_src, _ns)
 `);
             output.classList.add("ok");
             output.textContent = "Correto! Muito bem.";
-            passed.add(exId);
+            acceptAnswer(ex, output);
             onAnswerChecked(ex);
         } catch (err) {
             output.classList.add("err");
@@ -1414,8 +1429,9 @@ exec(_test_src, _ns)
                         "Mostrar a solução? Tente resolver sozinho primeiro 🙂",
                     );
                 if (showSolution) {
-                    // Mostrar a solução não penaliza a nota; o ponto depende apenas de
-                    // validar a resposta correta.
+                    // Na fala, a frase já está na tela: ver a solução não muda nada.
+                    if (type !== "speak" && (!passed.has(exId) || reviewing.has(exId)))
+                        seenSolution.add(exId);
                     refreshScorePanel();
                     if (type === "code" || type === "sql") {
                         editors.get(ex).setValue(solution);

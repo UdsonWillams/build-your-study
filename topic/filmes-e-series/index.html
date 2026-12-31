@@ -17,25 +17,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css" integrity="sha384-UVFvhZP7fWAENUPOoq61rJg5ef6QZW0k5vpAn71041/QS4STvUcJQCGNhStZLGx9" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../static/css/broadsheet.css?v=7528a85d" />
-  <link rel="stylesheet" href="../../static/css/style.css?v=aa054346" />
+  <link rel="stylesheet" href="../../static/css/style.css?v=67086b5e" />
   
 <!-- Markdown -->
-<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js" integrity="sha384-QsSpx6a0USazT7nK7w8qXDgpSAPhFsb2XtpoLFQ5+X2yFN6hvCKnwEzN8M5FWaJb" crossorigin="anonymous"></script>
 <!-- CodeMirror (editor) -->
 <link
   rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css" integrity="sha384-bsaAhvdduZPAwUb7RRLRvDgtEtOsggrgjkr/EjPO1i/vdoi+DmdLaG79UOt6M5hD" crossorigin="anonymous"
 />
 <link
   rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+  href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css" integrity="sha384-8Q4oVdkXS0g8qSdedXknw9E+LAgELnjtGG0XlqLny8xVH61TblZLEd1gc0ka8xQs" crossorigin="anonymous"
 />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js" integrity="sha384-/WlgLpnUCi+5eS6SnLPKTwRY0l8X4TxBIroMKS0KpFjlFoST+ZbSMKqTpgS24m8i" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js" integrity="sha384-HcVkwdWB4VAA451RvHXtgHgKx0HvmXKY5p1sOBHIK1IpkZJ4CnOzGULahXqEzcGX" crossorigin="anonymous"></script>
 <!-- Pyodide -->
-<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js" integrity="sha384-tVslJOEkg7nVRW3Y3/ReGX0NnonNrbcmt1R5qFbQXQdGa2chRkoJYHAjAsv3zoTq" crossorigin="anonymous"></script>
  
 </head>
 <body>
@@ -143,7 +143,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
       />
       <button
         type="button"
-        class="btn btn-ghost btn-icon btn-audio"
+        class="btn btn-secondary btn-icon btn-audio"
         data-reveals-answer
         hidden
         data-audio-text="мне нравится сюжет"
@@ -160,9 +160,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -188,9 +188,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -216,9 +216,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -248,12 +248,12 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
         <i class="ph-duotone ph-speaker-high"></i> Ouvir
       </button>
       <button
-        class="btn btn-ghost btn-audio"
+        class="btn btn-secondary btn-audio"
         data-audio-text="Концовка была неожиданной."
         data-audio-lang="ru-RU"
         data-speed="0.5"
       >
-        <i class="ph-duotone ph-hourglass-simple"></i> Lento
+        <i class="ph-duotone ph-hourglass-simple"></i> Devagar
       </button>
     </div>
     <input
@@ -268,9 +268,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -296,9 +296,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -333,7 +333,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
         <i class="ph-duotone ph-microphone"></i> Gravar fala
       </button>
       <button
-        class="btn btn-ghost btn-audio"
+        class="btn btn-secondary btn-audio"
         data-audio-text="Мне нравится сюжет."
         data-audio-lang="ru-RU"
         data-speed="0.5"
@@ -346,9 +346,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      <button type="button" class="btn btn-secondary" data-skip>Pular fala</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -377,7 +377,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
       />
       <button
         type="button"
-        class="btn btn-ghost btn-icon btn-audio"
+        class="btn btn-secondary btn-icon btn-audio"
         data-reveals-answer
         hidden
         data-audio-text="понравилась"
@@ -394,9 +394,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -425,7 +425,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
       />
       <button
         type="button"
-        class="btn btn-ghost btn-icon btn-audio"
+        class="btn btn-secondary btn-icon btn-audio"
         data-reveals-answer
         hidden
         data-audio-text="нравятся"
@@ -442,9 +442,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -470,9 +470,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-primary" data-run>Verificar</button>
+      <button type="button" class="btn btn-primary" data-run>Verificar</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -507,7 +507,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
         <i class="ph-duotone ph-microphone"></i> Gravar fala
       </button>
       <button
-        class="btn btn-ghost btn-audio"
+        class="btn btn-secondary btn-audio"
         data-audio-text="Вам понравился новый фильм?"
         data-audio-lang="ru-RU"
         data-speed="0.5"
@@ -520,9 +520,9 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
     <div class="exercise-actions">
       
-      <button class="btn btn-ghost" data-skip>Não posso falar agora</button>
+      <button type="button" class="btn btn-secondary" data-skip>Pular fala</button>
       
-      <button class="btn btn-ghost" data-solution>Ver solução</button>
+      <button type="button" class="btn btn-secondary" data-solution>Ver solução</button>
     </div>
 
     <pre class="output" data-output hidden></pre>
@@ -537,8 +537,13 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
 <!-- Fechamento da lição: aparece quando não falta mais nada para responder. -->
 <section id="lesson-summary" class="lesson-summary" hidden>
-  <h2 data-summary-title></h2>
-  <p class="summary-medal" data-summary-medal hidden></p>
+  <div class="summary-head">
+    <div>
+      <h2 data-summary-title></h2>
+      <p data-summary-result hidden></p>
+    </div>
+    <span class="summary-medal" data-summary-medal hidden></span>
+  </div>
   <div class="summary-actions">
     <button type="button" class="btn btn-primary" data-summary-complete>
       Concluir lição
@@ -550,7 +555,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
     ></a>
     
     <button type="button" class="btn btn-secondary" data-summary-redo hidden></button>
-    <button type="button" class="btn btn-ghost" data-summary-all hidden>
+    <button type="button" class="btn btn-secondary" data-summary-all hidden>
       Mostrar todos os exercícios
     </button>
   </div>
@@ -558,7 +563,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
 <section class="topic-footer">
   <div class="footer-left">
-    <a href="../../roadmap/russo-do-zero/" class="btn btn-ghost"
+    <a href="../../roadmap/russo-do-zero/" class="btn btn-secondary"
       ><i class="ph-duotone ph-arrow-left"></i> Voltar ao curso</a
     >
   </div>
@@ -576,11 +581,11 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
 
   <div class="nav-buttons">
     <a
-      class="btn btn-ghost"
+      class="btn btn-secondary"
       href="../../topic/literatura-russo/"
       ><i class="ph-duotone ph-arrow-left"></i> Anterior</a
     > <a
-      class="btn btn-ghost"
+      class="btn btn-secondary"
       href="../../topic/sentido-implicito-russo/"
       >Próximo <i class="ph-duotone ph-arrow-right"></i></a
     >
@@ -618,7 +623,7 @@ Em **мне нравится**, o verbo concorda com aquilo de que se gosta: н�
   <script src="../../static/js/medalhas.js?v=c33b4be6"></script>
   
 <script src="../../static/js/voz.js?v=cd214bb"></script>
-<script src="../../static/js/runner.js?v=6491506a"></script>
+<script src="../../static/js/runner.js?v=1ec23587"></script>
 
 </body>
 </html>

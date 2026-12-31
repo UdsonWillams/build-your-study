@@ -62,6 +62,8 @@
     return new Promise((resolve, reject) => {
       const script = document.createElement("script");
       script.src = SQL_JS + "sql-wasm.js";
+      script.integrity = "sha384-4BFYB3flXPr2Z7nY58MEovqPlVDyWWBDlHTclbOjtPii317X+bu9vsbPUCkb//6+";
+      script.crossOrigin = "anonymous";
       script.onload = resolve;
       script.onerror = () => reject(new Error("offline"));
       document.head.appendChild(script);
