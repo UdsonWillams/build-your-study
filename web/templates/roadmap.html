@@ -10,7 +10,7 @@
   <strong>{{ roadmap.title }}</strong>
 </nav>
 
-<section class="roadmap-detail-header">
+<section class="roadmap-detail-header" data-course="{{ roadmap.slug }}">
   <div class="roadmap-title-row">
     <span class="roadmap-icon-lg">{{ course_icon(roadmap) }}</span>
     <div>
@@ -39,13 +39,13 @@
   <details class="course-options">
   <summary>Opções do curso</summary>
   <div class="roadmap-admin-form">
-    {% if done > 0 %}
+    {% if done > 0 or site %}
     <form method="post" action="/roadmap/{{ roadmap.slug }}/reset-progress" id="reset-form"
           onsubmit="return confirm('Reiniciar o progresso deste curso? Isso apaga todas as lições concluídas, notas e respostas salvas. Essa ação não pode ser desfeita.');">
       <button type="submit" class="btn btn-ghost btn-sm btn-danger"><i class="ph-duotone ph-arrow-counter-clockwise"></i> Reiniciar progresso</button>
     </form>
     {% endif %}
-    {% if roadmap.active %}
+    {% if roadmap.active and not site %}
     <form method="post" action="/roadmap/{{ roadmap.slug }}/disable"
           onsubmit="return confirm('Desativar este curso? Ele sai do catálogo, mas nada é apagado — dá para reativar na Lixeira.');">
       <button type="submit" class="btn btn-ghost btn-sm"><i class="ph-duotone ph-trash"></i> Desativar curso</button>
@@ -81,7 +81,7 @@
       {% if module.summary %}<p class="module-summary">{{ module.summary }}</p>{% endif %}
     <ol class="topic-list">
       {% for topic in module.topics %}
-      <li class="topic-item {% if topic.id in completed %}is-done{% endif %}">
+      <li data-topic="{{ topic.slug }}" class="topic-item {% if topic.id in completed %}is-done{% endif %}">
         <a href="/topic/{{ topic.slug }}">
           <span class="check">{% if topic.id in completed %}<i class="ph-duotone ph-check-circle"></i>{% else %}<i class="ph-duotone ph-circle"></i>{% endif %}</span>
           <span class="topic-title">{{ topic.title }}</span>

@@ -2,6 +2,9 @@
 study.db
 study.db-journal
 
+# Site gerado por tools/build_site.py
+site/
+
 # Python
 __pycache__/
 *.py[cod]

@@ -116,9 +116,22 @@
   </div>
   <p class="settings-note">Nem todo idioma tem voz para instalar, e os nomes dos menus mudam um pouco conforme a versão do sistema.</p>
 </section>
+
+<section class="settings-section" id="seu-progresso">
+  <h2>Seu progresso</h2>
+  <p>{% if site %}Neste site, o progresso fica guardado só neste navegador. Exporte um arquivo para ter uma cópia ou para continuar em outro aparelho.{% else %}O progresso fica no banco deste computador (<code>study.db</code>). Exporte um arquivo para ter uma cópia ou para continuar em outro lugar.{% endif %}</p>
+  <div class="data-actions">
+    <button type="button" class="btn btn-primary" id="export-progress"><i class="ph-duotone ph-download-simple"></i> Exportar progresso</button>
+    <button type="button" class="btn btn-secondary" id="import-progress"><i class="ph-duotone ph-upload-simple"></i> Importar progresso</button>
+    <input type="file" id="import-file" hidden />
+  </div>
+  <p class="check-status" id="data-status" role="status"></p>
+  <p class="settings-note">Dá para importar o arquivo exportado aqui ou o <code>study.db</code> do app no computador. Importar só acrescenta: nenhuma lição concluída some, e fica sempre a maior nota.</p>
+</section>
 {% endblock %}
 
 {% block scripts %}
+<script src="/static/js/dados.js?v={{ static_mtime('js/dados.js') }}"></script>
 <script src="/static/js/voz.js?v={{ static_mtime('js/voz.js') }}"></script>
 <script src="/static/js/configuracoes.js?v={{ static_mtime('js/configuracoes.js') }}"></script>
 {% endblock %}

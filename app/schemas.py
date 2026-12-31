@@ -1,5 +1,7 @@
 """Modelos Pydantic usados na API."""
 
+from typing import Annotated
+
 from pydantic import BaseModel, Field
 
 
@@ -13,3 +15,18 @@ class ProgressOut(BaseModel):
     completed_topic_ids: list[int]
     # Melhor nota já obtida, por id de tópico.
     scores: dict[int, float] = {}
+
+
+Score = Annotated[float, Field(ge=0, le=10)]
+
+
+class ProgressFile(BaseModel):
+    """Progresso por slug de tópico, que não muda entre bancos (os ids mudam)."""
+
+    topics: dict[str, Score | None]
+
+
+class ImportOut(BaseModel):
+    added: int = 0
+    improved: int = 0
+    unknown: int = 0

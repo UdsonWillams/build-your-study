@@ -46,7 +46,7 @@
             `<strong>${Voz.name(lang)}</strong> instalada, então o áudio foi desligado para não ` +
             "ler a frase com sotaque errado. No Chrome/Edge as vozes vêm prontas; no " +
             "Firefox é preciso instalar a voz do idioma no sistema. " +
-            '<a href="/configuracoes">Ver como resolver</a>';
+            `<a href="${window.BASE || "/"}configuracoes">Ver como resolver</a>`;
         host.insertBefore(warning, host.firstChild);
     }
 
@@ -1399,7 +1399,7 @@ exec(_test_src, _ns)
                     "Este navegador não faz reconhecimento de voz — use o Chrome ou o Edge para " +
                     "praticar a fala. Este exercício não entra na nota do tópico. ";
                 const link = document.createElement("a");
-                link.href = "/configuracoes";
+                link.href = `${window.BASE || "/"}configuracoes`;
                 link.textContent = "Ver o que cada navegador precisa";
                 resultEl.appendChild(link);
             });

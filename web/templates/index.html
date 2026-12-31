@@ -36,7 +36,7 @@
   <div class="courses-grid">
     {% for roadmap in roadmaps %}
     {% set s = stats[roadmap.id] %}
-    <article class="course-card card" data-category="{{ roadmap.category }}">
+    <article class="course-card card" data-course="{{ roadmap.slug }}" data-category="{{ roadmap.category }}">
       <div class="course-card-header">
         <span class="course-icon">{{ course_icon(roadmap) }}</span>
         <div class="course-card-header-right">

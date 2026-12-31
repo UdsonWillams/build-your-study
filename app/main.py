@@ -15,7 +15,7 @@ from sqlalchemy.orm import Session, selectinload
 
 from .database import get_db
 from .models import DeletedRoadmap, Exercise, Module, Progress, Roadmap, Topic
-from .schemas import ProgressIn, ProgressOut
+from .schemas import ImportOut, ProgressFile, ProgressIn, ProgressOut
 from .seed import seed
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -42,6 +42,8 @@ def _static_mtime(rel_path: str) -> int:
 
 
 templates.env.globals["static_mtime"] = _static_mtime
+# tools/build_site.py liga isto ao gerar o site sem servidor.
+templates.env.globals["site"] = False
 
 
 def _completed_topic_ids(db: Session) -> set[int]:
@@ -322,6 +324,33 @@ def mark_progress(payload: ProgressIn, db: Session = Depends(get_db)):
         db.commit()
 
     return _progress_out(db)
+
+
+@app.get("/api/progress/export", response_model=ProgressFile)
+def export_progress(db: Session = Depends(get_db)):
+    rows = db.execute(select(Topic.slug, Progress.score).join(Progress)).all()
+    return ProgressFile(topics={slug: score for slug, score in rows})
+
+
+@app.post("/api/progress/import", response_model=ImportOut)
+def import_progress(payload: ProgressFile, db: Session = Depends(get_db)):
+    """Soma o progresso do arquivo ao do banco: nunca desmarca nem baixa nota."""
+    ids = dict(db.execute(select(Topic.slug, Topic.id)).all())
+    saved = {p.topic_id: p for p in db.scalars(select(Progress)).all()}
+    result = ImportOut()
+    for slug, score in payload.topics.items():
+        if slug not in ids:
+            result.unknown += 1
+            continue
+        existing = saved.get(ids[slug])
+        if existing is None:
+            db.add(Progress(topic_id=ids[slug], score=score))
+            result.added += 1
+        elif score is not None and (existing.score is None or score > existing.score):
+            existing.score = score
+            result.improved += 1
+    db.commit()
+    return result
 
 
 @app.delete("/api/progress/{topic_id}", response_model=ProgressOut)

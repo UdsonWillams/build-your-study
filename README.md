@@ -33,7 +33,7 @@ executa nada dos alunos:
 | `sql`   | Consulta SQL real, executada via [sql.js](https://sql.js.org/) (SQLite compilado para WASM). O resultado da consulta do aluno é comparado com o de uma consulta de referência — não é comparação de texto. Suporta `SELECT` e também `INSERT`/`UPDATE`/`DELETE` (verificando o estado da tabela depois do comando). |
 | `text`  | Resposta digitada, comparada de forma tolerante (sem diferenciar maiúsculas/pontuação; para russo, também aceita `е`/`ё` como equivalentes). Exercícios em russo mostram um **teclado cirílico virtual** clicável, e um botão 🔊 toca a pronúncia da resposta certa via TTS.                                        |
 | `audio` | Toca uma frase por TTS (`speechSynthesis`, com opção de velocidade lenta) e o aluno transcreve o que ouviu.                                                                                                                                                                                                         |
-| `speak` | O aluno fala em voz alta e o navegador transcreve via reconhecimento de voz (`SpeechRecognition`), comparando com a frase alvo. **Só funciona no Chrome/Edge** — ver [Navegadores](#navegadores).                                                                                                                    |
+| `speak` | O aluno fala em voz alta e o navegador transcreve via reconhecimento de voz (`SpeechRecognition`), comparando com a frase alvo. **Depende do navegador** — ver [Navegadores](#navegadores).                                                                                                                    |
 | `quiz`  | Múltipla escolha, com feedback visual de certo/errado e destaque da opção correta. Cada alternativa tem um botão 🔊 próprio para ouvir a pronúncia daquela opção via TTS.                                                                                                                                            |
 
 Cada página de tópico só carrega os motores (Pyodide/sql.js) que aquele tópico
@@ -45,8 +45,7 @@ Todo tópico com exercícios recebe uma nota: **cada exercício vale 1 ponto qua
 correto**, e a nota é `acertos / total × 10`. Errar não tira ponto — dá para rever a
 lição e tentar de novo quantas vezes quiser.
 
-- A nota aparece num painel acima dos exercícios e num **espelho fixo na lateral**, que
-  acompanha a rolagem para você não perder a pontuação de vista.
+- A nota aparece num painel acima dos exercícios.
 - O servidor guarda só a **melhor nota** já obtida: refazer um tópico nunca piora o que
   você já tinha.
 - Num tópico já concluído, cada acerto que supera a melhor nota é salvo na hora — não
@@ -88,6 +87,12 @@ uvicorn app.main:app --reload
 
 Abra <http://localhost:8000> no navegador.
 
+### Levar o progresso para outro lugar
+
+Em **Configurações → Seu progresso** dá para exportar as lições concluídas, as notas e as
+respostas num arquivo `.json`, e importar esse arquivo (ou o `study.db` de outra cópia do
+app). Importar só acrescenta: nada concluído some, e fica sempre a maior nota.
+
 ### Navegadores
 
 **Python, SQL e Lógica funcionam igual em qualquer navegador atual** — Pyodide, sql.js,
@@ -100,7 +105,7 @@ implementam de forma bem diferente:
 | ------------------------------ | ------------- | --------------------------------------------- | -------------- |
 | `code`, `sql`, `text`, `quiz`  | ✅            | ✅                                            | ✅             |
 | Áudio/TTS (`audio`, botões 🔊) | ✅            | ⚠️ só com a voz do idioma instalada no sistema | ✅             |
-| Exercícios `speak` (falar)     | ✅            | ❌ não implementa `SpeechRecognition`          | ⚠️ parcial      |
+| Exercícios `speak` (falar)     | ✅            | ⚠️ só no computador, versão 160 ou mais nova   | ⚠️ parcial      |
 
 Quanto isso pesa: os exercícios `speak` são **7% do curso de inglês** e **16% do de
 russo**. Todo o resto continua utilizável.
@@ -114,6 +119,9 @@ russo**. Todo o resto continua utilizável.
   em inglês/russo com a voz padrão em português. O Chrome não passa por isso porque traz
   vozes próprias; o Firefox só usa as vozes do sistema operacional.
 
+A página **Configurações** do app mostra o que o seu navegador oferece para cada idioma e
+testa a voz e o microfone na hora.
+
 **Instalar a voz do idioma (Windows):** Configurações → Hora e idioma → Idioma e região →
 adicione o idioma → Opções → Fala. Depois reinicie o navegador.
 
@@ -125,6 +133,23 @@ speechSynthesis.getVoices().map((v) => v.lang + " — " + v.name);
 
 > Na primeira vez que abrir um tópico com exercício de código/SQL, o Pyodide/sql.js são
 > baixados (alguns segundos). Depois fica rápido, graças ao cache do navegador.
+
+## Versão para o GitHub Pages
+
+O app também pode virar um site estático, com os mesmos cursos e telas e sem servidor:
+
+```bash
+python tools/build_site.py                     # cria a pasta site/
+python -m http.server 8080 --directory site    # teste em http://localhost:8080
+```
+
+O site é gerado a partir deste mesmo código, então não há nada para manter em dobro: mudou
+um curso ou uma tela, é só rodar o comando de novo. A pasta `site/` não é versionada e o
+`study.db` não entra nela. No site, o progresso de cada pessoa fica no navegador dela, e
+não existem Lixeira nem "Desativar curso".
+
+A publicação ainda não está configurada: falta um workflow em `.github/workflows/` que rode o
+comando acima e envie a pasta `site/` ao GitHub Pages.
 
 ## Estrutura do projeto
 
@@ -144,11 +169,12 @@ speechSynthesis.getVoices().map((v) => v.lang + " — " + v.name);
 │     ├─ russo-do-zero/          # um .md por tópico (ver COMO-EDITAR.md); vale no lugar do .json
 │     └─ russo-do-zero.json      # formato antigo, guardado para poder voltar
 ├─ web/
-│  ├─ templates/         # base.html, index.html, roadmap.html, topic.html, lixeira.html
+│  ├─ templates/         # uma por página: catálogo, curso, lição, configurações, lixeira
 │  └─ static/
 │     ├─ css/           # broadsheet.css (design system) + style.css (telas do app)
-│     └─ js/            # runner.js (exercícios, nota, TTS/STT) + progress.js (API)
-├─ tools/                # geradores dos cursos grandes + roadmaps de expansão (ver tools/README.md)
+│     └─ js/            # runner.js (exercícios e nota), voz.js (vozes), progress.js (API),
+│                        #   site.js (progresso no navegador), dados.js (exportar/importar)
+├─ tools/                # geradores dos cursos grandes, roadmaps e build_site.py (site estático)
 ├─ web-antigo/           # front-end da primeira versão, mantido só como referência
 ├─ requirements.txt
 └─ study.db              # banco SQLite (gerado automaticamente, não versionado)
