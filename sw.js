@@ -1,6 +1,6 @@
 // Faz o site funcionar sem internet. tools/build_site.py copia este arquivo para a
 // raiz do site, trocando os três valores abaixo.
-const VERSION = "b6cf0a03";
+const VERSION = "75e3eef6";
 const FILES = ["static/estudai.webmanifest", "static/icons/192.png", "static/icons/512.png", "static/icons/apple-180.png", "static/icons/maskable-512.png"]; // ícones e manifesto
 const CDN = ["https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/Phosphor-Duotone.woff2", "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css", "https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js", "https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.css", "https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.js", "https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js", "https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/sql/sql.js", "https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.css", "https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js", "https://cdn.jsdelivr.net/npm/sql.js@1.14.1/dist/sql-wasm.js", "https://cdn.jsdelivr.net/npm/sql.js@1.14.1/dist/sql-wasm.wasm", "https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js", "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans:wght@400;500;600;700;800&display=swap"]; // editor, SQL, fontes e ícones, que vêm de outros sites
 

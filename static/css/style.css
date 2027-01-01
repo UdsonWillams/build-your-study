@@ -554,11 +554,9 @@ a.btn-primary, a.btn-primary:visited, a.btn-primary:hover { color: var(--color-b
 .lesson-tabs button { min-height: 44px; border: 0; border-radius: 10px; background: none; color: var(--color-text); font: 600 15px var(--font-body); cursor: pointer; }
 .lesson-tabs button[aria-pressed="true"] { background: var(--color-panel); color: var(--color-accent-700); box-shadow: var(--shadow-sm); }
 .lesson-tabs span { font-weight: 500; opacity: 0.8; }
-@media (max-width: 1199px) {
-  [data-view="licao"] .exercises, [data-view="licao"] .lesson-summary, [data-view="licao"] .topic-footer, [data-view="exercicios"] .lesson { display: none; }
-  /* A seta do alto volta ao curso e os números já mostram o que falta. */
-  [data-view] .footer-left, [data-view] .footer-center { display: none; }
-}
+[data-view="licao"] .exercises, [data-view="licao"] .lesson-summary, [data-view="licao"] .topic-footer, [data-view="exercicios"] .lesson { display: none; }
+/* A seta do alto volta ao curso e os números já mostram o que falta. */
+[data-view] .footer-left, [data-view] .footer-center { display: none; }
 /* Baralho: a carta da frente é o exercício atual; as de trás são só enfeite. */
 .deck { position: relative; isolation: isolate; padding-top: 26px; touch-action: pan-y; }
 .deck::before, .deck::after {
@@ -613,8 +611,9 @@ a.btn-primary, a.btn-primary:visited, a.btn-primary:hover { color: var(--color-b
 .to-exercises { margin-top: 14px; }
 .video-block { margin-top: var(--space-4); }
 .video-cover, .video-player { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; border-radius: 14px; }
-.video-cover { display: grid; place-items: center; padding: 0; background: linear-gradient(135deg, var(--band), color-mix(in srgb, var(--band) 60%, black)); cursor: pointer; }
-.video-cover span { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--sun); color: #14242b; font-size: 30px; }
+.video-cover { min-height: 0; position: relative; overflow: hidden; display: grid; place-items: center; padding: 0; background: linear-gradient(135deg, var(--band), color-mix(in srgb, var(--band) 60%, black)); cursor: pointer; }
+.video-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.video-cover span { position: relative; box-shadow: 0 2px 12px rgb(0 0 0 / 0.45); display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--sun); color: #14242b; font-size: 30px; }
 .video-player { background: #000; }
 .markdown-body .video-block > p { margin: 2px 0 0; text-align: left; color: var(--ink-70); font-size: 15px; }
 .markdown-body .video-block > .video-title { margin-top: 12px; color: inherit; font-size: inherit; font-weight: 700; }
@@ -846,26 +845,6 @@ a.btn-primary, a.btn-primary:visited, a.btn-primary:hover { color: var(--color-b
 .summary-medal .medal-icon { display: block; }
 .summary-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
 .summary-actions .btn { max-width: 100%; }
-
-/* Lição ao lado dos exercícios, quando a tela comporta as duas colunas. */
-@media (min-width: 1200px) {
-  .wrap-lesson { max-width: 1360px; }
-  .lesson-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 32px;
-    align-items: start;
-  }
-  .lesson-layout .lesson {
-    position: sticky;
-    top: 16px;
-    max-width: none;
-    max-height: calc(100vh - 32px);
-    overflow-y: auto;
-  }
-  .lesson-tabs, .to-exercises { display: none; }
-  .lesson-layout .exercises { margin-top: 0; max-width: none; }
-}
 
 /* Configurações: um cartão por assunto, com o título numa faixa própria. */
 .settings-title { font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -0.03em; }
@@ -1130,3 +1109,44 @@ button.casa { cursor: pointer; }
 /* Trocar entre o teclado cirílico do app e o do celular */
 .kb-switch { grid-column: 1 / -1; padding: 10px; border: 0; background: none; color: var(--ink-70); font: 600 14px/1.2 var(--font-body); cursor: pointer; }
 .cyrillic-keyboard.is-phone .kb-key { display: none; }
+
+/* Lição no computador: um caminho só, primeiro a aula e depois os exercícios, no meio da tela. */
+@media (min-width: 701px) {
+  body.page-lesson { background: var(--color-surface); }
+  [data-theme="dark"] body.page-lesson { background: var(--color-bg); }
+  .page-lesson .nav { background: var(--color-panel); }
+  .page-lesson main.wrap { max-width: calc(820px + 2 * var(--edge)); }
+  .page-lesson .lesson, .page-lesson .exercises { max-width: none; margin-top: 0; }
+  .page-lesson .exercises > h2 { display: none; }
+
+  .lesson-tabs { border: 1px solid var(--color-divider); background: var(--color-panel); }
+  .lesson-tabs button[aria-pressed="true"] { background: var(--color-accent-100); box-shadow: none; }
+
+  .page-lesson .lesson-block, .page-lesson .exercise {
+    border: 1px solid var(--color-divider);
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgb(20 36 43 / 0.06);
+  }
+  .page-lesson .lesson-block { --pad: 40px; }
+  .markdown-body .lesson-block > h1 { padding-block: 24px; }
+  .to-exercises { min-height: 56px; margin-top: var(--space-4); font-size: 17px; }
+
+  /* Tabela com moldura, sem o vão que sobrava embaixo do título. */
+  .lesson-block table { margin: var(--space-4) 0; border: 1px solid var(--color-divider); border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; line-height: 1.5; }
+  .lesson-block > h2 + table { margin-top: 0; }
+  .lesson-block th { border-bottom: 1px solid var(--color-divider); background: var(--color-surface); }
+  .lesson-block tbody tr:last-child td { border-bottom: 0; }
+
+  .page-lesson .exercise { padding: 0 40px 36px; }
+  .page-lesson .exercise > .kicker { margin: 0 -40px; padding: 20px 40px 0; border-radius: 19px 19px 0 0; }
+  .page-lesson .exercise > .exercise-prompt { margin: 0 -40px 28px; padding: 6px 40px 26px; font-size: 22px; }
+  .page-lesson .quiz-options { gap: 10px; }
+  .page-lesson .quiz-option { min-height: 58px; font-size: 17px; }
+  .page-lesson .quiz-option:hover:not(:disabled) { background: var(--color-accent-100); }
+  .page-lesson .text-input { min-height: 52px; font-size: 17px; }
+  /* O editor abre com espaço para escrever, e não com uma linha só. */
+  .page-lesson .exercise .CodeMirror-scroll { min-height: 168px; }
+  .page-lesson .topic-footer { margin-top: calc(1.5 * var(--leading)); }
+  .page-lesson .lesson-summary { padding: 24px 40px; border-radius: 20px; background: var(--color-panel); }
+  .page-lesson[data-view] .nav-buttons { flex: 1; justify-content: space-between; }
+}
