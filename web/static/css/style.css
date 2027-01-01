@@ -1130,3 +1130,56 @@ button.casa { cursor: pointer; }
 /* Trocar entre o teclado cirílico do app e o do celular */
 .kb-switch { grid-column: 1 / -1; padding: 10px; border: 0; background: none; color: var(--ink-70); font: 600 14px/1.2 var(--font-body); cursor: pointer; }
 .cyrillic-keyboard.is-phone .kb-key { display: none; }
+
+/* Lição no computador: aula e exercício como caixas da mesma família, alinhadas no alto. */
+@media (min-width: 1200px) {
+  body.page-lesson { background: var(--color-surface); }
+  [data-theme="dark"] body.page-lesson { background: var(--color-bg); }
+  .page-lesson .nav { background: var(--color-panel); }
+  .wrap-lesson { max-width: 1480px; }
+  .lesson-layout { grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr); gap: 28px; }
+  .lesson-layout .lesson { padding: 0 10px 12px 0; scrollbar-width: thin; scrollbar-color: var(--color-neutral-400) transparent; }
+
+  .lesson-layout .lesson-block, .lesson-layout .exercise {
+    border: 1px solid var(--color-divider);
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgb(20 36 43 / 0.06);
+  }
+  .lesson-layout .lesson-block { --pad: 32px; }
+  .markdown-body .lesson-block > h1 { padding-block: 20px; font-size: 30px; }
+  .markdown-body .lesson-block > h2 { padding-block: 13px; }
+
+  /* Tabela com cabeçalho próprio, sem o vão que sobrava embaixo do título. */
+  .lesson-block table { margin: var(--space-4) 0; border: 1px solid var(--color-divider); border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; line-height: 1.5; }
+  .lesson-block > h2 + table { margin-top: 0; }
+  .lesson-block th { border-bottom: 1px solid var(--color-divider); background: var(--color-surface); }
+  .lesson-block tbody tr:last-child td { border-bottom: 0; }
+
+  /* As cartas de trás aparecem embaixo: a da frente começa na altura da aula. */
+  .lesson-layout .exercises > h2 { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+  .lesson-layout .deck { padding: 0 0 22px; }
+  .lesson-layout .deck::before { inset: 40px 16px 11px; border-radius: 20px; }
+  .lesson-layout .deck::after { inset: 60px 34px 0; border-radius: 20px; }
+  .lesson-layout .exercise.is-leaving { top: 0; }
+
+  .lesson-layout .exercise { padding: 0 28px 28px; }
+  .lesson-layout .exercise > .kicker { margin: 0 -28px; padding: 18px 28px 0; border-radius: 19px 19px 0 0; }
+  .lesson-layout .exercise > .exercise-prompt { margin: 0 -28px 24px; padding: 6px 28px 22px; font-size: 21px; }
+  .lesson-layout .quiz-options { gap: 10px; }
+  .lesson-layout .quiz-option { min-height: 58px; font-size: 17px; }
+  .lesson-layout .quiz-option:hover:not(:disabled) { background: var(--color-accent-100); }
+  .lesson-layout .text-input { min-height: 52px; font-size: 17px; }
+  /* O editor abre com espaço para escrever, e não com uma linha só. */
+  .lesson-layout .exercise .CodeMirror-scroll { min-height: 168px; }
+}
+
+/* Janela média: uma caixa por vez, no meio da tela e não encostada à esquerda. */
+@media (min-width: 701px) and (max-width: 1199px) {
+  .lesson-tabs, .lesson, .exercises:not(.review) { max-width: 760px; margin-inline: auto; }
+  .page-lesson .exercises { margin-top: 0; }
+  .page-lesson .exercises > h2 { display: none; }
+}
+/* Lição sem exercícios: a aula fica sozinha, também no meio. */
+@media (min-width: 701px) {
+  main > div:not(.lesson-layout) > .lesson { max-width: 760px; margin-inline: auto; }
+}

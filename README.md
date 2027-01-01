@@ -25,6 +25,9 @@ fundamentos de ciência da computação, dois idiomas e xadrez.
 Cada curso é dividido em **Níveis → Módulos → Lições**, com progresso salvo por
 tópico e navegação sequencial (anterior/próximo).
 
+Cada lição é uma aula com um caminho só: primeiro a **leitura**, que dá o conceito e o
+contexto, e depois os **exercícios**. Respondidos os exercícios, a aula está feita.
+
 ## Versões
 
 | Versão     | O que trouxe |
