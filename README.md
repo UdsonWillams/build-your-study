@@ -32,6 +32,7 @@ contexto, e depois os **exercícios**. Respondidos os exercícios, a aula está 
 
 | Versão     | O que trouxe |
 | ---------- | ------------ |
+| **v4.5.0** | No computador, a lição virou um caminho só: a aula no meio da tela e, no fim dela, os exercícios. Caixas mais claras e capa original do YouTube nos vídeos |
 | **v4.4.0** | Xadrez, Python, Lógica, SQL e o resto do inglês no mesmo molde da v4.3.0: todas as lições dos seis cursos seguem agora a mesma ordem |
 | **v4.3.0** | Lições de russo e inglês (as 257 da v4.2.0) reorganizadas no mesmo molde: primeiro o que é o assunto, depois cada parte explicada antes dos exemplos. Caixa "Atenção" com cor mais suave |
 | **v4.2.0** | Explicações de russo e inglês reescritas em linguagem simples, sem supor que a pessoa conhece termos de gramática. Exercícios que recusavam resposta certa foram corrigidos |

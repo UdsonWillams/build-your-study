@@ -1201,7 +1201,7 @@
         if (count) count.textContent = `${passed.size}/${allExercises.length}`;
     }
 
-    // Em tela estreita só uma das partes aparece; cada uma guarda onde a leitura parou.
+    // Só uma das partes aparece por vez; cada uma guarda onde a leitura parou.
     const scrolls = {};
     function setView(view) {
         const tabs = document.querySelector("[data-tabs]");

@@ -28,7 +28,7 @@ endblock %} {% block head %}
   <a class="back-link" href="/roadmap/{{ roadmap.slug }}"><i class="ph-duotone ph-arrow-left"></i> {{ roadmap.title }}</a>
 </nav>
 {% if topic.exercises %}
-{# Em tela estreita, lição e exercícios se revezam; na larga ficam lado a lado. #}
+{# Lição e exercícios se revezam: primeiro a leitura, depois a prática. #}
 <div class="lesson-tabs" data-tabs>
   <button type="button" data-view="licao" aria-pressed="true">Lição</button>
   <button type="button" data-view="exercicios" aria-pressed="false">Exercícios <span data-tab-count></span></button>
@@ -47,7 +47,7 @@ endblock %} {% block head %}
   <div class="markdown-body">
     <section class="lesson-block video-block">
       <h2>Vídeo</h2>
-      {# O YouTube só é chamado quando a pessoa toca na capa. #}
+      {# A capa vem do YouTube (video.js); o player só carrega quando a pessoa toca nela. #}
       <button type="button" class="video-cover" data-video="{{ video.id }}" aria-label="Assistir: {{ video.title }}">
         <span><i class="ph-duotone ph-play"></i></span>
       </button>
