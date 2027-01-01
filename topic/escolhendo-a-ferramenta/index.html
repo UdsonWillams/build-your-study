@@ -83,10 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Escolhendo a ferramenta certa
 
-A decisão de usar sequencial, async, threads ou processos depende do tipo de
-trabalho.
+Escolher a ferramenta é decidir como o seu programa vai dar conta do trabalho: uma coisa de cada vez (**sequencial**), revezando nas esperas (**async** e **threads**) ou dividindo as contas entre vários **processos**.
 
-## A árvore de decisão
+A decisão depende do tipo de trabalho, como escolher entre ir a pé, de carro ou de caminhão.
+
+Vamos em três partes: a tabela de decisão, a escada de complexidade e a regra de ouro.
+
+## 1. A árvore de decisão
+
+Pergunte o que mais toma tempo: esperar respostas (rede, banco, arquivo) ou fazer contas no processador (**CPU**). O **gargalo** é o ponto que segura o resto.
 
 | Situação | Ferramenta |
 |---|---|
@@ -95,25 +100,27 @@ trabalho.
 | Muito **cálculo de CPU** que dá para dividir | **multiprocessing** |
 | Tudo isso misturado | combinar com cuidado |
 
-## Complexidade crescente
+## 2. Complexidade crescente
 
-Da mais simples para a mais complexa:
+As opções também diferem na dificuldade. Da mais simples para a mais complexa, a ordem é esta:
 
 ```
 sequencial  ->  asyncio  ->  threads  ->  processos
 ```
 
-Cada degrau traz mais poder, mas também mais armadilhas (bugs de
-concorrência, comunicação entre processos...).
+Cada degrau traz mais poder, mas também mais armadilhas, como **bugs de concorrência** (erros que surgem quando tarefas se atropelam) e a comunicação entre processos.
 
-## A regra de ouro
+## 3. A regra de ouro
 
-**Não otimize antes da hora.** Comece sequencial, meça, e só suba de
-complexidade se o gargalo real pedir. Código concorrente é mais difícil de
-testar e depurar — não é brinde, é custo.
+**Não otimize antes da hora.** Comece sequencial, meça o tempo e só suba de complexidade se o gargalo real pedir. Código concorrente é mais difícil de testar e depurar: não é brinde, é custo.
 
-> 💡 Em entrevistas e projetos, saber *justificar a escolha* vale mais do que
-> decorar APIs. Use a tabela acima como guia mental.</script>
+> 💡 Em entrevistas e projetos, saber *justificar a escolha* vale mais do que decorar APIs (os comandos de cada ferramenta). Use a tabela acima como guia mental.
+
+## Para lembrar
+
+- Esperas: `asyncio` ou threads.
+- Contas: multiprocessing.
+- Comece sequencial e meça.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

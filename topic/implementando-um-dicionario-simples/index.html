@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Implementando uma tabela hash simplificada
 
-Vamos construir uma versão simples de tabela hash, usando uma lista de "baldes" (buckets), cada um sendo uma lista de pares `[chave, valor]`.
+**Implementar** é escrever o código que faz algo funcionar. Aqui você monta uma tabela hash simples, uma estrutura que usa um número calculado a partir da chave para decidir onde guardar cada par de chave e valor.
+
+As posições da tabela são chamadas de **baldes** (*buckets*), e cada balde é uma lista de pares `[chave, valor]`.
+
+A lição tem duas partes: o código da tabela e como ele lida com colisões.
+
+## 1. O código
+
+O `__init__` cria os baldes vazios. O método `_indice` soma o código numérico de cada letra (`ord`) e usa `%`, o resto da divisão, para o número caber no tamanho da tabela. **Método** é uma função que pertence à classe, e `self` é a própria tabela.
+
+O `inserir` procura a chave no balde: se achar, troca o valor, e se não, acrescenta o par.
 
 ```python
 class TabelaHash:
@@ -103,7 +113,19 @@ class TabelaHash:
         self.baldes[i].append([chave, valor])
 ```
 
-Repare que, quando duas chaves caem no mesmo balde (colisão), simplesmente **adicionamos à lista daquele balde** — isso é encadeamento na prática.</script>
+Para **buscar** um valor, o caminho é parecido: calcule o balde com `_indice`, percorra os pares dele e, quando a chave for igual, devolva `par[1]`. Se nenhum par servir, a chave não existe. No exercício, você escreve esse método.
+
+## 2. Colisões no balde
+
+Quando duas chaves caem no mesmo balde (uma **colisão**), simplesmente **adicionamos à lista daquele balde**. Isso é o encadeamento na prática.
+
+Por exemplo, `"ab"` e `"ba"` têm as mesmas letras, dão a mesma soma e vão para o mesmo balde.
+
+## Para lembrar
+
+- A tabela é uma lista de baldes.
+- `_indice` escolhe o balde pela chave.
+- Colisões ficam juntas na lista do balde.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

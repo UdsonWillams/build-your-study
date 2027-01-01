@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># INNER JOIN
 
-`INNER JOIN` junta linhas de duas tabelas onde a condição de ligação é satisfeita — só aparecem linhas que **têm correspondência nas duas tabelas**.
+`INNER JOIN` é o comando que junta linhas de duas tabelas quando elas combinam. `JOIN` quer dizer "juntar", e `INNER` quer dizer "interno": só entra o que tem par.
+
+É como cruzar a lista de pedidos com o cadastro de clientes, para ver o nome de quem fez cada pedido.
+
+São duas partes: como escrever a junção e quem fica de fora.
+
+## 1. Como juntar as tabelas
+
+Depois do `FROM` com a primeira tabela, você escreve `INNER JOIN` e a segunda. Em seguida, `ON` diz a condição de ligação, ou seja, quais colunas precisam ter o mesmo valor. Como agora há duas tabelas, cada coluna leva o nome da tabela e um ponto antes.
+
+Este comando mostra o nome do cliente ao lado da data de cada pedido:
 
 ```sql
 SELECT clientes.nome, pedidos.data_pedido
@@ -95,7 +105,19 @@ FROM pedidos
 INNER JOIN clientes ON pedidos.cliente_id = clientes.id;
 ```
 
-Isso lê como: "para cada pedido, junte os dados do cliente correspondente". Clientes que nunca fizeram pedido **não aparecem** no resultado — é essa a natureza do INNER JOIN.</script>
+Leia assim: "para cada pedido, junte os dados do cliente correspondente".
+
+## 2. Só aparece quem tem par
+
+O resultado traz apenas linhas que **têm correspondência nas duas tabelas**. Um cliente que nunca fez pedido não tem par na tabela `pedidos`.
+
+> ⚠️ Clientes que nunca fizeram pedido **não aparecem** no resultado. É essa a natureza do `INNER JOIN`.
+
+## Para lembrar
+
+- `INNER JOIN` junta duas tabelas.
+- `ON` diz quais colunas precisam combinar.
+- Linha sem par fica de fora.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

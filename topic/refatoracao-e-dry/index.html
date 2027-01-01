@@ -83,15 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Refatoração e o princípio DRY
 
-**Refatorar** é **melhorar o código sem mudar o comportamento**: renomear
-variáveis, extrair funções, remover duplicação. O programa faz as mesmas
-coisas, mas o código fica mais claro.
+**Refatorar** é melhorar o código sem mudar o que ele faz: o programa dá os mesmos resultados, mas fica mais claro. É como arrumar um armário sem trocar as roupas.
 
-## O princípio DRY
+Um dos guias para isso é o **DRY**, sigla de *Don't Repeat Yourself*, que quer dizer "não se repita".
 
-**DRY** = *Don't Repeat Yourself* (não se repita). Código duplicado é
-problema porque, ao mudar uma lógica, você precisa lembrar de mudar **em todos
-os lugares** — e esquecer algum gera bugs.
+Vamos em três partes: o que é código repetido, quando refatorar e como fazer com segurança.
+
+## 1. DRY: não se repita
+
+Refatorar pode ser renomear variáveis, extrair funções (separar um trecho em uma função própria) ou remover duplicação. Código duplicado é um problema porque, ao mudar uma lógica, você precisa lembrar de mudar **em todos os lugares**. Esquecer algum gera bugs.
+
+Veja a mesma conta repetida e depois guardada em uma função:
 
 ```python
 # Duplicado: a mesma conta em dois lugares
@@ -106,20 +108,28 @@ preco_1 = com_acrescimo(10)
 preco_2 = com_acrescimo(20)
 ```
 
-## Sinais de que vale refatorar
+## 2. Quando vale refatorar
+
+Alguns sinais mostram que o código pede arrumação:
 
 - O mesmo trecho aparece repetido.
-- Função grande demais (faz coisas demais).
+- Uma função grande demais, que faz coisas demais.
 - Nomes ruins.
 - Precisa de comentário para entender cada passo.
 
-## Cuidado importante
+## 3. Refatorar com segurança
 
-Refatorar **sem testes** é arriscado — é por isso que o próximo módulo (16)
-vem logo: testes dão a rede de segurança para refatorar sem medo.
+Um **teste** é um código que confere se o programa ainda dá o resultado certo. Os testes funcionam como uma rede de segurança para mexer sem medo.
 
-> 💡 Ciclo: teste → refatore → rode o teste de novo. Se tudo continua
-> passando, o comportamento não mudou.</script>
+O ciclo é: teste, refatore e rode o teste de novo. Se tudo continua passando, o comportamento conferido pelos testes não mudou.
+
+> ⚠️ Refatorar **sem testes** é arriscado. É por isso que o próximo módulo (16) vem logo.
+
+## Para lembrar
+
+- Refatorar melhora o código sem mudar o comportamento.
+- DRY: uma regra em um lugar só.
+- Rode os testes antes e depois.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

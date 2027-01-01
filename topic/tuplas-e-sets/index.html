@@ -83,10 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Tuplas e sets
 
-## Tupla: sequência imutável
+Uma **tupla** é uma sequência de valores que não pode ser mudada depois de pronta. Um **set** é um conjunto de valores sem repetição, como os nomes de uma lista de convidados em que ninguém aparece duas vezes.
 
-Uma **tupla** guarda valores em ordem como uma lista, mas **não pode ser
-modificada** depois de criada. Usa parênteses:
+As duas guardam vários valores, como a lista que você já conhece. A diferença está nas regras: a tupla protege os valores contra mudança, e o set descarta os repetidos.
+
+Vamos em três partes: a tupla, o set e uma tabela para comparar os dois com a lista.
+
+## 1. Tupla: não muda depois de criada
+
+A tupla guarda os valores em ordem, como a lista, mas **não pode ser modificada**. O nome disso é **imutável**. Ela usa parênteses. Serve para dados que não devem mudar, como coordenadas e configurações.
+
+Você pode ler um valor pela posição. Tentar trocar dá erro:
 
 ```python
 ponto = (3, 5)
@@ -94,11 +101,11 @@ ponto[0]       # 3
 ponto[0] = 9   # ERRO! tuplas são imutáveis
 ```
 
-Use tuplas para dados que não devem mudar (ex.: coordenadas, configurações).
+## 2. Set: sem repetidos
 
-## Set: conjunto sem duplicados
+O set guarda valores **únicos** e usa chaves. Se você puser um valor duas vezes, ele fica uma vez só. Também é muito rápido para responder se um valor está lá dentro, com a palavra `in`.
 
-Um **set** guarda valores **únicos** (sem repetição) e usa chaves:
+Aqui, "vermelho" foi escrito duas vezes:
 
 ```python
 cores = {"vermelho", "azul", "vermelho"}
@@ -107,15 +114,32 @@ len(cores)       # 2
 "azul" in cores  # True (verificar pertinência é muito rápido)
 ```
 
-O set **não tem ordem garantida** — não use índices nele.
+Para colocar mais um valor, use `add`. E, se você já tem uma lista, `set(lista)` cria um set com os valores dela, sem os repetidos:
 
-## Resumo
+```python
+cores.add("verde")       # agora tem também "verde"
+set([1, 1, 2, 3, 3])     # {1, 2, 3}
+```
+
+> ⚠️ O set **não tem ordem garantida**. Por isso não use posição com ele: `cores[0]` dá erro.
+
+## 3. Lista, tupla ou set?
+
+Para escolher, faça três perguntas: a ordem importa? Os valores vão mudar? Pode haver repetidos?
 
 | Coleção | Ordenada | Mutável | Duplicados |
 |---|---|---|---|
 | lista `[]` | sim | sim | sim |
 | tupla `()` | sim | não | sim |
-| set `{}` | não | sim | não |</script>
+| set `{}` | não | sim | não |
+
+**Mutável** quer dizer que pode ser mudada depois de criada.
+
+## Para lembrar
+
+- Tupla: parênteses, em ordem, não muda.
+- Set: chaves, sem repetidos, sem ordem garantida.
+- Precisa mudar os valores e manter a ordem? Use a lista.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

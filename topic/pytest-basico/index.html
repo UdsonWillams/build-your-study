@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Pytest básico
 
-O **pytest** é o framework de testes mais popular do Python. Ele descobre e
-roda seus testes sozinho.
+O **pytest** é uma ferramenta que procura os testes do seu projeto, roda todos e mostra quais passaram. É o **framework** de testes mais popular do Python, ou seja, uma base pronta para você escrever os seus.
 
-## Escrevendo um teste
+Com ele você não precisa chamar cada teste na mão. Basta seguir um padrão de nomes.
 
-O padrão é criar funções com nome começando em **`test_`**:
+Vamos em três partes: escrever um teste, rodar no terminal e as convenções de nomes.
+
+## 1. Escrever um teste
+
+Um teste é uma função com nome começando em **`test_`**. Dentro dela vão os `assert`, as afirmações sobre o resultado esperado.
+
+Aqui está a função e o teste dela:
 
 ```python
 def dobro(n):
@@ -99,33 +104,41 @@ def test_dobro():
     assert dobro(0) == 0
 ```
 
-O pytest procura funções `test_*` e roda cada uma. Se nenhum `assert` falhar,
-o teste **passa**.
+O pytest procura funções `test_*` (o `*` vale por "qualquer resto de nome") e roda cada uma. Se nenhum `assert` falhar, o teste **passa**.
 
-## Rodando
+## 2. Rodar os testes
+
+No terminal, basta o nome da ferramenta:
 
 ```bash
 pytest
 ```
 
-ou num arquivo específico:
+Para rodar só um arquivo, escreva o nome dele depois:
 
 ```bash
 pytest test_calculos.py
 ```
 
-Saída típica: pontos verdes `.` para cada teste que passou e `F` para os que
-falharam.
-
-## Convenções do pytest
-
-- Arquivos de teste costumam chamar `test_*.py`.
-- Funções de teste começam com `test_`.
-- Um teste passa se nenhuma asserção dentro dele falhar.
+Na saída típica aparecem pontos verdes `.` para cada teste que passou e `F` para os que falharam.
 
 > 💻 Aqui você escreve a função `test_*` como exercício de código. Para rodar
 > de verdade o pytest, instale (`pip install pytest` — Módulo 13) e rode
-> `pytest` no terminal.</script>
+> `pytest` no terminal.
+
+## 3. As convenções de nomes
+
+Convenção é um combinado, e é por ele que o pytest sabe o que rodar.
+
+- Arquivos de teste costumam se chamar `test_*.py`.
+- Funções de teste começam com `test_`.
+- Um teste passa se nenhuma asserção (cada `assert`) dentro dele falhar.
+
+## Para lembrar
+
+- Nomeie a função de teste com `test_`.
+- Rode com `pytest`.
+- `.` passou e `F` falhou.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

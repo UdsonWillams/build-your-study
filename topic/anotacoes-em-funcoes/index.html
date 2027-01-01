@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Anotações em funções
 
-Os parâmetros recebem anotação com `: tipo`, e o retorno com `-> tipo`:
+Anotar uma função é escrever nela que tipo de valor ela recebe e que tipo devolve. Os valores que entram são os **parâmetros**, e o que sai é o **retorno**.
+
+Essa primeira linha da função, com nome, parâmetros e retorno, se chama **assinatura**. Ela funciona como um contrato: quem chama sabe o que entra e o que sai sem ler o corpo.
+
+Vamos em duas partes: como escrever e ler a assinatura, e o que acontece quando o tipo não bate.
+
+## 1. Escrever e ler a assinatura
+
+Cada parâmetro recebe `: tipo`, e o retorno vem depois de `->`, antes dos dois-pontos finais.
+
+Duas funções anotadas:
 
 ```python
 def dobro(n: int) -> int:
@@ -93,35 +103,35 @@ def saudar(nome: str) -> str:
     return f"Olá, {nome}!"
 ```
 
-## Lendo a assinatura
+Com dois parâmetros, cada um tem a sua anotação:
 
 ```python
 def somar(a: int, b: int) -> int:
     return a + b
 ```
 
-- `a: int` — o parâmetro `a` deve ser um inteiro.
-- `b: int` — o parâmetro `b` deve ser um inteiro.
-- `-> int` — a função retorna um inteiro.
+- `a: int`: o parâmetro `a` deve ser um inteiro.
+- `b: int`: o parâmetro `b` deve ser um inteiro.
+- `-> int`: a função devolve um inteiro.
 
-## O que a ferramenta avisa
-
-Com um verificador (ex.: `mypy`) ou o editor aberto, chamar `somar("x", 2)`
-fica marcado como suspeito — o tipo do argumento não bate com a assinatura.
-O Python em si **roda normalmente**.
-
-## Sem anotação de retorno
-
-Uma função sem `-> tipo` tem retorno "não anotado"; para deixar explícito que
-retorna `None`, use `-> None`:
+Uma função sem `-> tipo` fica com o retorno "não anotado". Se ela não devolve nada de útil, deixe isso claro com `-> None`:
 
 ```python
 def logar(mensagem: str) -> None:
     print(mensagem)
 ```
 
-> 💡 Assinaturas anotadas funcionam como um **contrato** da função: quem chama
-> sabe o que entra e o que sai sem precisar ler o corpo.</script>
+## 2. Quando o tipo não bate
+
+Um verificador como `mypy`, ou o seu editor, marca como suspeita uma chamada como `somar("x", 2)`, porque o tipo do argumento não bate com a assinatura.
+
+> ⚠️ A anotação não barra a chamada: o Python **roda normalmente** e não confere os tipos. Um erro só aparece se a própria conta não funcionar, como ao somar texto com número em `somar("x", 2)`.
+
+## Para lembrar
+
+- `parametro: tipo` para o que entra.
+- `-> tipo` para o que sai, e `-> None` para nada.
+- Quem confere é a ferramenta, e não o Python.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

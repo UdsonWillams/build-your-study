@@ -83,29 +83,34 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Documentação automática e deploy
 
-## A documentação grátis
+A **documentação** de uma API é o manual que mostra o que dá para pedir a ela, e o FastAPI escreve esse manual sozinho. Já o **deploy** é colocar a API no ar, para outras pessoas usarem.
 
-O FastAPI **gera a documentação da sua API sozinho**, baseada nos schemas e
-nas rotas. Com o servidor rodando:
+Você escreve as rotas, e a página de documentação aparece pronta, a partir delas e dos schemas.
 
-- `http://127.0.0.1:8000/docs` — interface **Swagger UI**, onde você testa os
-  endpoints pelo navegador.
-- `http://127.0.0.1:8000/redoc` — outra visualização da documentação.
+Vamos em três partes: a documentação, o que muda para usuários reais e o ciclo completo.
 
-A base disso é o padrão **OpenAPI** (antigo Swagger): um JSON que descreve
-toda a API — rotas, métodos, parâmetros e schemas.
+## 1. A documentação grátis
 
-## Do desenvolvimento à produção
+Com o servidor rodando, há duas páginas prontas. Um **endpoint** é cada endereço que a API atende.
 
-Durante o desenvolvimento, o `uvicorn` com `--reload` é suficiente. Para
-**produção** (usuários reais), o recomendado é:
+- `http://127.0.0.1:8000/docs`: interface **Swagger UI**, onde você testa os endpoints pelo navegador.
+- `http://127.0.0.1:8000/redoc`: outra visualização da documentação.
 
-- rodar atrás de um servidor mais robusto (`uvicorn` com mais workers, ou
-  gunicorn + uvicorn);
-- **deploy** numa plataforma (Render, Railway, Fly.io...) — como você viu no
-  Módulo 17.
+A base disso é o padrão **OpenAPI** (antigo Swagger): um JSON que descreve toda a API, com rotas, métodos, parâmetros e schemas.
 
-## O ciclo completo
+> 💻 Rode sua API localmente e abra `/docs` — a documentação interativa
+> gerada automaticamente é uma das coisas mais legais do FastAPI.
+
+## 2. Do desenvolvimento à produção
+
+Enquanto você constrói (**desenvolvimento**), o `uvicorn` com `--reload` é suficiente. Para **produção**, com usuários reais, o recomendado é:
+
+- rodar atrás de um servidor mais robusto (`uvicorn` com mais **workers**, que são cópias atendendo ao mesmo tempo, ou gunicorn + uvicorn);
+- fazer o **deploy** numa plataforma (Render, Railway, Fly.io...), como você viu no Módulo 17.
+
+## 3. O ciclo completo
+
+Juntando tudo, o caminho vai da instalação à documentação no ar.
 
 ```bash
 pip install fastapi uvicorn
@@ -114,8 +119,10 @@ uvicorn main:app --reload     # desenvolvimento
 # deploy -> URL no ar -> /docs para a documentação
 ```
 
-> 💻 Rode sua API localmente e abra `/docs` — a documentação interativa
-> gerada automaticamente é uma das coisas mais legais do FastAPI.</script>
+## Para lembrar
+
+- `/docs` deixa testar a API no navegador.
+- `--reload` é para desenvolver, e não para produção.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

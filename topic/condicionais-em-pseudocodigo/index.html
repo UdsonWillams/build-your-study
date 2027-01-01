@@ -83,11 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Estruturas condicionais em pseudocódigo
 
-**Pseudocódigo** é escrever um algoritmo numa linguagem quase natural, sem se
-prender à sintaxe exata de Python (ou qualquer outra linguagem) — serve para
-planejar o raciocínio antes de codar.
+Uma **estrutura condicional** é a parte de um programa que escolhe o que fazer conforme uma condição, como "se chover, leve guarda-chuva". **Pseudocódigo** é um algoritmo escrito numa linguagem quase igual à que a gente fala.
 
-## SE / SENÃO
+Ele não segue as regras exatas de Python nem de outra linguagem, e serve para planejar o raciocínio antes de escrever o código.
+
+Vamos em duas partes: como escrever uma decisão e como seguir o pseudocódigo à mão.
+
+## 1. SE e SENÃO
+
+A decisão começa com `SE` e uma condição, que é uma pergunta com resposta verdadeiro ou falso. O que vem depois de `ENTÃO` acontece quando ela é verdadeira. O que vem depois de `SENÃO` acontece quando é falsa.
+
+Este exemplo decide o resultado de um aluno, e `>=` quer dizer "maior ou igual":
 
 ```
 SE nota >= 7 ENTÃO
@@ -96,10 +102,11 @@ SENÃO
     ESCREVER "Reprovado"
 ```
 
-## Fazendo um "dry run" (executar na cabeça, passo a passo)
+## 2. Executar na cabeça (dry run)
 
-Ler pseudocódigo e prever o que ele faz é um exercício essencial. Vamos
-praticar com este:
+Fazer um **dry run** é executar o pseudocódigo na cabeça, passo a passo, e prever o que ele faz. É um exercício essencial. A palavra `LER` indica que o programa recebe um valor.
+
+Vamos praticar com este:
 
 ```
 LER idade
@@ -109,13 +116,15 @@ SENÃO
     ESCREVER "Não pode dirigir"
 ```
 
-Se `idade` for `20`: a condição `20 >= 18` é verdadeira, então o programa
-escreve **"Pode dirigir"**. Se `idade` for `15`: a condição é falsa, então cai
-no `SENÃO` e escreve **"Não pode dirigir"**.
+Se `idade` for `20`, a condição `20 >= 18` é verdadeira, então o programa escreve **"Pode dirigir"**. Se `idade` for `15`, a condição é falsa, então cai no `SENÃO` e escreve **"Não pode dirigir"**.
 
-> 🎯 Treinar esse "dry run" — seguir o pseudocódigo linha por linha, à mão,
-> anotando o que cada variável vale — é uma das habilidades mais úteis que
-> existem para debugar código de verdade depois.</script>
+> 🎯 Treinar esse "dry run", seguindo o pseudocódigo linha por linha, à mão, e anotando o que cada variável vale, é uma das habilidades mais úteis para depois achar e corrigir erros em código de verdade (**debugar**).
+
+## Para lembrar
+
+- Pseudocódigo serve para planejar antes de programar.
+- Condição verdadeira segue o `ENTÃO`; falsa segue o `SENÃO`.
+- Dry run é seguir o código à mão, linha por linha.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># GROUP BY
 
-`GROUP BY` divide as linhas em **grupos** (um por valor distinto de uma coluna) e aplica a função agregada **dentro de cada grupo**:
+`GROUP BY` é a parte do comando que separa as linhas em **grupos** antes de fazer a conta. Em inglês quer dizer "agrupar por".
+
+É como separar os produtos em pilhas, uma para cada categoria, e depois contar cada pilha.
+
+A lição tem duas partes: como os grupos são formados e que colunas você pode pedir junto.
+
+## 1. Um grupo para cada valor
+
+Você escreve `GROUP BY` e o nome de uma coluna. Cada valor diferente dela vira um grupo, e a função agregada (como `COUNT`) trabalha **dentro de cada grupo**.
+
+Este comando conta os produtos de cada categoria:
 
 ```sql
 SELECT categoria, COUNT(*) AS total
@@ -95,9 +105,21 @@ FROM produtos
 GROUP BY categoria;
 ```
 
-Isso retorna uma linha **por categoria**, com a contagem de produtos daquela categoria — bem diferente de `COUNT(*)` sozinho, que dá só um número para a tabela inteira.
+O resultado tem uma linha **por categoria**. É bem diferente de `COUNT(*)` sozinho, que dá só um número para a tabela inteira.
 
-> ⚠️ Toda coluna no `SELECT` que não é uma função agregada precisa aparecer no `GROUP BY`.</script>
+## 2. Que colunas pedir
+
+Cada linha do resultado representa um grupo inteiro. Por isso, uma coluna comum só faz sentido no `SELECT` se ela também estiver no `GROUP BY`. No comando acima, é o caso de `categoria`.
+
+Já o nome do produto não serviria: há vários nomes dentro de um mesmo grupo.
+
+> ⚠️ Toda coluna no `SELECT` que não é uma função agregada precisa aparecer no `GROUP BY`.
+
+## Para lembrar
+
+- `GROUP BY` cria um grupo para cada valor da coluna.
+- A conta é feita dentro de cada grupo.
+- Coluna sem função agregada no `SELECT` também vai no `GROUP BY`.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

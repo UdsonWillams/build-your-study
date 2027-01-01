@@ -83,9 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Memoização
 
-**Memoização** é uma técnica de otimização: guardamos ("cacheamos") o resultado de chamadas já calculadas, para não repetir o mesmo cálculo.
+**Memoização** é guardar o resultado de uma conta já feita para não precisar fazê-la de novo. É uma técnica de **otimização**, ou seja, de deixar o programa mais rápido.
 
-Lembra do Fibonacci recursivo lento (módulo de Recursão)? Com memoização, ele fica muito mais rápido:
+É como anotar num papel que 37 vezes 48 dá 1776, em vez de refazer a multiplicação toda vez. Essa anotação guardada costuma se chamar *cache*.
+
+A lição tem duas partes: o código com memória e o ganho que ele traz.
+
+## 1. Fibonacci que lembra
+
+Lembra do Fibonacci recursivo lento, do módulo de Recursão? Ele calculava os mesmos números muitas vezes. Aqui um dicionário chamado `cache` guarda cada resultado. Antes de calcular, a função olha se `n` já está lá.
 
 ```python
 def fib_memo(n, cache=None):
@@ -100,7 +106,15 @@ def fib_memo(n, cache=None):
     return resultado
 ```
 
-Isso transforma a complexidade de **O(2ⁿ)** (exponencial, péssima) para **O(n)** — uma melhoria enorme.</script>
+## 2. O ganho
+
+Na notação Big-O, o custo cai de **O(2ⁿ)** para **O(n)**. O primeiro é **exponencial**: cresce tão depressa que fica péssimo com números um pouco maiores. O segundo cresce no mesmo ritmo de `n`. É uma melhoria enorme.
+
+## Para lembrar
+
+- Memoização guarda resultados já calculados.
+- Antes de calcular, consulte o `cache`.
+- No Fibonacci, vai de O(2ⁿ) para O(n).</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

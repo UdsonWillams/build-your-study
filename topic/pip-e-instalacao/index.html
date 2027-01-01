@@ -83,10 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O pip e a instalação de pacotes
 
-O **pip** é o gerenciador de pacotes do Python. Ele baixa bibliotecas do
-**PyPI** e as instala na sua máquina.
+O **pip** é o programa que baixa e instala bibliotecas do Python na sua máquina. Um **pacote** é uma biblioteca preparada para ser instalada, e por isso o pip é chamado de gerenciador de pacotes.
 
-## Comandos essenciais
+Ele funciona parecido com a loja de aplicativos do celular: você pede pelo nome, e ele busca e instala.
+
+Vamos em três partes: os comandos principais, o caminho até usar a biblioteca e de onde ela vem.
+
+## 1. Os comandos do pip
+
+Os comandos do pip são digitados no **terminal**, a janela onde você escreve ordens para o computador, e não dentro do código Python.
+
+Os essenciais são estes:
 
 ```bash
 pip install requests       # instala a biblioteca requests
@@ -95,25 +102,33 @@ pip list                   # lista o que está instalado
 pip uninstall requests     # desinstala
 ```
 
-## O fluxo típico
+## 2. Do terminal ao código
+
+Primeiro você instala, uma vez, no terminal:
 
 ```bash
 pip install requests
 ```
 
+Depois importa no seu programa:
+
 ```python
 import requests   # agora funciona!
 ```
 
-## De onde vêm os pacotes
+## 3. De onde vêm os pacotes
 
-O PyPI (*Python Package Index*) é o repositório público onde a comunidade
-publica milhões de pacotes. Quando você roda `pip install`, o pip procura lá,
-baixa e instala — inclusive as dependências do pacote.
+O **PyPI** (*Python Package Index*) é o depósito público onde a comunidade publica centenas de milhares de pacotes. Quando você roda `pip install`, o pip procura lá, baixa e instala. Ele instala junto as **dependências**, isto é, os outros pacotes de que aquele precisa.
 
 > 💻 No seu terminal, rode `pip --version` para confirmar que o pip está
 > instalado (Módulo 8). Depois, num diretório de teste, rode
-> `pip install requests` e tente `import requests` no REPL (`python`).</script>
+> `pip install requests` e tente `import requests` no REPL (`python`).
+
+## Para lembrar
+
+- `pip install nome` instala, no terminal.
+- `pip list` mostra o que já está instalado.
+- O pip busca no PyPI e traz as dependências.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

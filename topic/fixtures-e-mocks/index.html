@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Fixtures e mocks
 
-Em projetos de verdade, testes precisam de **preparação** e **isolamento**.
+Uma **fixture** é uma preparação que os testes usam antes de começar, como criar um objeto pronto. Um **mock** é um objeto falso, que imita um de verdade, como um dublê num filme.
 
-## Fixture: a preparação
+Em projetos de verdade, os testes precisam dessas duas coisas: **preparação** e **isolamento**, isto é, não depender do mundo lá fora.
 
-Uma **fixture** é um código de preparação (setup) compartilhado entre testes —
-criar um objeto, conectar num banco de teste, carregar dados:
+Vamos em três partes: a fixture, o mock e os motivos para usar mocks.
+
+## 1. Fixture: a preparação
+
+Quando vários testes precisam do mesmo ponto de partida, você escreve a preparação (em inglês, *setup*) uma vez: criar um objeto, conectar num banco de dados de teste ou carregar dados. Marque a função com `@pytest.fixture`.
+
+Neste exemplo, `Cliente` é uma classe que o seu projeto já teria:
 
 ```python
 import pytest
@@ -99,17 +104,18 @@ def cliente():
     return Cliente(nome="Ana")
 ```
 
-Os testes recebem a fixture como parâmetro:
+Para usar, o teste coloca o nome da fixture como parâmetro, e o pytest entrega o objeto:
 
 ```python
 def test_cliente_ativa(cliente):
     assert cliente.ativo == True
 ```
 
-## Mock: o objeto falso
+## 2. Mock: o objeto falso
 
-Um **mock** é um **objeto falso** que imita um objeto real, para o teste não
-depender de coisas externas (API, rede, relógio, arquivo):
+O mock substitui algo externo, como uma API, a rede, o relógio ou um arquivo. O `monkeypatch` é uma fixture que já vem no pytest e troca uma parte de um objeto só durante o teste.
+
+Aqui o envio real de e-mail dá lugar a uma função falsa:
 
 ```python
 def test_envia_email(cliente, monkeypatch):
@@ -118,14 +124,20 @@ def test_envia_email(cliente, monkeypatch):
     assert cliente.enviar_email() == "enviado"
 ```
 
-## Por que mockar?
+## 3. Por que usar mocks
+
+Depender de coisas externas deixa o teste lento e instável. Com um mock você ganha:
 
 - **Velocidade**: não espera rede nem disco.
-- **Determinismo**: o teste não depende de o serviço estar no ar.
-- **Isolamento**: se o teste falha, o problema é do seu código, não do externo.
+- **Determinismo** (mesmo resultado toda vez): o teste não depende de o serviço estar no ar.
+- **Isolamento**: se o teste falha, o problema tende a estar no seu código, e não no serviço externo.
 
-> 💡 Fixtures = preparação; mocks = falsificação de dependências. Ambos são
-> ferramentas do pytest para testes limpos e confiáveis.</script>
+> 💡 Fixtures são a preparação, e mocks são a falsificação de **dependências**, as coisas de que o seu código depende. Os dois ajudam a ter testes limpos e confiáveis.
+
+## Para lembrar
+
+- Fixture prepara, e o teste a recebe como parâmetro.
+- Mock finge ser o objeto real.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

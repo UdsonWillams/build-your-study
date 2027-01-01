@@ -83,11 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Decorators
 
-Um **decorator** é uma função que **recebe uma função** e **devolve uma versão
-modificada** dela — um jeito elegante de adicionar comportamento sem mexer no
-código original.
+Um **decorator** é uma função que recebe outra função e devolve uma versão modificada dela. É um jeito de acrescentar um comportamento sem mexer no código original.
 
-## Decorator na mão
+Pense em uma capa de celular: o aparelho continua o mesmo, mas ganha uma proteção em volta.
+
+Vamos em três partes: como escrever um decorator, como aplicar com `@` e para que ele serve.
+
+## 1. Escrever um decorator
+
+Dentro do decorator você cria uma segunda função, que chama a original e faz algo a mais. No fim, o decorator devolve essa função nova.
+
+Este dobra o que a função original devolver:
 
 ```python
 def dobrar_retorno(funcao):
@@ -96,7 +102,13 @@ def dobrar_retorno(funcao):
     return interna
 ```
 
-## Aplicando com @
+> 💡 `*args` e `**kwargs` na função interna aceitam quaisquer argumentos. Assim o decorator funciona com qualquer função. Você viu os dois no Módulo 6.
+
+## 2. Aplicar com @
+
+Para usar, escreva `@` e o nome do decorator na linha acima do `def`.
+
+A função `get_cinco` devolve 5, mas decorada devolve 10:
 
 ```python
 @dobrar_retorno
@@ -106,22 +118,25 @@ def get_cinco():
 get_cinco()   # 10
 ```
 
-`@dobrar_retorno` é açúcar sintático para `get_cinco = dobrar_retorno(get_cinco)`.
-
-## O que está acontecendo?
+`@dobrar_retorno` é um atalho (**açúcar sintático**) para `get_cinco = dobrar_retorno(get_cinco)`. Por dentro, acontece assim:
 
 1. `get_cinco` é passada para `dobrar_retorno`.
-2. `dobrar_retorno` devolve a função `interna` (que envolve a original).
+2. `dobrar_retorno` devolve a função `interna`, que envolve a original.
 3. Chamar `get_cinco()` agora chama `interna`, que chama a original e dobra.
 
-## Casos de uso comuns
+## 3. Para que serve
 
-- Logar chamadas de função.
-- Medir tempo de execução.
-- Exigir autenticação (em web).
+Decorators são úteis quando várias funções precisam do mesmo extra. Os usos mais comuns são:
 
-> 💡 `*args` e `**kwargs` na função interna garantem que o decorator funcione
-> com qualquer assinatura — você viu esses dois no Módulo 6.</script>
+- Registrar (logar) as chamadas de função.
+- Medir o tempo de execução.
+- Exigir que a pessoa esteja autenticada, isto é, identificada com login (na web).
+
+## Para lembrar
+
+- Decorator recebe uma função e devolve outra.
+- `@nome` fica na linha acima do `def`.
+- Equivale a `f = nome(f)`.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># LIKE, IN e IS NULL
 
-## LIKE — busca por padrão de texto
+`LIKE`, `IN` e `IS NULL` são três jeitos de filtrar linhas que os sinais como `=` e `>` não resolvem bem. `LIKE` ("parecido com") procura um formato de texto, `IN` ("dentro de") olha uma lista e `IS NULL` ("é nulo") acha o que ficou sem valor.
+
+Todos entram no `WHERE`, a parte do comando que escolhe as linhas.
+
+A lição segue essa ordem, em três partes.
+
+## 1. LIKE procura um pedaço de texto
+
+Com `LIKE` você não precisa saber o texto inteiro. O sinal `%` substitui **qualquer sequência** de caracteres (letras, números, espaços), inclusive nenhum. O lugar do `%` diz onde o resto do texto pode estar.
+
+Os três comandos procuram nomes que começam com C, terminam com s ou têm "aden" no meio:
 
 ```sql
 SELECT * FROM produtos WHERE nome LIKE 'C%';    -- começa com C
@@ -95,23 +105,35 @@ SELECT * FROM produtos WHERE nome LIKE '%s';    -- termina com s
 SELECT * FROM produtos WHERE nome LIKE '%aden%'; -- contém "aden" em qualquer posição
 ```
 
-`%` substitui **qualquer sequência** de caracteres (inclusive vazia).
+## 2. IN: está dentro de uma lista
 
-## IN — está dentro de uma lista
+O `IN` recebe uma lista de valores entre parênteses. A linha passa se o valor da coluna for um deles.
+
+Este comando traz os produtos de duas categorias:
 
 ```sql
 SELECT * FROM produtos WHERE categoria IN ('Papelaria', 'Acessórios');
 ```
 
-Equivale a `categoria = 'Papelaria' OR categoria = 'Acessórios'`, só que mais curto.
+Ele equivale a `categoria = 'Papelaria' OR categoria = 'Acessórios'`, só que mais curto.
 
-## IS NULL — verificando valores ausentes
+## 3. IS NULL: valores que faltam
 
-Em SQL, um valor ausente/desconhecido é `NULL` — e **não dá pra comparar com `=`**. Usamos `IS NULL` / `IS NOT NULL`:
+Em SQL, um valor ausente ou desconhecido se chama `NULL`. Não é zero nem texto vazio: é a falta de informação. Para procurá-lo, use `IS NULL`. Para o contrário, o que está preenchido, use `IS NOT NULL`.
+
+Assim você pede os produtos sem categoria:
 
 ```sql
 SELECT * FROM produtos WHERE categoria IS NULL;
-```</script>
+```
+
+> ⚠️ **Não dá para comparar com `=`**. Para valor ausente, escreva `IS NULL`.
+
+## Para lembrar
+
+- `%` no `LIKE` vale por qualquer sequência, até nenhuma.
+- `IN` confere se o valor está numa lista.
+- Valor ausente se procura com `IS NULL`, nunca com `=`.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

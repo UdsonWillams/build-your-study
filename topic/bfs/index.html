@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Busca em Largura (BFS)
 
-A **BFS** (*Breadth-First Search*) explora o grafo "em camadas", visitando primeiro todos os vizinhos diretos, depois os vizinhos dos vizinhos, e assim por diante — usando uma **fila**.
+A **busca em largura** é um jeito de visitar um grafo (pontos ligados por linhas) começando pelos pontos mais próximos. **BFS** é a sigla em inglês, de *Breadth-First Search*.
+
+É como uma notícia que chega primeiro aos seus amigos, depois aos amigos deles.
+
+São duas partes: a ideia das camadas, com o código, e para que a busca serve.
+
+## 1. Camadas e fila
+
+A busca explora o grafo "em camadas": primeiro todos os vizinhos diretos, depois os vizinhos dos vizinhos, e assim por diante. Para manter essa ordem, usa uma **fila**, em que o primeiro a entrar é o primeiro a sair. A lista `visitados` evita passar duas vezes pelo mesmo ponto.
+
+O código parte do ponto `inicio` e devolve a ordem das visitas:
 
 ```python
 from collections import deque
@@ -100,7 +110,15 @@ def bfs(grafo, inicio):
     return visitados
 ```
 
-BFS é ótima para encontrar o **caminho mais curto** em grafos sem peso nas arestas.</script>
+## 2. Para que serve
+
+A BFS é ótima para encontrar o **caminho mais curto** em grafos sem peso nas arestas. "Sem peso" quer dizer que nenhuma ligação custa mais que outra, então o caminho mais curto é o que usa menos ligações.
+
+## Para lembrar
+
+- Visita primeiro os mais próximos.
+- Usa uma fila.
+- Acha o caminho mais curto em grafo sem peso.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

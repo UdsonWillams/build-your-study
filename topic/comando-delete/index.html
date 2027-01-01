@@ -87,11 +87,33 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Removendo dados com DELETE
 
+`DELETE` é o comando que apaga linhas de uma tabela. Em inglês quer dizer "excluir".
+
+É como tirar uma ficha do arquivo e jogar fora: o arquivo continua, mas aquela ficha não está mais nele.
+
+A lição tem duas partes: apagar a linha certa e a diferença entre esvaziar a tabela e acabar com ela.
+
+## 1. Apagar a linha certa
+
+Você escreve `DELETE FROM` ("excluir de"), o nome da tabela e um `WHERE` que escolhe o que sai.
+
+Este comando apaga o produto Caneta:
+
 ```sql
 DELETE FROM produtos WHERE nome = 'Caneta';
 ```
 
-> ⚠️ Assim como o `UPDATE`, um `DELETE` **sem WHERE** apaga **todas as linhas** da tabela (a tabela continua existindo, só fica vazia). Para apagar a tabela inteira, o comando é outro: `DROP TABLE`.</script>
+## 2. Esvaziar ou eliminar a tabela
+
+O `DELETE` mexe nas linhas. A tabela, com suas colunas, continua existindo. Para apagar a tabela inteira, o comando é outro: `DROP TABLE`.
+
+> ⚠️ Assim como o `UPDATE`, um `DELETE` **sem WHERE** apaga **todas as linhas** da tabela. Ela continua existindo, só fica vazia.
+
+## Para lembrar
+
+- `DELETE FROM` apaga linhas.
+- Sem `WHERE`, apaga todas.
+- `DROP TABLE` elimina a própria tabela.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

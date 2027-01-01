@@ -83,11 +83,18 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Recursão vs Iteração
 
-Qualquer problema recursivo também pode ser resolvido com um loop (iteração) — a escolha é sobre clareza vs desempenho.
+**Iteração** é repetir um trecho de código com um laço (*loop*), e **recursão** é a função chamar a si mesma. Os dois são jeitos de fazer algo várias vezes.
 
-## Fibonacci: duas formas
+Em geral, o que se resolve com um também dá para resolver com o outro. A escolha pesa a clareza contra a velocidade.
 
-**Recursiva** (elegante, mas lenta para `n` grande — refaz cálculos repetidos):
+Vamos em duas partes: a mesma tarefa feita das duas formas e quando preferir cada uma.
+
+## 1. Fibonacci de duas formas
+
+Na sequência de **Fibonacci**, que começa em 0 e 1, cada número é a soma dos dois anteriores: 0, 1, 1, 2, 3, 5, 8. A função `fib(n)` devolve o número da posição `n`, contando do 0.
+
+A forma **recursiva** é curta e elegante, mas lenta para `n` grande, porque refaz os mesmos cálculos muitas vezes:
+
 ```python
 def fib(n):
     if n <= 1:
@@ -95,7 +102,8 @@ def fib(n):
     return fib(n - 1) + fib(n - 2)
 ```
 
-**Iterativa** (mais rápida, usa menos memória):
+A forma **iterativa** é mais rápida e usa menos memória. Ela guarda só os dois últimos números, `a` e `b`, e avança um passo a cada volta:
+
 ```python
 def fib(n):
     a, b = 0, 1
@@ -104,7 +112,19 @@ def fib(n):
     return a
 ```
 
-> 🎯 Recursão tende a ser mais legível para problemas naturalmente "divididos em partes menores" (árvores, por exemplo, que veremos mais adiante). Iteração tende a ser mais eficiente em Python, que não otimiza recursão de cauda.</script>
+Nas duas, `fib(6)` dá `8`. O `_` é um nome usado quando o valor da volta não interessa.
+
+## 2. Qual escolher
+
+A recursão tende a ser mais fácil de ler em problemas que se dividem naturalmente em partes menores, como as árvores, que você verá mais adiante. A iteração tende a ser mais eficiente em Python.
+
+Um motivo é que o Python não otimiza a **recursão de cauda**, aquela em que a chamada a si mesma é a última coisa que a função faz. Cada chamada continua ocupando memória.
+
+## Para lembrar
+
+- Iteração usa laço, recursão usa a própria função.
+- Fibonacci recursivo repete cálculos.
+- Em Python, o laço costuma ser mais eficiente.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

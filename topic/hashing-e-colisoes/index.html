@@ -83,17 +83,35 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Hashing e colisões
 
-Uma **tabela hash** guarda pares chave→valor (é assim que o `dict` do Python funciona por baixo dos panos!). Uma **função hash** transforma a chave num número (índice) de forma rápida.
+**Hashing** é transformar uma informação, como um nome, num número que diz onde guardá-la. A estrutura que usa isso é a **tabela hash**, e uma **colisão** é quando duas informações caem no mesmo lugar.
+
+É como um arquivo de gavetas em que o nome da pessoa indica a gaveta, e às vezes duas pessoas vão para a mesma.
+
+São duas partes: como a tabela funciona e o que fazer nas colisões.
+
+## 1. Chave, valor e função hash
+
+A tabela hash guarda pares de **chave** e **valor**, como nome e telefone. É assim que o `dict` (dicionário) do Python funciona por baixo dos panos. Uma **função hash** transforma a chave num número de forma rápida, e dele sai o **índice**, a posição na tabela.
+
+Em Python, a função `hash` mostra esse número:
 
 ```python
 hash("banana")   # um número grande (varia a cada execução do Python)
 ```
 
-## Colisões
+> 💡 Por isso o dicionário do Python é tão rápido para buscar (O(1) em média, ou seja, sem crescer com o tamanho): ele vai direto à posição, em vez de percorrer item por item como numa lista.
 
-Duas chaves diferentes podem gerar o mesmo índice — isso é uma **colisão**. Uma forma comum de resolver é **encadeamento** (chaining): cada posição da tabela guarda uma lista de pares que colidiram naquele índice.
+## 2. Colisões
 
-> 💡 Por isso o dicionário do Python é tão rápido para buscar (O(1) em média): ele usa hashing por trás, em vez de percorrer item por item como uma lista.</script>
+Duas chaves diferentes podem gerar o mesmo índice. Uma forma comum de resolver é o **encadeamento** (em inglês, *chaining*): cada posição da tabela guarda uma lista com os pares que colidiram ali.
+
+Na busca, o programa vai à posição e confere as chaves dessa pequena lista.
+
+## Para lembrar
+
+- A função hash leva a chave a uma posição.
+- Colisão: duas chaves na mesma posição.
+- Encadeamento guarda uma lista em cada posição.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

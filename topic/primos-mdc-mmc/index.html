@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Números primos e MDC
 
-## É primo?
+Um número **primo** é um número maior que 1 que só se divide, sem sobrar resto, por 1 e por ele mesmo. **MDC** quer dizer máximo divisor comum: o maior número que divide dois outros sem deixar resto.
 
-Um número é **primo** se só é divisível por 1 e por ele mesmo (e é maior que 1).
+Por exemplo, 7 é primo, e o MDC de 12 e 18 é 6.
+
+São duas partes: como testar se um número é primo e como achar o MDC.
+
+## 1. É primo?
+
+A ideia é tentar dividir o número por todos os que ficam entre 2 e ele. Se algum der resto zero, não é primo. O operador `%` dá o resto da divisão.
+
+A função abaixo responde `True` (verdadeiro) ou `False` (falso):
 
 ```python
 def eh_primo(n):
@@ -97,7 +105,13 @@ def eh_primo(n):
     return True
 ```
 
-## MDC (Máximo Divisor Comum) — Algoritmo de Euclides
+Assim, `eh_primo(7)` dá `True` e `eh_primo(8)` dá `False`.
+
+## 2. MDC com o algoritmo de Euclides
+
+O **algoritmo de Euclides** é um passo a passo antigo e rápido para o MDC. A cada passo, trocamos o par `(a, b)` por `(b, a % b)`, até `b` chegar a zero. O `a` que sobra é o MDC.
+
+Em Python, `while` repete enquanto a condição for verdadeira, e `!=` quer dizer "diferente de":
 
 ```python
 def mdc(a, b):
@@ -106,7 +120,13 @@ def mdc(a, b):
     return a
 ```
 
-A cada passo, trocamos `(a, b)` por `(b, a % b)`, até `b` chegar a zero — o `a` que sobra é o MDC.</script>
+Com `mdc(12, 18)`, o resultado é `6`.
+
+## Para lembrar
+
+- Primo é maior que 1 e só divide por 1 e por ele mesmo.
+- `%` dá o resto da divisão.
+- Euclides repete a troca até o resto ser zero.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

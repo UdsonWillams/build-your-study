@@ -83,52 +83,62 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Comandos básicos do Git
 
-O ciclo diário do Git gira em torno de 4 comandos:
+Um **comando do Git** é uma ordem que você digita no terminal para o Git agir sobre o seu projeto. Todos começam com a palavra `git`.
 
-## 1. git init — inicia um repositório
+No dia a dia, você muda o código e depois pede ao Git para guardar uma nova versão dele, o **commit**.
+
+Vamos em três partes: começar um repositório, ver o que acontece e salvar uma versão.
+
+## 1. git init: começar
+
+`git init` transforma a pasta atual em um repositório, a pasta que o Git acompanha. Você faz isso uma vez por projeto.
 
 ```bash
 git init
 ```
 
-Cria a estrutura interna do Git na pasta atual (uma pasta oculta `.git`).
+Ele cria a estrutura interna do Git em uma pasta oculta chamada `.git`.
 
-## 2. git status — mostra o estado
+## 2. git status e git log: olhar
+
+Dois comandos só mostram informações. O `git status` mostra o estado de agora: quais arquivos mudaram e quais estão prontos para o commit.
 
 ```bash
 git status
 ```
 
-Mostra quais arquivos mudaram, quais estão prontos para o commit etc.
+O `git log` mostra o histórico de commits:
 
-## 3. git add — prepara arquivos (stage)
+```bash
+git log
+```
+
+## 3. git add e git commit: salvar
+
+Salvar tem duas etapas. Primeiro você **prepara** os arquivos com `git add`, escolhendo o que vai entrar no próximo commit. Essa área de espera se chama **stage**.
+
+Você pode preparar um arquivo ou a pasta toda (o ponto quer dizer "aqui"):
 
 ```bash
 git add arquivo.py     # um arquivo
 git add .              # tudo na pasta atual
 ```
 
-"Preparar" (stage) escolhe o que vai entrar no próximo commit.
-
-## 4. git commit — registra a versão
+Depois, `git commit` guarda o retrato (snapshot) com uma **mensagem** que descreve a mudança. A mensagem vem depois de `-m`:
 
 ```bash
 git commit -m "adiciona cálculo de média"
 ```
 
-Guarda o snapshot com uma **mensagem** descrevendo a mudança.
-
-## Bônus: git log
-
-```bash
-git log
-```
-
-Mostra o histórico de commits.
-
 > 💻 O ciclo do dia a dia: mude o código, `git status` para ver, `git add`,
 > `git commit -m "mensagem"`. Rode isso num projeto de teste no seu terminal —
-> são os 4 comandos que você usará o tempo todo.</script>
+> são os 4 comandos que você usará o tempo todo.
+
+## Para lembrar
+
+- `git init` uma vez por projeto.
+- `git add` prepara e `git commit` registra.
+- `git status` mostra o agora, e `git log`, o passado.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

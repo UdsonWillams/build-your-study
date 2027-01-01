@@ -83,11 +83,25 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Percursos em árvore
 
-Existem três formas clássicas de percorrer uma árvore binária:
+Um **percurso** é a ordem em que você visita todos os nós de uma árvore, ou seja, de cada item dela. Numa árvore binária há três formas clássicas, que mudam o momento em que a **raiz** (o nó de cima) é visitada.
+
+Os lados esquerdo e direito são árvores menores, e vale a mesma ordem dentro deles.
+
+A lição tem duas partes: as três ordens e o código de uma delas.
+
+## 1. As três ordens
+
+O nome diz quando a raiz entra: antes, no meio ou depois dos dois lados. A esquerda vem sempre antes da direita nas três.
 
 - **Pré-ordem**: raiz, esquerda, direita
-- **Em ordem**: esquerda, raiz, direita (numa BST, isso visita os valores em ordem crescente!)
+- **Em ordem**: esquerda, raiz, direita
 - **Pós-ordem**: esquerda, direita, raiz
+
+> 🎯 Numa árvore binária de busca (BST), em que os menores ficam à esquerda, o percurso em ordem visita os valores em ordem crescente.
+
+## 2. Em ordem no código
+
+A função chama a si mesma (recursão) para o lado esquerdo, guarda o valor da raiz e depois faz o lado direito. O `append` acrescenta o valor à lista `resultado`.
 
 ```python
 def em_ordem(raiz, resultado):
@@ -96,7 +110,13 @@ def em_ordem(raiz, resultado):
         resultado.append(raiz.valor)
         em_ordem(raiz.direita, resultado)
     return resultado
-```</script>
+```
+
+## Para lembrar
+
+- Pré: a raiz vem primeiro.
+- Em ordem: a raiz vem no meio.
+- Pós: a raiz vem por último.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

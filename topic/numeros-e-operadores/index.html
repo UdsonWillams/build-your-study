@@ -83,7 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Números e operadores
 
-Python é uma ótima calculadora. Operadores aritméticos:
+Um **operador** é um sinal que manda fazer uma conta com números, como o `+` da soma. Python é uma ótima calculadora.
+
+Alguns sinais são os da escola, e outros mudam: a multiplicação, por exemplo, é escrita com `*`.
+
+Vamos em duas partes: os sinais e a ordem das contas, e depois o resto da divisão.
+
+## 1. Os operadores aritméticos
+
+Os operadores de conta se chamam **aritméticos**. A divisão inteira (`//`) dá só a parte inteira do resultado, e a potência (`**`) multiplica um número por ele mesmo várias vezes. Nos números do Python, o ponto faz o papel da vírgula.
 
 | Operador | Operação | Exemplo | Resultado |
 |---|---|---|---|
@@ -95,6 +103,8 @@ Python é uma ótima calculadora. Operadores aritméticos:
 | `%` | resto da divisão | `10 % 3` | `1` |
 | `**` | potência | `2 ** 3` | `8` |
 
+O resultado de uma conta pode ser guardado numa variável. O texto depois de `#` é só um comentário para quem lê:
+
 ```python
 total = 10 + 5 * 2   # 20 (multiplicação primeiro!)
 media = (8 + 6) / 2  # 7.0
@@ -102,14 +112,22 @@ media = (8 + 6) / 2  # 7.0
 
 > 💡 Assim como na matemática, `*` e `/` vêm antes de `+` e `-`. Use parênteses para mudar a ordem.
 
-## O resto (`%`) é muito útil
+## 2. O resto (`%`) é muito útil
 
-Serve para saber, por exemplo, se um número é par:
+O resto é o que sobra de uma divisão que não é exata. Ele serve, por exemplo, para saber se um número é par: dividido por 2, o número par não deixa sobra.
+
+Compare o 8 com o 7:
 
 ```python
 8 % 2   # 0  -> par
 7 % 2   # 1  -> ímpar
-```</script>
+```
+
+## Para lembrar
+
+- `*` multiplica e `**` calcula potência.
+- `//` dá a parte inteira e `%` dá o resto.
+- Multiplicação e divisão vêm antes de soma e subtração.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

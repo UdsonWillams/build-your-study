@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># CASE WHEN
 
-`CASE WHEN` é o "if/elif/else" do SQL — cria uma coluna com valores diferentes dependendo de uma condição:
+`CASE WHEN` é o jeito de o SQL tomar decisões: "quando for assim, escreva isto; senão, escreva aquilo". `CASE` quer dizer "caso" e `WHEN` quer dizer "quando".
+
+Com ele, o resultado ganha uma coluna cujo valor depende de uma condição. Em linguagens como Python, esse papel é do `if/elif/else`.
+
+A lição tem duas partes: uma decisão com duas saídas e uma com várias.
+
+## 1. Duas saídas
+
+Depois de `WHEN` vem a condição, depois de `THEN` ("então") o que mostrar. `ELSE` ("senão") vale para o resto, e `END` fecha o bloco. Com `AS` você dá nome à coluna nova.
+
+Aqui cada produto é marcado como caro ou barato:
 
 ```sql
 SELECT nome,
@@ -98,7 +108,11 @@ SELECT nome,
 FROM produtos;
 ```
 
-Dá para encadear vários `WHEN`:
+## 2. Várias saídas
+
+Dá para encadear vários `WHEN`. O SQL testa de cima para baixo e usa o **primeiro** que for verdadeiro.
+
+O trecho abaixo, que vai dentro de um `SELECT`, separa três faixas de preço:
 
 ```sql
 CASE
@@ -108,7 +122,13 @@ CASE
 END
 ```
 
-O SQL testa de cima para baixo e usa o **primeiro** `WHEN` que for verdadeiro.</script>
+Um produto de 850 entra em `'premium'`, mesmo sendo também maior que 50, porque o primeiro teste já deu verdadeiro.
+
+## Para lembrar
+
+- `WHEN` testa, `THEN` responde, `ELSE` cobre o resto.
+- `END` fecha o `CASE`.
+- Vale o primeiro `WHEN` verdadeiro.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

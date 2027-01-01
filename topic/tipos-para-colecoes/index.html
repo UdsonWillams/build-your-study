@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Tipos para coleções
 
-Coleções também podem ser anotadas com o tipo dos elementos dentro de
-colchetes (Python 3.9+):
+Anotar uma **coleção** é dizer que tipo de coisa ela guarda dentro, e não só que ela é uma lista ou um dicionário. Coleção é um valor que reúne vários, como lista, dicionário, tupla e set.
+
+O tipo dos itens vai entre colchetes, como uma etiqueta na caixa: "aqui dentro só textos". Isso funciona no Python 3.9 ou mais novo.
+
+Vamos em duas partes: as anotações de cada coleção e os valores que podem faltar.
+
+## 1. O tipo dos itens entre colchetes
+
+Escreva o nome da coleção e, entre colchetes, o tipo do que vai dentro. No `dict` são dois tipos: primeiro o da **chave**, depois o do **valor**. No `tuple`, cada posição pode ter o seu tipo.
+
+Um exemplo de cada coleção:
 
 ```python
 nomes: list[str] = ["Ana", "Bia"]
@@ -93,27 +102,31 @@ notas: tuple[float, float] = (7.5, 8.0)
 cores: set[str] = {"azul", "verde"}
 ```
 
-## O que cada anotação significa
+A tabela mostra como ler cada anotação:
 
 | Anotação | Significado |
 |---|---|
-| `list[str]` | lista de strings |
+| `list[str]` | lista de strings (textos) |
 | `dict[str, int]` | dicionário com chave `str` e valor `int` |
 | `tuple[int, int]` | tupla com 2 inteiros |
 | `set[str]` | conjunto de strings |
 
-## Valores opcionais
+## 2. Valores opcionais
 
-Um valor que pode ser `None` é anotado com `str | None` (Python 3.10+) ou
-`Optional[str]`:
+Às vezes um valor pode ser um texto ou `None`, que significa "nada". Anote com `str | None` (Python 3.10 ou mais novo) ou com `Optional[str]`, que se importa do módulo `typing`. A barra `|` se lê "ou".
+
+Esta função recebe um nome e pode devolver um texto ou nada:
 
 ```python
 def achar(nome: str) -> str | None:
     ...
 ```
 
-> 💡 A ordem importa no `dict`: primeiro o tipo da **chave**, depois o do
-> **valor**. No `tuple`, cada posição pode ter seu tipo.</script>
+## Para lembrar
+
+- `list[str]`: o tipo do item vai entre colchetes.
+- `dict[chave, valor]`: a ordem importa.
+- `str | None`: texto ou nada.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

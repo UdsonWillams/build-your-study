@@ -83,19 +83,25 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># TDD: Test-Driven Development
 
-O **TDD** (*Test-Driven Development*) inverte a ordem: você escreve o **teste
-primeiro**, vê ele falhar, e só então escreve o código para fazê-lo passar.
+**TDD** é um jeito de programar em que você escreve o teste antes do código que ele vai conferir. A sigla vem de *Test-Driven Development*, "desenvolvimento dirigido por testes".
 
-## O ciclo Red-Green-Refactor
+A ordem fica invertida: primeiro você diz o que quer, vê o teste falhar e só então escreve o código para fazê-lo passar.
 
-1. **Red**: escreva um teste para a próxima funcionalidade e rode — ele
-   **falha** (ainda não existe código).
+Vamos em três partes: o ciclo de três fases, um ciclo feito com código e as vantagens.
+
+## 1. O ciclo Red-Green-Refactor
+
+Os nomes vêm das cores que as ferramentas costumam mostrar: *red* (vermelho) para falha e *green* (verde) para sucesso. *Refactor* é arrumar o código sem mudar o que ele faz.
+
+1. **Red**: escreva um teste para a próxima funcionalidade e rode. Ele **falha**, porque ainda não existe código.
 2. **Green**: escreva o código mínimo para o teste **passar**.
 3. **Refactor**: melhore o código (Módulo 15) mantendo o teste verde.
 
 Repita o ciclo para cada pequena funcionalidade.
 
-## Exemplo
+## 2. Um ciclo na prática
+
+Queremos uma função que calcule a área de um quadrado. Primeiro vem só o teste:
 
 ```python
 # 1. RED — o teste vem primeiro
@@ -103,7 +109,9 @@ def test_area_quadrado():
     assert area_quadrado(3) == 9
 ```
 
-Roda, falha (`NameError: area_quadrado não existe`).
+Ao rodar, ele falha com `NameError`, porque `area_quadrado` não existe.
+
+Agora escreva o mínimo para passar:
 
 ```python
 # 2. GREEN — o código mínimo
@@ -111,16 +119,21 @@ def area_quadrado(lado):
     return lado * lado
 ```
 
-Roda, passa. Pronto para o próximo ciclo.
+Rode de novo: passa. Você está pronto para o próximo ciclo.
 
-## Por que TDD?
+## 3. Por que usar TDD
 
-- Você pensa no **contrato** (comportamento) antes da implementação.
-- Cada teste registra um caso que **não volta a quebrar**.
+A principal mudança é pensar no **contrato**, o comportamento esperado, antes de pensar em como programar (a **implementação**). Além disso:
+
+- Cada teste registra um caso que, se voltar a quebrar, é apontado quando você roda os testes.
 - A confiança para refatorar cresce a cada ciclo.
 
-> 💡 TDD não é a única forma de trabalhar, mas é uma prática valiosa —
-> especialmente para lógica de negócio e funções puras.</script>
+> 💡 TDD não é a única forma de trabalhar, mas é uma prática valiosa, especialmente para **lógica de negócio** (as regras do que o sistema faz) e **funções puras** (que só calculam a resposta a partir do que recebem).
+
+## Para lembrar
+
+- Ordem: red, green, refactor.
+- O teste é escrito antes do código.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

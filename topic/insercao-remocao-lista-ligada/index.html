@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Inserção e percurso em lista ligada
 
-## Inserir no início (O(1))
+**Inserir** é acrescentar um item, e **percorrer** é visitar os itens um a um. Numa lista ligada, que é uma corrente de nós em que cada um aponta para o próximo, as duas coisas se fazem mexendo nessas ligações.
+
+O primeiro nó se chama **cabeça**, e é por ele que se entra na lista.
+
+São duas partes: pôr um nó no começo e contar quantos existem. O código usa a classe `No` da lição anterior.
+
+## 1. Inserir no início
+
+Você cria o nó novo, faz ele apontar para a antiga cabeça e passa a tratá-lo como a cabeça. O custo é **O(1)**: não depende do tamanho da lista.
+
+A função devolve a nova cabeça:
 
 ```python
 def inserir_inicio(cabeca, valor):
@@ -92,7 +102,11 @@ def inserir_inicio(cabeca, valor):
     return novo_no   # novo_no agora é a nova cabeça
 ```
 
-## Percorrer para contar elementos
+## 2. Percorrer para contar
+
+Comece na cabeça com um contador em zero. A cada nó, some 1 e siga para o `proximo`. Quando chegar em `None` (nada), acabou.
+
+A função devolve o total de elementos:
 
 ```python
 def tamanho(cabeca):
@@ -102,7 +116,13 @@ def tamanho(cabeca):
         contador += 1
         atual = atual.proximo
     return contador
-```</script>
+```
+
+## Para lembrar
+
+- A cabeça é o primeiro nó.
+- Inserir no início: ligar o novo à cabeça e devolvê-lo.
+- Percorrer vai até `None`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

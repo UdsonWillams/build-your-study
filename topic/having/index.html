@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># HAVING
 
-`WHERE` filtra **linhas antes** de agrupar. `HAVING` filtra **grupos depois** de agrupar — por isso `HAVING` pode usar funções agregadas e `WHERE` não pode.
+`HAVING` é um filtro para **grupos**: ele escolhe quais grupos do `GROUP BY` aparecem no resultado. A palavra vem do inglês "tendo", como em "categorias tendo mais de um produto".
+
+Já o `WHERE`, que você conhece, escolhe linhas soltas.
+
+Vamos em duas partes: a diferença entre os dois filtros e onde cada um fica no comando.
+
+## 1. Antes e depois de agrupar
+
+`WHERE` filtra **linhas antes** de agrupar. `HAVING` filtra **grupos depois** de agrupar. Por isso o `HAVING` pode usar funções agregadas, como `COUNT`, e o `WHERE` não pode: antes de agrupar, o grupo ainda não foi contado.
+
+Este comando mostra só as categorias com **mais de um** produto:
 
 ```sql
 SELECT categoria, COUNT(*) AS total
@@ -96,9 +106,17 @@ GROUP BY categoria
 HAVING COUNT(*) > 1;
 ```
 
-Isso mostra só as categorias com **mais de um** produto.
+## 2. A ordem das partes
 
-> 💡 Ordem das cláusulas: `SELECT ... FROM ... WHERE ... GROUP BY ... HAVING ... ORDER BY ...`</script>
+Cada pedaço do comando, como `WHERE` ou `GROUP BY`, é chamado de **cláusula**. Elas têm lugar certo, e você escreve só as que precisar, respeitando a sequência.
+
+> 💡 Ordem das cláusulas: `SELECT ... FROM ... WHERE ... GROUP BY ... HAVING ... ORDER BY ...`
+
+## Para lembrar
+
+- `WHERE` escolhe linhas, `HAVING` escolhe grupos.
+- `HAVING` vem depois de `GROUP BY`.
+- Conta como `COUNT(*) > 1` vai no `HAVING`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,18 +83,30 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Palíndromo e contagem de vogais
 
-## Palíndromo
+Um **palíndromo** é uma palavra ou frase que se lê igual de trás para frente, como "arara" e "ovo". Contar vogais é passar letra por letra e somar as que são a, e, i, o ou u.
 
-Uma palavra ou frase é um **palíndromo** se é lida da mesma forma de trás para frente (ex.: "arara", "ovo").
+Os dois exercícios tratam de texto, que em programação se chama **string**.
+
+A lição tem duas partes, uma para cada tarefa.
+
+## 1. Testar um palíndromo
+
+A ideia é virar o texto ao contrário e comparar com o original. Em Python, `palavra[::-1]` inverte a string. Essa técnica de recortar textos se chama *slicing* (fatiamento), e o `-1` diz para andar de trás para frente.
+
+Aqui `eh_palindromo` fica `True`:
 
 ```python
 palavra = "arara"
 eh_palindromo = palavra == palavra[::-1]
 ```
 
-`palavra[::-1]` inverte a string usando *slicing* com passo -1.
+> ⚠️ A comparação é exata: espaços e letras maiúsculas contam. Numa frase, eles podem fazer o teste dar `False`.
 
-## Contando vogais
+## 2. Contar vogais
+
+Um contador começa em zero. O `for` pega uma letra de cada vez, `in` pergunta se ela está no texto `"aeiou"`, e `total += 1` soma 1.
+
+No fim, `total` vale 5:
 
 ```python
 frase = "programacao"
@@ -102,7 +114,13 @@ total = 0
 for letra in frase:
     if letra in "aeiou":
         total += 1
-```</script>
+```
+
+## Para lembrar
+
+- `[::-1]` inverte o texto.
+- Palíndromo é igual ao seu inverso.
+- Para contar, comece em 0 e some 1 a cada acerto.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

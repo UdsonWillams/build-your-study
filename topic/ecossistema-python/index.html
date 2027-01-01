@@ -83,8 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O ecossistema Python
 
-Uma das maiores forças do Python é o **ecossistema**: milhares de bibliotecas
-prontas para quase toda área. Algumas que você vai encontrar com frequência:
+O **ecossistema** do Python é o conjunto de bibliotecas, ferramentas e pessoas que existem em volta da linguagem. É uma das maiores forças dela: há milhares de bibliotecas prontas para quase toda área.
+
+É parecido com uma cidade, onde você encontra um serviço para cada necessidade.
+
+Vamos em três partes: as bibliotecas mais comuns, como escolher uma e o ciclo de uso.
+
+## 1. As bibliotecas mais comuns
+
+Saber que elas existem já ajuda. Na tabela, HTTP é o jeito de os programas pedirem coisas pela internet, ML é "aprendizado de máquina" e LLMs são os modelos de linguagem, como os dos assistentes de conversa.
 
 | Área | Bibliotecas |
 |---|---|
@@ -96,22 +103,32 @@ prontas para quase toda área. Algumas que você vai encontrar com frequência:
 | IA / ML | `scikit-learn`, `pytorch`, `tensorflow` |
 | LLMs | `openai`, `langchain` |
 
-## Como escolher uma biblioteca
+> 💡 Você não precisa decorar nenhuma lista. Quanto mais áreas você conhecer, mais fácil é saber o que existe antes de programar do zero. Nas fases finais do curso, FastAPI (web) e IA usam esse ecossistema.
+
+## 2. Como escolher uma biblioteca
+
+Antes de instalar, olhe quatro sinais:
 
 - **Popularidade**: quantas pessoas usam (milhões = testada).
-- **Manutenção**: tem releases recentes e mantenedores ativos?
+- **Manutenção**: tem versões novas recentes (**releases**) e pessoas cuidando dela?
 - **Documentação**: tem exemplos bons e claros?
-- **Comunidade**: é fácil achar respostas quando trava?
+- **Comunidade**: é fácil achar respostas quando você trava?
 
-## O ciclo
+## 3. O ciclo de uso
+
+O caminho é quase sempre o mesmo: instalar, importar e usar.
 
 ```
 pip install <biblioteca>  ->  import <biblioteca>  ->  usar
 ```
 
-> 💡 Você não precisa decorar nenhuma lista — mas quanto mais áreas você
-> conhecer, mais fácil é "saber o que existe" antes de programar do zero.
-> Nas fases finais do curso, FastAPI (web) e IA usam esse ecossistema.</script>
+> ⚠️ Às vezes o nome usado no `import` é diferente do nome instalado. A `scikit-learn`, por exemplo, se importa como `sklearn`, e a PyTorch se instala e se importa como `torch`.
+
+## Para lembrar
+
+- Há biblioteca para quase toda área.
+- Escolha pelas quatro pistas: uso, manutenção, documentação e comunidade.
+- Instale, importe e use.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

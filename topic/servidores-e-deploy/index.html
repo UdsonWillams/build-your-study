@@ -83,37 +83,42 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Servidores e deploy
 
-## O que é um servidor?
+**Deploy** é colocar o seu aplicativo no ar: enviar o código para um servidor, para que outras pessoas possam acessar. Um **servidor** é a máquina que fica ligada na internet, recebendo pedidos e respondendo.
 
-No contexto web, **servidor** é a máquina (ou serviço) que fica no ar,
-recebendo requisições e respondendo. Pode ser um computador dedicado, uma
-máquina virtual ou um serviço gerenciado na nuvem.
+No seu computador, o programa só atende você. Depois do deploy, ele fica como uma loja de portas abertas.
 
-## O que é deploy?
+Vamos em três partes: o servidor e o endereço, os serviços de deploy e o caminho até o ar.
 
-**Deploy** é **colocar o seu aplicativo no ar** — enviar o código para o
-servidor para que outras pessoas acessem.
+## 1. Servidor e domínio
 
-## O que é um domínio?
+O servidor pode ser um computador dedicado, uma **máquina virtual** (um computador simulado dentro de outro) ou um serviço gerenciado na nuvem, em que a empresa cuida da máquina para você.
 
-O **domínio** é o endereço amigável que aponta para o servidor:
-`meusite.com.br`. Quando você digita, o navegador descobre o servidor por trás
-dele (via DNS) e faz a requisição.
+O **domínio** é o endereço amigável que aponta para o servidor, como `meusite.com.br`. Quando você o digita, o navegador descobre o servidor por trás dele por meio do **DNS**, uma espécie de lista telefônica da internet, e faz a requisição.
 
-## Serviços populares para deploy
+## 2. Serviços populares para deploy
 
-- **Vercel**, **Netlify**: ótimos para frontend.
-- **Render**, **Railway**: simples para backend Python.
+Existem plataformas que fazem boa parte do trabalho. A escolha depende do que você vai publicar.
+
+- **Vercel**, **Netlify**: ótimos para frontend (a parte visível).
+- **Render**, **Railway**: simples para backend em Python.
 - **Fly.io**, **AWS**, **Google Cloud**: opções profissionais.
 
-## O fluxo do deploy
+## 3. O caminho do deploy
+
+Em geral você envia o código com o Git, e a plataforma **builda** (monta) o app e o coloca para rodar.
+
+O fluxo é este:
 
 ```
 código local -> git push -> a plataforma builda e sobe o app -> URL no ar
 ```
 
-> 💡 Deploy une vários módulos deste curso: Git (Módulo 14), dependências
-> (Módulo 13) e, em breve, uma API FastAPI (próximo módulo).</script>
+> 💡 O deploy une vários módulos deste curso: Git (Módulo 14), dependências (Módulo 13) e, em breve, uma API FastAPI (próximo módulo).
+
+## Para lembrar
+
+- Deploy é publicar o app num servidor.
+- Domínio é o nome que leva até o servidor.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

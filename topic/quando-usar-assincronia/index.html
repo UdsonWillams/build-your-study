@@ -83,24 +83,29 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Quando usar assincronia
 
-`async`/`await` não é para todo código — é uma **ferramenta para I/O**.
+**Assincronia** é fazer o programa cuidar de outra tarefa enquanto espera uma resposta, e ela só compensa em alguns casos. No Python, escreve-se com `async`/`await`. É uma **ferramenta para I/O**, as esperas por coisas de fora, como a internet.
 
-## Use async quando houver muito I/O
+A pergunta que decide é: o programa passa o tempo esperando ou calculando?
+
+Vamos em três partes: quando usar, quando não usar e uma regra para escolher.
+
+## 1. Use quando houver muita espera
+
+Os casos típicos são:
 
 - chamadas a APIs externas;
 - consultas a banco de dados;
-- leitura/escrita de arquivos e redes.
+- leitura e escrita em arquivos e redes (com bibliotecas que aceitem `await`).
 
-Nesses casos, o ganho de não ficar parado na espera é enorme (ex.: o FastAPI
-do Módulo 18 aceita rotas `async` justamente por isso).
+Nesses casos, o ganho de não ficar parado na espera é enorme. O FastAPI do Módulo 18, por exemplo, aceita rotas `async` justamente por isso.
 
-## NÃO use async para cálculo pesado
+## 2. Não use para cálculo pesado
 
-Operações que usam **muito CPU** (processamento, loops longos) não esperam
-nada — o `await` não ajuda, e a complexidade só atrapalha. Para isso, o
-próximo módulo (processos/paralelismo) é a resposta.
+Operações que usam **muito CPU** (o processador), como processamento e loops longos, não estão esperando nada. O `await` não ajuda, e a complexidade só atrapalha. Para isso, a resposta é o próximo módulo, com processos e **paralelismo** (várias contas ao mesmo tempo).
 
-## Regra prática
+## 3. Regra prática
+
+Compare a sua situação com a tabela:
 
 | Situação | Abordagem ideal |
 |---|---|
@@ -108,8 +113,13 @@ próximo módulo (processos/paralelismo) é a resposta.
 | Muito cálculo de CPU | multiprocessing (próximo módulo) |
 | Pouco de tudo | código sequencial simples |
 
-> 💡 Comece sempre **sequencial**. Só adicione async quando a espera de I/O
-> for de fato um gargalo — código async é mais difícil de ler e depurar.</script>
+> 💡 Comece sempre **sequencial**, uma coisa depois da outra. Só adicione async quando a espera de I/O for de fato um **gargalo** (o ponto que segura o resto). Código async é mais difícil de ler e depurar.
+
+## Para lembrar
+
+- Muita espera: `asyncio`.
+- Muita conta: processos.
+- Na dúvida, código sequencial.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

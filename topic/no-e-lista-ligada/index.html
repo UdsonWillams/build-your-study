@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Listas Ligadas (Linked Lists)
 
-Diferente de uma lista Python (que guarda os itens em posições contíguas de memória), uma **lista ligada** é uma sequência de **nós**, cada um apontando para o próximo.
+Uma **lista ligada** (em inglês, *linked list*) é uma corrente de peças em que cada uma guarda um valor e diz onde está a próxima. Cada peça se chama **nó**.
+
+É como uma caça ao tesouro, em que cada pista leva à seguinte.
+
+A lição tem três partes: como os nós se ligam, como percorrer a lista e a vantagem dela.
+
+## 1. Nós ligados
+
+Uma lista comum do Python guarda os itens em posições vizinhas da memória. Na lista ligada, cada nó aponta para o próximo. Para criar esse molde de nó usamos uma **classe** (`class`), que é uma receita para fabricar objetos. O `__init__` prepara cada nó novo: guarda o `valor` e deixa `proximo` como `None`, que quer dizer "nada".
+
+Este código monta três nós e os liga:
 
 ```python
 class No:
@@ -99,7 +109,11 @@ no1.proximo = no2
 no2.proximo = no3
 ```
 
-Para percorrer, seguimos os ponteiros `proximo` até chegar em `None`:
+## 2. Percorrer a lista
+
+Para percorrer, seguimos as referências `proximo` (também chamadas de **ponteiros**) até chegar em `None`.
+
+Este trecho mostra 1, 2 e 3:
 
 ```python
 atual = no1
@@ -108,7 +122,17 @@ while atual is not None:
     atual = atual.proximo
 ```
 
-> 💡 Diferente de uma lista Python, inserir no início de uma lista ligada é **O(1)** (não precisa deslocar nada) — é uma das vantagens dessa estrutura.</script>
+## 3. A vantagem no início
+
+Numa lista Python, colocar um item no começo obriga os outros a andar uma posição. Na lista ligada, nada precisa ser deslocado.
+
+> 💡 Inserir no início de uma lista ligada é **O(1)**, ou seja, o trabalho não cresce com o tamanho dela.
+
+## Para lembrar
+
+- Cada nó tem um valor e a referência para o próximo.
+- O último aponta para `None`.
+- Inserir no início é O(1).</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

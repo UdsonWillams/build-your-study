@@ -87,7 +87,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Funções agregadas
 
-Calculam um valor **resumido** a partir de várias linhas:
+Uma **função agregada** é um comando que junta várias linhas e devolve um único valor de **resumo**, como um total ou uma média. Função é uma operação pronta com nome, e "agregar" quer dizer juntar.
+
+É como olhar uma nota de compras e perguntar só quantos itens há ou quanto deu a soma.
+
+Primeiro você conhece as cinco funções, depois vê como usá-las no `SELECT`.
+
+## 1. As cinco funções
+
+Cada função tem um nome em inglês e recebe entre parênteses o que deve resumir. Em `COUNT(*)`, o asterisco quer dizer "conte as linhas". Nas outras, você escreve o nome da coluna.
 
 | Função | O que faz |
 |---|---|
@@ -97,12 +105,24 @@ Calculam um valor **resumido** a partir de várias linhas:
 | `MIN(coluna)` | menor valor |
 | `MAX(coluna)` | maior valor |
 
+## 2. Usar no SELECT
+
+A função vai no lugar do nome da coluna. Com `AS` você dá um nome ao resultado, para ele não aparecer com um título estranho.
+
+O primeiro comando conta os produtos e o segundo calcula o preço médio:
+
 ```sql
 SELECT COUNT(*) AS total FROM produtos;
 SELECT AVG(preco) AS media FROM produtos;
 ```
 
-> 💡 Sem `GROUP BY`, uma função agregada resume a **tabela inteira** numa única linha de resultado.</script>
+> 💡 Sem `GROUP BY` (que separa as linhas em grupos e é assunto da próxima lição), uma função agregada resume a **tabela inteira** numa única linha de resultado.
+
+## Para lembrar
+
+- `COUNT` conta, `SUM` soma e `AVG` calcula a média.
+- `MIN` e `MAX` dão o menor e o maior valor.
+- `AS` dá nome ao resultado.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

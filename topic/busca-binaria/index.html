@@ -83,7 +83,19 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Busca Binária
 
-Se a lista está **ordenada**, dá pra buscar muito mais rápido: compare com o meio, e descarte metade da lista a cada passo.
+A **busca binária** é um jeito rápido de procurar um valor numa lista que já está em ordem: você olha o item do meio e joga fora a metade onde o valor não pode estar. "Binária" vem dessa divisão em dois.
+
+É como abrir um dicionário no meio e decidir se a palavra fica antes ou depois.
+
+São duas partes: o passo a passo no código e a velocidade dele.
+
+## 1. Cortar pela metade
+
+A função guarda em `inicio` e `fim` o pedaço da lista que ainda interessa. Ela compara o alvo (o valor procurado) com o item do `meio`. Se for menor que o alvo, o começo passa para depois do meio. Se for maior, o fim passa para antes. O `//` divide e fica só com a parte inteira.
+
+> ⚠️ Só funciona em listas **ordenadas**.
+
+O código completo é este, e ele devolve `-1` quando não acha:
 
 ```python
 def busca_binaria(lista, alvo):
@@ -99,7 +111,15 @@ def busca_binaria(lista, alvo):
     return -1
 ```
 
-Complexidade: **O(log n)** — muito mais rápido que a busca linear para listas grandes. Só funciona em listas **ordenadas**!</script>
+## 2. Por que é tão rápida
+
+Cada passo elimina metade do que sobrou. Por isso, dobrar o tamanho da lista acrescenta só um passo, mais ou menos. Na notação Big-O, isso é **O(log n)**, muito mais rápido que a busca linear em listas grandes.
+
+## Para lembrar
+
+- Exige lista ordenada.
+- Compara com o meio e descarta metade.
+- É O(log n).</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Escopo de variáveis
 
-O **escopo** define onde uma variável é visível.
+O **escopo** de uma variável é o lugar do programa onde ela é visível, ou seja, onde você pode usá-la. Uma variável criada dentro de uma função não é enxergada do lado de fora.
 
-## Variável local
+Funciona como um recado anotado dentro de uma sala: quem está fora não lê.
 
-Uma variável criada **dentro** de uma função é **local**: ela só existe ali,
-enquanto a função roda. Não dá para usá-la fora:
+Vamos em duas partes: as variáveis locais e as globais.
+
+## 1. Variável local
+
+Uma variável criada **dentro** de uma função é **local**: ela só existe ali, enquanto a função roda. Não dá para usá-la fora. Tentar fazer isso dá o erro `NameError`, que quer dizer que o nome não existe.
+
+Neste exemplo, a última linha falha:
 
 ```python
 def soma_locais(a, b):
@@ -99,10 +104,11 @@ soma_locais(3, 4)       # 7
 print(resultado)        # NameError — resultado não existe aqui fora!
 ```
 
-## Variável global
+## 2. Variável global
 
-Uma variável criada no **nível principal** do programa é **global**: pode ser
-lida de dentro das funções:
+Uma variável criada no **nível principal** do programa, fora de qualquer função, é **global**: pode ser lida de dentro das funções.
+
+Aqui a função usa uma saudação criada fora dela:
 
 ```python
 saudacao = "Olá"        # global
@@ -113,9 +119,13 @@ def mensagem():
 mensagem()   # "Olá"
 ```
 
-> ⚠️ Ler uma global é normal; **modificar** uma global dentro de função exige
-> `global` (e geralmente é má prática). Prefira passar valores como parâmetros
-> e devolver resultados via `return`.</script>
+> ⚠️ Ler uma global é normal; **modificar** uma global dentro de função exige a palavra `global` (e geralmente é má prática). Prefira passar valores como parâmetros e devolver resultados via `return`.
+
+## Para lembrar
+
+- Local: criada dentro da função, só existe ali.
+- Global: criada fora, pode ser lida nas funções.
+- Para levar um resultado para fora, use `return`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

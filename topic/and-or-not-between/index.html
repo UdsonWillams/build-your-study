@@ -87,16 +87,44 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Combinando condições
 
-- `AND` — as duas condições precisam ser verdadeiras
-- `OR` — pelo menos uma condição precisa ser verdadeira
-- `NOT` — inverte a condição
-- `BETWEEN x AND y` — atalho para "entre x e y" (inclusive nas pontas)
+Uma **condição** é a pergunta que o banco faz a cada linha, como "o preço é maior que 10?". Combinar condições é juntar ou inverter essas perguntas no mesmo filtro, o `WHERE`.
+
+As palavras usadas vêm do inglês: `AND` é "e", `OR` é "ou", `NOT` é "não" e `BETWEEN` é "entre". É como pedir numa loja "algo de papelaria e que custe mais de 10".
+
+Vamos em três partes: exigir ou aceitar, inverter e pegar uma faixa de valores.
+
+## 1. AND e OR
+
+Com `AND`, as duas condições precisam ser verdadeiras. Com `OR`, basta pelo menos uma.
+
+O primeiro comando pede produtos da Papelaria que custem mais de 10. O segundo aceita Papelaria ou Móveis:
 
 ```sql
 SELECT * FROM produtos WHERE preco > 10 AND categoria = 'Papelaria';
 SELECT * FROM produtos WHERE categoria = 'Papelaria' OR categoria = 'Móveis';
+```
+
+## 2. NOT inverte
+
+O `NOT` vem antes de uma condição e a inverte: passam as linhas em que ela é falsa.
+
+Por exemplo, `WHERE NOT categoria = 'Papelaria'` traz os produtos que são de outras categorias.
+
+## 3. BETWEEN para uma faixa
+
+`BETWEEN x AND y` é um atalho para "entre x e y", e os dois valores das pontas também entram. Aqui o `AND` só separa o começo e o fim da faixa.
+
+Este comando traz os preços de 10 até 100:
+
+```sql
 SELECT * FROM produtos WHERE preco BETWEEN 10 AND 100;   -- equivale a preco >= 10 AND preco <= 100
-```</script>
+```
+
+## Para lembrar
+
+- `AND` exige as duas condições. `OR` aceita pelo menos uma.
+- `NOT` inverte a condição.
+- `BETWEEN` inclui os dois valores das pontas.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

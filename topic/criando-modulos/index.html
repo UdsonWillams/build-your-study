@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Criando seus próprios módulos
 
-Todo arquivo `.py` é um módulo. Se você tem um arquivo `calculos.py` com:
+Um **módulo** é um arquivo `.py` com código, e todo arquivo desse tipo é um módulo, inclusive os que você escreve. Criar o seu é guardar funções num arquivo e usá-las em outro.
+
+Assim o programa não precisa ficar inteiro num lugar só.
+
+Vamos em três partes: criar e importar, o que acontece na importação e por que usar módulos.
+
+## 1. Criar e importar
+
+O nome do módulo é o nome do arquivo sem o `.py`. Os dois arquivos ficam na mesma pasta (**diretório**).
+
+Se você tem um arquivo `calculos.py` com:
 
 ```python
 # calculos.py
@@ -94,7 +104,7 @@ def dobrar(n):
     return n * 2
 ```
 
-em outro arquivo, no mesmo diretório, você pode importá-lo:
+em outro arquivo, no mesmo diretório, você pode importá-lo e usar o nome do módulo, um ponto e o nome da função:
 
 ```python
 import calculos
@@ -103,18 +113,19 @@ print(calculos.somar(2, 3))     # 5
 print(calculos.dobrar(4))       # 8
 ```
 
-ou importar só o que precisa:
+Também dá para importar só o que precisa:
 
 ```python
 from calculos import somar
 ```
 
-## O que acontece ao importar
+## 2. O que acontece ao importar
 
-Ao importar um módulo, o Python **executa o código dele uma vez** (definindo
-funções, variáveis etc.) e guarda num cache. Importar de novo não roda de novo.
+Ao importar um módulo, o Python **executa o código dele uma vez** (definindo funções, variáveis etc.) e guarda o resultado num **cache**, uma memória de reserva. Importar de novo não roda de novo.
 
-## Por que usar módulos?
+## 3. Por que usar módulos?
+
+Programas crescem, e um arquivo gigante fica difícil de entender. Dividir em módulos ajuda em três coisas:
 
 - **Organização**: código separado por assunto, em arquivos menores.
 - **Reuso**: escreva uma vez, use em vários programas.
@@ -122,7 +133,13 @@ funções, variáveis etc.) e guarda num cache. Importar de novo não roda de no
 
 > 💻 Crie um arquivo `calculos.py` no seu editor, escreva a função `somar`,
 > crie um arquivo `main.py` com `import calculos` e rode `python main.py` no
-> seu terminal — como você viu no Módulo 2.</script>
+> seu terminal — como você viu no Módulo 2.
+
+## Para lembrar
+
+- Todo arquivo `.py` é um módulo.
+- `import calculos` e depois `calculos.somar(2, 3)`.
+- O código do módulo roda uma vez na importação.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

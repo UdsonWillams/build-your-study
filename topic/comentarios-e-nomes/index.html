@@ -83,24 +83,26 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Comentários e boas práticas de nomes
 
-## Comentários com #
+Um **comentário** é um recado escrito no meio do código para quem lê, e o Python o ignora ao executar. **Boas práticas de nomes** são os costumes para escolher como chamar as variáveis.
 
-Um **comentário** é um texto que o Python **ignora** ao executar — serve para
-explicar o código para quem lê (inclusive para você mesmo no futuro). Começa
-com `#`:
+As duas coisas servem para o mesmo fim: deixar o código fácil de entender, inclusive para você no futuro.
+
+Vamos em duas partes: como escrever comentários e como escrever nomes.
+
+## 1. Comentários com #
+
+O comentário começa com o símbolo `#`. Comentários não deixam o programa mais rápido nem mais lento; o que eles fazem é deixar a **intenção** clara, ou seja, o que você quis fazer.
+
+Este comentário explica a conta da linha de baixo:
 
 ```python
 # Calcula o preço com 10% de desconto
 preco_final = preco - preco * 0.10
 ```
 
-Comentários não deixam o programa mais rápido nem mais lento; o que eles fazem
-é deixar a **intenção** clara.
+## 2. Nomes de variáveis: snake_case
 
-## Nomes de variáveis: snake_case
-
-Python tem uma convenção de nomes chamada **snake_case**: letras minúsculas e
-palavras separadas por `_`.
+Python tem uma convenção (um costume combinado) de nomes chamada **snake_case**: letras minúsculas e palavras separadas por `_`. Existem outros estilos, com nomes em inglês que descrevem o desenho das letras.
 
 | Estilo | Exemplo | Válido em Python? |
 |---|---|---|
@@ -109,11 +111,17 @@ palavras separadas por `_`.
 | kebab-case | `preco-total` | ❌ o `-` é lido como subtração |
 | UpperCamelCase | `PrecoTotal` | reservado para nomes de classes (POO) |
 
-**Regra de ouro**: o nome deve dizer **o que a variável guarda**. `preco_total`
-é um bom nome; `x` ou `coisa1` não dizem nada.
+POO é a sigla de programação orientada a objetos, assunto em que aparecem as **classes**.
 
-> 💡 Escrever código pensando em quem vai ler depois — inclusive você mesmo,
-> semanas depois — é uma das marcas de um bom programador.</script>
+> 🎯 **Regra de ouro**: o nome deve dizer **o que a variável guarda**. `preco_total` é um bom nome; `x` ou `coisa1` não dizem nada.
+
+> 💡 Escrever código pensando em quem vai ler depois, inclusive você mesmo, semanas depois, é uma das marcas de um bom programador.
+
+## Para lembrar
+
+- `#` começa um comentário, que o Python ignora.
+- Use snake_case: `preco_total`.
+- O nome deve dizer o que a variável guarda.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

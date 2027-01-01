@@ -83,17 +83,24 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O bloco if __name__ == "__main__"
 
-Cada módulo tem uma variável especial `__name__`. Ela muda conforme o contexto:
+O bloco `if __name__ == "__main__":` separa o código que só deve rodar quando você executa aquele arquivo diretamente. Se o arquivo for apenas importado por outro, esse trecho é pulado.
 
-- Quando o arquivo é **executado diretamente** (`python meus_scripts.py`),
-  `__name__` vale `"__main__"`.
-- Quando o arquivo é **importado** por outro, `__name__` vale o **nome do
-  módulo**.
+`__name__` é um nome que o Python preenche sozinho, e `"__main__"` quer dizer que o arquivo é o principal.
 
-## Por que isso importa?
+Vamos em três partes: o valor de `__name__`, o problema de não se proteger e a solução.
 
-Sem o guard, todo código no topo nível do arquivo roda **na importação** — o
-que pode ser um efeito colateral indesejado:
+## 1. A variável `__name__`
+
+Cada módulo (arquivo `.py`) tem essa variável especial. Ela muda conforme o contexto:
+
+- Quando o arquivo é **executado diretamente** (`python meus_scripts.py`), `__name__` vale `"__main__"`.
+- Quando o arquivo é **importado** por outro, `__name__` vale o **nome do módulo**.
+
+## 2. Por que isso importa?
+
+Sem essa proteção, chamada em inglês de **guard**, todo código solto no nível principal do arquivo roda **na importação**. Isso pode ser um efeito indesejado.
+
+Neste arquivo, a mensagem aparece para quem só quer usar a função:
 
 ```python
 # ferramentas.py
@@ -105,7 +112,11 @@ def util():
 
 Ao fazer `import ferramentas`, o `print` roda mesmo se você só queria a função.
 
-## A solução
+## 3. A solução
+
+Coloque o código de execução dentro do `if`. As funções continuam do lado de fora, disponíveis para quem importar. Os três pontos ocupam o lugar do código da função.
+
+O formato é este:
 
 ```python
 def util():
@@ -116,11 +127,15 @@ if __name__ == "__main__":
     print(util())
 ```
 
-O código dentro do guard **não roda na importação** — só quando o arquivo é o
-principal.
+O código dentro do guard **não roda na importação**, só quando o arquivo é o principal.
 
-> 💡 Esse é o padrão para fazer um arquivo funcionar tanto como "biblioteca
-> importável" quanto como "script executável".</script>
+> 💡 Esse é o padrão para um arquivo funcionar tanto como "biblioteca importável" quanto como "script (programa) executável".
+
+## Para lembrar
+
+- Executado direto: `__name__` é `"__main__"`.
+- Importado: `__name__` é o nome do módulo.
+- Ponha dentro do `if` o que só deve rodar na execução direta.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

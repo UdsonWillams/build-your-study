@@ -83,16 +83,28 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Leis de De Morgan
 
-As leis de De Morgan mostram como "distribuir" uma negação sobre `and`/`or`:
+As **leis de De Morgan** são duas regras que dizem como um "não" na frente de um grupo passa para cada parte dele. De Morgan é o nome do matemático ligado a elas.
+
+Por exemplo, dizer "não é verdade que tenho café e pão" é o mesmo que dizer "falta café ou falta pão".
+
+A lição tem duas partes: as duas regras e o uso delas para deixar o código mais claro.
+
+## 1. As duas regras
+
+Quando o `not` entra nos parênteses, ele nega cada parte, e o `and` vira `or` (ou o `or` vira `and`). Negar uma condição que já tem várias partes é o que se chama "distribuir" a negação.
+
+Nas linhas abaixo, `==` quer dizer "é igual a":
 
 ```
 not (A and B)  ==  (not A) or (not B)
 not (A or B)   ==  (not A) and (not B)
 ```
 
-## Por que isso importa na programação?
+## 2. Para que serve no código
 
-Condições negadas complexas ficam mais fáceis de ler se você aplicar De Morgan:
+Condições com negação podem ser difíceis de ler. Aplicar De Morgan ajuda. No exemplo, o contrário de `idade >= 18` é `idade < 18`.
+
+Os dois trechos pedem a mesma coisa (os três pontos marcam o que seria feito):
 
 ```python
 # Confuso:
@@ -102,7 +114,13 @@ if not (idade >= 18 and tem_documento):
 # Mais claro (De Morgan):
 if idade < 18 or not tem_documento:
     ...
-```</script>
+```
+
+## Para lembrar
+
+- `not (A and B)` é o mesmo que `(not A) or (not B)`.
+- `not (A or B)` é o mesmo que `(not A) and (not B)`.
+- Ao negar o grupo, `and` e `or` trocam de lugar.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

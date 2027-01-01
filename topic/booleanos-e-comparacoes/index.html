@@ -83,9 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Booleanos e comparações
 
-Um valor **booleano** (`bool`) só pode ser `True` (verdadeiro) ou `False` (falso). Eles aparecem quando comparamos coisas.
+Um **booleano** (`bool`) é um valor de sim ou não: ele só pode ser `True` (verdadeiro) ou `False` (falso). Uma **comparação**, como perguntar se um número é maior que outro, dá como resposta um desses dois valores.
 
-## Operadores de comparação
+É com essas respostas que um programa consegue tomar decisões.
+
+Vamos em duas partes: os sinais de comparação e como juntar várias condições.
+
+## 1. Operadores de comparação
+
+O sinal no meio de dois valores faz a pergunta, e o Python responde `True` ou `False`. Repare que "é igual?" se escreve com dois sinais de igual.
 
 | Operador | Significado | Exemplo | Resultado |
 |---|---|---|---|
@@ -96,19 +102,29 @@ Um valor **booleano** (`bool`) só pode ser `True` (verdadeiro) ou `False` (fals
 | `>=` | maior ou igual | `5 >= 5` | `True` |
 | `<=` | menor ou igual | `4 <= 3` | `False` |
 
-> ⚠️ Cuidado: `=` **atribui** um valor; `==` **compara**. São coisas diferentes!
+> ⚠️ Cuidado: `=` **atribui** (guarda) um valor; `==` **compara**. São coisas diferentes!
 
-## Combinando condições
+## 2. Combinando condições
 
-- `and` — verdadeiro se **ambos** forem verdadeiros
-- `or` — verdadeiro se **pelo menos um** for verdadeiro
-- `not` — inverte (verdadeiro vira falso)
+Uma **condição** é uma expressão que dá verdadeiro ou falso. Para juntar ou inverter condições há três palavras em inglês:
+
+- `and` (e): verdadeiro se **ambos** forem verdadeiros.
+- `or` (ou): verdadeiro se **pelo menos um** for verdadeiro.
+- `not` (não): inverte (verdadeiro vira falso, e falso vira verdadeiro).
+
+Com a idade valendo 20, veja o resultado de cada linha:
 
 ```python
 idade = 20
 idade >= 18 and idade < 60   # True
 not (idade == 20)            # False
-```</script>
+```
+
+## Para lembrar
+
+- Booleano é `True` ou `False`.
+- `==` compara e `=` guarda.
+- `and` exige os dois, `or` aceita um e `not` inverte.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

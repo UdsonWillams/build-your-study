@@ -83,13 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Comprehensions
 
-Uma **comprehension** cria uma lista (ou dict, ou set) de forma compacta, com
-uma única expressão em vez de um `for` completo. É o jeito pythônico de
-construir coleções.
+Uma **comprehension** é um jeito curto de criar uma coleção nova em uma linha só, dizendo o que vai dentro dela. Coleção é um grupo de valores, como lista, dicionário (dict) ou set.
 
-## Lista a partir de um for
+Ela substitui um `for` completo e é considerada o jeito **pythônico**, ou seja, o jeito típico do Python.
 
-O padrão abaixo (criar lista vazia + for + append):
+Vamos em três partes: transformar um `for` em uma linha, filtrar com `if` e usar com dicionários e sets.
+
+## 1. Lista a partir de um for
+
+Você já sabe criar uma lista vazia, repetir com `for` e ir adicionando com `append`. A comprehension junta isso entre colchetes: primeiro o que entra na lista, depois o `for`.
+
+Este é o jeito comprido, que calcula cada número ao quadrado:
 
 ```python
 quadrados = []
@@ -97,23 +101,31 @@ for x in range(1, 6):
     quadrados.append(x ** 2)
 ```
 
-vira uma linha só:
+Ele vira uma linha só:
 
 ```python
 quadrados = [x ** 2 for x in range(1, 6)]
 # [1, 4, 9, 16, 25]
 ```
 
-## Com condição (if)
+## 2. Com condição (if)
 
-Adicione um `if` no fim para filtrar:
+Você pode escolher quais itens entram. Adicione um `if` no fim para **filtrar**: só passa o item em que a condição é verdadeira.
+
+Aqui ficam só os pares:
 
 ```python
 pares = [x for x in range(1, 11) if x % 2 == 0]
 # [2, 4, 6, 8, 10]
 ```
 
-## Também dá para dicionários e sets
+> 💡 Estrutura: `[expressão for item in sequência if condição]`. A expressão é o que cada elemento da nova coleção vai conter.
+
+## 3. Dicionários e sets
+
+Com chaves `{}` no lugar dos colchetes, a mesma ideia cria outras coleções. Com `chave: valor` sai um dicionário. Com um valor só sai um **set**, que não guarda repetidos.
+
+Veja um de cada:
 
 ```python
 dobros = {x: x * 2 for x in range(1, 4)}
@@ -123,8 +135,11 @@ unicos = {letra for letra in "banana"}
 # {'b', 'a', 'n'}
 ```
 
-> 💡 Estrutura: `[expressão for item in sequência if condição]`. A expressão é
-> o que cada elemento da nova coleção vai conter.</script>
+## Para lembrar
+
+- Comprehension cria uma coleção em uma linha.
+- O `if` no fim filtra os itens.
+- Colchetes fazem lista; chaves fazem dicionário ou set.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

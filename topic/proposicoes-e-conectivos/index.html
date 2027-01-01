@@ -83,15 +83,26 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Lógica Proposicional
 
-Uma **proposição** é uma frase que só pode ser **verdadeira** ou **falsa** — nunca as duas, nunca nenhuma.
+**Lógica proposicional** é o estudo das frases que são verdadeiras ou falsas e das formas de juntá-las. Cada uma dessas frases se chama **proposição**: ela nunca é as duas coisas, nem fica sem nenhuma.
 
-Exemplos de proposições:
+É o raciocínio que você usa ao dizer "saio se não chover e eu tiver dinheiro".
+
+Vamos em três partes: o que conta como proposição, as palavras que ligam proposições e como elas aparecem em Python.
+
+## 1. O que é uma proposição
+
+Para ser proposição, a frase precisa afirmar algo que dê para julgar como **verdadeiro** ou **falso**. Não importa se é falsa: basta poder ser uma das duas.
+
+Estas são proposições:
+
 - "2 + 2 = 4" (verdadeira)
 - "O Brasil fica na Europa" (falsa)
 
-Não são proposições: "Que dia lindo!", "Vá estudar!" (não têm valor verdadeiro/falso).
+Já "Que dia lindo!" e "Vá estudar!" não são proposições, porque não têm valor verdadeiro ou falso.
 
-## Conectivos lógicos
+## 2. Conectivos lógicos
+
+**Conectivo** é a palavra que liga ou modifica proposições: "e", "ou" e "não". Cada um também tem um símbolo usado na matemática.
 
 | Conectivo | Símbolo | Significado |
 |---|---|---|
@@ -99,7 +110,11 @@ Não são proposições: "Que dia lindo!", "Vá estudar!" (não têm valor verda
 | OU (OR) | ∨ | verdadeiro se PELO MENOS UMA for verdadeira |
 | NÃO (NOT) | ¬ | inverte o valor |
 
-Em Python, esses conectivos viram `and`, `or` e `not`:
+## 3. Em Python
+
+Na linguagem Python, esses conectivos viram `and`, `or` e `not`, e os valores se escrevem `True` (verdadeiro) e `False` (falso). O `#` começa um comentário, uma anotação que o Python ignora.
+
+Aqui choveu, mas não está frio:
 
 ```python
 choveu = True
@@ -107,7 +122,13 @@ frio = False
 choveu and frio    # False (precisa das duas)
 choveu or frio     # True (basta uma)
 not choveu         # False
-```</script>
+```
+
+## Para lembrar
+
+- Proposição é verdadeira ou falsa.
+- `and` pede as duas, `or` se contenta com uma.
+- `not` inverte o valor.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Classes e objetos
 
-**POO** (Programação Orientada a Objetos) organiza o código em **objetos**:
-estruturas que juntam dados (atributos) e comportamentos (métodos).
+Uma **classe** é um molde para criar coisas no programa, e cada coisa feita com esse molde é um **objeto**. Um objeto junta dados, como o nome e a idade de uma pessoa, e o que ele sabe fazer.
 
-Uma **classe** é o "molde"; o **objeto** é a "peça" feita a partir do molde.
+Esse jeito de organizar o código em objetos se chama Programação Orientada a Objetos (**POO**). Os dados do objeto se chamam **atributos**, e as ações se chamam **métodos**.
 
-## Definindo uma classe
+Vamos em duas partes: como escrever o molde e como criar objetos a partir dele.
+
+## 1. A classe: o molde
+
+Você escreve uma classe com a palavra `class` e um nome. Dentro dela fica a função `__init__`, o **construtor**: ela roda na criação de cada objeto e guarda os atributos.
+
+Este molde guarda o nome e a idade de uma pessoa:
 
 ```python
 class Pessoa:
@@ -98,12 +103,14 @@ class Pessoa:
 ```
 
 - `class Pessoa:` cria o molde.
-- `__init__` é o **construtor**: roda na criação do objeto e guarda os
-  atributos.
-- `self` representa **a instância** que está sendo criada — é por ele que você
-  guarda `self.nome`.
+- `__init__` é o construtor, com dois traços baixos de cada lado.
+- `self` representa **a instância**, ou seja, o objeto que está sendo criado. É por ele que você guarda `self.nome`.
 
-## Criando objetos (instanciando)
+## 2. Objetos: as peças feitas com o molde
+
+Para criar um objeto, escreva o nome da classe com os valores entre parênteses. Isso se chama **instanciar**. Você não passa o `self`: o Python cuida dele. Para ler um atributo, use o nome do objeto, um ponto e o nome do atributo.
+
+Aqui nasce a Ana:
 
 ```python
 ana = Pessoa("Ana", 20)
@@ -111,11 +118,15 @@ print(ana.nome)    # Ana
 print(ana.idade)   # 20
 ```
 
-Cada objeto criado é **independente**: `ana` e `bia` têm seus próprios
-atributos, mesmo vindo da mesma classe.
+Cada objeto criado é **independente**: `ana` e `bia` têm seus próprios atributos, mesmo vindo da mesma classe.
 
-> 💡 Analogia: a classe é o molde do biscoito; cada objeto é um biscoito feito
-> dele. Mesmo molde, biscoitos diferentes.</script>
+> 💡 A classe é o molde do biscoito, e cada objeto é um biscoito feito dele. Mesmo molde, biscoitos diferentes.
+
+## Para lembrar
+
+- Classe é o molde. Objeto é a peça feita com ele.
+- `__init__` guarda os atributos quando o objeto é criado.
+- `self` é o próprio objeto.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

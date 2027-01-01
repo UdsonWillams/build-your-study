@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Combinando JOIN com GROUP BY
 
-JOIN e GROUP BY se combinam o tempo todo em consultas do dia a dia — por exemplo, "quantos pedidos cada cliente fez":
+Combinar `JOIN` com `GROUP BY` é primeiro juntar as tabelas e depois agrupar as linhas para fazer uma conta. `JOIN` junta, e `GROUP BY` separa o resultado em grupos.
+
+As duas coisas aparecem juntas o tempo todo no dia a dia, em perguntas como "quantos pedidos cada cliente fez?".
+
+Vamos em duas partes: montar a consulta e não perder quem tem zero.
+
+## 1. Juntar e depois contar
+
+O `LEFT JOIN` liga cada cliente aos pedidos dele. O `GROUP BY` faz um grupo para cada nome de cliente, e o `COUNT` conta os pedidos dentro de cada grupo.
+
+Esta é a consulta que responde à pergunta:
 
 ```sql
 SELECT clientes.nome, COUNT(pedidos.id) AS total_pedidos
@@ -96,7 +106,19 @@ LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
 GROUP BY clientes.nome;
 ```
 
-> 💡 Usamos `LEFT JOIN` (não `INNER JOIN`) para que clientes sem nenhum pedido apareçam com `total_pedidos = 0`, em vez de sumirem do resultado. Repare também que usamos `COUNT(pedidos.id)` — contar uma coluna específica ignora os `NULL`, diferente de `COUNT(*)`.</script>
+## 2. Quem não fez pedido
+
+Usamos `LEFT JOIN`, e não `INNER JOIN`, para que clientes sem nenhum pedido apareçam com `total_pedidos = 0`, em vez de sumirem do resultado.
+
+Repare também no `COUNT(pedidos.id)`. Contar uma coluna específica ignora os `NULL` (os valores vazios), diferente de `COUNT(*)`, que conta todas as linhas.
+
+> ⚠️ Com `COUNT(*)` nessa consulta, um cliente sem pedido apareceria com 1, porque a linha dele existe.
+
+## Para lembrar
+
+- Junte as tabelas, agrupe e conte.
+- `LEFT JOIN` mantém quem tem zero.
+- `COUNT(pedidos.id)` não conta os `NULL`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

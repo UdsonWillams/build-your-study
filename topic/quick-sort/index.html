@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Quick Sort
 
-Outra estratégia de dividir para conquistar: escolhe um **pivô**, separa os menores à esquerda e os maiores à direita, e ordena cada lado recursivamente.
+O **Quick Sort** ("ordenação rápida") é um método que escolhe um item da lista como referência, chamado **pivô**, e separa os outros em menores e maiores que ele.
+
+É outra forma de **dividir para conquistar**: cada lado vira um problema menor, resolvido do mesmo jeito.
+
+A lição tem duas partes: a separação no código e o desempenho, que depende do pivô.
+
+## 1. Separar pelo pivô
+
+Os menores (ou iguais) ficam à esquerda do pivô e os maiores, à direita. Depois cada lado é ordenado por **recursão**, ou seja, a função chama a si mesma. Uma lista com zero ou um item já está pronta.
+
+Neste código, o pivô é o primeiro item:
 
 ```python
 def quick_sort(lista):
@@ -95,7 +105,19 @@ def quick_sort(lista):
     return quick_sort(menores) + [pivo] + quick_sort(maiores)
 ```
 
-Complexidade média: **O(n log n)**; no pior caso (lista já ordenada com esse pivô ingênuo), pode chegar a O(n²) — por isso implementações reais usam estratégias mais espertas para escolher o pivô.</script>
+As linhas com `[x for x in ...]` montam uma lista nova só com os itens que passam no teste.
+
+## 2. Desempenho
+
+Em média, o custo é **O(n log n)**. No pior caso, pode chegar a O(n²). Isso acontece, por exemplo, quando a lista já está ordenada e o pivô é sempre o primeiro item, porque um dos lados fica vazio.
+
+> 💡 Por isso as implementações reais usam estratégias mais espertas para escolher o pivô.
+
+## Para lembrar
+
+- Escolhe um pivô e separa menores e maiores.
+- Ordena cada lado por recursão.
+- Média O(n log n), pior caso O(n²).</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

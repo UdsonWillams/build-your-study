@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Condicionais (if / elif / else)
 
-Um programa decide o que fazer usando condições. Em Python isso é o `if`
-(se), o `elif` (senão se) e o `else` (senão):
+Uma **condicional** é o pedaço do programa que escolhe o que fazer conforme uma condição, isto é, uma pergunta com resposta verdadeiro ou falso. Em Python ela usa três palavras em inglês: `if` (se), `elif` (senão se) e `else` (senão).
+
+É como decidir pela idade se alguém é criança, adolescente ou maior de idade.
+
+Vamos em três partes: como escrever a decisão, as regras de escrita e o caso de par ou ímpar.
+
+## 1. if, elif e else
+
+O `if` testa a primeira condição. Se ela for falsa, o `elif` testa outra. O `else` fica para quando nenhuma deu certo.
+
+Com a idade valendo 15, este programa mostra "Adolescente":
 
 ```python
 idade = 15
@@ -97,15 +106,22 @@ else:
     print("Criança")
 ```
 
-## Regras de sintaxe
+## 2. Regras de sintaxe
+
+A **sintaxe** é o conjunto de regras de escrita da linguagem. Aqui o que mais importa é o espaço no começo da linha, chamado de **indentação**: ele mostra quais linhas pertencem ao `if`. Essas linhas formam o **bloco**.
 
 - A condição vem seguida de **dois-pontos** (`:`).
-- O bloco é marcado por **indentação** (4 espaços) — sem indentação, o Python
-  nem entende que o código faz parte do `if`.
+- O bloco é marcado por **indentação** (4 espaços). Sem indentação, o Python nem entende que o código faz parte do `if`.
 - O `elif` só é testado se o `if` for falso; o `else` pega tudo o que sobrou.
-- Só **um** bloco roda: a primeira condição verdadeira.
+- Só **um** bloco roda: o da primeira condição verdadeira.
 
-## Um número pode ser par ou ímpar
+> 💡 Se você esquecer os dois-pontos, o Python reclama com `SyntaxError`, e se esquecer a indentação, com `IndentationError`. Os dois são erros de "faltou algo na estrutura", não de lógica.
+
+## 3. Um número pode ser par ou ímpar
+
+Quando só existem dois caminhos, bastam `if` e `else`. O sinal `%` dá o resto da divisão, e um número par dividido por 2 tem resto 0.
+
+Aqui o número é 7, então aparece "ímpar":
 
 ```python
 numero = 7
@@ -115,9 +131,11 @@ else:
     print("ímpar")
 ```
 
-> 💡 Se você esquecer os dois-pontos, o Python reclama com `SyntaxError` —
-> e se esquecer a indentação, com `IndentationError`. Os dois são erros de
-> "faltou algo na estrutura", não de lógica.</script>
+## Para lembrar
+
+- Condição seguida de `:` e bloco com 4 espaços.
+- Só a primeira condição verdadeira roda.
+- `else` pega o que sobrou.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

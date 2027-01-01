@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Métodos de instância
 
-Um **método** é uma função definida dentro da classe — um comportamento que os
-objetos daquela classe sabem fazer. Todo método de instância recebe `self`
-como primeiro parâmetro:
+Um **método** é uma função escrita dentro de uma classe: é algo que os objetos daquela classe sabem fazer. Ele se chama **de instância** porque trabalha com um objeto específico (a instância).
+
+Um retângulo, por exemplo, pode calcular a própria área usando a largura e a altura que guarda.
+
+Vamos em duas partes: como criar e chamar um método, e métodos que mudam o objeto.
+
+## 1. Criar e chamar um método
+
+Você escreve o método com `def`, dentro da classe. O primeiro parâmetro é sempre `self`, o objeto que está usando o método. É por ele que o método lê os atributos.
+
+Aqui, `area` multiplica a largura pela altura:
 
 ```python
 class Retangulo:
@@ -97,17 +105,20 @@ class Retangulo:
         return self.largura * self.altura
 ```
 
-Chamar um método usa a sintaxe `objeto.metodo(...)`:
+Para chamar um método, escreva o objeto, um ponto, o nome do método e os parênteses, como em `objeto.metodo(...)`:
 
 ```python
 r = Retangulo(4, 5)
 r.area()   # 20
 ```
 
-O `self` passa "de graça": quando você escreve `r.area()`, o Python chama
-`area(r)`.
+O `self` passa "de graça": quando você escreve `r.area()`, é como se o Python chamasse `Retangulo.area(r)`, e o `r` vira o `self`.
 
-## Métodos que alteram o objeto
+## 2. Métodos que mudam o objeto
+
+Um método também pode alterar um atributo. A mudança fica guardada no objeto e vale nas próximas chamadas.
+
+Este contador começa em zero e soma 1 a cada chamada de `incrementar`:
 
 ```python
 class Contador:
@@ -118,6 +129,8 @@ class Contador:
         self.valor = self.valor + 1
 ```
 
+Depois de duas chamadas, o valor é 2:
+
 ```python
 c = Contador()
 c.incrementar()
@@ -125,8 +138,13 @@ c.incrementar()
 c.valor   # 2
 ```
 
-> 💡 Método sem `return` devolve `None`, como qualquer função. Se ele precisa
-> entregar um valor (ex.: `area()`), use `return`.</script>
+> 💡 Método sem `return` devolve `None`, como qualquer função. Se ele precisa entregar um valor, como `area()`, use `return`.
+
+## Para lembrar
+
+- Método é uma função dentro da classe.
+- O primeiro parâmetro é `self`, e você não o passa na chamada.
+- Chame com ponto e parênteses: `r.area()`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

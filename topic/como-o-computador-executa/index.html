@@ -83,32 +83,38 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Como o computador executa um programa
 
-Você escreve código em Python, mas o computador só entende uma coisa: **sinais
-elétricos representados como 0s e 1s** (binário). Entender essa distância
-ajuda a entender por que certas coisas em programação funcionam do jeito que
-funcionam.
+**Executar** um programa é o computador fazer, um a um, o que está escrito nele. Só que você escreve em Python, e o computador só entende **sinais elétricos representados como 0s e 1s**. Essa escrita em 0s e 1s se chama **binário**.
 
-## Código-fonte, tradução e execução
+Entender essa distância ajuda a entender por que certas coisas em programação funcionam do jeito que funcionam.
+
+Vamos em duas partes: o caminho do texto até o computador e como o Python faz isso.
+
+## 1. Do que você escreve até a execução
+
+O caminho tem três momentos. Primeiro você escreve, depois algo traduz, e por fim o computador faz. Quem faz é o **processador**, também chamado de **CPU**, uma peça que funciona como o cérebro da máquina.
 
 - **Código-fonte**: o que você escreve (`print("Olá")`).
-- **Tradução**: algo converte esse texto para instruções que o processador
-  entende. Existem dois jeitos principais de fazer isso:
-  - **Compilar**: traduz o programa inteiro de uma vez, antes de rodar,
-    gerando um arquivo executável (comum em C, Go, Rust).
-  - **Interpretar**: traduz e executa linha por linha, na hora (comum em
-    Python, JavaScript).
-- **Execução**: o processador (CPU) executa as instruções traduzidas, uma
-  atrás da outra, bilhões de vezes por segundo.
+- **Tradução**: algo converte esse texto para instruções que o processador entende.
+- **Execução**: o processador (CPU) executa as instruções traduzidas, uma atrás da outra, bilhões de vezes por segundo.
 
-## Python é interpretado
+Para traduzir existem dois jeitos principais:
 
-Isso tem um efeito prático: você roda um arquivo `.py` e ele já executa, sem
-precisar de um passo separado de "compilação". É um dos motivos de Python ser
-tão popular para aprender — o ciclo de "escrever → testar" é bem rápido.
+- **Compilar**: traduz o programa inteiro de uma vez, antes de rodar, gerando um arquivo executável, pronto para rodar (comum nas linguagens C, Go e Rust).
+- **Interpretar**: traduz e executa linha por linha, na hora (comum em Python e JavaScript).
 
-> 🎯 Não se preocupe em decorar os detalhes técnicos agora — o que importa é a
-> ideia geral: seu código em português-com-sintaxe vira instruções bem mais
-> simples e diretas que o processador consegue seguir.</script>
+## 2. Python é interpretado
+
+Isso tem um efeito prático: você roda um arquivo `.py`, que é um arquivo com código Python, e ele já executa, sem precisar de um passo separado de "compilação".
+
+É um dos motivos de Python ser tão popular para aprender: o ciclo de "escrever e testar" é bem rápido.
+
+> 🎯 Não se preocupe em decorar os detalhes técnicos agora. O que importa é a ideia geral: o código que você escreve vira instruções bem mais simples e diretas, que o processador consegue seguir.
+
+## Para lembrar
+
+- Código-fonte é o texto que você escreve.
+- Compilar traduz tudo antes; interpretar traduz e executa linha por linha.
+- Python é interpretado, e quem executa é a CPU.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

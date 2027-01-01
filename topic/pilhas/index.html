@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Pilhas (Stack)
 
-Uma **pilha** segue a regra **LIFO** (*Last In, First Out* — o último que entra é o primeiro que sai). Pense numa pilha de pratos: você só tira o de cima.
+Uma **pilha** (em inglês, *stack*) é uma coleção em que você só coloca e tira coisas pelo topo. A regra se chama **LIFO** (*Last In, First Out*): o último que entra é o primeiro que sai.
 
-Em Python, uma lista já serve como pilha:
+Pense numa pilha de pratos: você põe um em cima e tira sempre o de cima.
+
+A lição tem duas partes: como fazer uma pilha em Python e onde ela aparece.
+
+## 1. Pilha com uma lista
+
+Em Python, uma lista já serve como pilha. O `append` coloca no topo, operação chamada **empilhar** (*push*). O `pop` tira do topo e devolve o item, que é **desempilhar** (*pop*). O topo é o final da lista.
+
+Entram 1, 2 e 3, e o primeiro a sair é o 3:
 
 ```python
 pilha = []
@@ -95,11 +103,19 @@ pilha.append(3)
 pilha.pop()        # desempilha (pop) -> 3
 ```
 
-## Onde pilhas aparecem no dia a dia
+## 2. Onde as pilhas aparecem
+
+Vários recursos do dia a dia precisam voltar primeiro ao que aconteceu por último:
 
 - Botão "Voltar" do navegador
 - Ctrl+Z (desfazer)
-- Pilha de chamadas de função (é por isso que existe `RecursionError`!)</script>
+- Pilha de chamadas de função: o computador guarda ali as funções que ainda não terminaram (é por isso que existe `RecursionError`, o erro de chamadas demais)
+
+## Para lembrar
+
+- LIFO: o último a entrar sai primeiro.
+- `append` empilha e `pop` desempilha.
+- O desfazer funciona como uma pilha.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Schemas e validação (pydantic)
 
-Para receber dados mais complexos (ex.: um corpo de requisição POST), o
-FastAPI usa **schemas** definidos com **pydantic**:
+Um **schema** é a ficha que descreve como os dados devem chegar: quais campos existem e de que tipo é cada um. O **pydantic** é a biblioteca que o FastAPI usa para criar essas fichas e fazer a **validação**, isto é, conferir se os dados batem com elas.
+
+Isso é útil quando chegam dados mais complexos, como no corpo de um pedido `POST` (o de criar algo).
+
+Vamos em três partes: criar o schema, usá-lo numa rota e o que a validação garante.
+
+## 1. Criar o schema
+
+Você escreve uma classe que herda de `BaseModel`, do pydantic. Cada campo leva o seu type hint.
+
+Um usuário tem nome e idade:
 
 ```python
 from pydantic import BaseModel
@@ -94,7 +103,11 @@ class Usuario(BaseModel):
     idade: int
 ```
 
-## Usando o schema numa rota
+## 2. Usar o schema numa rota
+
+Basta anotar o parâmetro com a classe. O `usuario: Usuario` diz ao FastAPI: "leia o corpo da requisição como JSON, valide contra esse schema e entregue o objeto".
+
+O **corpo** é a parte do pedido que carrega os dados:
 
 ```python
 @app.post("/usuarios")
@@ -102,22 +115,27 @@ def criar_usuario(usuario: Usuario):
     return {"recebido": usuario.nome}
 ```
 
-O `usuario: Usuario` diz ao FastAPI: "leia o corpo da requisição como JSON,
-valide contra esse schema e entregue o objeto".
+## 3. O que a validação garante
 
-## O que a validação garante
+As regras saem direto da classe:
 
-- `nome` deve existir e ser texto; `idade` deve existir e ser inteiro.
+- `nome` deve existir e ser texto, e `idade` deve existir e ser um inteiro.
 - Se o JSON não bater, o FastAPI responde `422` com a descrição do erro.
 - Campos sem valor padrão são **obrigatórios**.
+
+Dois exemplos de dados que chegam. Os trechos com `//` são só explicações e não fazem parte do JSON:
 
 ```json
 {"nome": "Ana", "idade": 20}   // válido
 {"idade": 20}                  // 422: falta "nome"
 ```
 
-> 💡 O pydantic é a base do FastAPI: é ele que transforma type hints em
-> validação de verdade na entrada e na saída.</script>
+> 💡 O pydantic é a base do FastAPI: é ele que transforma type hints em validação de verdade na entrada e na saída.
+
+## Para lembrar
+
+- Schema é uma classe com `BaseModel`.
+- Dados fora do combinado recebem `422`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

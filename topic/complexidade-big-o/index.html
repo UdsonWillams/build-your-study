@@ -83,7 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Complexidade de algoritmos (Big-O)
 
-**Big-O** descreve, de forma aproximada, como o tempo (ou memória) que um algoritmo gasta cresce conforme o tamanho da entrada (`n`) aumenta.
+**Complexidade** é a medida de quanto o trabalho de um algoritmo cresce quando os dados aumentam. **Big-O** ("ó grande") é o jeito de escrever isso, de forma aproximada, para o tempo ou para a memória.
+
+O tamanho da entrada se chama `n`: numa lista de nomes, é a quantidade de nomes.
+
+A lição tem três partes: as notações mais comuns, por que isso importa e como reconhecer no código.
+
+## 1. As notações mais comuns
+
+Dentro dos parênteses vai a forma como o trabalho cresce. Na tabela, a busca binária é um jeito de procurar que corta a lista pela metade a cada passo, e laços aninhados são uma repetição dentro de outra.
 
 | Notação | Nome | Exemplo |
 |---|---|---|
@@ -92,9 +100,15 @@
 | O(n) | linear | percorrer uma lista uma vez |
 | O(n²) | quadrática | dois loops aninhados sobre a mesma lista |
 
-## Por que isso importa?
+## 2. Por que isso importa
 
-Um algoritmo O(n²) pode ser rápido para 10 itens, mas **extremamente lento** para 1 milhão de itens. Entender a complexidade ajuda a escolher o algoritmo certo antes que o problema vire um gargalo de performance.
+Um algoritmo O(n²) pode ser rápido para 10 itens, mas **extremamente lento** para 1 milhão. Entender a complexidade ajuda a escolher o algoritmo certo antes que a lentidão vire um problema sério (um **gargalo**).
+
+## 3. Reconhecer no código
+
+Uma boa pista são os laços. Um só, que passa pela lista, é O(n). Um dentro do outro, sobre a mesma lista, é O(n²).
+
+Os dois casos lado a lado (os três pontos marcam o que seria feito):
 
 ```python
 # O(n) - um loop
@@ -107,7 +121,13 @@ for item in lista:
         ...
 ```
 
-> 💡 Não precisa calcular Big-O formalmente agora — o importante é desenvolver a intuição de "quantos loops aninhados eu tenho, e sobre o quê".</script>
+> 💡 Não precisa calcular Big-O formalmente agora. O importante é desenvolver a intuição de "quantos loops aninhados eu tenho, e sobre o quê".
+
+## Para lembrar
+
+- Big-O mostra como o custo cresce com `n`.
+- Um laço: O(n). Dois aninhados na mesma lista: O(n²).
+- O(1) não depende do tamanho.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

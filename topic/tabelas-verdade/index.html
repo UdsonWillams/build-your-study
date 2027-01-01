@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Tabelas-verdade
 
-Uma tabela-verdade mostra o resultado de uma operação lógica para **todas as combinações possíveis** de entrada.
+Uma **tabela-verdade** é um quadro que mostra o resultado de uma operação lógica para **todas as combinações possíveis** de entrada. As entradas são as respostas que entram na conta, e cada uma é verdadeira (V) ou falsa (F).
 
-## AND (E)
+Ela serve para você não precisar adivinhar: procure a linha com as suas entradas e leia o resultado na última coluna.
+
+Vamos em três partes, uma para cada operação: **AND** (e), **OR** (ou) e **NOT** (não).
+
+## 1. AND (E)
+
+O `and` exige tudo. O resultado só é verdadeiro quando as duas entradas são verdadeiras. É como "tenho ingresso **e** documento": se falta um, você não entra.
+
+Com duas entradas, há quatro combinações:
 
 | A | B | A and B |
 |---|---|---|
@@ -94,7 +102,11 @@ Uma tabela-verdade mostra o resultado de uma operação lógica para **todas as 
 | F | V | F |
 | F | F | F |
 
-## OR (OU)
+## 2. OR (OU)
+
+O `or` se contenta com uma. O resultado é verdadeiro quando pelo menos uma entrada é verdadeira. É como "pago com cartão **ou** dinheiro": basta ter um deles, e ter os dois também serve.
+
+As mesmas quatro combinações:
 
 | A | B | A or B |
 |---|---|---|
@@ -103,14 +115,22 @@ Uma tabela-verdade mostra o resultado de uma operação lógica para **todas as 
 | F | V | V |
 | F | F | F |
 
-## NOT (NÃO)
+> 🎯 `and` é falso quando pelo menos um dos dois é falso. `or` só é falso quando os DOIS são falsos.
+
+## 3. NOT (NÃO)
+
+O `not` inverte. Ele usa uma entrada só: o que era verdadeiro vira falso, e o que era falso vira verdadeiro. Por isso a tabela tem apenas duas linhas:
 
 | A | not A |
 |---|---|
 | V | F |
 | F | V |
 
-> 🎯 Repare: `and` só é falso quando pelo menos um dos dois é falso. `or` só é falso quando os DOIS são falsos.</script>
+## Para lembrar
+
+- `and`: verdadeiro só com as duas entradas verdadeiras.
+- `or`: falso só com as duas entradas falsas.
+- `not`: troca verdadeiro por falso e falso por verdadeiro.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

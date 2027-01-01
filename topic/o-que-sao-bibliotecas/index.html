@@ -83,31 +83,42 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O que são bibliotecas?
 
-Uma **biblioteca** é um conjunto de código pronto, empacotado, que você
-**importa** para usar em vez de escrever do zero. É o famoso "não reinventar
-a roda".
+Uma **biblioteca** é um conjunto de código pronto, empacotado, que você traz para o seu programa em vez de escrever do zero. Esse ato de trazer se chama **importar**, e se faz com a palavra `import`.
 
-## Biblioteca padrão vs. de terceiros
+É o famoso "não reinventar a roda": para fazer uma conta complicada ou acessar a internet, alguém já escreveu o código.
+
+Vamos em duas partes: de onde as bibliotecas vêm e por que usá-las.
+
+## 1. Padrão e de terceiros
+
+A **biblioteca padrão** já vem junto com o Python. As de **terceiros** são feitas por outras pessoas e baixadas do **PyPI**, um depósito público de pacotes na internet.
 
 | Tipo | De onde vem | Exemplos |
 |---|---|---|
 | Padrão | já vem com o Python | `math`, `json`, `csv`, `random`, `os` |
 | Terceiros | baixados do PyPI | `requests`, `numpy`, `fastapi`, `pandas` |
 
-## Por que usar bibliotecas?
-
-- **Economia**: problemas complexos já resolvidos por especialistas.
-- **Confiabilidade**: bibliotecas populares são testadas por milhares de
-  pessoas.
-- **Foco**: você escreve só a parte específica do seu problema.
+No código, o `import` é igual para as duas:
 
 ```python
 import math          # padrão — vem com o Python
 import requests      # terceiros — precisa instalar com pip
 ```
 
-> 💡 O Módulo 8 mostrou o `import` e a biblioteca padrão. A diferença aqui:
-  bibliotecas de terceiros precisam ser **instaladas** antes de importar.</script>
+> 💡 O Módulo 8 mostrou o `import` e a biblioteca padrão. A diferença aqui: bibliotecas de terceiros precisam ser **instaladas** antes de importar. O programa que instala se chama `pip`.
+
+## 2. Por que usar
+
+Usar código pronto traz três ganhos:
+
+- **Economia**: problemas complexos já resolvidos por especialistas.
+- **Confiabilidade**: bibliotecas populares são testadas por milhares de pessoas.
+- **Foco**: você escreve só a parte específica do seu problema.
+
+## Para lembrar
+
+- Biblioteca é código pronto que você importa.
+- A padrão vem com o Python. A de terceiros precisa ser instalada.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

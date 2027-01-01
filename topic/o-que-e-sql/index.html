@@ -77,22 +77,39 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O que é SQL e Banco de Dados Relacional?
 
-Um **Banco de Dados Relacional** guarda informações organizadas em **tabelas** (com linhas e colunas), muito parecido com planilhas interligadas.
+Um **banco de dados relacional** é um lugar no computador que guarda informações em **tabelas**, com linhas e colunas, muito parecido com planilhas ligadas entre si. **SQL** (sigla em inglês de *Structured Query Language*, "linguagem de consulta estruturada") é a linguagem padrão usada para conversar com ele.
 
-**SQL** (*Structured Query Language*) é a linguagem padrão usada para conversar com bancos de dados. Com SQL você pode:
+A lição tem quatro partes: o que é o banco, o que dá para fazer com SQL, por que aprender e qual tabela você vai usar.
 
-- **Consultar** dados (`SELECT`)
-- **Filtrar** informações de interesse (`WHERE`)
-- **Inserir** novos registros (`INSERT`)
-- **Atualizar** e **Remover** dados (`UPDATE`, `DELETE`)
+## 1. Informações em tabelas
 
-## Por que aprender SQL?
+Uma tabela junta informações do mesmo tipo, por exemplo os produtos de uma loja. Cada **linha** é um item, como uma caneta. Cada **coluna** é um dado sobre os itens, como o nome ou o preço.
 
-Praticamente todo aplicativo web, app mobile ou sistema corporativo usa um banco de dados relacional (como SQLite, PostgreSQL, MySQL ou SQL Server). Se você quer trabalhar com **Desenvolvimento**, **Análise de Dados** ou **Inteligência Artificial**, saber SQL é indispensável.
+"Relacional" lembra as planilhas interligadas: o banco pode ter várias tabelas, e uma se relaciona com outra.
 
-## A tabela que vamos usar neste módulo
+## 2. O que dá para fazer com SQL
 
-Nos próximos exercícios você vai consultar uma tabela `produtos` de uma lojinha:
+Cada tipo de pedido ao banco tem a sua palavra em inglês. **Registro** é o nome dado a uma linha da tabela.
+
+| O que você faz | Palavra em SQL |
+|---|---|
+| **Consultar** dados (ver o que está guardado) | `SELECT` |
+| **Filtrar** informações de interesse (ficar só com o que importa) | `WHERE` |
+| **Inserir** novos registros | `INSERT` |
+| **Atualizar** dados | `UPDATE` |
+| **Remover** dados | `DELETE` |
+
+## 3. Por que aprender SQL?
+
+Praticamente todo aplicativo web, app de celular ou sistema de empresa usa um banco de dados relacional. Alguns programas que fazem esse papel são SQLite, PostgreSQL, MySQL e SQL Server.
+
+Se você quer trabalhar com **Desenvolvimento** (criar programas), **Análise de Dados** ou **Inteligência Artificial**, saber SQL é indispensável.
+
+## 4. A tabela que vamos usar neste módulo
+
+Nos próximos exercícios você vai consultar uma tabela de uma lojinha, chamada `produtos`. A coluna `id` é o número que identifica cada produto.
+
+Esta é a tabela inteira:
 
 | id | nome | preco | categoria | estoque |
 |---|---|---|---|---|
@@ -103,7 +120,13 @@ Nos próximos exercícios você vai consultar uma tabela `produtos` de uma lojin
 | 5 | Teclado | 90.0 | Eletrônicos | 15 |
 | 6 | Cadeira Gamer | 850.0 | Móveis | 5 |
 
-> 💡 A partir de agora, os exercícios rodam **SQL de verdade** no seu navegador — sua consulta é executada contra essa tabela e o resultado é comparado com o esperado.</script>
+> 💡 A partir de agora, os exercícios rodam **SQL de verdade** no seu navegador: sua consulta é executada contra essa tabela e o resultado é comparado com o esperado.
+
+## Para lembrar
+
+- Banco de dados relacional guarda informações em tabelas, com linhas e colunas.
+- SQL é a linguagem para conversar com o banco.
+- `SELECT` consulta e `WHERE` filtra.</script>
   
   
 </article>

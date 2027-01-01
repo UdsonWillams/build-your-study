@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Generators (yield)
 
-Um **generator** é uma função que produz uma **sequência** de valores sob
-demanda, um de cada vez — em vez de gerar tudo de uma vez e guardar na
-memória. A palavra-chave é `yield`:
+Um **generator** é uma função que entrega uma sequência de valores um de cada vez, só quando você pede. Ele não gera tudo de uma vez para guardar na memória. A palavra que faz essa entrega é `yield`, que em inglês quer dizer "produzir".
+
+É como uma senha de fila: cada número sai na hora em que alguém pede o próximo.
+
+Vamos em três partes: como o `yield` funciona, como pedir os valores e quando vale a pena.
+
+## 1. yield: entrega e pausa
+
+Uma função com `return` termina e devolve um valor só. Uma função com `yield` **pausa** a cada `yield`, devolve aquele valor e, quando você pede o próximo, **continua de onde parou**.
+
+Este generator conta de 1 até `n`:
 
 ```python
 def contar(n):
@@ -96,11 +104,11 @@ for valor in contar(3):
     print(valor)   # 1, 2, 3
 ```
 
-## Diferença para uma função comum
+## 2. Pedir os valores
 
-Uma função com `return` termina e devolve um valor só. Uma função com `yield`
-**pausa** a cada `yield`, devolve aquele valor, e quando é pedido de novo,
-**continua de onde parou**.
+Além do `for`, você pode pedir um valor por vez com `next()`. Quem entrega valores assim se chama **iterador**, e todo generator é um.
+
+Cada chamada devolve o número seguinte:
 
 ```python
 g = contar(3)
@@ -109,23 +117,23 @@ next(g)   # 2
 next(g)   # 3
 ```
 
-## Materializando com list()
-
-Você pode transformar um generator numa lista quando precisa de tudo de uma
-vez:
+Quando precisar de tudo de uma vez, transforme o generator em lista:
 
 ```python
 list(contar(3))   # [1, 2, 3]
 ```
 
-## Por que usar?
+## 3. Quando usar
 
-- **Memória**: sequências enormes não ficam inteiras na memória.
-- **Lazy**: os valores são calculados só quando pedidos.
+Há duas vantagens. Uma é a **memória**: sequências enormes não ficam inteiras guardadas. A outra é que os valores são calculados só quando pedidos, o que se chama **lazy** ("preguiçoso").
 
-> 💡 Todo generator é um **iterador**: você o percorre com `for` ou `next()`.
-> Se a sequência for pequena, uma lista/comprehension normal resolve; para
-> sequências grandes ou infinitas, generator é a ferramenta certa.</script>
+> 💡 Se a sequência for pequena, uma lista ou comprehension normal resolve. Para sequências grandes ou infinitas, o generator é a ferramenta certa.
+
+## Para lembrar
+
+- `yield` entrega um valor e pausa a função.
+- Use `for` ou `next()` para receber os valores.
+- Generator produz sob demanda e poupa memória.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

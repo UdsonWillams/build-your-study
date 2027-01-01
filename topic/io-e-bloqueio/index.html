@@ -83,15 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># I/O e o problema do bloqueio
 
-**I/O** (entrada/saída) é toda operação que lê ou escreve algo de fora do
-programa: pedir dado à internet, ler um arquivo, esperar uma resposta de um
-banco de dados, ler o teclado.
+**I/O** (em inglês, *input/output*, "entrada e saída") é toda operação em que o programa lê ou escreve algo de fora dele: pedir um dado à internet, ler um arquivo, esperar um banco de dados ou ler o teclado.
 
-## O problema: esperar é lento
+**Bloqueio** é o programa ficar parado até essa operação terminar. É como esperar a água ferver olhando para a panela, sem fazer mais nada.
 
-Essas operações levam **milissegundos (ou mais)** — uma eternidade para a
-velocidade do processador. Num programa **sequencial** (o que você conhece até
-aqui), enquanto o programa espera um I/O, ele **fica parado (bloqueado)**:
+Vamos em três partes: por que a espera pesa, o que se desperdiça e as três saídas.
+
+## 1. Esperar é lento
+
+Essas operações levam **milissegundos** (milésimos de segundo) ou mais, uma eternidade para a velocidade do processador. Num programa **sequencial**, que faz uma coisa depois da outra (o que você conhece até aqui), enquanto ele espera um I/O, **fica parado (bloqueado)**.
+
+Aqui, `time.sleep` imita uma espera de rede ou banco:
 
 ```python
 import time
@@ -103,12 +105,15 @@ print("achei!")
 
 Durante os 2 segundos, o programa não faz mais nada.
 
-## O desperdício
+## 2. O desperdício
 
-Se o programa tivesse outras coisas para fazer (responder outros usuários,
-processar outros dados), esse tempo de espera é **desperdiçado**.
+Se o programa tivesse outras coisas para fazer, como responder outros usuários ou processar outros dados, esse tempo de espera seria **desperdiçado**.
 
-## As três estratégias
+> 💡 Em uma frase, assíncrono é "não fique parado esperando: vá fazer outra coisa e volte quando a resposta chegar".
+
+## 3. As três estratégias
+
+Há três formas de evitar o desperdício. Um **processo** é um programa em execução, e um **thread** é uma linha de trabalho dentro dele.
 
 | Estratégia | Ideia |
 |---|---|
@@ -116,10 +121,12 @@ processar outros dados), esse tempo de espera é **desperdiçado**.
 | **Threads** | vários fluxos de execução no mesmo processo |
 | **Processos** | programas paralelos de verdade, um por núcleo |
 
-Este módulo foca na primeira; o próximo, em threads/processos.
+O **núcleo** é cada unidade do processador que executa tarefas. Este módulo foca na primeira estratégia, e o próximo, em threads e processos.
 
-> 💡 Em uma frase: assíncrono é "não fique parado esperando — vá fazer outra
-> coisa e volte quando a resposta chegar".</script>
+## Para lembrar
+
+- I/O é tudo o que entra ou sai do programa.
+- No código sequencial, a espera trava o resto.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

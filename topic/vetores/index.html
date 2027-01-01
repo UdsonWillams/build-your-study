@@ -83,13 +83,27 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Vetores (arrays)
 
-Em ciência da computação, um **vetor** (array) é uma estrutura que guarda vários valores do mesmo tipo, em posições sequenciais e numeradas (o índice). Em Python, usamos **listas** para representar vetores.
+Um **vetor** (em inglês, *array*) é uma fila numerada de valores guardados sob um mesmo nome. Em ciência da computação, esses valores são do mesmo tipo, por exemplo todos números, e o número de cada posição se chama **índice**.
+
+É como uma fileira de armários numerados. Em Python, usamos **listas** para representar vetores.
+
+A lição tem três partes: como criar um, como passar por todos os itens e o que se costuma fazer com ele.
+
+## 1. Criar um vetor
+
+Os valores vão entre colchetes, separados por vírgula. O primeiro fica no índice 0, o segundo no índice 1, e assim por diante.
+
+Esta lista guarda quatro notas:
 
 ```python
 notas = [7.5, 8.0, 6.5, 9.0]
 ```
 
-## Percorrendo um vetor
+## 2. Percorrer um vetor
+
+**Percorrer** é visitar os itens um por um. Para isso se usa o `for`, que repete um bloco de código. O primeiro jeito pega cada valor. O segundo usa `range(len(notas))` para gerar os índices (`len` diz quantos itens há) e serve quando você também quer a posição.
+
+Os dois jeitos, um depois do outro:
 
 ```python
 for nota in notas:
@@ -99,14 +113,22 @@ for i in range(len(notas)):
     print(i, notas[i])
 ```
 
-## Operações clássicas com vetores
+## 3. Operações clássicas
+
+Quase todo trabalho com dados parte de algumas tarefas que se repetem:
 
 - Somar todos os elementos
-- Encontrar o maior/menor
+- Encontrar o maior ou o menor
 - Buscar um valor específico
 - Contar quantos atendem a uma condição
 
-Essas operações são a base de praticamente todo processamento de dados.</script>
+> 🎯 Essas operações são a base de praticamente todo processamento de dados.
+
+## Para lembrar
+
+- Vetor guarda vários valores em posições numeradas.
+- O índice começa em 0.
+- O `for` visita cada item.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

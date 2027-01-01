@@ -83,7 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Bubble Sort (ordenação por bolha)
 
-Compara pares vizinhos e troca se estiverem fora de ordem, repetindo até a lista estar ordenada — os maiores valores "borbulham" para o final.
+O **Bubble Sort** é um método de pôr uma lista em ordem trocando vizinhos de lugar. *Bubble* é "bolha" e *sort* é "ordenar": os valores maiores sobem para o final, como bolhas na água.
+
+Imagine uma fila em que duas pessoas lado a lado trocam quando a mais alta está na frente.
+
+A lição tem duas partes: as trocas no código e o custo do método.
+
+## 1. Comparar vizinhos
+
+O método compara pares vizinhos e troca os que estão fora de ordem. Depois repete a passada até a lista ficar ordenada. No código, o laço de fora conta as passadas, e o de dentro percorre os pares. A cada passada, o final já arrumado não precisa ser olhado de novo.
 
 ```python
 def bubble_sort(lista):
@@ -95,7 +103,17 @@ def bubble_sort(lista):
     return lista
 ```
 
-Complexidade: **O(n²)** — simples de entender, mas ineficiente para listas grandes.</script>
+Assim, `bubble_sort([3, 1, 2])` devolve `[1, 2, 3]`.
+
+## 2. Custo
+
+São dois laços, um dentro do outro, e o trabalho cresce com o quadrado do tamanho da lista. Na notação Big-O, é **O(n²)**: simples de entender, mas ineficiente para listas grandes.
+
+## Para lembrar
+
+- Troca vizinhos fora de ordem.
+- Os maiores vão para o final.
+- É O(n²).</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Docstrings e comentários
 
-**Comentários** (`#`) explicam **trechos** de código — o "porquê" de uma linha
-complicada. **Docstrings** documentam **unidades inteiras** (função, classe,
-módulo) e são a primeira coisa dentro delas:
+Um **comentário** é um recado escrito no código para quem lê, e o Python o ignora. Uma **docstring** é um texto de documentação colocado no começo de uma função, classe ou módulo, para explicar o que aquela parte inteira faz.
+
+Os comentários começam com `#`. A docstring vai entre três aspas.
+
+Vamos em três partes: como escrever uma docstring, a diferença entre as duas e o que vale a pena escrever.
+
+## 1. A docstring
+
+Ela é a primeira coisa dentro da função, classe ou **módulo** (um arquivo de código).
+
+Esta função diz o que devolve:
 
 ```python
 def calcular_media(notas):
@@ -93,16 +101,15 @@ def calcular_media(notas):
     return sum(notas) / len(notas)
 ```
 
-## Como a docstring aparece
-
-A docstring fica acessível como atributo `__doc__` e aparece nas ajudas e nos
-editores:
+A docstring fica guardada no atributo `__doc__` e aparece na ajuda e nos editores:
 
 ```python
 help(calcular_media)   # mostra a docstring
 ```
 
-## Comentário vs. docstring
+## 2. Comentário ou docstring?
+
+O comentário explica um **trecho**, como uma linha complicada. A docstring documenta a **unidade inteira**.
 
 | | Comentário `#` | Docstring `"""..."""` |
 |---|---|---|
@@ -110,14 +117,17 @@ help(calcular_media)   # mostra a docstring
 | Documenta | um trecho/porquê | a unidade inteira |
 | Vira `__doc__` | não | sim |
 
-## Regra de ouro
+## 3. O que vale a pena escrever
 
-- Comente o **porquê** (decisões, armadilhas), não o "o quê" (o código já
-  mostra o quê).
-- Escreva docstrings nas funções que outras pessoas vão usar.
+A regra de ouro é comentar o **porquê** (decisões e armadilhas), e não o "o quê", que o código já mostra. Escreva docstrings nas funções que outras pessoas vão usar.
 
-> 💡 Código bom não precisa de comentário óbvio como `# soma os números`. Use
-> comentário para explicar **decisões** — o "porquê".</script>
+> 💡 Código bom não precisa de comentário óbvio como `# soma os números`. Use o comentário para explicar **decisões**.
+
+## Para lembrar
+
+- `#` para explicar um trecho.
+- `"""..."""` no começo para documentar a unidade.
+- Comente o porquê.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

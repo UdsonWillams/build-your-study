@@ -83,17 +83,23 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># PEP 8 e o estilo do código
 
-O **PEP 8** é o guia de estilo oficial do Python: um conjunto de convenções
-para deixar o código **uniforme** e fácil de ler. Não é obrigatório, mas é
-seguido pela comunidade — e pelo próprio Python, que usa essas regras.
+O **PEP 8** é o guia oficial de estilo do Python: um conjunto de combinados sobre como escrever o código para ele ficar uniforme e fácil de ler. Em português seria algo como o manual de redação da linguagem.
 
-## As regras mais conhecidas
+Ele não é obrigatório, mas é seguido pela comunidade e pelo próprio Python.
 
-- **Indentação de 4 espaços** (não tabs).
+Vamos em duas partes: as regras mais conhecidas e por que vale segui-las.
+
+## 1. As regras mais conhecidas
+
+A maioria trata de espaços e nomes. A **indentação** é o recuo no começo da linha. Em `snake_case`, as palavras são minúsculas e separadas por `_`. Em `CamelCase`, cada palavra começa com maiúscula.
+
+- **Indentação de 4 espaços** (e não tabs, a tecla Tab).
 - **Limite de 79 caracteres** por linha (recomendado).
 - **Espaços ao redor de operadores**: `x = 1` em vez de `x=1`.
-- **Uma linha em branco** entre funções; **duas** entre classes/top-level.
+- **Linhas em branco**: **duas** em volta de funções e classes que ficam no nível principal do arquivo (*top-level*), e **uma** entre os métodos dentro de uma classe.
 - **Nomes**: `snake_case` para variáveis e funções, `CamelCase` para classes.
+
+Veja a diferença que os espaços fazem:
 
 ```python
 # Estilo recomendado
@@ -103,15 +109,21 @@ preco_total = preco * quantidade
 preco_total=preco*quantidade
 ```
 
-## Por que seguir um estilo?
+> 💡 Você não precisa decorar o PEP 8. Escrever com 4 espaços, espaços nos operadores e bons nomes já cobre 90% do que importa no dia a dia.
+
+## 2. Por que seguir um estilo
+
+O código é lido muitas vezes, por você e por outras pessoas. Um estilo comum ajuda em três coisas:
 
 - **Consistência**: todo código Python parece "da mesma família".
-- **Legibilidade**: reduz atrito para quem lê.
-- **Automação**: ferramentas (linters/formatters) conseguem verificar e até
-  corrigir o estilo sozinhas.
+- **Legibilidade**: quem lê tropeça menos.
+- **Automação**: ferramentas (linters e formatters) conseguem verificar e até corrigir o estilo sozinhas.
 
-> 💡 Você não precisa decorar o PEP 8 — mas escrever com 4 espaços, espaços
-> nos operadores e bons nomes já cobre 90% do que importa no dia a dia.</script>
+## Para lembrar
+
+- PEP 8 é o guia de estilo do Python.
+- 4 espaços de recuo e até 79 caracteres por linha.
+- `snake_case` para funções e variáveis, `CamelCase` para classes.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

@@ -83,33 +83,46 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Por que testar?
 
-**Testes automatizados** são programas que **verificam outros programas**: você
-escreve o resultado esperado e o teste confere se o código entregou.
+Um **teste automatizado** é um programa que confere se outro programa está fazendo o certo: você diz qual resultado espera, e o teste verifica se o código entregou.
 
-## O que eles resolvem
+É como uma lista de checagem antes de uma viagem, só que o computador passa por ela sozinho e rápido, quantas vezes você quiser.
 
-- **Mudanças seguras**: refatorar e adicionar features sem medo de quebrar o
-  que já funciona.
-- **Regressão**: quando uma mudança quebra algo que funcionava antes, o teste
-  pega na hora.
+Vamos em três partes: o que os testes resolvem, por que testar na mão não basta e o ciclo de trabalho.
+
+## 1. O que os testes resolvem
+
+Todo programa muda com o tempo, e cada mudança pode estragar algo. Quando uma coisa que funcionava deixa de funcionar depois de uma mudança, isso se chama **regressão**.
+
+Os testes ajudam de três formas:
+
+- **Mudanças seguras**: refatorar (arrumar o código sem mudar o que ele faz) e adicionar **features** (funcionalidades) sem medo de quebrar o que já funciona.
+- **Regressão**: o teste pega na hora.
 - **Documentação viva**: o teste mostra como a função deve ser usada.
 
-## Testar manualmente não basta?
+## 2. Testar na mão não basta?
 
-Testar na mão funciona no começo, mas:
+Rodar o programa e olhar o resultado funciona no começo. Conforme o projeto cresce, isso traz problemas:
 
 - é lento e repetitivo;
 - esquecemos casos;
 - cada mudança exige testar tudo de novo.
 
-## O ciclo ideal
+## 3. O ciclo ideal
+
+Você mantém os testes junto do código e os roda a cada mudança.
+
+O ciclo fica assim:
 
 ```
 código  +  testes  ->  mudou algo?  ->  rode os testes  ->  confiante
 ```
 
-> 💡 Nos próximos tópicos você vai escrever testes de verdade. Este módulo é a
-> base: entender *por que* o teste é a rede de segurança do código.</script>
+> 💡 Nos próximos tópicos você vai escrever testes de verdade. Este módulo é a base: entender *por que* o teste é a rede de segurança do código.
+
+## Para lembrar
+
+- Teste compara o resultado esperado com o obtido.
+- Ele pega regressões logo depois da mudança.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

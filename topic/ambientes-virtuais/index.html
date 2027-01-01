@@ -83,36 +83,38 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Ambientes virtuais (venv)
 
-Um **ambiente virtual** é uma cópia isolada do Python dentro do seu projeto.
-Cada projeto pode ter suas próprias versões de bibliotecas, sem conflitar com
-outros projetos.
+Um **ambiente virtual** é uma cópia separada do Python, só para um projeto. As bibliotecas instaladas nele não se misturam com as de outros projetos. A ferramenta que o cria se chama `venv`.
 
-## Por que isso é importante?
+É como cada projeto ter a sua própria caixa de ferramentas, em vez de todos dividirem uma só.
 
-Sem isolamento, dois projetos no mesmo computador podem querer **versões
-diferentes** da mesma biblioteca — e uma quebra a outra. Com venv, cada um
-fica no seu canto.
+Vamos em duas partes: por que isolar e como criar, ligar e desligar o ambiente.
 
-## Criando e usando um venv
+## 1. Por que isolar
 
-No terminal, dentro do diretório do projeto:
+Uma biblioteca tem várias **versões**, e elas podem se comportar de jeitos diferentes. Sem isolamento, dois projetos no mesmo computador podem querer versões diferentes da mesma biblioteca, e um quebra o outro. Com venv, cada um fica no seu canto.
+
+> 🎯 Um projeto, um ambiente virtual.
+
+## 2. Criar, ativar e desativar
+
+Tudo é feito no terminal, dentro da pasta (**diretório**) do projeto.
+
+Este comando cria o ambiente:
 
 ```bash
 python -m venv venv
 ```
 
-Isso cria uma pasta `venv/` com um Python isolado. Depois é preciso
-**ativar**:
+Ele gera uma pasta `venv/` com um Python isolado. O primeiro `venv` do comando é a ferramenta, e o segundo é o nome da pasta. Depois é preciso **ativar**, com um comando que muda conforme o sistema:
 
 | Sistema | Comando de ativação |
 |---|---|
 | Windows | `venv\Scripts\activate` |
 | macOS/Linux | `source venv/bin/activate` |
 
-Com o ambiente ativo, o `pip install` instala **dentro do venv**, não no
-Python global.
+Com o ambiente ativo, o `pip install` instala **dentro do venv**, e não no Python geral do computador (o **global**).
 
-## Quando desativar
+Para sair do ambiente, digite:
 
 ```bash
 deactivate
@@ -120,7 +122,13 @@ deactivate
 
 > 💻 No seu terminal, crie uma pasta de teste, rode `python -m venv venv`,
 > ative conforme seu sistema, e confira que o prompt do terminal muda
-> (geralmente mostra `(venv)` antes do caminho).</script>
+> (geralmente mostra `(venv)` antes do caminho).
+
+## Para lembrar
+
+- Crie com `python -m venv venv`.
+- Ative antes de instalar com `pip`.
+- `deactivate` sai do ambiente.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

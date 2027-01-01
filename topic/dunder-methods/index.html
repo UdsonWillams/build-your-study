@@ -83,11 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Métodos mágicos (dunder)
 
-Métodos como `__init__` são chamados de **dunder methods** (*double
-underscore*). Eles dão comportamento a objetos em operações do dia a dia:
-print, comparação, tamanho, soma...
+Um **método mágico** é um método com nome especial que o Python chama sozinho em ações do dia a dia, como mostrar, comparar, medir o tamanho ou somar. Os nomes começam e terminam com dois traços baixos, como `__init__`.
 
-## __str__: o que o print mostra
+Em inglês, o traço baixo é *underscore* e "duplo" é *double*. Daí o apelido **dunder**.
+
+Vamos em três partes: o que o `print` mostra, a comparação com `==` e o tamanho com `len()`.
+
+## 1. __str__: o que o print mostra
+
+O método `__str__` devolve o texto que o `print` e o `str()` mostram para o objeto. Você não o chama: o Python faz isso por você.
+
+Nesta classe, a pessoa aparece com nome e idade:
 
 ```python
 class Pessoa:
@@ -101,7 +107,13 @@ class Pessoa:
 print(Pessoa("Ana", 20))   # Ana (20 anos)
 ```
 
-## __eq__: comparar com ==
+> ⚠️ Sem `__str__`, o `print` mostra algo como `<__main__.Pessoa object at 0x...>`, com um endereço de memória, o que ajuda pouco.
+
+## 2. __eq__: comparar com ==
+
+O método `__eq__` decide quando dois objetos são considerados iguais. Ele recebe o outro objeto e devolve `True` ou `False`.
+
+Este trecho vai dentro da classe `Pessoa` e compara nome e idade:
 
 ```python
     def __eq__(self, outro):
@@ -110,7 +122,11 @@ print(Pessoa("Ana", 20))   # Ana (20 anos)
 
 Agora `Pessoa("Ana", 20) == Pessoa("Ana", 20)` é `True`.
 
-## __len__: o que len() retorna
+## 3. __len__: o que len() retorna
+
+O método `__len__` diz qual número o `len()` devolve para o objeto. Com os métodos mágicos, os seus objetos se comportam como os que já vêm no Python.
+
+Aqui o tamanho da equipe é o número de membros:
 
 ```python
 class Equipe:
@@ -123,9 +139,11 @@ class Equipe:
 len(Equipe(["Ana", "Bia"]))   # 2
 ```
 
-> 💡 Sem `__str__`, o `print` mostra algo como `<__main__.Pessoa object at
-> 0x...>` — pouco útil. Dunder methods deixam os objetos "comportarem-se como
-> nativos".</script>
+## Para lembrar
+
+- Dunder: nome com dois traços baixos no começo e no fim.
+- `__str__` é o texto do `print`.
+- `__eq__` é o `==`, e `__len__` é o `len()`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,9 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Tipos de erro (exceções)
 
-Quando o Python encontra um problema, ele **levanta uma exceção** e o programa
-para — a menos que você a capture (próximo tópico). Conhecer os nomes das
-exceções mais comuns ajuda a entender e consertar erros rápido.
+Uma **exceção** é o aviso de erro que o Python dispara quando encontra um problema e não consegue seguir. O programa para, a menos que você trate o erro (assunto do próximo tópico).
+
+Cada tipo de problema tem um nome em inglês, e conhecer os mais comuns ajuda a entender e consertar rápido.
+
+Vamos em duas partes: os erros mais frequentes e como ler a mensagem.
+
+## 1. Os erros mais comuns
+
+Quando o Python dispara uma exceção, dizemos que ele a **levanta**. O nome dela já dá a pista do que houve. Na tabela, `dict` é o dicionário.
 
 | Exceção | Quando acontece | Exemplo |
 |---|---|---|
@@ -97,13 +103,17 @@ exceções mais comuns ajuda a entender e consertar erros rápido.
 | `IndexError` | acessar posição fora da lista | `[1, 2][5]` |
 | `KeyError` | acessar chave que não existe no dict | `{"a": 1}["b"]` |
 
-## Como ler um erro
+## 2. Como ler um erro
 
-O erro vem com uma mensagem e um **traceback** (a trilha de onde o erro
-aconteceu). A última linha é a mais importante: o tipo e a mensagem.
+O erro vem com uma mensagem e um **traceback**, que é a trilha de onde o erro aconteceu. A última linha é a mais importante: nela estão o tipo e a mensagem. Comece a leitura por ela.
 
-> 💡 Não decore os nomes — basta saber que **existem** e que a mensagem do
-> traceback quase sempre diz o que fazer.</script>
+> 💡 Não decore os nomes. Basta saber que **existem** e que a mensagem do traceback quase sempre diz o que fazer.
+
+## Para lembrar
+
+- Exceção é o erro que interrompe o programa.
+- O nome indica o tipo de problema.
+- Leia a última linha do traceback.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

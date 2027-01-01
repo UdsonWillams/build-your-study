@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Levantando erros com raise
 
-Além de **capturar** erros, você pode **levantar** os seus próprios erros com
-`raise` — ótimo para validar entradas e dar mensagens claras:
+**Levantar um erro** é disparar de propósito uma exceção, o aviso de erro do Python. Quem faz isso é a palavra `raise`, que em inglês quer dizer "levantar".
+
+Serve para **validar** entradas, ou seja, conferir se o que chegou é aceitável, e dar mensagens claras.
+
+Vamos em três partes: como usar o `raise`, qual exceção escolher e como capturar o seu erro.
+
+## 1. Como usar o raise
+
+Depois de `raise` você escreve o nome da exceção e, entre parênteses, a mensagem. A função para ali.
+
+Esta função recusa idade negativa:
 
 ```python
 def idade_valida(n):
@@ -93,15 +102,17 @@ def idade_valida(n):
     return n
 ```
 
-Quando `idade_valida(-1)` é chamada, a exceção `ValueError` é levantada com a
-mensagem `Idade não pode ser negativa` — quem chamou pode capturá-la com
-`try`/`except`.
+Quando `idade_valida(-1)` é chamada, a exceção `ValueError` é levantada com a mensagem `Idade não pode ser negativa`. Quem chamou pode capturá-la com `try`/`except`.
 
-## Escolhendo a exceção certa
+## 2. Escolhendo a exceção certa
+
+O nome da exceção deve combinar com o problema, para quem lê entender o que houve.
 
 - `ValueError`: valor faz sentido mas é inválido para o contexto.
 - `TypeError`: tipo errado.
 - `RuntimeError`: algo deu errado em geral.
+
+Para a divisão por zero, já existe um nome próprio:
 
 ```python
 def dividir(a, b):
@@ -110,7 +121,11 @@ def dividir(a, b):
     return a / b
 ```
 
-## Capturando o seu próprio erro
+## 3. Capturando o seu próprio erro
+
+O erro que você levanta é capturado como qualquer outro. Com `as erro`, a exceção ganha um nome, e você pode mostrar a mensagem.
+
+Veja o uso com a função de idade:
 
 ```python
 try:
@@ -119,9 +134,13 @@ except ValueError as erro:
     print(erro)   # "Idade não pode ser negativa"
 ```
 
-> 💡 `raise` transforma um "problema silencioso" num erro claro e
-> capturável — é a diferença entre o programa falhar sem explicação e falhar
-> com uma mensagem útil.</script>
+> 💡 `raise` transforma um "problema silencioso" num erro claro e capturável. É a diferença entre o programa falhar sem explicação e falhar com uma mensagem útil.
+
+## Para lembrar
+
+- `raise` dispara uma exceção.
+- Escolha o tipo que combina e escreva uma mensagem clara.
+- Quem chama pode capturar com `try`/`except`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

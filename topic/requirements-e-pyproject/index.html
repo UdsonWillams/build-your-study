@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Requirements e pyproject.toml
 
-Para que outra pessoa (ou você, num computador novo) consiga rodar seu
-projeto, é preciso registrar as dependências — as bibliotecas que ele usa.
+**Dependências** são as bibliotecas de que o seu projeto precisa para funcionar. `requirements.txt` e `pyproject.toml` são dois arquivos onde você anota quais são, para outra pessoa, ou você num computador novo, conseguir rodar o projeto.
 
-## requirements.txt
+É como a lista de ingredientes de uma receita. Em inglês, *requirements* quer dizer "requisitos".
 
-Um arquivo simples, uma dependência por linha:
+Vamos em três partes: o arquivo simples, o arquivo completo e por que anotar as versões.
+
+## 1. requirements.txt: a lista simples
+
+É um arquivo de texto com uma dependência por linha. O `==` pede exatamente aquela versão, e o `>=` aceita aquela ou uma mais nova. Sem sinal, vale qualquer versão.
+
+Um exemplo com os três casos:
 
 ```text
 requests==2.32.3
@@ -102,11 +107,11 @@ Para instalar tudo de uma vez:
 pip install -r requirements.txt
 ```
 
-## pyproject.toml
+## 2. pyproject.toml: o arquivo completo
 
-Formato mais novo e completo de configurar um projeto Python (usado pelo
-pip moderno, poetry, etc.). Além das dependências, guarda metadados, a
-ferramenta de build e configuração de linters.
+É o formato mais novo e completo de configurar um projeto Python, usado pelo pip moderno e pelo poetry (outra ferramenta de pacotes), entre outros. Além das dependências, guarda **metadados** (dados sobre o projeto, como nome e versão), a ferramenta de build (que monta o pacote) e a configuração de **linters**, os programas que apontam problemas no código.
+
+Um começo de arquivo:
 
 ```toml
 [project]
@@ -117,15 +122,17 @@ dependencies = [
 ]
 ```
 
-## Por que versionar dependências?
+> 💡 Regra prática: use `requirements.txt` para projetos simples e `pyproject.toml` quando quiser um projeto com metadados completos e configuração de ferramentas.
 
-**Reprodutibilidade**: fixar versões (ex.: `requests==2.32.3`) garante que o
-projeto rode igual hoje e daqui a um ano. Uma biblioteca nova pode quebrar
-compatibilidade.
+## 3. Por que anotar as versões
 
-> 💡 Regra prática: use `requirements.txt` para projetos simples e
-> `pyproject.toml` quando quiser um projeto com metadados completos e
-> configuração de ferramentas.</script>
+O motivo é a **reprodutibilidade**: fixar versões, como `requests==2.32.3`, ajuda o projeto a rodar igual hoje e daqui a um ano. Uma versão nova de uma biblioteca pode quebrar a compatibilidade, ou seja, deixar de funcionar com o seu código.
+
+## Para lembrar
+
+- `pip install -r requirements.txt` instala a lista toda.
+- `pyproject.toml` guarda dependências e dados do projeto.
+- Versão fixa evita surpresas.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

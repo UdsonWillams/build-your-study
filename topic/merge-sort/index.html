@@ -83,7 +83,25 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Merge Sort
 
-Usa a estratégia **dividir para conquistar**: divide a lista ao meio recursivamente até sobrar listas de 1 elemento (já ordenadas), depois **mescla** (merge) as metades ordenadas.
+O **Merge Sort** é um método de ordenar que parte a lista em pedaços e depois junta os pedaços já em ordem. *Merge* quer dizer "mesclar", ou juntar intercalando, e *sort* é "ordenar".
+
+Ele usa a estratégia **dividir para conquistar**: trocar um problema grande por vários pequenos.
+
+A lição tem três partes: a ideia, a função que mescla e a função que divide.
+
+## 1. Dividir e juntar
+
+A lista é dividida ao meio, e cada metade é dividida de novo, até sobrar listas de 1 elemento. Uma lista com um elemento só já está ordenada. Depois as metades ordenadas são mescladas de volta.
+
+A divisão é feita por **recursão**, isto é, a função chama a si mesma.
+
+## 2. Mesclar duas listas ordenadas
+
+A função `merge` recebe duas listas em ordem. Ela compara o primeiro item ainda não usado de cada uma, copia o menor para o `resultado` e avança. Quando uma acaba, o `extend` acrescenta o que sobrou da outra.
+
+## 3. O código completo
+
+A função `merge_sort` faz a divisão e usa a `merge` para juntar:
 
 ```python
 def merge(a, b):
@@ -107,7 +125,13 @@ def merge_sort(lista):
     return merge(esquerda, direita)
 ```
 
-Complexidade: **O(n log n)** — bem melhor que os O(n²) do módulo anterior para listas grandes.</script>
+Na notação Big-O, o custo é **O(n log n)**, bem melhor que os métodos O(n²) do módulo anterior para listas grandes.
+
+## Para lembrar
+
+- Divide até sobrar 1 item, depois mescla.
+- Usa recursão.
+- É O(n log n).</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

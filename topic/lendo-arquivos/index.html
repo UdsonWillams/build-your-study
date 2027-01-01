@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Lendo arquivos
 
-Para ler um arquivo, use `open()` dentro de um `with` (o `with` garante que o
-arquivo será fechado):
+**Ler um arquivo** é fazer o programa pegar o texto que está guardado no computador e trazer para dentro dele. Quem abre o arquivo é a função `open()`, que quer dizer "abrir".
+
+Assim o programa aproveita dados que continuam salvos depois que ele termina, como uma lista de nomes.
+
+Vamos em duas partes: como abrir e em que modo, e as formas de ler o conteúdo.
+
+## 1. Abrir o arquivo
+
+Use o `open()` dentro de um `with`, que garante que o arquivo será fechado. O nome depois de `as` é como você chama o arquivo aberto.
+
+Este código lê o arquivo inteiro e mostra o texto:
 
 ```python
 with open("dados.txt") as arquivo:
@@ -93,14 +102,31 @@ with open("dados.txt") as arquivo:
 print(conteudo)
 ```
 
-## Três formas de ler
+O segundo argumento do `open()` é o **modo**, que diz o que você vai fazer. Para leitura, é o `"r"` (de *read*, "ler"). Ele é o **padrão**, então pode ficar de fora:
+
+```python
+open("dados.txt")        # idêntico a open("dados.txt", "r")
+```
+
+Para treinar, é preciso ter um arquivo para ler. Nos exercícios você cria um antes, com o modo `"w"` (de *write*, "escrever") e o `write()`, que grava o texto. A próxima lição explica isso com calma:
+
+```python
+with open("nomes.txt", "w") as f:
+    f.write("Ana\nBia")
+```
+
+## 2. Formas de ler
+
+Há três formas. `read()` traz o conteúdo inteiro numa string (um texto). `readlines()` traz uma lista, com um item por linha.
+
+As duas se usam assim, dentro do `with`:
 
 ```python
 conteudo = arquivo.read()       # o conteúdo inteiro, numa string
 linhas = arquivo.readlines()    # uma lista, um item por linha
 ```
 
-Também dá para percorrer linha por linha com `for`:
+A terceira é percorrer o arquivo linha por linha com `for`:
 
 ```python
 with open("nomes.txt") as arquivo:
@@ -108,17 +134,13 @@ with open("nomes.txt") as arquivo:
         print(linha.strip())
 ```
 
-## O modo de abertura
+> 💡 O texto lido traz as quebras de linha, escritas como `\n`. O `strip()` é útil para tirar o `\n` de cada linha ao processar.
 
-O segundo argumento do `open()` é o modo. Para leitura, é o `"r"` — que é o
-**padrão**, então pode ser omitido:
+## Para lembrar
 
-```python
-open("dados.txt")        # idêntico a open("dados.txt", "r")
-```
-
-> 💡 `read()` devolve o texto com as quebras de linha inclusas. O `strip()` é
-> útil para tirar o `\n` de cada linha ao processar.</script>
+- `with open(...)` abre e fecha o arquivo.
+- `read()` dá um texto, e `readlines()` dá uma lista de linhas.
+- Sem informar o modo, o `open()` abre para ler.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

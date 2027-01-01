@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Anotações de tipo básicas
 
-**Type hints** (anotações de tipo) são a forma de **declarar** qual tipo um
-valor deve ter. Usam dois-pontos na variável:
+Uma **anotação de tipo** é um aviso escrito no código dizendo que tipo de valor se espera ali: texto, número, verdadeiro ou falso. Em inglês ela se chama **type hint**, "dica de tipo".
+
+Serve para quem lê o código e para as ferramentas que o conferem. O Python não obriga você a cumprir a dica.
+
+Vamos em duas partes: como escrever a anotação e o que ela faz de verdade.
+
+## 1. Como anotar uma variável
+
+Depois do nome, coloque dois-pontos e o tipo. Em seguida vem o `=` e o valor. Os tipos básicos são `str` (texto), `int` (inteiro), `float` (número com casas decimais) e `bool` (`True` ou `False`).
+
+Um exemplo de cada:
 
 ```python
 nome: str = "Ana"
@@ -93,25 +102,28 @@ altura: float = 1.75
 ativo: bool = True
 ```
 
-## O que as anotações FAZEM?
+## 2. O que a anotação faz
 
-- **Documentam** o código: deixam claro o que cada coisa é.
-- **Ajudam ferramentas**: editores, IDEs e verificadores como `mypy` apontam
-  erros antes de rodar.
-- **Não mudam o runtime**: o Python ignora as anotações na execução.
+A anotação **documenta** o código, deixando claro o que cada coisa é. Ela também **ajuda ferramentas**: editores, IDEs (programas para escrever código) e verificadores como `mypy` apontam erros antes de rodar.
 
-## Um aviso importante
+Mas ela **não muda o runtime**, o momento em que o programa roda. O Python não confere a anotação na execução.
+
+Aqui a variável diz ser um inteiro e recebe um texto:
 
 ```python
 idade: int = "vinte"   # anotou int, mas passou str...
 print(idade)           # ...funciona! Python não obriga o tipo
 ```
 
-As anotações são um **contrato para humanos e ferramentas**, não uma regra
-forçada pelo interpretador.
+> ⚠️ A anotação é um **contrato para humanos e ferramentas**, e não uma regra que o Python força.
 
-> 💡 Pense em type hints como "documentação executável": leitura melhor para
-> você e para quem lê seu código, e checagem gratuita em editores.</script>
+> 💡 Pense nas type hints como "documentação executável": facilitam a leitura e dão checagem gratuita no editor.
+
+## Para lembrar
+
+- Formato: `nome: tipo = valor`.
+- O Python roda mesmo se o valor não bater com o tipo.
+- Quem avisa do erro são o editor e o `mypy`.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

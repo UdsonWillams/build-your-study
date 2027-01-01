@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># *args e **kwargs
 
-Às vezes a função precisa aceitar uma quantidade **variável** de argumentos.
-O Python resolve isso com `*args` e `**kwargs`.
+`*args` e `**kwargs` são dois jeitos de fazer uma função aceitar uma quantidade **variável** de argumentos, isto é, quantos valores a pessoa quiser passar. Argumentos são os valores entregues na chamada da função.
 
-## *args: N argumentos posicionais
+Eles servem quando você não sabe de antemão quantos valores vão chegar.
 
-O `*args` junta todos os argumentos posicionais extras numa **tupla**:
+Vamos em três partes: valores soltos, valores com nome e os dois juntos.
+
+## 1. `*args`: valores pela ordem
+
+O `*args` junta todos os argumentos posicionais extras (os passados sem nome) numa **tupla**, uma sequência que não muda. O asterisco é o que faz isso, e o nome pode ser outro, como `numeros`.
+
+Esta função soma quantos números chegarem:
 
 ```python
 def soma_todos(*numeros):
@@ -101,9 +106,11 @@ soma_todos(1, 2, 3)      # 6
 soma_todos(10, 20)       # 30
 ```
 
-## **kwargs: N argumentos nomeados
+## 2. `**kwargs`: valores com nome
 
-O `**kwargs` junta os argumentos nomeados extras num **dicionário**:
+O `**kwargs` junta os argumentos nomeados extras (como `idade=20`) num **dicionário**, que liga cada nome ao seu valor. São dois asteriscos.
+
+Esta função só conta quantos chegaram:
 
 ```python
 def quantos(**campos):
@@ -112,7 +119,11 @@ def quantos(**campos):
 quantos(nome="Ana", idade=20)   # 2
 ```
 
-## Usando os dois juntos
+## 3. Usando os dois juntos
+
+Uma função pode ter um parâmetro obrigatório e ainda aceitar extras dos dois tipos. O obrigatório vem primeiro.
+
+Este é o formato, e os três pontos ocupam o lugar do código:
 
 ```python
 def configura(prefixo, *args, **kwargs):
@@ -120,8 +131,13 @@ def configura(prefixo, *args, **kwargs):
     ...
 ```
 
-> 💡 O nome `args`/`kwargs` é convenção — o que importa são os `*`/`**`.
-> `*` = "junte os posicionais em tupla"; `**` = "junte os nomeados em dict".</script>
+> 💡 O nome `args`/`kwargs` é convenção; o que importa são os `*`/`**`. `*` quer dizer "junte os posicionais em tupla"; `**` quer dizer "junte os nomeados em dict".
+
+## Para lembrar
+
+- `*args` chega como tupla.
+- `**kwargs` chega como dicionário.
+- O que manda são os asteriscos, não o nome.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

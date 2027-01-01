@@ -83,32 +83,33 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Linters e formatters
 
-Duas ferramentas automáticas elevam a qualidade do código sem esforço manual.
+Um **linter** é um programa que lê o seu código e aponta problemas. Um **formatter** é um programa que reescreve o código para deixá-lo no estilo combinado.
 
-## Linter
+Os dois melhoram a qualidade sem trabalho manual. É como ter um revisor que marca os erros e um diagramador que arruma o texto.
 
-Um **linter** analisa o código e **aponta problemas**: estilo fora do PEP 8,
-variáveis não usadas, import não usado, possíveis bugs. Exemplos: **ruff**,
-**pylint**, **flake8**.
+Vamos em três partes: o linter, o formatter e por que usar.
+
+## 1. Linter: aponta
+
+O linter procura estilo fora do PEP 8, variáveis não usadas, **import** não usado (algo trazido para o código sem necessidade) e possíveis bugs. O papel dele é **avisar**. Em geral, não corrige. Exemplos: **ruff**, **pylint** e **flake8**.
+
+Para verificar a pasta atual (o ponto):
 
 ```bash
 ruff check .
 ```
 
-Seu papel: **avisar** o que está errado. Não corrige (em geral).
+## 2. Formatter: arruma
 
-## Formatter
-
-Um **formatter** **reescreve** o código para seguir o estilo automaticamente —
-indentação, espaços, quebras de linha. Exemplos: **black**, **ruff format**.
+O formatter **reescreve** o código para seguir o estilo: indentação, espaços e quebras de linha. Você não precisa pensar nisso. Exemplos: **black** e **ruff format**.
 
 ```bash
 black .
 ```
 
-Seu papel: **formatar** sem você pensar em estilo.
+## 3. Por que usar
 
-## Por que usar
+As vantagens aparecem ainda mais em equipe:
 
 - **Consistência**: todo mundo no time com o mesmo estilo.
 - **Menos discussão**: ninguém briga por espaços.
@@ -116,7 +117,12 @@ Seu papel: **formatar** sem você pensar em estilo.
 
 > 💻 Instale no seu ambiente (`pip install ruff` — Módulo 13) e rode
 > `ruff check .` numa pasta de testes. Ele vai apontar os problemas de estilo
-> do seu código.</script>
+> do seu código.
+
+## Para lembrar
+
+- Linter aponta e formatter reescreve.
+- `ruff check .` verifica. `black .` formata.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

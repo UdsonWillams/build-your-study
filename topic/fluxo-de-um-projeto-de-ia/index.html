@@ -83,41 +83,46 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O fluxo de um projeto de IA
 
-Um projeto de IA de verdade segue etapas — e, surpresa, quase todas usam o
-Python que você aprendeu neste curso.
+Um **projeto de IA** é o caminho que vai de uma pergunta até um programa que aprende com dados e ajuda a respondê-la. Esse caminho tem etapas em uma ordem, e isso se chama **fluxo**.
 
-## As etapas
+Quase todas usam o Python que você aprendeu neste curso.
 
-1. **Entender o problema** — qual pergunta queremos responder? Qual o dado?
-2. **Coletar e limpar os dados** — dados bons são a base (Módulo 12: arquivos,
-   CSV, JSON!).
-3. **Explorar** — gráficos e estatísticas para conhecer os dados (pandas,
-   matplotlib).
-4. **Treinar o modelo** — separar treino/teste, escolher o algoritmo
-   (scikit-learn).
-5. **Avaliar** — medir a performance em dados que o modelo não viu.
-6. **Melhorar** — ajustar parâmetros, mais dados, limpeza melhor.
-7. **Deploy** — expor o modelo como API (Módulo 18: FastAPI!).
+Vamos em três partes: as sete etapas, onde entra o que você já estudou e o que mais toma tempo.
 
-## Por que isso fecha o curso
+## 1. As etapas
 
-Veja como tudo se conecta:
+O **modelo** é o programa que aprende com os dados. A ordem costuma ser esta:
+
+1. **Entender o problema**: qual pergunta queremos responder? Qual o dado?
+2. **Coletar e limpar os dados**: dados bons são a base (Módulo 12: arquivos, CSV, JSON!).
+3. **Explorar**: gráficos e estatísticas para conhecer os dados (pandas, matplotlib).
+4. **Treinar o modelo**: separar treino e teste e escolher o **algoritmo**, o método de aprendizado (scikit-learn).
+5. **Avaliar**: medir a performance (quanto ele acerta) em dados que o modelo não viu.
+6. **Melhorar**: ajustar parâmetros (as regulagens), juntar mais dados, limpar melhor.
+7. **Deploy**: colocar no ar, expondo o modelo como API (Módulo 18: FastAPI!).
+
+## 2. Por que isso fecha o curso
+
+Veja como tudo se conecta. O **pipeline** é a sequência automática dessas etapas.
 
 - Módulos 3-12: manipular dados e arquivos.
-- Módulo 13: instalar numpy/pandas/sklearn.
+- Módulo 13: instalar numpy, pandas e sklearn.
 - Módulo 14: versionar o projeto com Git.
 - Módulo 16: testar o pipeline.
 - Módulo 18: servir o modelo com FastAPI.
 
-## A real
+## 3. Onde está a maior parte do trabalho
 
-A maior parte do trabalho em IA **não é treinar modelo** — é entender,
-limpar e preparar dados. E isso é exatamente o que um bom programador Python
-sabe fazer.
+A maior parte do trabalho em IA **não é treinar modelo**. É entender, limpar e preparar dados. E isso é exatamente o que um bom programador Python sabe fazer.
 
 > 🎉 Parabéns: você chegou ao fim da trilha do zero ao hero. O próximo passo é
 > pegar um problema pequeno, de preferência com dados reais, e fazer o fluxo
-> completo — do dado ao deploy.</script>
+> completo — do dado ao deploy.
+
+## Para lembrar
+
+- Problema, dados, treino, avaliação e deploy.
+- Preparar os dados dá mais trabalho que treinar.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

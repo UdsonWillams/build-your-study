@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Árvores Binárias
 
-Uma **árvore** é uma estrutura hierárquica: cada nó tem um valor e (no caso de árvore binária) até **dois filhos** — esquerdo e direito.
+Uma **árvore** é uma forma de organizar dados em níveis, como um organograma ou uma árvore de família: de um item saem outros. Na árvore **binária**, cada item tem no máximo dois abaixo dele.
+
+Cada item se chama **nó**, e os que saem dele são os seus **filhos**.
+
+A lição tem duas partes: como montar um nó e o nome das posições na árvore.
+
+## 1. O nó
+
+Cada nó tem um valor e até **dois filhos**, o esquerdo e o direito. Em Python, criamos um molde com `class`. Os dois filhos começam como `None`, que quer dizer "nenhum".
+
+Este é o molde:
 
 ```python
 class NoArvore:
@@ -93,11 +103,19 @@ class NoArvore:
         self.direita = None
 ```
 
-## Termos importantes
+## 2. Termos importantes
 
-- **Raiz**: o nó do topo (sem pai).
+Alguns nomes ajudam a falar das posições. Na árvore, o topo fica em cima e os ramos descem.
+
+- **Raiz**: o nó do topo (sem pai, ou seja, sem nó acima).
 - **Folha**: um nó sem filhos.
-- **Altura**: o maior caminho da raiz até uma folha.</script>
+- **Altura**: o maior caminho da raiz até uma folha.
+
+## Para lembrar
+
+- Árvore binária: no máximo dois filhos por nó.
+- A raiz fica no topo.
+- Folha não tem filhos.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

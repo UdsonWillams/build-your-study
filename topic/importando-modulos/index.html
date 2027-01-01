@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Importando módulos
 
-Um **módulo** é um arquivo `.py` com código. Para usar o que ele contém,
-você o **importa**. O Python já vem com muitos módulos prontos (biblioteca
-padrão), como `math`:
+Um **módulo** é um arquivo `.py` com código pronto, e **importar** é trazer esse código para usar no seu programa. O Python já vem com muitos módulos, que formam a **biblioteca padrão**.
+
+Um deles é o `math`, com funções e números de matemática.
+
+Vamos em duas partes: importar o módulo inteiro ou só um pedaço e a diferença entre os dois jeitos.
+
+## 1. Importando um módulo ou partes dele
+
+Com `import`, você traz o módulo e usa o que há nele escrevendo o nome do módulo, um ponto e o nome do item.
+
+Aqui `sqrt` calcula a raiz quadrada, e `pi` é o número pi:
 
 ```python
 import math
@@ -93,8 +101,6 @@ import math
 print(math.sqrt(9))   # 3.0
 print(math.pi)        # 3.141592...
 ```
-
-## Importando apenas partes
 
 Se você quer só uma função (ou variável), use `from ... import ...`:
 
@@ -104,15 +110,22 @@ from math import sqrt
 print(sqrt(16))   # 4.0  — sem precisar escrever math.sqrt
 ```
 
-## A diferença na prática
+## 2. A diferença na prática
+
+O que muda é como você escreve o nome depois. O conjunto de nomes que o seu programa conhece se chama **namespace**.
 
 | Forma | Uso no código | O que fica no seu namespace |
 |---|---|---|
 | `import math` | `math.sqrt(9)` | o módulo inteiro, sob o nome `math` |
 | `from math import sqrt` | `sqrt(9)` | só a função `sqrt` |
 
-> 💡 Antes de usar qualquer coisa de um módulo, você precisa importá-lo — caso
-> contrário, `NameError`. Importe no topo do arquivo, por convenção.</script>
+> 💡 Antes de usar qualquer coisa de um módulo, você precisa importá-lo. Caso contrário, dá `NameError`. Por convenção (costume), importe no topo do arquivo.
+
+## Para lembrar
+
+- `import math` pede `math.sqrt(9)`.
+- `from math import sqrt` permite `sqrt(9)`.
+- Importe antes de usar, no topo do arquivo.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

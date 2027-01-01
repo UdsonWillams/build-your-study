@@ -83,28 +83,33 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Como a web funciona
 
-Toda a web roda sobre um modelo de **requisição e resposta** entre dois lados:
+A **web** funciona como uma conversa de pedido e resposta entre dois computadores. Quem pede se chama **cliente** (seu navegador ou um app). Quem responde se chama **servidor** (uma máquina onde está o site).
 
-- **Cliente**: quem pede (seu navegador, um app).
-- **Servidor**: quem responde (uma máquina com o site/app).
+É como num restaurante: você faz o pedido, e a cozinha devolve o prato, ou avisa que não deu.
 
-## O protocolo HTTP
+Vamos em três partes: as regras da conversa, os números de status e o caminho de um clique.
 
-O **HTTP** (*HyperText Transfer Protocol*) é o protocolo dessa conversa. Uma
-**requisição (request)** tem método, endereço (URL) e dados; o servidor
-devolve uma **resposta (response)** com status e conteúdo.
+## 1. HTTP: as regras da conversa
 
-## Códigos de status
+O **HTTP** (*HyperText Transfer Protocol*) é o **protocolo**, o conjunto de regras, que cliente e servidor seguem. O pedido se chama **requisição** (*request*) e a volta se chama **resposta** (*response*).
 
-A resposta vem com um número que resume o resultado:
+Uma requisição tem um método (o que se quer fazer), um endereço (a **URL**) e dados. O servidor devolve um status e um conteúdo.
+
+## 2. Códigos de status
+
+A resposta vem com um número que resume o resultado. Estes três aparecem muito:
 
 | Código | Significado |
 |---|---|
-| `200` | OK — deu certo |
+| `200` | OK, deu certo |
 | `404` | Não encontrado |
 | `500` | Erro interno do servidor |
 
-## A viagem de um clique
+## 3. A viagem de um clique
+
+Quando você clica, o navegador envia a requisição. O servidor pode consultar o **banco de dados**, onde as informações ficam guardadas, e devolve a resposta.
+
+O desenho mostra a ida e a volta. HTML é o formato das páginas, e JSON é um formato de dados:
 
 ```
 [Cliente] --requisição HTTP--> [Servidor] --banco de dados-- ...
@@ -113,7 +118,13 @@ A resposta vem com um número que resume o resultado:
 
 > 💻 Dá para "ver" o HTTP no seu navegador: abra o DevTools (F12), aba
 > *Network*, e recarregue uma página — cada recurso carregado aparece como
-> uma requisição com seu status.</script>
+> uma requisição com seu status.
+
+## Para lembrar
+
+- O cliente pede e o servidor responde.
+- HTTP é o protocolo da conversa.
+- `200` deu certo, `404` não achou, `500` o servidor errou.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

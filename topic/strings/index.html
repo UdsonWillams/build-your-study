@@ -83,18 +83,28 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Strings (textos)
 
-Uma *string* é um texto, entre aspas simples `'...'` ou duplas `"..."`.
+Uma **string** é um texto dentro de um programa, como um nome ou uma frase. Ela vai entre aspas simples `'...'` ou duplas `"..."`.
 
-## Juntar textos (concatenação)
+Com strings você monta mensagens, junta pedaços de texto e transforma as letras.
+
+Vamos em três partes: juntar textos, encaixar variáveis com f-strings e usar comandos prontos para texto.
+
+## 1. Juntar textos (concatenação)
+
+O sinal `+`, usado entre textos, cola um no outro. O nome disso é **concatenação**. Os espaços só aparecem se estiverem dentro das aspas.
+
+Aqui a saudação é montada em três pedaços:
 
 ```python
 nome = "Ana"
 saudacao = "Olá, " + nome + "!"   # "Olá, Ana!"
 ```
 
-## f-strings (a forma moderna e prática)
+## 2. f-strings (a forma moderna e prática)
 
-Coloque um `f` antes das aspas e use `{}` para inserir variáveis:
+Uma **f-string** é um texto com espaços reservados para variáveis. Coloque um `f` antes das aspas e escreva o nome da variável entre chaves `{}`. O Python troca o nome pelo valor.
+
+Neste exemplo, o número também entra no texto:
 
 ```python
 nome = "Ana"
@@ -102,7 +112,11 @@ idade = 25
 print(f"{nome} tem {idade} anos")   # Ana tem 25 anos
 ```
 
-## Métodos úteis
+## 3. Métodos úteis
+
+Um **método** é um comando que pertence a um valor e se escreve depois dele, com um ponto, como em `texto.upper()`. Já `len()` é uma função que conta os caracteres.
+
+Cada linha abaixo mostra o resultado no comentário:
 
 ```python
 texto = "Python"
@@ -111,7 +125,15 @@ texto.upper()       # "PYTHON"
 texto.lower()       # "python"
 texto.replace("P", "J")  # "Jython"
 "  oi  ".strip()    # "oi"  (remove espaços nas pontas)
-```</script>
+```
+
+`upper` deixa em maiúsculas, `lower` em minúsculas, `replace` troca um pedaço por outro e `strip` tira os espaços das pontas.
+
+## Para lembrar
+
+- String é texto entre aspas.
+- `+` junta textos, e a f-string encaixa variáveis com `{}`.
+- `len()` conta os caracteres.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

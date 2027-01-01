@@ -87,17 +87,39 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Inserindo dados com INSERT
 
+`INSERT` é o comando que acrescenta uma linha nova numa tabela. Em inglês quer dizer "inserir".
+
+É como preencher uma ficha nova e guardar no arquivo: você diz em que tabela ela entra e o que vai em cada campo.
+
+A lição tem duas partes: o comando com os nomes das colunas e a forma curta, sem os nomes.
+
+Nos exemplos, a tabela `produtos` tem as colunas `(id, nome, preco, estoque)` e já vem com 3 produtos cadastrados.
+
+## 1. Dizendo as colunas
+
+Depois de `INSERT INTO` ("inserir dentro de") vem o nome da tabela e, entre parênteses, as colunas. Depois de `VALUES` ("valores") vêm os dados, também entre parênteses, na mesma ordem das colunas que você listou.
+
+Este comando cadastra o quarto produto, um mouse:
+
 ```sql
 INSERT INTO produtos (id, nome, preco, estoque) VALUES (4, 'Mouse', 45.0, 30);
 ```
 
-Se você informar os valores **na mesma ordem das colunas da tabela**, pode omitir os nomes das colunas:
+## 2. A forma curta
+
+Você pode omitir os nomes das colunas. Para isso, informe os valores **na mesma ordem das colunas da tabela**, um para cada coluna.
+
+Este comando faz o mesmo que o anterior:
 
 ```sql
 INSERT INTO produtos VALUES (4, 'Mouse', 45.0, 30);
 ```
 
-A tabela `produtos` deste tópico tem as colunas `(id, nome, preco, estoque)` e já vem com 3 produtos cadastrados.</script>
+## Para lembrar
+
+- `INSERT INTO` diz a tabela e `VALUES` diz os dados.
+- Os valores seguem a ordem das colunas.
+- Texto vai entre aspas simples.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

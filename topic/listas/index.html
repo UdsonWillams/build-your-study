@@ -83,15 +83,23 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Listas
 
-Uma **lista** guarda vários valores em ordem, entre colchetes:
+Uma **lista** é um conjunto de valores guardados em ordem dentro de uma só variável, como uma lista de compras. No código, ela fica entre colchetes.
+
+Em vez de criar uma variável para cada fruta, você guarda todas juntas e pega a que quiser.
+
+Vamos em três partes: pegar itens pela posição, mudar a lista e cortar um pedaço dela.
+
+## 1. Acessando posições
+
+Cada item tem um número de posição, chamado **índice**. A contagem começa em **0**. Índices negativos contam do fim.
+
+Esta é a lista dos exemplos:
 
 ```python
 frutas = ["maçã", "banana", "uva"]
 ```
 
-## Acessando posições
-
-A lista é indexada a partir de **0**. Índices negativos contam do fim:
+O número entre colchetes escolhe o item:
 
 ```python
 frutas[0]    # "maçã"
@@ -99,7 +107,11 @@ frutas[2]    # "uva"
 frutas[-1]   # "uva"  (o último)
 ```
 
-## Modificando listas
+## 2. Modificando listas
+
+A lista pode ser alterada depois de criada: ela é **mutável**. `append` e `remove` são comandos da própria lista, escritos depois de um ponto. Já `len` conta os itens, e `in` pergunta se um valor está lá (**pertinência**).
+
+Veja o que cada linha faz:
 
 ```python
 frutas.append("pera")        # adiciona no fim
@@ -109,17 +121,25 @@ len(frutas)                  # quantos elementos
 "uva" in frutas              # True (pertinência)
 ```
 
-## Fatiamento (slicing)
+> 💡 Por serem mutáveis, as listas aceitam alterar, adicionar e remover itens, ao contrário das tuplas (próximo tópico).
 
-`lista[inicio:fim]` pega do `inicio` até `fim - 1`:
+## 3. Fatiamento (slicing)
+
+**Fatiar** é pegar um pedaço da lista, e em inglês se diz *slicing*. `lista[inicio:fim]` pega do `inicio` até `fim - 1`, ou seja, a posição do fim fica de fora.
+
+Neste caso, saem os itens das posições 1 e 2:
 
 ```python
 numeros = [10, 20, 30, 40]
 numeros[1:3]   # [20, 30]
 ```
 
-> 💡 Listas são **mutáveis**: dá para alterar, adicionar e remover depois de
-> criadas — ao contrário das tuplas (próximo tópico).</script>
+## Para lembrar
+
+- Lista fica entre colchetes e mantém a ordem.
+- A primeira posição é 0 e a última pode ser `-1`.
+- `append` adiciona e `remove` tira.
+- Na fatia, o fim não entra.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

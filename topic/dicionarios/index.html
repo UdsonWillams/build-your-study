@@ -83,14 +83,23 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Dicionários
 
-Um **dicionário** guarda pares **chave: valor** — como uma lista telefônica,
-onde o nome (chave) aponta para o número (valor). Usa chaves e dois-pontos:
+Um **dicionário** é uma coleção em que cada valor tem um nome para ser encontrado, como numa lista telefônica: o nome aponta para o número. O nome se chama **chave**, e o que ele guarda se chama **valor**.
+
+Você procura pela chave, e não pela posição como na lista.
+
+Vamos em três partes: criar e alterar, comandos úteis e como passar por todos os pares.
+
+## 1. Criar, acessar e modificar
+
+O dicionário guarda pares **chave: valor**. Ele usa chaves `{}` e dois-pontos. Para ler ou mudar um valor, escreva a chave entre colchetes. Assim, a chave faz o papel do **índice**.
+
+Este dicionário guarda os dados de um aluno:
 
 ```python
 aluno = {"nome": "Ana", "idade": 20}
 ```
 
-## Acessando e modificando
+Com a chave, você lê, adiciona e atualiza:
 
 ```python
 aluno["nome"]            # "Ana"
@@ -98,7 +107,11 @@ aluno["cidade"] = "SP"   # adiciona uma chave nova
 aluno["idade"] = 21      # atualiza um valor
 ```
 
-## Métodos úteis
+## 2. Métodos úteis
+
+Um **método** é um comando do próprio dicionário, escrito depois de um ponto. Pedir uma chave que não existe com colchetes dá o erro `KeyError`. O `get` aceita um valor reserva, chamado de padrão.
+
+Os comentários dizem o que cada um devolve:
 
 ```python
 aluno.keys()      # as chaves
@@ -107,17 +120,25 @@ aluno.items()     # pares (chave, valor)
 aluno.get("nome", "não informado")   # valor com padrão
 ```
 
-A chave é usada como **índice** — diferente da lista, que usa posições.
+> 💡 O `get()` evita o erro `KeyError` quando a chave pode não existir: em vez de quebrar, ele devolve o valor padrão.
 
-## Percorrendo um dicionário
+## 3. Percorrendo um dicionário
+
+**Percorrer** é passar por um item de cada vez com o `for`. Usando `items()`, cada volta entrega a chave e o valor juntos.
+
+Este laço mostra um par por linha:
 
 ```python
 for chave, valor in aluno.items():
     print(chave, "->", valor)
 ```
 
-> 💡 O `get()` evita o erro `KeyError` quando a chave pode não existir: em vez
-> de quebrar, ele devolve o valor padrão.</script>
+## Para lembrar
+
+- Dicionário liga chaves a valores.
+- `aluno["nome"]` lê pela chave.
+- `get` devolve um padrão se a chave não existir.
+- `items()` dá os pares.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,31 +83,46 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Repetição com for
 
-O `for` percorre uma sequência — uma lista, uma string, um `range(...)` — e
-repele o bloco uma vez para cada elemento:
+O `for` é o comando que repete um trecho de código uma vez para cada item de um grupo. A palavra vem do inglês e quer dizer "para": para cada nome, faça isto.
+
+O grupo percorrido se chama **sequência**. Pode ser uma lista (vários valores entre colchetes), um texto ou um `range(...)`.
+
+Vamos em três partes: o `for` numa lista, o `range()` para números e como juntar resultados no laço.
+
+## 1. Um item de cada vez
+
+A repetição se chama **laço**. A cada volta, a variável depois do `for` recebe o próximo item, e o bloco com espaços no começo é executado.
+
+Este laço mostra os três nomes, um por linha:
 
 ```python
 for nome in ["Ana", "Bia", "Caio"]:
     print(nome)
 ```
 
-## range(): sequência de números
+## 2. range(): sequência de números
 
-`range(inicio, fim)` gera números de `inicio` até `fim - 1`:
+`range(inicio, fim)` gera números de `inicio` até `fim - 1`, ou seja, o último número fica de fora. Com um número só, a contagem começa no 0.
+
+Com início e fim:
 
 ```python
 for i in range(1, 4):   # 1, 2, 3
     print(i)
 ```
 
+Só com o fim:
+
 ```python
 for i in range(3):      # 0, 1, 2 (começa no 0)
     print(i)
 ```
 
-## Acumulador: somando dentro do laço
+## 3. Juntar resultados no laço
 
-Um padrão clássico é uma variável que vai acumulando um valor:
+Um padrão clássico é o **acumulador**: uma variável que começa vazia ou em zero e vai acumulando um valor a cada volta.
+
+Aqui ela soma de 1 a 5:
 
 ```python
 soma = 0
@@ -115,7 +130,7 @@ for i in range(1, 6):
     soma = soma + i     # 1 + 2 + 3 + 4 + 5 = 15
 ```
 
-## Percorrendo uma lista e construindo outra
+Dá também para percorrer uma lista e construir outra. O comando `append` coloca um item no fim da lista, e `upper` passa o texto para maiúsculas:
 
 ```python
 nomes = ["ana", "bia"]
@@ -124,8 +139,13 @@ for nome in nomes:
     maiusculos.append(nome.upper())
 ```
 
-> 💡 O `for` é a estrutura de repetição mais usada em Python. Se você sabe
-> percorrer, você já resolveu metade dos problemas com listas.</script>
+> 💡 O `for` é a estrutura de repetição mais usada em Python. Se você sabe percorrer, você já resolveu metade dos problemas com listas.
+
+## Para lembrar
+
+- `for` repete uma vez para cada item.
+- `range(1, 4)` gera 1, 2, 3; `range(3)` gera 0, 1, 2.
+- Crie o acumulador antes do laço e atualize dentro dele.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

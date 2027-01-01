@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Encapsulamento e properties
 
-**Encapsulamento** é a ideia de esconder os detalhes internos de um objeto e
-expor apenas o que importa. Em Python, o `_` no início do nome sinaliza
-"atributo interno, não mexa de fora":
+**Encapsulamento** é esconder os detalhes internos de um objeto e mostrar só o que importa para quem o usa. Uma **property** é um método que você usa como se fosse um atributo, e ela controla o acesso a um valor escondido.
+
+Pense no caixa eletrônico: você consulta o saldo pela tela, sem mexer no cofre do banco.
+
+Vamos em três partes: o aviso com `_`, a property para ler e o setter para conferir o que entra.
+
+## 1. O traço baixo: "não mexa de fora"
+
+Em Python, um `_` no começo do nome avisa que o atributo é interno, para uso da própria classe. É uma **convenção**, um combinado entre programadores. O Python não impede o acesso direto, mas o `_` avisa.
+
+Aqui o saldo é guardado como interno:
 
 ```python
 class Conta:
@@ -93,12 +101,11 @@ class Conta:
         self._saldo = saldo_inicial
 ```
 
-É uma **convenção** — o Python não impede o acesso direto, mas o `_` avisa.
+## 2. Property: ler com controle
 
-## Property: acesso controlado
+Com `@property` escrito acima de um método, você expõe o atributo interno como se fosse público, mas com controle. Só com a property, o valor é de **somente leitura**.
 
-Com `@property` você expõe um atributo interno como se fosse público, mas com
-controle — por exemplo, só leitura:
+A property `saldo` devolve o valor de `_saldo`:
 
 ```python
 class Conta:
@@ -110,13 +117,19 @@ class Conta:
         return self._saldo
 ```
 
+Você lê sem parênteses. Tentar trocar o valor dá erro:
+
 ```python
 c = Conta(100)
 c.saldo        # 100  (lê o _saldo por trás das cortinas)
 c.saldo = 50   # AttributeError, se não houver setter
 ```
 
-## Setter: validando na atribuição
+## 3. Setter: conferir antes de guardar
+
+O **setter** é o método que roda quando alguém tenta dar um novo valor à property. Ele pode conferir o valor antes de guardar. Você o marca com `@saldo.setter`, usando o nome da property.
+
+Este trecho vai dentro da classe `Conta` e recusa saldo negativo. O `raise` provoca um erro de propósito:
 
 ```python
     @saldo.setter
@@ -126,10 +139,15 @@ c.saldo = 50   # AttributeError, se não houver setter
         self._saldo = valor
 ```
 
-Agora `c.saldo = -10` levanta erro, em vez de corromper o estado.
+Agora `c.saldo = -10` levanta erro, em vez de guardar um valor inválido no objeto.
 
-> 💡 Property permite adicionar validação e controle **sem mudar a interface**:
-> quem usa o objeto continua escrevendo `c.saldo`.</script>
+> 💡 A property permite acrescentar conferência e controle **sem mudar o jeito de usar**: quem usa o objeto continua escrevendo `c.saldo`.
+
+## Para lembrar
+
+- `_nome` avisa que é interno, mas não bloqueia.
+- `@property` deixa ler o valor sem parênteses.
+- `@saldo.setter` confere o valor antes de guardar.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

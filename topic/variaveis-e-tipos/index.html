@@ -83,41 +83,59 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Variáveis e tipos
 
-Uma **variável** é uma caixa com nome onde guardamos um valor:
+Uma **variável** é uma caixa com nome onde guardamos um valor, como o nome ou a idade de uma pessoa. O **tipo** diz que espécie de valor é esse: texto, número ou verdadeiro e falso.
+
+Com a variável, você guarda o valor uma vez e depois o usa pelo nome.
+
+Vamos em três partes: como guardar um valor, os tipos básicos e como dar bons nomes.
+
+## 1. Guardar e usar um valor
+
+Para guardar um valor usamos o sinal `=`. Isso se chama **atribuir**. O nome fica à esquerda e o valor à direita.
+
+Este código cria duas variáveis:
 
 ```python
 nome = "Ana"
 idade = 25
 ```
 
-Usamos o sinal `=` para **atribuir** (guardar) um valor na variável. Depois é só usar o nome:
+Depois é só usar o nome. A função `print()` mostra o valor na tela:
 
 ```python
 print(nome)   # Ana
 print(idade)  # 25
 ```
 
-## Tipos básicos
+## 2. Tipos básicos
 
-Cada valor tem um **tipo**:
+Cada valor tem um **tipo**, e os nomes dos tipos vêm do inglês. Texto precisa de aspas. Número não leva aspas.
 
-- `str` (texto / *string*): `"Ana"`, `'Python'`
+- `str` (texto, ou *string*): `"Ana"`, `'Python'`
 - `int` (número inteiro): `25`, `-3`, `0`
-- `float` (número com vírgula): `3.14`, `-0.5`
+- `float` (número com vírgula, que no código se escreve com ponto): `3.14`, `-0.5`
 - `bool` (verdadeiro ou falso): `True`, `False`
 
-Você pode descobrir o tipo com `type()`:
+Você pode descobrir o tipo com `type()`. Na resposta, `class` indica o tipo:
 
 ```python
 print(type("Ana"))  # <class 'str'>
 print(type(25))     # <class 'int'>
 ```
 
-## Regras para nomes de variáveis
+## 3. Regras para nomes de variáveis
+
+O nome é escolhido por você, mas há regras. O sinal `_` (traço baixo) serve para separar palavras, porque espaço não pode.
 
 - Use nomes que descrevem o conteúdo: `preco`, `total_alunos`.
 - Sem espaços (use `_`): `nome_completo`.
-- Não pode começar com número.</script>
+- Não pode começar com número.
+
+## Para lembrar
+
+- `=` guarda um valor numa variável.
+- Os tipos básicos são `str`, `int`, `float` e `bool`.
+- `type()` mostra o tipo.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

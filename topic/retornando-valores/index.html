@@ -83,13 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Retornando valores
 
-O `return` entrega um resultado para quem chamou. Funções **sem** `return`
-devolvem `None` (o "nada" do Python).
+**Retornar** um valor é a função entregar um resultado para quem a chamou. Quem faz isso é a palavra `return`, que em inglês quer dizer "devolver".
 
-## Múltiplos retornos
+O que foi entregue pode ser guardado numa variável e usado depois.
 
-Um `return` pode devolver vários valores de uma vez — na prática, uma **tupla**
-que é desempacotada na chamada:
+Vamos em duas partes: como devolver vários valores e o que acontece quando não há `return`.
+
+## 1. Vários valores de uma vez
+
+Um `return` pode devolver mais de um valor, separados por vírgula. Na prática, eles vão juntos numa **tupla**, que é uma sequência que não muda. Do outro lado, você coloca um nome para cada valor, e isso se chama **desempacotar**.
+
+Esta função devolve a parte inteira (`//`) e o resto (`%`) de uma divisão:
 
 ```python
 def divisao(n, d):
@@ -99,17 +103,7 @@ quociente, resto = divisao(17, 5)
 # quociente = 3, resto = 2
 ```
 
-## Função sem return devolve None
-
-```python
-def so_imprime():
-    print("oi")
-
-resultado = so_imprime()
-print(resultado)   # None
-```
-
-## Desempacotando na chamada
+O mesmo vale para o menor e o maior número de uma lista, achados por `min` e `max`:
 
 ```python
 def min_max(lista):
@@ -119,8 +113,27 @@ menor, maior = min_max([4, 1, 9, 3])
 # menor = 1, maior = 9
 ```
 
-> 💡 `None` é um valor como outro qualquer — dá para comparar com `is None` e
-> guardar em variável. É o padrão usado para "essa função não devolve nada".</script>
+## 2. Função sem return devolve None
+
+Funções **sem** `return` devolvem `None`, o "nada" do Python. Mostrar algo com `print` não é o mesmo que devolver.
+
+Esta função só escreve na tela:
+
+```python
+def so_imprime():
+    print("oi")
+
+resultado = so_imprime()
+print(resultado)   # None
+```
+
+> 💡 `None` é um valor como outro qualquer: dá para comparar com `is None` e guardar em variável. É o padrão usado para "essa função não devolve nada".
+
+## Para lembrar
+
+- `return` entrega o resultado.
+- `return a, b` devolve uma tupla.
+- Sem `return`, o resultado é `None`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

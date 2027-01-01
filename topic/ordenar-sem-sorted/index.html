@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Ordenando 3 números manualmente
 
-Antes de usar algoritmos prontos de ordenação (próximo módulo!), vale entender a lógica "na mão": comparar e trocar valores usando `if`.
+**Ordenar** é pôr valores em sequência, como do menor para o maior. Fazer isso "manualmente" quer dizer escrever você mesmo as comparações e as trocas, sem usar um comando pronto.
+
+Os algoritmos prontos de ordenação vêm num próximo módulo. Antes deles, vale entender a lógica na mão, como quem arruma cartas no baralho.
+
+Vamos em duas partes: trocar dois números e estender a ideia para três.
+
+## 1. Comparar e trocar
+
+Com `if` ("se"), você pergunta se os dois valores estão na ordem errada. Se estiverem, troca um pelo outro. Em muitas linguagens a troca precisa de uma caixa extra (uma variável auxiliar), mas o Python permite trocar direto.
+
+Depois deste código, `a` vale 2 e `b` vale 5:
 
 ```python
 a, b = 5, 2
@@ -91,7 +101,17 @@ if a > b:
     a, b = b, a   # troca sem variável auxiliar (Python permite isso!)
 ```
 
-Com 3 números, o raciocínio é parecido, só com mais comparações.</script>
+## 2. Com três números
+
+O raciocínio é parecido, só com mais comparações. Com três valores, você compara pares e troca quando for preciso, até o menor ficar em primeiro e o maior em último.
+
+> 💡 Chame os três de `a`, `b` e `c`. Compare `a` com `b`, depois `b` com `c`, e volte a comparar `a` com `b`.
+
+## Para lembrar
+
+- Ordenar à mão é comparar e trocar.
+- Em Python, `a, b = b, a` troca os dois.
+- Com três números, faça mais comparações.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,32 +83,39 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># O GIL (Global Interpreter Lock)
 
-O **GIL** (*Global Interpreter Lock*) é um mecanismo do CPython (o Python
-padrão): apenas **uma thread** executa bytecode Python por vez.
+O **GIL** é uma trava interna do Python que deixa **apenas uma thread** executar código Python por vez. A sigla vem de *Global Interpreter Lock*, "trava global do interpretador", e o **interpretador** é o programa que executa o seu código.
 
-## Qual o impacto?
+Ele existe no **CPython**, o Python padrão. Uma thread é uma linha de trabalho dentro de um programa.
 
-- **Threads não dão paralelismo de CPU**: mesmo com 8 núcleos, duas threads
-  Python não rodam cálculos ao mesmo tempo.
-- **I/O continua se beneficiando**: durante uma espera, a thread libera o GIL
-  e outra roda — por isso threads ainda ajudam em rede/banco/arquivo.
+Vamos em três partes: o efeito dele, o motivo de existir e como contornar.
 
-## Por que ele existe?
+## 1. Qual o impacto
 
-O GIL simplifica o gerenciamento de memória do CPython (torna o coletor de
-lixo seguro e código C embutido mais simples), em troca de performance em
-multithread de CPU.
+A trava é como um único microfone numa sala: várias pessoas querem falar, mas só uma fala de cada vez. O que o Python executa por dentro se chama **bytecode**, a versão do seu código já traduzida para o interpretador.
 
-## Como contornar
+- **Threads não dão paralelismo de CPU** (o processador): mesmo com 8 núcleos, duas threads Python não rodam cálculos ao mesmo tempo.
+- **I/O continua se beneficiando**: durante uma espera (rede, banco, arquivo), a thread libera o GIL e outra roda.
 
-- **Cálculo pesado**: use **processos** (`multiprocessing`) — cada processo
-  tem seu próprio GIL.
-- **I/O**: threads ou `asyncio` (o GIL é liberado na espera).
-- **Código C/nativo**: bibliotecas como `numpy` liberam o GIL e rodam em
-  paralelo de verdade.
+> 💡 A partir do Python 3.13 existe também uma versão opcional do CPython sem o GIL. O que esta lição descreve vale para a instalação comum.
 
-> 💡 Em resumo: o GIL não é "fim do mundo" — é só entender que em Python,
-> threads servem para I/O e processos para CPU.</script>
+## 2. Por que ele existe
+
+O GIL simplifica o modo como o CPython administra a memória: torna o **coletor de lixo** (a parte que libera a memória que não é mais usada) seguro e deixa mais simples o código em linguagem C ligado ao Python. Em troca, perde-se desempenho em contas pesadas com várias threads.
+
+## 3. Como contornar
+
+A saída depende do tipo de trabalho:
+
+- **Cálculo pesado**: use **processos** (`multiprocessing`), porque cada processo tem o seu próprio GIL.
+- **I/O**: threads ou `asyncio`, já que o GIL é liberado na espera.
+- **Código C/nativo**: bibliotecas como `numpy` liberam o GIL e rodam em paralelo de verdade.
+
+> 🎯 O GIL não é o "fim do mundo". Basta entender que, em Python, threads servem para I/O e processos para CPU.
+
+## Para lembrar
+
+- GIL: uma thread executando Python por vez.
+- Espera libera a trava. Conta pesada pede processos.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

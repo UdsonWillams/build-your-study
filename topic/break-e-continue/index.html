@@ -83,12 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># break e continue
 
-Duas palavras-chave controlam o fluxo **dentro** de um laço (`for` ou `while`).
+`break` e `continue` são duas ordens que mudam o andamento de uma repetição: uma encerra a repetição, a outra pula para a próxima volta. Em inglês, *break* é "interromper" e *continue* é "continuar".
 
-## break: para o laço inteiro
+Elas são usadas **dentro** de um laço, que é o trecho repetido por um `for` ou um `while`.
 
-Quando `break` é executado, o laço **termina na hora**, mesmo que a condição
-ainda seja verdadeira:
+Vamos em três partes: o `break`, o `continue` e os dois lado a lado.
+
+## 1. break: para o laço inteiro
+
+Quando `break` é executado, o laço **termina na hora**, mesmo que ainda faltem itens ou que a condição continue verdadeira. Em geral ele fica dentro de um `if`.
+
+Aqui o laço acaba ao chegar no 3:
 
 ```python
 for numero in [1, 2, 3, 4, 5]:
@@ -97,10 +102,11 @@ for numero in [1, 2, 3, 4, 5]:
     print(numero)      # só imprime 1 e 2
 ```
 
-## continue: pula para a próxima repetição
+## 2. continue: pula para a próxima repetição
 
-`continue` **interrompe a repetição atual** e vai direto para a próxima,
-pulando o que vier depois dele:
+O `continue` **interrompe só a volta atual** e vai direto para a próxima, pulando o que vier depois dele.
+
+Neste laço, os números pares são pulados. O `%` dá o resto da divisão, e resto 0 na divisão por 2 indica par:
 
 ```python
 for numero in range(1, 6):
@@ -109,15 +115,22 @@ for numero in range(1, 6):
     print(numero)      # imprime 1, 3, 5
 ```
 
-## Resumo
+## 3. Qual usar
+
+A escolha depende do que você quer: sair de vez do laço ou só ignorar um item. Os dois funcionam em `for` e em `while`.
 
 | Palavra | O que faz |
 |---|---|
 | `break` | encerra o laço imediatamente |
 | `continue` | pula a volta atual e vai para a próxima |
 
-> 💡 Ambos funcionam em `for` e em `while`. Use com moderação — código cheio
-> de `break`/`continue` fica difícil de acompanhar.</script>
+> 💡 Use com moderação: código cheio de `break` e `continue` fica difícil de acompanhar.
+
+## Para lembrar
+
+- `break` sai do laço.
+- `continue` passa para a próxima volta.
+- Os dois valem em `for` e `while`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

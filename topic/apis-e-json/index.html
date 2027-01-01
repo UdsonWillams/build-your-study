@@ -83,21 +83,23 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># APIs e JSON
 
-Uma **API** (*Application Programming Interface*) é a **interface** que um
-sistema expõe para outros sistemas conversarem. Uma **API web** responde a
-requisições HTTP com dados.
+Uma **API** é a porta de entrada que um sistema oferece para outros sistemas pedirem coisas a ele. A sigla vem de *Application Programming Interface*, "interface de programação de aplicações". Uma **API web** responde a pedidos HTTP com dados.
 
-## O formato JSON
+Os dados costumam viajar em **JSON**, um jeito de escrevê-los como texto.
 
-O **JSON** é o formato padrão desses dados (você já mexeu nele no Módulo 12):
+Vamos em três partes: o formato JSON, os métodos do HTTP e uma conversa completa.
+
+## 1. O formato JSON
+
+O JSON é o formato padrão dos dados de APIs. Você já mexeu nele no Módulo 12. Ele lembra um dicionário, com chaves e valores.
 
 ```json
 {"usuario": "ana", "idade": 20}
 ```
 
-## Métodos HTTP (verbos)
+## 2. Métodos HTTP (verbos)
 
-Em APIs REST, o método indica a intenção:
+Em **APIs REST**, um estilo muito comum de organizar APIs, o **método** do pedido indica a intenção. Por isso ele também é chamado de verbo. O que vem depois dele é o caminho do recurso, como `/usuarios`.
 
 | Método | Ação | Exemplo |
 |---|---|---|
@@ -106,15 +108,23 @@ Em APIs REST, o método indica a intenção:
 | `PUT` | **atualizar** dados | `PUT /usuarios/1` |
 | `DELETE` | **remover** dados | `DELETE /usuarios/1` |
 
-## A conversa completa
+## 3. A conversa completa
+
+Você envia o método e o caminho, às vezes com dados, e a API devolve um status. O `200` quer dizer que deu certo, e o `201`, que algo foi criado.
+
+Um pedido de busca e um de criação:
 
 ```
 GET /usuarios   ->  [200 OK]  ->  [{"usuario": "ana"}, ...]
 POST /usuarios  <-  {"usuario": "bia"}  ->  [201 Criado]
 ```
 
-> 💡 Lembra da biblioteca `requests` do Módulo 13? Ela existe exatamente para
-> seu código Python conversar com APIs desse jeito.</script>
+> 💡 Lembra da biblioteca `requests` do Módulo 13? Ela existe exatamente para seu código Python conversar com APIs desse jeito.
+
+## Para lembrar
+
+- API é a porta de conversa entre sistemas.
+- `GET` busca, `POST` cria, `PUT` atualiza e `DELETE` remove.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

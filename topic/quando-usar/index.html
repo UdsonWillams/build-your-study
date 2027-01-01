@@ -83,21 +83,33 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Quando e por que usar type hints
 
-Type hints **não são obrigatórios** — mas em projetos de verdade eles valem
-muito a pena. A régua que a comunidade costuma usar:
+**Type hints** são as anotações que dizem o tipo esperado de cada valor, e usá-las é uma escolha sua. Elas **não são obrigatórias**, mas em projetos de verdade valem muito a pena.
+
+A decisão depende do tamanho do trabalho. Um bilhete para você mesmo dispensa formalidade, mas um manual que outros vão ler pede clareza.
+
+Vamos em três partes: quando usar, o que você ganha e quais ferramentas conferem os tipos.
+
+## 1. Quando usar
+
+A comunidade costuma seguir uma régua que muda conforme o código. **Interface pública** quer dizer as funções que outras pessoas usam.
 
 - **Scripts rápidos e experimentos**: tudo bem sem hints.
 - **Bibliotecas e projetos maiores**: hints quase sempre.
-- **Interfaces públicas (funções que outros usam)**: sempre que possível.
+- **Interfaces públicas**: sempre que possível.
 
-## O que eles dão de concreto
+> 💡 Em projetos pequenos de estudo, anote quando ajudar. Em projetos que vão crescer, anote desde o começo, porque é muito mais fácil manter código com os tipos declarados.
 
-- **Autocompletar no editor**: o IDE sugere métodos do tipo anotado.
-- **Pegar bugs cedo**: ferramentas como `mypy` analisam o código **sem
-  executar** (checagem estática) e apontam inconsistências.
-- **Código que se explica**: a assinatura já conta o contrato.
+## 2. O que você ganha
 
-## Ferramentas populares
+Os ganhos aparecem enquanto você escreve, antes mesmo de rodar:
+
+- **Autocompletar no editor**: o programa onde você escreve (IDE) sugere métodos do tipo anotado.
+- **Pegar bugs cedo**: ferramentas como `mypy` analisam o código **sem executar** e apontam inconsistências. Isso se chama **checagem estática**.
+- **Código que se explica**: a assinatura da função já conta o contrato.
+
+## 3. Ferramentas populares
+
+Quem confere os tipos são programas à parte. Um **linter** é um programa que aponta problemas no código.
 
 | Ferramenta | O que faz |
 |---|---|
@@ -105,14 +117,12 @@ muito a pena. A régua que a comunidade costuma usar:
 | `pyright` | verificação de tipos (usado pelo VS Code / Pylance) |
 | `ruff` | linter que também entende de tipos (chega no Módulo 15) |
 
-## O essencial
+> 🎯 Type hints são **recomendação forte**, e não regra dura. O Python roda com ou sem eles. Quem ganha é você e quem ler o seu código.
 
-Type hints são **recomendação forte**, não regra dura. O Python roda com ou
-sem eles; quem ganha é você (e quem ler seu código).
+## Para lembrar
 
-> 💡 Em projetos pequenos de estudo, anote quando ajudar; em projetos que vão
-> crescer, anote desde o começo — é muito mais fácil manter um código com os
-> tipos declarados.</script>
+- São opcionais, e muito úteis em projetos maiores.
+- `mypy` confere sem executar o código.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

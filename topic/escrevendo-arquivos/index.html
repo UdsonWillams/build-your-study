@@ -83,32 +83,44 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Escrevendo arquivos
 
-Para **escrever** em um arquivo, passe o modo no `open()`:
+**Escrever em um arquivo** é fazer o programa guardar um texto no computador, para continuar lá depois que ele termina. Você usa o mesmo `open()` da leitura, mas precisa avisar que vai escrever.
 
-```python
-with open("saida.txt", "w") as arquivo:
-    arquivo.write("Olá, mundo!")
-```
+Esse aviso é o **modo**. É como escolher entre começar uma folha em branco ou continuar no fim de um caderno.
 
-## Os modos de escrita
+Vamos em duas partes: os dois modos de escrita e como usar o `write()`.
+
+## 1. Os modos "w" e "a"
+
+O modo vai no segundo lugar dentro do `open()`. O `"w"` (de *write*, "escrever") apaga o que havia e escreve do começo. O `"a"` (de *append*, "acrescentar") escreve no final, sem apagar.
 
 | Modo | Comportamento |
 |---|---|
 | `"w"` | **sobrescreve** (apaga o conteúdo anterior e escreve) |
 | `"a"` | **adiciona** ao final (append), sem apagar o que já existe |
 
-## Exemplo de append
+Se o arquivo não existir, tanto `"w"` quanto `"a"` **criam** o arquivo.
+
+> ⚠️ Cuidado com `"w"`: ele apaga tudo do arquivo assim que o abre. Se você quer acrescentar, use `"a"`.
+
+## 2. Escrever com write()
+
+Depois de abrir, o método `write()` grava o texto que você passar.
+
+Este exemplo usa o modo `"w"`:
+
+```python
+with open("saida.txt", "w") as arquivo:
+    arquivo.write("Olá, mundo!")
+```
+
+Com o modo `"a"`, a linha nova vai para o final. O `\n` marca a quebra de linha:
 
 ```python
 with open("log.txt", "a") as arquivo:
     arquivo.write("nova linha\n")
 ```
 
-Se o arquivo não existir, tanto `"w"` quanto `"a"` **criam** o arquivo.
-
-## Vários write seguidos
-
-Cada `write()` continua de onde o anterior parou:
+Enquanto o arquivo está aberto, cada `write()` continua de onde o anterior parou:
 
 ```python
 with open("texto.txt", "w") as f:
@@ -116,8 +128,11 @@ with open("texto.txt", "w") as f:
     f.write("segunda parte.")
 ```
 
-> ⚠️ Cuidado com `"w"`: ele apaga tudo do arquivo antes de escrever. Se você
-> quer acrescentar, use `"a"`.</script>
+## Para lembrar
+
+- `"w"` apaga e escreve. `"a"` acrescenta.
+- Os dois criam o arquivo se ele não existir.
+- `write()` não pula linha sozinho: use `\n`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

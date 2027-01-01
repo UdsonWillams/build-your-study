@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Context managers (with)
 
-Um **context manager** garante que um recurso seja **preparado e liberado
-corretamente**, mesmo quando um erro acontece. A sintaxe é o `with`:
+Um **context manager** é um objeto que prepara um recurso e depois o libera corretamente, mesmo se acontecer um erro no meio. Você o usa com a palavra `with`, que quer dizer "com".
+
+Um **recurso** é algo que se abre e precisa ser fechado, como um arquivo ou uma conexão. É como pegar um livro na biblioteca com devolução garantida.
+
+Vamos em três partes: usar o `with`, o que acontece por dentro e onde ele é útil.
+
+## 1. Usar o with
+
+Dentro do bloco do `with`, você trabalha com o recurso. Ao sair do bloco, ele é liberado sozinho. Sem `with`, você teria de lembrar de fechar na mão e, num erro, corria o risco de esquecer.
+
+Este código escreve em um arquivo:
 
 ```python
 with open("dados.txt", "w") as arquivo:
@@ -92,15 +101,11 @@ with open("dados.txt", "w") as arquivo:
 # o arquivo é fechado automaticamente ao sair do with
 ```
 
-Sem `with`, você teria que lembrar de fechar o arquivo na mão — e, num erro,
-corria o risco de esquecer.
+## 2. Por dentro: __enter__ e __exit__
 
-## Como funciona por dentro
+O `with` chama dois métodos no objeto. O `__enter__` roda ao **entrar** no bloco e prepara o recurso. O `__exit__` roda ao **sair**, com ou sem erro, e libera o recurso.
 
-O `with` chama dois métodos no objeto:
-
-1. `__enter__`: roda ao **entrar** no bloco (prepara o recurso).
-2. `__exit__`: roda ao **sair** do bloco, com ou sem erro (libera o recurso).
+Esta classe mostra os dois. O que `__enter__` devolve vai para o nome depois de `as`:
 
 ```python
 class Marca:
@@ -114,14 +119,22 @@ with Marca() as valor:
     print(valor)   # "dentro do bloco"
 ```
 
-## Para que serve na prática
+Os três parâmetros `exc_type`, `exc_val` e `exc_tb` recebem os dados do erro, quando há um.
 
-- Abrir/fechar arquivos e conexões.
+## 3. Onde usar
+
+O `with` serve para tudo que precisa ser encerrado:
+
+- Abrir e fechar arquivos e conexões.
 - Travar e destravar recursos compartilhados.
-- Garantir limpeza mesmo quando o código dentro lança exceção.
+- Garantir a limpeza mesmo quando o código dentro dá erro (lança uma **exceção**).
 
-> 💡 O `finally` do tratamento de erros também garante execução — o `with`
-> é a forma declarativa de fazer isso para recursos que têm "fim".</script>
+> 💡 O `finally` do tratamento de erros também garante a execução. O `with` é o jeito pronto de fazer isso para recursos que têm "fim".
+
+## Para lembrar
+
+- `with` libera o recurso, com ou sem erro.
+- `__enter__` roda na entrada e `__exit__` na saída.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

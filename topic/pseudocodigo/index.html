@@ -83,11 +83,18 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Pseudocódigo
 
-**Pseudocódigo** é uma forma de escrever um algoritmo em uma linguagem quase natural, sem se preocupar com a sintaxe exata de uma linguagem de programação. Serve para planejar antes de codar.
+**Pseudocódigo** é um algoritmo, ou passo a passo, escrito quase como se fala, sem se preocupar com as regras exatas de uma linguagem de programação (a **sintaxe**). "Pseudo" quer dizer "falso": parece código, mas o computador não o executa.
 
-## Exemplo: maior de três números
+Ele serve para planejar antes de escrever o programa de verdade, como um rascunho antes da redação.
 
-**Pseudocódigo:**
+São duas partes: o rascunho de um problema e a passagem dele para Python.
+
+## 1. Escrever o plano
+
+No pseudocódigo você usa palavras como `LER`, `SE`, `SENÃO` e `ESCREVER`. O recuo, ou seja, o espaço antes da linha, mostra o que está dentro de cada decisão. O problema aqui é achar o maior de três números.
+
+O plano fica assim:
+
 ```
 INÍCIO
   LER a, b, c
@@ -101,7 +108,12 @@ INÍCIO
 FIM
 ```
 
-**Traduzido para Python:**
+## 2. Traduzir para Python
+
+Com o plano pronto, a tradução é quase linha por linha: `SE` vira `if`, `SENÃO SE` vira `elif`, `SENÃO` vira `else` e `ESCREVER` vira `print`.
+
+Com os valores 5, 9 e 3, este programa mostra `9`:
+
 ```python
 a, b, c = 5, 9, 3
 if a > b and a > c:
@@ -113,7 +125,13 @@ else:
 print(maior)
 ```
 
-> 🎯 Escrever pseudocódigo primeiro ajuda a organizar o raciocínio antes de se preocupar com a sintaxe de uma linguagem específica.</script>
+> 🎯 Escrever pseudocódigo primeiro ajuda a organizar o raciocínio antes de se preocupar com a sintaxe de uma linguagem específica.
+
+## Para lembrar
+
+- Pseudocódigo é um rascunho do algoritmo.
+- Não tem sintaxe obrigatória.
+- Planeje primeiro, traduza depois.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

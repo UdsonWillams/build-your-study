@@ -87,25 +87,39 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Subconsultas
 
-Uma **subconsulta** é um `SELECT` dentro de outro `SELECT` — útil quando o critério de filtro depende de um cálculo feito em outra consulta.
+Uma **subconsulta** é uma pergunta dentro de outra pergunta: um `SELECT` escrito dentro de outro `SELECT`. O banco usa a resposta da de dentro para fazer a de fora.
 
-## Comparando com um valor calculado
+Ela serve quando o filtro depende de um resultado que você ainda não sabe, como "quais produtos custam mais que a média?".
+
+Vamos em duas partes: comparar com um valor calculado e filtrar por uma lista.
+
+## 1. Comparar com um valor calculado
+
+Você põe a subconsulta entre parênteses, no lugar onde iria um número. Ela é resolvida **antes**, e a consulta de fora usa o resultado no `WHERE`.
+
+Aqui a parte de dentro calcula o preço médio (`AVG`), e a de fora traz os produtos acima dele:
 
 ```sql
 SELECT nome, preco FROM produtos
 WHERE preco > (SELECT AVG(preco) FROM produtos);
 ```
 
-Aqui, a subconsulta `(SELECT AVG(preco) FROM produtos)` calcula a média **antes**, e a consulta externa usa esse número no `WHERE`.
+## 2. Filtrar por uma lista
 
-## Filtrando com IN + subconsulta
+Quando a subconsulta devolve vários valores, use `IN`, que verifica se o valor está na lista. A consulta de dentro monta a lista.
+
+Este comando traz os clientes cujo `id` aparece entre os `cliente_id` de `pedidos`, ou seja, quem já fez pelo menos um pedido:
 
 ```sql
 SELECT nome FROM clientes
 WHERE id IN (SELECT cliente_id FROM pedidos);
 ```
 
-Isso retorna os clientes cujo `id` aparece na lista de `cliente_id` de `pedidos` — ou seja, clientes que já fizeram pelo menos um pedido.</script>
+## Para lembrar
+
+- Subconsulta é um `SELECT` dentro de outro, entre parênteses.
+- Com `>` ou `<`, ela deve dar um valor só.
+- Com `IN`, pode dar uma lista.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

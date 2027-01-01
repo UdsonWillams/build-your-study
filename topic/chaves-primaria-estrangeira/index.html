@@ -83,20 +83,32 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Relacionando tabelas
 
-Até aqui usamos só a tabela `produtos`. A partir de agora vamos trabalhar com uma "lojinha" completa, com 4 tabelas relacionadas:
+**Relacionar tabelas** é ligar as linhas de uma tabela às de outra por meio de um número em comum. Assim, um pedido guarda só o número do cliente, e não o cadastro inteiro dele.
+
+É como anotar num recibo "cliente 2" e procurar o nome e a cidade na ficha de número 2.
+
+A lição tem três partes: as tabelas da loja, o número que identifica cada linha e o número que aponta para outra tabela.
+
+## 1. As quatro tabelas
+
+Até aqui você usou só a tabela `produtos`. Agora a "lojinha" fica completa, com 4 tabelas relacionadas. Entre parênteses estão as colunas de cada uma.
 
 - **clientes** `(id, nome, cidade, email)`
 - **produtos** `(id, nome, preco, categoria, estoque)`
-- **pedidos** `(id, cliente_id, data_pedido)` — cada pedido pertence a um cliente
-- **itens_pedido** `(id, pedido_id, produto_id, quantidade)` — cada item pertence a um pedido e a um produto
+- **pedidos** `(id, cliente_id, data_pedido)`: cada pedido pertence a um cliente
+- **itens_pedido** `(id, pedido_id, produto_id, quantidade)`: cada item pertence a um pedido e a um produto
 
-## Chave primária (PRIMARY KEY)
+## 2. Chave primária
 
-A coluna `id` de cada tabela identifica **de forma única** cada linha — é a chave primária.
+A coluna `id` de cada tabela identifica **de forma única** cada linha: duas linhas da mesma tabela não repetem o número. Essa coluna é a **chave primária** (em inglês, `PRIMARY KEY`).
 
-## Chave estrangeira (FOREIGN KEY)
+Por exemplo, em `clientes`, cada cliente tem o seu próprio `id`.
 
-Colunas como `pedidos.cliente_id` **apontam** para o `id` de outra tabela (`clientes`). É assim que o banco sabe qual cliente fez qual pedido, sem repetir todos os dados do cliente em cada pedido.
+## 3. Chave estrangeira
+
+Colunas como `pedidos.cliente_id` **apontam** para o `id` de outra tabela, no caso `clientes`. Essa é a **chave estrangeira** (`FOREIGN KEY`). É assim que o banco sabe qual cliente fez qual pedido, sem repetir todos os dados dele em cada pedido. A escrita `pedidos.cliente_id` significa "a coluna `cliente_id` da tabela `pedidos`".
+
+No desenho abaixo, cada seta sai da chave estrangeira e chega no `id` para o qual ela aponta:
 
 ```
 clientes.id  <---  pedidos.cliente_id
@@ -104,7 +116,13 @@ pedidos.id   <---  itens_pedido.pedido_id
 produtos.id  <---  itens_pedido.produto_id
 ```
 
-> 🎯 Nos próximos tópicos vamos usar `JOIN` para "juntar" essas tabelas numa consulta só.</script>
+> 🎯 Nas próximas lições você vai usar `JOIN` ("juntar", em inglês) para reunir essas tabelas numa consulta só.
+
+## Para lembrar
+
+- Chave primária: o `id` que identifica cada linha.
+- Chave estrangeira: a coluna que aponta para o `id` de outra tabela.
+- Um pedido aponta para um cliente.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

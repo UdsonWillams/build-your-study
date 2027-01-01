@@ -87,7 +87,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># LEFT JOIN
 
-`LEFT JOIN` mantém **todas as linhas da tabela da esquerda**, mesmo quando não há correspondência na tabela da direita (nesse caso, as colunas da direita vêm como `NULL`).
+`LEFT JOIN` é um jeito de juntar duas tabelas sem perder ninguém da primeira. `LEFT` quer dizer "esquerda" e `JOIN` quer dizer "juntar": a tabela da esquerda, a que vem no `FROM`, aparece inteira.
+
+A da direita é a que vem depois de `JOIN`, e entra onde houver par.
+
+A lição tem duas partes: como ficam as linhas sem par e como usar isso para achar o que não existe.
+
+## 1. A tabela da esquerda fica inteira
+
+O `LEFT JOIN` mantém **todas as linhas da tabela da esquerda**, mesmo quando não há correspondência na da direita. Nesse caso, as colunas da direita vêm como `NULL`, que significa "sem valor".
+
+Aqui a esquerda é `clientes`:
 
 ```sql
 SELECT clientes.nome, pedidos.data_pedido
@@ -97,16 +107,24 @@ LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
 
 Agora clientes que **nunca fizeram pedido** também aparecem, com `data_pedido` igual a `NULL`.
 
-## Achando o que "não existe" com LEFT JOIN + IS NULL
+## 2. Achar o que não existe
 
-Um truque clássico: para achar clientes **sem nenhum pedido**, faça o LEFT JOIN e filtre onde o lado direito é `NULL`:
+Há um truque clássico para achar clientes **sem nenhum pedido**. Você faz o `LEFT JOIN` e depois filtra, com `IS NULL`, as linhas em que o lado direito ficou vazio.
+
+O comando fica assim:
 
 ```sql
 SELECT clientes.nome
 FROM clientes
 LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
 WHERE pedidos.id IS NULL;
-```</script>
+```
+
+## Para lembrar
+
+- A tabela do `FROM` aparece inteira.
+- Sem par, as colunas da direita vêm como `NULL`.
+- `LEFT JOIN` com `IS NULL` acha quem não tem par.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

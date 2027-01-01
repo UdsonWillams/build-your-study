@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Pacotes e o PyPI
 
-Você pode organizar módulos em **pacotes** — diretórios com um arquivo
-especial `__init__.py` (pode ser vazio) que os marca como importáveis:
+Um **pacote** é uma pasta que reúne vários módulos, os arquivos `.py` com código. O **PyPI** (*Python Package Index*) é o site onde a comunidade publica pacotes para qualquer pessoa usar, uma espécie de "mercado de módulos" do Python.
+
+Assim você organiza o seu código e aproveita o que outras pessoas fizeram.
+
+Vamos em três partes: como montar um pacote, como instalar do PyPI e o que é o pip.
+
+## 1. Organizar módulos em pacotes
+
+Um pacote é um **diretório** (pasta) com um arquivo especial chamado `__init__.py`, que pode ser vazio. Ele marca a pasta como importável.
+
+Neste desenho, `meu_projeto` é um pacote e tem outro, `util`, dentro dele:
 
 ```
 meu_projeto/
@@ -95,11 +104,11 @@ meu_projeto/
     └── textos.py
 ```
 
-## Pacotes de terceiros: o PyPI
+## 2. Pacotes de terceiros: o PyPI
 
-Além da biblioteca padrão, a comunidade publica milhões de pacotes no
-**PyPI** (*Python Package Index*) — o "mercado de módulos" do Python. Para
-instalar, usa-se o **pip**:
+Além da biblioteca padrão, que já vem com o Python, a comunidade publica centenas de milhares de pacotes no PyPI. Pacotes **de terceiros** são os feitos por outras pessoas. Para instalar, usa-se o **pip**.
+
+Este comando, digitado no terminal, instala o pacote `requests`:
 
 ```bash
 pip install requests
@@ -111,14 +120,19 @@ Depois de instalar, é só importar como qualquer módulo:
 import requests
 ```
 
-## O pip faz parte do Python
+## 3. O pip faz parte do Python
 
-O `pip` vem junto com a instalação padrão do Python. É ele que baixa e
-gerencia os pacotes do PyPI na sua máquina.
+O `pip` vem junto com a instalação padrão do Python. É ele que baixa e gerencia os pacotes do PyPI na sua máquina.
 
 > 💻 O comando `pip install requests` é a cara dos próximos módulos. Abra seu
 > terminal e rode `pip --version` para ver se o pip está instalado (comando já
-> explicado: é só digitar `pip --version`).</script>
+> explicado: é só digitar `pip --version`).
+
+## Para lembrar
+
+- Pacote é uma pasta com módulos e `__init__.py`.
+- O PyPI guarda pacotes da comunidade.
+- `pip install nome` instala.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Dataclasses
 
-Para classes que são, principalmente, **agregados de dados** (só guardam
-campos), o Python oferece as **dataclasses**: com um `@dataclass`, o `__init__`,
-`__repr__` e `__eq__` são gerados automaticamente.
+Uma **dataclass** é um atalho para criar uma classe que serve principalmente para guardar dados, como uma ficha com nome e idade. Em inglês, *data* quer dizer "dados".
+
+Você lista os campos, e o Python escreve sozinho os métodos repetitivos: `__init__` (guarda os valores), `__repr__` (texto que mostra o objeto) e `__eq__` (compara com `==`).
+
+Vamos em duas partes: como declarar uma dataclass e como ela se comporta.
+
+## 1. Declarar com @dataclass
+
+Primeiro importe `dataclass` e escreva `@dataclass` acima da classe. Depois coloque cada campo com o seu tipo, como `nome: str` (texto) e `idade: int` (número inteiro). Essa anotação de tipo se chama **type hint**.
+
+A classe inteira fica assim:
 
 ```python
 from dataclasses import dataclass
@@ -96,7 +104,7 @@ class Pessoa:
     idade: int
 ```
 
-O que antes exigia escrever tudo na mão:
+Sem o atalho, você teria de escrever tudo na mão:
 
 ```python
 class Pessoa:
@@ -111,9 +119,9 @@ class Pessoa:
         return self.nome == outro.nome and self.idade == outro.idade
 ```
 
-vira só o `@dataclass` + os campos anotados.
+## 2. Na prática
 
-## Na prática
+Dois objetos com os mesmos valores são considerados iguais, e o `print` mostra os campos. Nada disso precisa de código seu.
 
 ```python
 p1 = Pessoa("Ana", 20)
@@ -122,9 +130,13 @@ p1 == p2                 # True (__eq__ automático)
 print(p1)                # Pessoa(nome='Ana', idade=20)  (__repr__ automático)
 ```
 
-> 💡 Dataclasses geram código repetitivo de forma segura. São a escolha
-> moderna para "classes de dados" — você já viu type hints (como `nome: str`)
-> e vai aprofundar no Módulo 11.</script>
+> 💡 Dataclasses geram o código repetitivo de forma segura e são a escolha moderna para "classes de dados". Você vai aprofundar os type hints no Módulo 11.
+
+## Para lembrar
+
+- `@dataclass` serve para classes que são agregados de dados.
+- Ele gera `__init__`, `__repr__` e `__eq__`.
+- Importe com `from dataclasses import dataclass`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

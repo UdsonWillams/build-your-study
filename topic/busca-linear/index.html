@@ -83,7 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Busca Linear
 
-A forma mais simples de procurar um valor numa lista: percorrer item por item até achar (ou chegar ao fim).
+A **busca linear** é o jeito mais simples de procurar um valor numa lista: olhar item por item, em ordem, até achar ou até acabar.
+
+É como procurar uma chave testando uma por uma do chaveiro.
+
+A lição tem duas partes: como o código funciona e quanto trabalho ele pode dar.
+
+## 1. Como funciona
+
+A função recebe a lista e o **alvo**, que é o valor procurado. O `enumerate` entrega, a cada volta, a posição (`i`) e o valor. Se achar, a função devolve a posição, e se a lista acabar, devolve `-1`, um sinal combinado de "não achei".
 
 ```python
 def busca_linear(lista, alvo):
@@ -93,7 +101,17 @@ def busca_linear(lista, alvo):
     return -1                # não achou
 ```
 
-Complexidade: **O(n)** no pior caso (o valor está no fim, ou não existe).</script>
+Por exemplo, `busca_linear([4, 7, 9], 7)` devolve `1`, porque a contagem começa em 0.
+
+## 2. Quanto trabalho dá
+
+No pior caso, o valor está no fim ou nem existe, e a função precisa olhar a lista inteira. Se a lista dobra, o trabalho pode dobrar. Na notação Big-O, isso é **O(n)**, em que `n` é o número de itens.
+
+## Para lembrar
+
+- Olha um item por vez.
+- Devolve a posição ou `-1`.
+- No pior caso, é O(n).</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Capturando erros com try / except
 
-Nem todo erro precisa derrubar o programa. Com `try`/`except` você **tenta**
-rodar um código e **captura** o erro se ele acontecer:
+**Capturar um erro** é fazer o programa tratar o problema em vez de parar. Em Python isso usa `try`, que quer dizer "tentar", e `except`, o que fazer na exceção, ou seja, no erro.
+
+Com eles, você **tenta** rodar um código e **captura** o erro se ele acontecer.
+
+Vamos em duas partes: como montar o `try` com `except` e como escolher quais erros capturar.
+
+## 1. try e except
+
+O código arriscado fica dentro do `try`. Se tudo der certo, o `except` é ignorado. Se surgir o erro indicado, o Python pula para o `except`.
+
+Neste exemplo, se `divisor` for `0`, em vez de quebrar, `resultado` vira `0`:
 
 ```python
 try:
@@ -93,11 +102,13 @@ except ZeroDivisionError:
     resultado = 0
 ```
 
-Se `divisor` for `0`, em vez de quebrar, `resultado` vira `0`.
+> 💡 O código do `try` roda normal se não houver erro; o `except` só entra quando a exceção acontece. Depois dele, o programa **continua**, e essa é a grande vantagem.
 
-## Capturando qualquer erro
+## 2. Quais erros capturar
 
-Você pode usar `except` sem nome — captura qualquer exceção:
+Você pode usar `except` sem nome, e ele captura qualquer exceção. Mas o ideal é capturar **tipos específicos**, porque aí o código consegue responder de forma diferente para cada situação.
+
+Este é o formato sem nome, que transforma um texto em número ou usa 0:
 
 ```python
 try:
@@ -106,10 +117,7 @@ except:
     numero = 0
 ```
 
-Mas o ideal é capturar **tipos específicos** primeiro, porque aí o código
-consegue responder de forma diferente para cada situação.
-
-## Capturando mais de um tipo
+Também dá para capturar mais de um tipo de uma vez, listando os nomes entre parênteses:
 
 ```python
 try:
@@ -118,9 +126,11 @@ except (ValueError, TypeError):
     numero = 0
 ```
 
-> 💡 O código do `try` roda normal se não houver erro; o `except` só entra
-> quando a exceção acontece. Depois dele, o programa **continua** — essa é a
-> grande vantagem.</script>
+## Para lembrar
+
+- `try` tenta e `except` trata o erro.
+- Depois do `except`, o programa continua.
+- Prefira indicar o tipo do erro.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

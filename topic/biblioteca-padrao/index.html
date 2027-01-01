@@ -83,11 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Biblioteca padrão
 
-A **biblioteca padrão** é o conjunto de módulos que vem **junto com o Python**,
-sem instalar nada. É um dos pontos fortes da linguagem: tem ferramenta pronta
-para quase tudo.
+A **biblioteca padrão** é o conjunto de módulos que vem **junto com o Python**, sem instalar nada. Um **módulo** é um arquivo com código pronto, que você traz para o programa com `import`.
 
-## Módulos úteis no dia a dia
+É um dos pontos fortes da linguagem: tem ferramenta pronta para quase tudo.
+
+Vamos em duas partes: três módulos do dia a dia e outros que você vai encontrar.
+
+## 1. Módulos úteis no dia a dia
+
+Cada módulo cuida de um assunto. `random` sorteia, `datetime` trabalha com datas e `math` faz matemática.
+
+Com `random`, dá para sortear um número ou um item:
 
 ```python
 import random
@@ -95,11 +101,15 @@ dado = random.randint(1, 6)        # número aleatório entre 1 e 6
 item = random.choice(["a", "b"])   # escolhe um item da lista
 ```
 
+Com `datetime`, você pega a data de hoje ou monta uma data, na ordem ano, mês e dia:
+
 ```python
 import datetime
 hoje = datetime.date.today()       # a data de hoje
 natal = datetime.date(2026, 12, 25)  # uma data específica
 ```
+
+Com `math`, há contas como o fatorial (5 × 4 × 3 × 2 × 1) e a raiz quadrada:
 
 ```python
 import math
@@ -107,7 +117,9 @@ math.factorial(5)   # 120
 math.sqrt(16)       # 4.0
 ```
 
-## Outros módulos que você vai encontrar
+## 2. Outros módulos que você vai encontrar
+
+Há muitos outros. Alguns lidam com arquivos, e JSON e CSV são formatos de texto para guardar dados. **Expressões regulares** são padrões para procurar em textos.
 
 - `os` e `pathlib`: arquivos e pastas.
 - `json`: trabalhar com dados JSON.
@@ -117,7 +129,13 @@ math.sqrt(16)       # 4.0
 
 > 💻 Num dos próximos módulos você vai mexer com arquivos e JSON. Por ora,
 > importe `random` e rode `random.randint(1, 6)` no seu terminal para "jogar
-> um dado" (comando `python` abre o REPL, como você viu no Módulo 2).</script>
+> um dado" (comando `python` abre o REPL, como você viu no Módulo 2).
+
+## Para lembrar
+
+- A biblioteca padrão já vem instalada.
+- `random` sorteia, `datetime` cuida de datas e `math` de matemática.
+- Use `import` antes.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

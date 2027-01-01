@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Polimorfismo
 
-**Polimorfismo** é a capacidade de objetos de classes diferentes responderem
-ao **mesmo método** com comportamentos próprios.
+**Polimorfismo** é quando objetos de classes diferentes atendem ao **mesmo pedido**, cada um do seu jeito. O pedido é um método com o mesmo nome.
+
+É como pedir "fale" a um gato e a um cachorro: o pedido é igual, mas um mia e o outro late.
+
+Vamos em duas partes: o mesmo método em classes diferentes e por que isso poupa trabalho.
+
+## 1. Mesmo método, respostas diferentes
+
+Para isso, cada classe escreve um método com o mesmo nome. O que muda é o que acontece dentro dele.
+
+Aqui as duas classes têm `falar`:
 
 ```python
 class Gato:
@@ -106,10 +115,11 @@ print(gato.falar())      # Miau
 print(cachorro.falar())  # Au au
 ```
 
-## Por que isso é útil?
+## 2. Um código para todos
 
-Você escreve **um** código que trata objetos diferentes sem saber (nem
-precisar saber) de qual classe cada um é:
+Você escreve **um** código que trata objetos diferentes sem precisar saber de qual classe cada um é. Ele só exige que cada objeto tenha o método `falar()`. O que o método faz é decisão de cada classe.
+
+O mesmo laço `for` serve para a lista inteira:
 
 ```python
 animais = [Gato(), Cachorro()]
@@ -117,11 +127,12 @@ for animal in animais:
     print(animal.falar())   # cada um fala do seu jeito
 ```
 
-O código só exige que cada objeto tenha o método `falar()` — a implementação
-é de cada classe.
+> 💡 "Interface única, comportamentos diferentes": o jeito de pedir é um só. Por isso dá para criar classes novas sem mudar o código que usa os objetos.
 
-> 💡 "Interface única, comportamentos diferentes": é isso que permite construir
-> sistemas extensíveis sem mudar o código que usa os objetos.</script>
+## Para lembrar
+
+- Polimorfismo: mesmo método, cada classe responde do seu jeito.
+- Quem chama não precisa saber a classe do objeto.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,18 +83,28 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Funções lambda, map e filter
 
-Uma **lambda** é uma função anônima de uma linha:
+Uma **lambda** é uma função pequena, sem nome, escrita em uma linha só. Já `map` e `filter` são funções do Python que trabalham com outra função: `map` transforma cada item de uma sequência, e `filter` escolhe quais itens ficam.
+
+A lambda é muito usada junto com as duas, quando a regra é curta demais para merecer um `def`.
+
+Vamos em quatro partes: a lambda, o `map`, o `filter` e a forma com comprehension.
+
+## 1. Lambda: função de uma linha
+
+Você escreve `lambda`, os parâmetros, dois-pontos e a expressão. O que está à esquerda dos `:` são os parâmetros, e o que está à direita é o valor devolvido, sem escrever `return`. Por não ter nome próprio, ela se chama **anônima**.
+
+Aqui a lambda é guardada em `dobro` e usada como uma função qualquer:
 
 ```python
 dobro = lambda x: x * 2
 dobro(5)   # 10
 ```
 
-A esquerda dos `:` são os parâmetros; a direita é a expressão retornada.
+## 2. map: aplicar em cada item
 
-## map: aplicar uma função a cada elemento
+`map(f, sequencia)` aplica a função `f` em cada item. Use quando quer transformar todos os valores.
 
-`map(f, sequencia)` aplica `f` em cada item:
+Este exemplo dobra cada número da lista:
 
 ```python
 numeros = [1, 2, 3]
@@ -102,9 +112,11 @@ dobrados = list(map(lambda x: x * 2, numeros))
 # [2, 4, 6]
 ```
 
-## filter: manter só o que passar no teste
+## 3. filter: ficar só com o que passa
 
-`filter(f, sequencia)` mantém os itens para os quais `f` retorna `True`:
+`filter(f, sequencia)` mantém os itens para os quais `f` devolve `True`. A função funciona como um teste.
+
+Para ficar só com os números pares:
 
 ```python
 numeros = [1, 2, 3, 4, 5, 6]
@@ -112,16 +124,24 @@ pares = list(filter(lambda x: x % 2 == 0, numeros))
 # [2, 4, 6]
 ```
 
-## Ou com comprehension (muitas vezes mais legível)
+> 💡 `map` e `filter` devolvem um **iterador**, que entrega os valores um a um. O `list(...)` junta todos numa lista.
+
+## 4. O mesmo com comprehension
+
+A **comprehension** cria uma lista com um `for` dentro dos colchetes. Em Python, ela costuma ser a escolha mais clara. Ainda assim, vale entender `map` e `filter` para ler código de outras pessoas.
+
+As duas linhas fazem o dobro e o filtro dos pares:
 
 ```python
 dobrados = [x * 2 for x in numeros]
 pares = [x for x in numeros if x % 2 == 0]
 ```
 
-> 💡 `map`/`filter` devolvem um **iterador** (por isso o `list(...)` para
-> materializar). Em Python, comprehensions costumam ser a escolha mais clara —
-> mas entender map/filter é importante para ler código de outras pessoas.</script>
+## Para lembrar
+
+- `lambda x: x * 2` é uma função sem nome.
+- `map` transforma e `filter` seleciona.
+- Use `list(...)` para ver o resultado como lista.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

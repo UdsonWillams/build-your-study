@@ -87,15 +87,34 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Ordenando resultados com ORDER BY
 
+**Ordenar** é pôr as linhas do resultado em fila, por exemplo do preço mais baixo para o mais alto. Em SQL, quem faz isso é `ORDER BY`, que em inglês quer dizer "ordenar por".
+
+É como arrumar uma lista de compras pelo preço ou pelo nome, para achar o que você procura.
+
+A lição tem duas partes: a ordem crescente ou decrescente, e a ordenação por mais de uma coluna.
+
+## 1. Crescente ou decrescente
+
+Depois de `ORDER BY` você escreve a coluna que manda na fila. **Crescente** vai do menor para o maior e se escreve `ASC`. Ela é o padrão, ou seja, vale quando você não escreve nada. **Decrescente** vai do maior para o menor e se escreve `DESC`.
+
+O primeiro comando mostra do mais barato ao mais caro, e o segundo faz o contrário:
+
 ```sql
 SELECT nome, preco FROM produtos ORDER BY preco;        -- crescente (padrão)
 SELECT nome, preco FROM produtos ORDER BY preco DESC;   -- decrescente
 ```
 
-- `ASC` = crescente (é o padrão, não precisa escrever)
-- `DESC` = decrescente
+## 2. Mais de uma coluna
 
-Dá para ordenar por mais de uma coluna: `ORDER BY categoria, preco` ordena primeiro por categoria e, dentro de cada categoria, por preço.</script>
+Dá para ordenar por duas colunas ou mais, separadas por vírgula. A primeira manda. A segunda serve para arrumar as linhas que têm o mesmo valor na primeira.
+
+O trecho `ORDER BY categoria, preco` ordena primeiro por categoria e, dentro de cada categoria, por preço.
+
+## Para lembrar
+
+- `ORDER BY` coloca o resultado em ordem.
+- `ASC` é crescente e é o padrão. `DESC` é decrescente.
+- Com duas colunas, a segunda ordena dentro da primeira.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -87,27 +87,47 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Apelidos (AS) e LIMIT
 
-## Apelidando colunas com AS
+Um **apelido** é um outro nome que você dá a uma coluna só na hora de mostrar o resultado, usando a palavra `AS` ("como", em inglês). Já `LIMIT` ("limite") diz quantas linhas, no máximo, o banco deve devolver.
 
-Às vezes queremos que uma coluna apareça com outro nome no resultado:
+São três partes: o apelido, o limite de linhas e o limite junto com a ordenação.
+
+## 1. Apelido com AS
+
+Às vezes você quer que uma coluna apareça com outro nome. Escreva o nome da coluna, depois `AS`, depois o apelido. Isso não muda a tabela, só o **nome exibido** no resultado da consulta.
+
+Aqui a coluna `preco` aparece com o título `valor`:
 
 ```sql
 SELECT preco AS valor FROM produtos;
 ```
 
-Isso não muda a tabela — só o **nome exibido** no resultado da consulta.
+## 2. Limitar as linhas com LIMIT
 
-## Limitando quantas linhas voltam com LIMIT
+O `LIMIT` vai no fim do comando, seguido de um número. O banco para quando chega a essa quantidade de linhas.
+
+Este comando devolve só as **3 primeiras** linhas:
 
 ```sql
 SELECT nome, preco FROM produtos LIMIT 3;
 ```
 
-Retorna só as **3 primeiras** linhas. Combinado com `ORDER BY`, é ótimo para "top N":
+## 3. Os primeiros de uma fila
+
+Para pedir algo como "os 3 mais baratos", primeiro é preciso pôr os produtos em ordem. Quem faz isso é `ORDER BY` ("ordenar por"), que você vai estudar com calma mais adiante. `ORDER BY preco` arruma do menor preço para o maior, e o `LIMIT` corta depois disso. É o chamado "top N", em que N é a quantidade.
+
+Os dois juntos:
 
 ```sql
 SELECT nome, preco FROM produtos ORDER BY preco LIMIT 3;   -- os 3 mais baratos
-```</script>
+```
+
+O texto depois de `--` é um **comentário**: uma anotação para quem lê, que o banco ignora.
+
+## Para lembrar
+
+- `AS` muda o nome que aparece no resultado, não a tabela.
+- `LIMIT 3` devolve no máximo 3 linhas.
+- Para os mais baratos, use `ORDER BY preco` antes do `LIMIT`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

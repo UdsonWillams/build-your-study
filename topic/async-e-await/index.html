@@ -83,19 +83,28 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># A sintaxe async / await
 
-A base da programação assíncrona em Python é a sintaxe `async`/`await`.
+`async` e `await` são duas palavras do Python para escrever funções que sabem **pausar** enquanto esperam, e continuar depois. É a base da programação **assíncrona**, aquela que não fica parada na espera.
 
-## Definindo uma coroutine
+É como colocar a roupa na máquina e ir fazer outra coisa até ela apitar.
 
-Uma função declarada com `async def` é uma **coroutine**: ela pode ser
-**pausada** num `await` e **retomada** depois:
+Vamos em três partes: criar uma coroutine, esperar com `await` e colocar para rodar.
+
+## 1. Coroutine: uma função que pode pausar
+
+Uma função declarada com `async def` se chama **coroutine**. Ela pode ser **pausada** num `await` e **retomada** depois.
+
+Esta é a mais simples:
 
 ```python
 async def saudacao():
     return "oi"
 ```
 
-## Esperando com await
+## 2. await: esperar sem travar
+
+O `await` diz: "chame isso e espere o resultado". Enquanto espera, o **event loop**, o organizador que reveza as tarefas, pode rodar **outras** coroutines.
+
+Aqui `asyncio.sleep` imita uma espera curta:
 
 ```python
 import asyncio
@@ -105,21 +114,21 @@ async def esperar():
     return "pronto"
 ```
 
-O `await` diz: "chame isso e espere o resultado". Enquanto espera, o event
-loop pode rodar **outras** coroutines.
+## 3. asyncio.run: colocar para rodar
 
-## Rodando: asyncio.run
-
-Uma coroutine **só executa quando é aguardada**. Para começar do zero:
+Chamar a coroutine não basta: ela precisa ser aguardada com `await` ou entregue ao `asyncio`. Para começar do zero, use `asyncio.run`, que cria o event loop, roda a coroutine e fecha tudo.
 
 ```python
 resultado = asyncio.run(saudacao())   # roda e devolve "oi"
 ```
 
-`asyncio.run` cria o event loop, roda a coroutine e fecha tudo.
+> ⚠️ Se você chamar `saudacao()` sem `await` nem `asyncio.run`, ela **não executa**. Você ganha só o objeto coroutine.
 
-> 💡 Se você chamar `saudacao()` sem `await`/`asyncio.run`, ela **não
-> executa** — você ganha só o objeto coroutine.</script>
+## Para lembrar
+
+- `async def` cria uma coroutine.
+- `await` espera o resultado e libera a vez.
+- `asyncio.run` dá a partida.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

@@ -83,7 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Matrizes
 
-Uma **matriz** é um vetor de vetores — em Python, uma lista de listas:
+Uma **matriz** é uma tabela de valores, com linhas e colunas. Na programação, ela é um vetor de vetores: em Python, uma lista em que cada item é outra lista.
+
+Pense numa planilha ou num tabuleiro, em que cada casa é achada pela linha e pela coluna.
+
+Vamos em duas partes: como criar e ler uma matriz e como passar por todos os valores.
+
+## 1. Criar e ler
+
+Cada lista de dentro é uma linha. Para pegar um valor, você usa dois índices entre colchetes: primeiro o da linha, depois o da coluna. Os dois começam em 0.
+
+Esta matriz tem 3 linhas e 3 colunas:
 
 ```python
 matriz = [
@@ -96,15 +106,23 @@ matriz[0][0]   # 1  (linha 0, coluna 0)
 matriz[1][2]   # 6  (linha 1, coluna 2)
 ```
 
-## Percorrendo uma matriz
+## 2. Percorrer tudo
 
-Precisamos de **dois loops aninhados** — um para as linhas, outro para as colunas:
+Precisamos de **dois laços aninhados**, um dentro do outro. Laço (em inglês, *loop*) é uma repetição. O de fora passa pelas linhas, e o de dentro passa pelos valores da linha atual.
+
+Este código mostra os números de 1 a 9, um por vez:
 
 ```python
 for linha in matriz:
     for valor in linha:
         print(valor)
-```</script>
+```
+
+## Para lembrar
+
+- Matriz em Python é lista de listas.
+- `matriz[linha][coluna]`, contando do 0.
+- Para visitar tudo, um `for` dentro de outro.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

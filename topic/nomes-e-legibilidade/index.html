@@ -83,18 +83,24 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Nomes e legibilidade
 
-Um dos maiores fatores de qualidade do código é a **escolha de nomes**. Código
-bom se explica sozinho — sem precisar de comentários para cada linha.
+**Legibilidade** é a facilidade de ler e entender um código. O que mais ajuda nisso é a escolha dos **nomes** de variáveis, funções e classes.
 
-## Regras rápidas
+Código bom se explica sozinho, sem precisar de um comentário em cada linha. É como uma etiqueta clara num pote: ninguém precisa abrir para saber o que tem.
 
-- O nome **descreve o conteúdo**: `total_alunos`, `preco_final`, `nome_completo`.
-- **Variáveis e funções**: `snake_case` (`calcular_media`).
-- **Classes**: `CamelCase`/`UpperCamelCase` (`Pessoa`, `ContaBancaria`).
+Vamos em três partes: as regras para nomear, uma comparação e um teste rápido.
+
+## 1. Regras para nomear
+
+A primeira regra é o nome **descrever o conteúdo**, como `total_alunos`, `preco_final` e `nome_completo`. As outras dizem como escrever cada tipo de nome. **Constante** é um valor que não deve mudar.
+
+- **Variáveis e funções**: `snake_case`, minúsculas com `_` (`calcular_media`).
+- **Classes**: `CamelCase` ou `UpperCamelCase` (`Pessoa`, `ContaBancaria`).
 - **Constantes**: letras maiúsculas (`TAXA_JUROS`).
 - Evite nomes curtos demais (`x`, `d`) e números no nome (`coisa1`).
 
-## Comparando
+## 2. Comparando
+
+A conta abaixo é a mesma nas duas versões. Só os nomes mudam:
 
 ```python
 # Difícil de entender
@@ -104,13 +110,16 @@ v = t * 2
 tempo_dobrado = tempo * 2
 ```
 
-## O teste do "estranho"
+> 💡 Um bom nome vale mais que um comentário: `total_alunos` se explica, e `x` obriga a investigar.
 
-Se você voltar ao código daqui a 3 meses, os nomes ainda vão dizer o que cada
-coisa faz? Se não, troque os nomes.
+## 3. O teste do "estranho"
 
-> 💡 Bom nome vale mais que comentário: `total_alunos` se explica; `x` exige
-> investigar.</script>
+Imagine voltar ao código daqui a 3 meses, como se fosse outra pessoa. Os nomes ainda dizem o que cada coisa faz? Se não, troque os nomes.
+
+## Para lembrar
+
+- O nome conta o que a coisa guarda ou faz.
+- `snake_case`, `CamelCase` e `MAIÚSCULAS` têm cada um o seu uso.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,11 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Representando grafos
 
-Um **grafo** é um conjunto de **vértices** (nós) conectados por **arestas**. Redes sociais, mapas de rotas e o próprio grafo de "amigos de amigos" são exemplos.
+Um **grafo** é um conjunto de pontos ligados por linhas. Os pontos se chamam **vértices** (ou nós) e as linhas, **arestas**. Representar um grafo é escrevê-lo de um jeito que o programa entenda.
 
-## Lista de adjacência
+Redes sociais, mapas de rotas e o grafo de "amigos de amigos" são exemplos.
 
-A forma mais comum de representar um grafo em código é um dicionário onde cada chave é um vértice, e o valor é a lista de vizinhos:
+A lição tem duas partes: a lista de vizinhos e a diferença entre ligações de mão dupla e de mão única.
+
+## 1. Lista de adjacência
+
+A forma mais comum é a **lista de adjacência**. "Adjacente" quer dizer vizinho. Em código, é um dicionário em que cada chave é um vértice e o valor é a lista dos vizinhos dele.
+
+Neste grafo, A se liga a B e a C:
 
 ```python
 grafo = {
@@ -98,7 +104,17 @@ grafo = {
 }
 ```
 
-Isso representa um grafo **não-direcionado** (a aresta A-B funciona nos dois sentidos). Num grafo **direcionado**, `"A": ["B"]` significa que dá pra ir de A para B, mas não necessariamente o contrário.</script>
+## 2. Com ou sem direção
+
+O grafo acima é **não-direcionado**: a aresta A-B funciona nos dois sentidos, e por isso B aparece na lista de A e A aparece na de B.
+
+Num grafo **direcionado**, as arestas têm sentido. Nele, `"A": ["B"]` significa que dá para ir de A para B, mas não necessariamente o contrário.
+
+## Para lembrar
+
+- Vértices são os pontos e arestas são as ligações.
+- A lista de adjacência guarda os vizinhos de cada vértice.
+- Em grafo não-direcionado, a ligação vale nos dois sentidos.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

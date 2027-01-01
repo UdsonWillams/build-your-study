@@ -87,27 +87,47 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Consultando dados com SELECT
 
-O comando `SELECT` é o mais famoso e utilizado do SQL. Ele busca informações em uma ou mais tabelas.
+`SELECT` é a palavra do SQL que você usa para pedir informações ao banco de dados. Em inglês quer dizer "selecionar", e é o comando mais famoso e usado da linguagem.
 
-## Sintaxe Básica
+Ele busca dados em uma ou mais tabelas. É como pedir a alguém: "dessa planilha, me mostre os nomes e os preços".
+
+A lição tem três partes: o formato do comando, como pedir todas as colunas e como escolher a ordem delas.
+
+## 1. O formato do comando
+
+Você escreve `SELECT`, depois os nomes das colunas que quer ver, separados por vírgula, depois `FROM` (que quer dizer "de") e o nome da tabela. O ponto e vírgula marca o fim do comando. Esse formato se chama **sintaxe**.
+
+Com nomes de mentira, só para mostrar o lugar de cada coisa, fica assim:
 
 ```sql
 SELECT coluna1, coluna2 FROM tabela;
 ```
 
-Para selecionar **todas as colunas** de uma tabela, usamos o asterisco (`*`):
+## 2. Todas as colunas
+
+Quando você quer ver **todas as colunas**, não precisa escrever uma por uma. Basta pôr o asterisco (`*`) no lugar dos nomes.
+
+Este comando mostra a tabela `produtos` completa:
 
 ```sql
 SELECT * FROM produtos;
 ```
 
-## Exemplo
+## 3. Escolher as colunas e a ordem
+
+Você pode pedir só algumas colunas. A **ordem das colunas** que você escreve no `SELECT` é a ordem em que elas aparecem no resultado.
+
+Aqui o resultado traz apenas o nome e o preço de todos os produtos cadastrados, o nome primeiro:
 
 ```sql
 SELECT nome, preco FROM produtos;
 ```
 
-Isso retorna apenas o nome e o preço de todos os produtos cadastrados! Repare que a **ordem das colunas** no `SELECT` é a ordem que elas aparecem no resultado.</script>
+## Para lembrar
+
+- `SELECT` diz as colunas e `FROM` diz a tabela.
+- `*` significa todas as colunas.
+- O resultado segue a ordem das colunas que você escreveu.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

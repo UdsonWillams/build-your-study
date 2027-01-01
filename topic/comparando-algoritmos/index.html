@@ -83,6 +83,16 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Comparando os algoritmos de ordenação
 
+**Comparar algoritmos de ordenação** é ver quanto trabalho cada método dá para pôr uma lista em ordem. A medida usada é o Big-O, que mostra como esse trabalho cresce quando a lista aumenta.
+
+Ela é vista em dois cenários: o caso médio, o comum, e o pior caso, o mais desfavorável.
+
+São duas partes: a tabela dos cinco métodos e o que usar no dia a dia.
+
+## 1. Lado a lado
+
+Quanto mais devagar o custo cresce, melhor. O custo O(n log n) cresce bem mais devagar que O(n²), em que `n` é o número de itens.
+
 | Algoritmo | Complexidade média | Complexidade pior caso |
 |---|---|---|
 | Bubble Sort | O(n²) | O(n²) |
@@ -91,7 +101,17 @@
 | Merge Sort | O(n log n) | O(n log n) |
 | Quick Sort | O(n log n) | O(n²) |
 
-Na prática, o Python já tem um algoritmo de ordenação embutido (`sorted()`, `.sort()`) chamado **Timsort**, altamente otimizado — no dia a dia, você quase nunca implementa ordenação do zero. Mas entender como funciona por baixo dos panos ajuda a escolher a ferramenta certa e a entender por que alguns códigos ficam lentos.</script>
+## 2. No dia a dia
+
+O Python já tem a ordenação pronta: `sorted()` e `.sort()`. Por dentro, elas usam um método chamado **Timsort**, muito bem ajustado. Por isso você quase nunca implementa ordenação do zero.
+
+> 🎯 Entender como os métodos funcionam ajuda a escolher a ferramenta certa e a perceber por que alguns códigos ficam lentos.
+
+## Para lembrar
+
+- Bubble, Insertion e Selection são O(n²).
+- Merge Sort é O(n log n) mesmo no pior caso.
+- No Python, use `sorted()` ou `.sort()`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,8 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Sua primeira API
 
-O jeito mais simples de criar uma API FastAPI tem três partes: importar,
-instanciar o app e declarar uma rota.
+Sua primeira **API** é um pequeno programa que fica esperando pedidos pela internet e responde a eles. Com o FastAPI, o jeito mais simples tem três passos: importar, criar o app e declarar uma **rota**, que é um endereço ligado a uma função.
+
+É como abrir um balcão de atendimento com um único serviço.
+
+Vamos em duas partes: o que cada linha faz e como rodar e testar.
+
+## 1. O código e cada pedaço
+
+Primeiro você importa o `FastAPI`. Depois cria o app. Por fim, escreve a função que responde e marca com o endereço dela.
+
+O programa completo é este:
 
 ```python
 from fastapi import FastAPI
@@ -96,31 +105,34 @@ def raiz():
     return {"mensagem": "Olá, mundo!"}
 ```
 
-## Entendendo cada pedaço
+- `app = FastAPI()`: cria a aplicação.
+- `@app.get("/")`: é um **decorator** (Módulo 10) que registra a rota. Um pedido `GET` (de busca) na URL `/` é respondido por esta função.
+- A função retorna um dicionário, e o FastAPI o converte para **JSON** (dados em texto) automaticamente.
 
-- `app = FastAPI()` — cria a aplicação.
-- `@app.get("/")` — **decorator** (Módulo 10) que registra: requisição `GET`
-  na URL `/` é respondida por esta função.
-- A função retorna um dicionário → o FastAPI o converte para **JSON**
-  automaticamente.
+## 2. Rodar e testar
 
-## Rodando
+Para o programa atender, você precisa do **uvicorn**, o servidor que o executa. Os comandos são digitados no terminal.
+
+Instale e rode assim:
 
 ```bash
 pip install fastapi uvicorn
 uvicorn main:app --reload
 ```
 
-`main` é o arquivo; `app` é a variável da aplicação. Com `--reload`, o servidor
-reinicia sozinho a cada mudança.
+Em `main:app`, `main` é o arquivo e `app` é a variável da aplicação. Com `--reload`, o servidor reinicia sozinho a cada mudança.
 
-## Testando
-
-Abra `http://127.0.0.1:8000/` no navegador — você vê o JSON de resposta.
+Depois abra `http://127.0.0.1:8000/` no navegador para ver o JSON de resposta. Esse endereço é o do seu próprio computador.
 
 > 💻 Este é um código de exemplo: rode no seu computador para valer. Crie um
 > `main.py` com esse conteúdo, instale com `pip install fastapi uvicorn` e
-> rode `uvicorn main:app --reload`. Abra `http://127.0.0.1:8000/`.</script>
+> rode `uvicorn main:app --reload`. Abra `http://127.0.0.1:8000/`.
+
+## Para lembrar
+
+- Importar, criar o app, declarar a rota.
+- `uvicorn main:app --reload` coloca para rodar.
+- Dicionário devolvido vira JSON.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

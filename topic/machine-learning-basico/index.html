@@ -83,14 +83,26 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Machine learning na prática
 
-## O fluxo de um modelo de ML
+**Machine learning** (ML), ou "aprendizado de máquina", é fazer o computador aprender a partir de exemplos. O que resulta desse aprendizado se chama **modelo**, e ele serve para dar palpites sobre casos novos.
+
+É como um aluno que estuda exercícios resolvidos e depois faz uma prova com questões que não viu.
+
+Vamos em três partes: as quatro etapas, o código com scikit-learn e os tipos de tarefa.
+
+## 1. As quatro etapas
+
+Os exemplos costumam vir como uma tabela: cada linha é um caso, e cada coluna é uma **característica** dele.
 
 1. **Dados**: você tem exemplos (linhas) com características (colunas).
 2. **Treino**: o modelo aprende os padrões a partir dos dados de treino.
 3. **Avaliação**: você testa o modelo em dados **que ele nunca viu**.
 4. **Previsão**: o modelo faz previsões em dados novos.
 
-## Exemplo com scikit-learn
+## 2. Com scikit-learn
+
+A biblioteca `scikit-learn` traz modelos prontos. O `RandomForestClassifier` é um deles, que decide juntando o voto de várias "árvores" de perguntas. Em geral, `X` guarda as características e `y` as respostas certas.
+
+O `fit` treina, e o `predict` faz a previsão:
 
 ```python
 from sklearn.ensemble import RandomForestClassifier
@@ -100,10 +112,9 @@ modelo.fit(X_treino, y_treino)        # treino
 previsao = modelo.predict(X_novo)     # previsão
 ```
 
-## Dados de treino vs. teste
+Separar os **dados de treino** dos **dados de teste** é essencial. Se você avaliar o modelo com os **mesmos dados** do treino, ele pode ter "decorado" (**overfitting**) e parecer ótimo, mas falhar na vida real.
 
-Separar é essencial: se você avaliar o modelo com os **mesmos dados** do
-treino, ele "decora" (overfitting) e parece ótimo — mas falha na vida real.
+A função `train_test_split` faz a divisão, antes do treino. Aqui, `test_size=0.2` reserva 20% para o teste:
 
 ```python
 from sklearn.model_selection import train_test_split
@@ -111,15 +122,22 @@ from sklearn.model_selection import train_test_split
 X_treino, X_teste, y_treino, y_teste = train_test_split(X, y, test_size=0.2)
 ```
 
-## Tarefas comuns
-
-- **Classificação**: e-mail é spam ou não? A imagem é gato ou cachorro?
-- **Regressão**: quanto será o preço da casa?
-- **Agrupamento**: dividir clientes em grupos parecidos.
-
 > 💻 Este é um trecho de exemplo. Para rodar de verdade, instale
 > (`pip install scikit-learn` — Módulo 13) e siga um tutorial com o famoso
-> dataset de íris.</script>
+> dataset de íris.
+
+## 3. Tarefas comuns
+
+O tipo de pergunta define o tipo de tarefa.
+
+- **Classificação** (escolher uma categoria): e-mail é spam ou não? A imagem é gato ou cachorro?
+- **Regressão** (prever um número): quanto será o preço da casa?
+- **Agrupamento**: dividir clientes em grupos parecidos.
+
+## Para lembrar
+
+- Ordem: dados, treino, avaliação e previsão.
+- Avalie com dados que o modelo não viu.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

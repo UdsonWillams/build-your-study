@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Herança
 
-**Herança** permite criar uma classe nova a partir de uma existente: a filha
-**ganha tudo** do pai (atributos e métodos) e pode **adicionar** ou **sobrescrever**
-comportamentos.
+**Herança** é criar uma classe nova aproveitando uma que já existe. A nova, chamada de **filha**, ganha tudo da antiga, chamada de **pai**: os atributos e os métodos.
+
+A filha também pode **adicionar** coisas próprias ou **sobrescrever** as do pai, isto é, escrever a sua versão. Assim você não repete código.
+
+Vamos em duas partes: como uma classe herda de outra e como chamar o pai com `super()`.
+
+## 1. Herdar e sobrescrever
+
+Para herdar, escreva o nome da classe pai entre parênteses, depois do nome da filha. A classe pai também se chama **base** ou superclasse, e a filha, **derivada** ou subclasse.
+
+Primeiro, a classe pai:
 
 ```python
 class Animal:
@@ -96,11 +104,15 @@ class Animal:
         return "..."
 ```
 
+O cachorro herda de `Animal` e troca só o jeito de falar:
+
 ```python
 class Cachorro(Animal):     # Cachorro herda de Animal
     def falar(self):
         return "Au au"
 ```
+
+Veja o que veio do pai e o que mudou:
 
 ```python
 rex = Cachorro("Rex")
@@ -108,10 +120,11 @@ rex.nome      # "Rex"  (herdado do pai)
 rex.falar()   # "Au au"  (sobrescrito)
 ```
 
-## super(): chamando o pai
+## 2. super(): chamar o pai
 
-Quando a filha precisa usar o `__init__` do pai (e adicionar mais coisas),
-use `super()`:
+Às vezes a filha precisa do `__init__` do pai e ainda quer guardar mais coisas. Use `super()`, que dá acesso aos métodos da classe pai.
+
+Aqui, `Aluno` aproveita o `__init__` de uma classe `Pessoa`, que guarda nome e idade, e acrescenta o curso:
 
 ```python
 class Aluno(Pessoa):
@@ -120,8 +133,13 @@ class Aluno(Pessoa):
         self.curso = curso
 ```
 
-> 💡 Termos: a classe de cima é a **pai** (base/superclasse); a de baixo é a
-> **filha** (derivada/subclasse). Herança promove reuso e organização.</script>
+> 💡 Herança ajuda a reaproveitar e a organizar o código.
+
+## Para lembrar
+
+- `class Filha(Pai):` cria uma classe que herda.
+- Escrever o mesmo método na filha sobrescreve o do pai.
+- `super()` chama o que é do pai.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

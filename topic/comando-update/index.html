@@ -87,13 +87,35 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Atualizando dados com UPDATE
 
+`UPDATE` é o comando que muda dados que já estão na tabela. Em inglês quer dizer "atualizar".
+
+É como corrigir o preço numa etiqueta: o produto continua lá, só a informação muda.
+
+São duas partes: como mudar um valor, escolhendo a linha certa, e como mudar várias colunas de uma vez.
+
+## 1. Mudar a linha certa
+
+Você escreve `UPDATE` e a tabela, depois `SET` ("definir") com a coluna e o valor novo. O `WHERE` escolhe quais linhas serão mudadas.
+
+Este comando muda o preço da mochila:
+
 ```sql
 UPDATE produtos SET preco = 99.90 WHERE nome = 'Mochila';
 ```
 
-> ⚠️ **Cuidado com o WHERE!** Se você esquecer, o `UPDATE` altera **todas as linhas** da tabela — um dos erros mais perigosos (e mais comuns) do SQL.
+> ⚠️ **Cuidado com o WHERE!** Se você esquecer, o `UPDATE` altera **todas as linhas** da tabela. É um dos erros mais perigosos (e mais comuns) do SQL.
 
-Dá para atualizar mais de uma coluna de uma vez, separando por vírgula: `SET preco = 99.90, estoque = 15`.</script>
+## 2. Várias colunas de uma vez
+
+Dá para atualizar mais de uma coluna no mesmo comando. Escreva o `SET` uma vez só e separe as mudanças por vírgula.
+
+O trecho fica assim: `SET preco = 99.90, estoque = 15`.
+
+## Para lembrar
+
+- `UPDATE` muda linhas que já existem.
+- `SET` diz o valor novo.
+- Sem `WHERE`, todas as linhas mudam.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

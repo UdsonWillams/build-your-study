@@ -83,7 +83,15 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Fluxogramas
 
-Um **fluxograma** representa um algoritmo visualmente, usando formas padronizadas:
+Um **fluxograma** é um desenho que mostra um algoritmo, ou passo a passo, usando figuras ligadas por setas. "Fluxo" é o caminho que a execução segue.
+
+Como cada figura tem um sentido combinado, você entende o caminho só de olhar, como num mapa.
+
+Primeiro você conhece as figuras, depois lê um fluxograma completo.
+
+## 1. As figuras
+
+Cada formato indica um tipo de passo. O losango marca uma **decisão**, uma pergunta de sim ou não.
 
 | Símbolo | Formato | Significado |
 |---|---|---|
@@ -92,7 +100,11 @@ Um **fluxograma** representa um algoritmo visualmente, usando formas padronizada
 | Losango | ◇ | Decisão (sim/não) |
 | Seta | → | Direção do fluxo |
 
-## Exemplo: verificar se um número é par
+## 2. Um fluxograma completo
+
+O problema é verificar se um número é par. A conta `número % 2` dá o resto da divisão por 2, e `== 0` pergunta se esse resto é zero.
+
+No desenho em texto, os parênteses marcam início e fim, os colchetes são ações e `< >` é a decisão:
 
 ```
 (Início) → [Ler número] → <número % 2 == 0?> --Sim--> [Escrever "par"] → (Fim)
@@ -102,7 +114,13 @@ Um **fluxograma** representa um algoritmo visualmente, usando formas padronizada
                           [Escrever "ímpar"] → (Fim)
 ```
 
-Cada losango (decisão) sempre tem **dois caminhos possíveis**: sim e não (verdadeiro e falso) — exatamente como um `if/else` no código.</script>
+Cada losango tem **dois caminhos possíveis**: sim e não (verdadeiro e falso). É o mesmo que um `if/else` no código, o "se... senão".
+
+## Para lembrar
+
+- Oval: início e fim. Retângulo: ação.
+- Losango: decisão, com dois caminhos.
+- As setas mostram a ordem.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

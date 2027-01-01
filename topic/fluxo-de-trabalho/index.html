@@ -83,33 +83,44 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Fluxo de trabalho: pull requests e issues
 
-No GitHub, o trabalho em equipe segue um fluxo bem definido.
+Um **pull request** é um pedido para a equipe revisar a sua mudança antes de juntá-la ao projeto principal. Uma **issue** é um registro de algo a resolver ou discutir, como um defeito.
 
-## Issues: tarefas e bugs
+No GitHub, o trabalho em equipe segue um caminho bem definido com essas duas peças.
 
-Uma **issue** é um item registrado no projeto — um bug para corrigir, uma
-feature para criar, uma pergunta. Cada issue tem número e discussão.
+Vamos em três partes: as issues, o passo a passo do pull request e por que revisar.
 
-## Pull Request (PR)
+## 1. Issues: tarefas e bugs
 
-Um **pull request** é a **proposta de mudança** para revisão antes de juntar
-na `main`:
+Uma **issue** é um item registrado no projeto: um **bug** (defeito) para corrigir, uma **feature** (funcionalidade) para criar ou uma pergunta. Cada issue tem número e discussão.
+
+## 2. Pull Request (PR)
+
+O **PR** é a **proposta de mudança**, enviada para revisão antes de juntar na branch `main`. O caminho vai da sua branch até a principal.
+
+Os passos, na ordem:
 
 1. Crie uma branch (`git checkout -b corrige-bug`).
 2. Faça os commits (`git add` + `git commit`).
 3. Envie a branch (`git push origin corrige-bug`).
 4. Abra um **PR** no GitHub de `corrige-bug` para `main`.
-5. O time revisa, comenta e aprova (**code review**).
-6. Ao aprovar, o PR é **mergeado** na `main`.
+5. O time revisa, comenta e aprova (**code review**, revisão de código).
+6. Ao aprovar, o PR é **mergeado** (juntado) na `main`.
 
-## Por que revisar código?
+> 💡 Esse fluxo (branch, commits, push, PR, review e merge) é o padrão em praticamente todas as empresas que usam Git.
+
+## 3. Por que revisar código
+
+A revisão é uma segunda leitura feita por colegas, e traz três ganhos:
 
 - **Qualidade**: outro par de olhos pega bugs e ideias melhores.
 - **Conhecimento**: o time inteiro entende as mudanças.
 - **Segurança**: nada entra na `main` sem revisão.
 
-> 💡 Esse fluxo (branch → commits → push → PR → review → merge) é o padrão em
-> praticamente todas as empresas que usam Git.</script>
+## Para lembrar
+
+- Issue registra o que precisa ser feito ou discutido.
+- PR propõe a mudança para ser revisada.
+- Só depois de aprovado ele entra na `main`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

@@ -83,46 +83,49 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># LLMs e engenharia de prompt
 
-## O que é um LLM?
+Um **LLM** (*Large Language Model*, "grande modelo de linguagem") é um programa gigante que aprendeu com **muito texto** e consegue entender e escrever como gente, como o GPT e o Claude. O **prompt** é o pedido que você escreve para ele.
 
-Um **LLM** (*Large Language Model*) é um modelo gigante treinado em **muito
-texto** — como o GPT e o Claude. Ele entende e gera linguagem natural.
+**Engenharia de prompt** é o cuidado de escrever bem esse pedido para receber uma resposta melhor.
 
-## Como ele "pensa"
+Vamos em três partes: como um LLM gera texto, como pedir bem e como usá-lo no código.
 
-Na essência, um LLM prevê **o próximo token** (pedaço de texto) dado o que veio
-antes, repetindo isso para gerar respostas inteiras. O tamanho e a qualidade
-do treino é que fazem isso parecer "inteligente".
+## 1. Como ele "pensa"
 
-## O que é um prompt?
+Na essência, um LLM prevê **o próximo token** (pedaço de texto) a partir do que veio antes e repete isso até formar respostas inteiras. É parecido com a sugestão de palavras do teclado do celular, numa escala muito maior. O tamanho e a qualidade do treino é que fazem isso parecer "inteligente".
 
-O **prompt** é a instrução/texto que você dá ao modelo. A mesma ferramenta
-pode responder muito bem ou muito mal dependendo de **como** você pergunta.
+## 2. Como escrever um bom prompt
 
-## Engenharia de prompt
+A mesma ferramenta pode responder muito bem ou muito mal dependendo de **como** você pergunta. Estas técnicas ajudam:
 
-Técnicas para obter respostas melhores:
-
-- **Seja específico**: "resuma em 3 marcadores" melhor que "resuma".
-- **Dê contexto**: diga quem é o público, o objetivo, o formato.
+- **Seja específico**: "resuma em 3 marcadores" é melhor que "resuma".
+- **Dê contexto**: diga quem é o público, o objetivo e o formato.
 - **Exemplifique**: mostre um exemplo do formato esperado.
-- **Peça passo a passo**: para problemas de lógica, peça raciocínio.
-- **Role**: "você é um tutor de Python" muda o estilo da resposta.
+- **Peça passo a passo**: para problemas de lógica, peça o raciocínio.
+- **Dê um papel** (*role*): "você é um tutor de Python" muda o estilo da resposta.
 
-## Integrando LLMs no seu código
+## 3. Usar um LLM no seu código
+
+Além de conversar por um site, seu programa pode mandar o prompt para o modelo pela internet e receber o texto de volta. Para isso existe uma **chave de API**, uma senha que identifica você no serviço.
+
+Este exemplo usa a biblioteca `openai`, envia uma pergunta e mostra a resposta:
 
 ```python
 import openai
 
 resposta = openai.chat.completions.create(
-    model="gpt-4o-mini",
+    model="gpt-4o-mini",  # troque por um modelo disponível na sua conta
     messages=[{"role": "user", "content": "Explique for em uma frase."}],
 )
 print(resposta.choices[0].message.content)
 ```
 
 > 💻 Esse código precisa de chave de API e rede — rode na sua máquina se
-> quiser testar (requer `pip install openai`). Aqui, o foco é o conceito.</script>
+> quiser testar (requer `pip install openai`). Aqui, o foco é o conceito.
+
+## Para lembrar
+
+- LLM prevê o próximo token, várias vezes.
+- Prompt específico e com contexto responde melhor.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

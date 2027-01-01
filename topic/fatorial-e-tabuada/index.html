@@ -83,13 +83,25 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Fatorial e tabuada
 
-## Fatorial
+O **fatorial** de um número é o resultado de multiplicar todos os inteiros de 1 até ele. A **tabuada** é a lista do número multiplicado por 1, 2, 3 e assim até 10.
 
-O fatorial de `n` (escrito `n!`) é o produto de todos os inteiros de 1 até `n`. Por definição, `0! = 1`.
+Os dois são bons treinos de repetição, porque fazem a mesma conta várias vezes mudando só um valor.
+
+A lição tem duas partes, uma para cada um.
+
+## 1. Fatorial
+
+O fatorial de `n` se escreve `n!`. A letra `n` representa o número que você escolher. Por definição, `0! = 1`.
+
+Para o número 5, a conta é esta:
 
 ```
 5! = 5 * 4 * 3 * 2 * 1 = 120
 ```
+
+No programa, a variável `fatorial` começa em 1 e, a cada volta do `for`, é multiplicada pelo próximo número. O `range(1, n + 1)` gera os números de 1 até `n`.
+
+Ao final, `fatorial` vale 120:
 
 ```python
 n = 5
@@ -98,9 +110,17 @@ for i in range(1, n + 1):
     fatorial = fatorial * i
 ```
 
-## Tabuada
+## 2. Tabuada
 
-A tabuada de um número `n` é a lista de `n * 1, n * 2, ..., n * 10`.</script>
+A tabuada de um número `n` é a lista de `n * 1, n * 2, ..., n * 10`. O sinal `*` é o de multiplicar, e os três pontos representam os valores do meio.
+
+Para o 7, por exemplo, ela começa em 7, 14, 21 e termina em 70.
+
+## Para lembrar
+
+- `n!` multiplica de 1 até `n`.
+- `0!` vale 1.
+- A tabuada vai de `n * 1` até `n * 10`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

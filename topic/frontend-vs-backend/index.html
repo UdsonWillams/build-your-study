@@ -83,35 +83,41 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Frontend vs backend
 
-Um sistema web tem dois mundos:
+**Frontend** é a parte de um sistema que você vê e toca, e **backend** é a parte que trabalha escondida no servidor. Em inglês, *front* é "frente" e *back* é "fundos".
 
-## Frontend
+É como uma loja: a vitrine e o balcão ficam na frente, e o estoque fica nos fundos.
 
-A parte **visível**, com a qual o usuário interage — o que roda no navegador.
-Feito com HTML, CSS e JavaScript (e frameworks como React).
+Vamos em três partes: o frontend, o backend e como os dois conversam.
 
-## Backend
+## 1. Frontend: o que se vê
 
-A parte **invisível**, que roda no servidor: regras de negócio, autenticação,
-conexão com o banco de dados. Aqui é o reino de **Python** (FastAPI, Django,
-Flask), mas também Java, Node.js, Go...
+É a parte **visível**, com a qual o usuário interage e que roda no navegador. É feita com HTML, CSS e JavaScript, além de **frameworks** (bases prontas de código) como o React.
 
-## Como eles conversam
+## 2. Backend: o que roda no servidor
 
-O frontend faz requisições HTTP para o backend, que responde com dados (quase
-sempre **JSON**):
+É a parte **invisível**. Nela ficam as **regras de negócio** (o que o sistema permite e calcula), a **autenticação** (conferir quem é você) e a conexão com o banco de dados.
+
+Aqui o **Python** é muito forte, com FastAPI, Django e Flask. Mas também se usa Java, Node.js, Go e outros.
+
+## 3. Como os dois conversam
+
+O frontend faz requisições HTTP (pedidos) ao backend, que responde com dados, quase sempre em **JSON**, um formato de texto.
+
+O caminho fica assim:
 
 ```
 [Frontend (navegador)] --HTTP + JSON--> [Backend (Python) -> banco de dados]
 ```
 
-## Onde entra o Python?
+O próximo módulo, sobre o FastAPI, mostra o Python nesse papel.
 
-Python é fortíssimo em backend — e é exatamente isso que o próximo módulo
-(FastAPI) vai mostrar.
+> 💡 Você não precisa escolher "só um" hoje. Saber qual é qual ajuda a entender onde cada tecnologia se encaixa.
 
-> 💡 Não precisa escolher "só um" hoje. Mas saber qual é qual ajuda a entender
-> onde cada tecnologia se encaixa.</script>
+## Para lembrar
+
+- Frontend: o que roda no navegador.
+- Backend: o que roda no servidor e cuida dos dados.
+- Eles conversam por HTTP, geralmente com JSON.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

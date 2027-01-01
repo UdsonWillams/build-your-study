@@ -83,22 +83,28 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># HTML, CSS e JavaScript
 
-Uma página web é construída com três tecnologias que trabalham juntas no
-navegador:
+**HTML**, **CSS** e **JavaScript** são as três linguagens que formam uma página da web: a primeira monta o conteúdo, a segunda cuida da aparência e a terceira faz a página reagir.
 
-## HTML — a estrutura
+Pense numa casa: o HTML são as paredes e os cômodos, o CSS é a pintura, e o JavaScript são os interruptores que fazem as coisas acontecerem.
 
-O **HTML** define o conteúdo e a estrutura (títulos, parágrafos, botões,
-imagens) com *tags*:
+Vamos em quatro partes: uma para cada linguagem e uma sobre quem as entende.
+
+## 1. HTML: a estrutura
+
+O **HTML** define o conteúdo e a estrutura: títulos, parágrafos, botões, imagens. Ele marca cada coisa com **tags**, que são palavras entre os sinais `<` e `>`.
+
+Um título e um botão:
 
 ```html
 <h1>Olá, mundo!</h1>
 <button>Clique aqui</button>
 ```
 
-## CSS — o estilo
+## 2. CSS: o estilo
 
-O **CSS** define a aparência: cores, tamanhos, espaçamento, fonte.
+O **CSS** define a aparência: cores, tamanhos, espaçamento e fonte.
+
+Aqui os títulos `h1` ficam azuis e com letra de 24 pixels (os pontinhos da tela):
 
 ```css
 h1 {
@@ -107,22 +113,26 @@ h1 {
 }
 ```
 
-## JavaScript — o comportamento
+## 3. JavaScript: o comportamento
 
-O **JavaScript** define a interatividade: o que acontece quando o usuário
-clica, digita, rola a página.
+O **JavaScript** define a interatividade: o que acontece quando o usuário clica, digita ou rola a página.
+
+Este trecho mostra o aviso "Oi!" quando o botão é clicado:
 
 ```js
 document.querySelector("button").onclick = () => alert("Oi!");
 ```
 
-## Quem interpreta tudo isso?
+## 4. Quem interpreta tudo isso
 
-O **navegador** interpreta HTML + CSS + JS. É por isso que o mesmo site
-"funciona" em qualquer máquina: a renderização acontece no navegador.
+O **navegador** lê e executa os três. É por isso que o mesmo site "funciona" em qualquer máquina: a **renderização**, o desenho da página na tela, acontece no navegador.
 
-> 💡 Python (o que você está aprendendo) vive mais no **backend** — a parte do
-> servidor. O trio HTML/CSS/JS é a cara do frontend.</script>
+> 💡 O Python, que você está aprendendo, vive mais no **backend**, a parte do servidor. O trio HTML, CSS e JS é a cara do **frontend**, a parte que você vê.
+
+## Para lembrar
+
+- HTML é estrutura, CSS é estilo e JavaScript é ação.
+- Quem interpreta os três é o navegador.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

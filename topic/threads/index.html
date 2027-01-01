@@ -83,19 +83,23 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Threads
 
-Uma **thread** é um fluxo de execução **dentro de um processo**. Um programa
-pode ter várias threads, cada uma rodando seu pedaço de código.
+Uma **thread** é uma linha de trabalho **dentro de um programa que está rodando** (um **processo**). Um programa pode ter várias threads, cada uma rodando o seu pedaço de código.
 
-## O que as threads compartilham
+É como vários atendentes na mesma loja, usando o mesmo estoque. Em inglês, *thread* quer dizer "fio".
 
-Todas as threads de um processo compartilham a **mesma memória** — o que
-facilita a comunicação, mas também é fonte clássica de bugs (duas threads
-mexendo no mesmo dado ao mesmo tempo).
+Vamos em três partes: o que elas compartilham, quando ajudam e o limite que o Python impõe.
 
-## Onde threads brilham
+## 1. Memória compartilhada
 
-Em tarefas de **I/O** (esperar rede, banco, arquivo): enquanto uma thread
-espera, outra trabalha — é concorrência na prática:
+Todas as threads de um processo usam a **mesma memória**, o lugar onde ficam os dados do programa. Isso facilita a comunicação entre elas.
+
+> ⚠️ Também é uma fonte clássica de bugs: duas threads mexendo no mesmo dado ao mesmo tempo.
+
+## 2. Onde elas brilham
+
+Threads são boas em tarefas de **I/O**, as esperas por rede, banco ou arquivo. Enquanto uma espera, outra trabalha. É concorrência na prática.
+
+Este código cria uma thread que roda a função `tarefa` e a inicia com `start()`:
 
 ```python
 import threading
@@ -107,13 +111,18 @@ t1 = threading.Thread(target=tarefa, args=("A",))
 t1.start()
 ```
 
-## A pegadinha do Python: o GIL
+Em `target` vai a função, sem parênteses, e em `args`, os argumentos dela.
 
-Em Python (CPython), threads **não** dão paralelismo de CPU — o **GIL**
-(tópico próprio) limita. Para processamento pesado, threads quase não ajudam.
+## 3. A pegadinha: o GIL
 
-> 💡 Regra rápida: threads = bom para **esperar** (I/O); não para **calcular**
-> (CPU), por causa do GIL.</script>
+No **CPython**, o Python padrão, threads **não** fazem cálculos em paralelo. Quem limita é o **GIL**, uma trava que deixa só uma thread executar código Python por vez. Ele tem um tópico próprio. Por isso, para processamento pesado, threads quase não ajudam.
+
+> 💡 Regra rápida: threads são boas para **esperar** (I/O), e não para **calcular** (CPU, o processador), por causa do GIL.
+
+## Para lembrar
+
+- Threads moram no mesmo processo e dividem a memória.
+- Ajudam nas esperas, não nas contas pesadas.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

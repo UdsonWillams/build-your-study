@@ -83,26 +83,39 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Definindo funções
 
-Uma **função** é um bloco de código com nome, que roda quando você a **chama**.
-Você a define uma vez e reutiliza quantas vezes quiser:
+Uma **função** é um bloco de código com nome, que roda quando você a **chama**, isto é, quando escreve o nome dela seguido de parênteses. **Definir** a função é ensinar ao Python o que ela faz.
+
+Você a define uma vez e reutiliza quantas vezes quiser.
+
+Vamos em duas partes: as peças de uma definição e um exemplo que devolve texto.
+
+## 1. Definir e chamar
+
+A definição começa com `def` e guarda os passos para depois. As entradas da função ficam entre parênteses.
+
+- `def` inicia a definição.
+- Depois vem o nome e, entre parênteses, os **parâmetros** (entradas).
+- Os dois-pontos e a **indentação** (espaço no começo da linha) marcam o corpo, que é o que a função faz.
+- `return` devolve um resultado para quem chamou.
+
+Esta função se chama `dobro` e tem o parâmetro `n`:
 
 ```python
 def dobro(n):
     return n * 2
 ```
 
-- `def` inicia a definição.
-- `dobro` é o nome; `(n)` são os **parâmetros** (entradas).
-- Os dois-pontos e a **indentação** marcam o corpo.
-- `return` devolve um resultado para quem chamou.
-
-Depois é só chamar:
+Depois é só chamar, e o resultado pode ser guardado:
 
 ```python
 resultado = dobro(5)   # 10
 ```
 
-## Exemplo: função que devolve texto
+## 2. Função que devolve texto
+
+Uma função não serve só para contas. O valor devolvido pode ser um texto, montado com o que entrou.
+
+Esta cria uma saudação:
 
 ```python
 def saudar(nome):
@@ -111,8 +124,13 @@ def saudar(nome):
 saudar("Ana")   # "Olá, Ana!"
 ```
 
-> 💡 Sem `return`, a função devolve `None` implicitamente (mais no tópico de
-> retorno). Por isso as funções acima usam `return` para entregar o resultado.</script>
+> 💡 Sem `return`, a função devolve `None` (o "nada" do Python) automaticamente, como você verá no tópico de retorno. Por isso as funções acima usam `return` para entregar o resultado.
+
+## Para lembrar
+
+- `def` define, e o nome com parênteses chama.
+- Parâmetros são as entradas.
+- `return` devolve o resultado.</script>
   
   <div class="markdown-body">
     <section class="lesson-block video-block">

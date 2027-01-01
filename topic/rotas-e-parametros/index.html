@@ -83,11 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Rotas e parâmetros
 
-Uma API real recebe **parâmetros** de várias formas.
+Uma **rota** é um endereço da sua API ligado a uma função, e um **parâmetro** é uma informação que a pessoa manda junto nesse endereço, como o número de um produto ou a palavra que quer buscar.
 
-## Parâmetro de caminho (path)
+Uma API real recebe parâmetros de várias formas.
 
-O `{item_id}` na rota é capturado e passado à função:
+Vamos em três partes: o parâmetro no caminho, o parâmetro de consulta e a conferência dos tipos.
+
+## 1. Parâmetro de caminho (path)
+
+Ele faz parte do próprio endereço. Na rota, você escreve o nome entre chaves, como `{item_id}`, e o FastAPI entrega o valor à função.
+
+Esta rota recebe o número de um item:
 
 ```python
 @app.get("/items/{item_id}")
@@ -95,12 +101,13 @@ def item(item_id: int):
     return {"item_id": item_id}
 ```
 
-Ao acessar `/items/42`, `item_id` vale `42` (já convertido para `int` pela
-anotação!).
+Ao acessar `/items/42`, `item_id` vale `42`, já convertido para `int` por causa da anotação.
 
-## Parâmetro de consulta (query)
+## 2. Parâmetro de consulta (query)
 
-Valores após `?` na URL (`?busca=python`) viram parâmetros com valor padrão:
+São os valores que vêm depois do `?` na URL, como `?busca=python`. Eles viram parâmetros da função. Se ela der um valor padrão, quem pede pode deixar de informar.
+
+Aqui há dois, ambos com padrão:
 
 ```python
 @app.get("/buscar")
@@ -108,15 +115,20 @@ def buscar(busca: str = "", limite: int = 10):
     return {"busca": busca, "limite": limite}
 ```
 
-Acessar `/buscar?busca=python&limite=5` retorna `{"busca": "python", "limite": 5}`.
+O `&` separa um parâmetro do outro. Acessar `/buscar?busca=python&limite=5` retorna `{"busca": "python", "limite": 5}`.
 
-## A anotação é a validação
+## 3. A anotação é a validação
 
-Se você anota `item_id: int` e alguém acessa `/items/abc`, o FastAPI responde
-com erro de validação (`422`) em vez de quebrar o servidor.
+O tipo escrito na função também serve de conferência. Se você anota `item_id: int` e alguém acessa `/items/abc`, o FastAPI responde com erro de validação (status `422`) em vez de quebrar o servidor.
 
 > 💻 Rode o exemplo no seu terminal (mesmo fluxo do tópico anterior) e teste
-> URLs como `/items/42` e `/buscar?busca=python`.</script>
+> URLs como `/items/42` e `/buscar?busca=python`.
+
+## Para lembrar
+
+- `{nome}` na rota é parâmetro de caminho.
+- Depois do `?` vêm os parâmetros de consulta.
+- Tipo errado gera erro `422`.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

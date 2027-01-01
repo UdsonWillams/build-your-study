@@ -83,25 +83,27 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Concorrência vs paralelismo
 
-Os dois termos parecem sinônimos, mas são diferentes:
+**Concorrência** é lidar com várias tarefas no mesmo período, revezando entre elas. **Paralelismo** é executar várias tarefas de verdade no mesmo instante. Os dois termos parecem sinônimos, mas são diferentes.
 
-## Concorrência
+A diferença está em quantos trabalhadores existem. No computador, o trabalhador é o **núcleo**, cada unidade do processador que executa tarefas.
 
-Lidar com **várias tarefas ao mesmo tempo** — intercalando o trabalho. Uma
-única pessoa (ou núcleo) alterna entre tarefas, dando passos em cada uma.
+Vamos em três partes: a concorrência, o paralelismo e a comparação entre os dois.
 
-## Paralelismo
+## 1. Concorrência: revezar
 
-**Executar de verdade ao mesmo tempo** — cada tarefa num núcleo próprio. São
-muitos "cérebro" trabalhando juntos.
+É lidar com **várias tarefas ao mesmo tempo** intercalando o trabalho. Uma única pessoa (ou núcleo) alterna entre elas, dando passos em cada uma.
 
-## A analogia
+Pense numa cozinheira com três panelas: ela alterna entre as três, mas é uma pessoa só.
 
-- **Concorrência**: uma cozinheira com três panelas — alterna entre elas,
-  mas é uma pessoa só.
-- **Paralelismo**: três cozinheiras, cada uma com sua panela.
+## 2. Paralelismo: trabalhar junto
 
-## Na prática
+É **executar de verdade ao mesmo tempo**, cada tarefa num núcleo próprio. São muitos "cérebros" trabalhando juntos.
+
+Na cozinha, seriam três cozinheiras, cada uma com a sua panela.
+
+## 3. Na prática
+
+A tabela resume a diferença e mostra as ferramentas do Python, que você vai conhecer neste módulo. Uma **thread** é uma linha de trabalho dentro de um programa.
 
 | | Concorrência | Paralelismo |
 |---|---|---|
@@ -109,8 +111,12 @@ muitos "cérebro" trabalhando juntos.
 | Resultado | intercalado (parece simultâneo) | simultâneo de verdade |
 | Em Python | asyncio, threads | multiprocessing |
 
-> 💡 Um programa com muitos núcleos disponíveis pode fazer paralelismo; com
-> um núcleo só, o máximo é concorrência (intercalação).</script>
+> 💡 Um computador com vários núcleos pode fazer paralelismo. Com um núcleo só, o máximo é concorrência (intercalação).
+
+## Para lembrar
+
+- Concorrência: uma pessoa, várias panelas.
+- Paralelismo: várias pessoas, ao mesmo tempo.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

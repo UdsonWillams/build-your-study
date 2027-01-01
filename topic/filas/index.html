@@ -83,9 +83,17 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Filas (Queue)
 
-Uma **fila** segue a regra **FIFO** (*First In, First Out* — o primeiro que entra é o primeiro que sai), como uma fila de banco.
+Uma **fila** (em inglês, *queue*) é uma coleção em que as coisas entram pelo fim e saem pelo começo. A regra se chama **FIFO** (*First In, First Out*): o primeiro que entra é o primeiro que sai.
 
-Usar uma lista comum como fila é ineficiente (remover do início é O(n)) — o jeito certo em Python é `collections.deque`:
+É como a fila de um banco: quem chegou antes é atendido antes.
+
+Vamos em duas partes: como criar uma fila em Python e onde ela aparece.
+
+## 1. Fila com deque
+
+Uma lista comum até funciona como fila, mas é ineficiente: ao remover do início, todos os outros itens precisam andar uma posição, um custo O(n). O jeito certo em Python é o `collections.deque`, ou seja, o `deque` que vem no módulo `collections` (módulo é um pacote de código pronto).
+
+O `append` põe no fim, e o `popleft` tira do começo:
 
 ```python
 from collections import deque
@@ -97,11 +105,19 @@ fila.append(3)
 fila.popleft()      # sai do início -> 1
 ```
 
-## Onde filas aparecem no dia a dia
+## 2. Onde as filas aparecem
+
+Filas servem quando a ordem de chegada precisa ser respeitada:
 
 - Fila de impressão
 - Fila de atendimento
-- Processamento de tarefas na ordem de chegada</script>
+- Processamento de tarefas na ordem de chegada
+
+## Para lembrar
+
+- FIFO: o primeiro a entrar sai primeiro.
+- Use `deque` para filas.
+- `append` entra no fim e `popleft` sai do começo.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>

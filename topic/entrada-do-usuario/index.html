@@ -83,35 +83,41 @@
   <div id="lesson-content" class="markdown-body"></div>
   <script id="lesson-md" type="text/plain"># Entrada do usuário (input)
 
-Um programa mais útil geralmente **recebe dados de quem está usando** e
-responde com base neles. Em Python, a função `input()` faz isso.
+A **entrada do usuário** é aquilo que a pessoa que usa o programa digita para ele. Em Python, quem recebe isso é a função `input()`, que em inglês quer dizer "entrada".
 
-## Como funciona o input()
+Um programa mais útil geralmente **recebe dados de quem está usando** e responde com base neles.
 
-Quando o Python encontra `input()`, ele **pausa o programa, espera você digitar
-algo e apertar Enter**, e então devolve o que foi digitado:
+Vamos em duas partes: como o `input()` funciona e como transformar o que foi digitado em número.
+
+## 1. Como funciona o input()
+
+Quando o Python encontra `input()`, ele **pausa o programa, espera você digitar algo e apertar Enter**, e então devolve o que foi digitado. O texto entre parênteses é a pergunta que aparece na tela.
+
+Este programa pergunta o nome e cumprimenta:
 
 ```python
 nome = input("Digite seu nome: ")
 print("Olá, " + nome + "!")
 ```
 
-## Atenção: input() sempre devolve texto
+## 2. O input() sempre devolve texto
 
-Por mais que o usuário digite um número, `input()` devolve uma **string**:
+Mesmo que a pessoa digite um número, `input()` devolve um texto (**string**). E o Python não soma texto com número:
 
 ```python
 idade = input("Quantos anos você tem? ")
 print(idade + 1)   # ERRO! Não dá para somar texto com número
 ```
 
-Para usar como número, é preciso **converter**:
+Para usar como número, é preciso **converter**, ou seja, mudar o tipo do valor. Há uma função para cada tipo:
 
 | Função | Converte para | Exemplo |
 |---|---|---|
 | `int()` | número inteiro | `int("25")` -> `25` |
 | `float()` | número com vírgula | `float("3.5")` -> `3.5` |
 | `str()` | texto | `str(25)` -> `"25"` |
+
+Agora a conversão acontece antes da conta:
 
 ```python
 idade = int(input("Quantos anos você tem? "))
@@ -121,7 +127,13 @@ print(idade + 1)   # agora funciona!
 > 💻 `input()` não roda de forma interativa dentro do navegador, mas funciona
 > no Python instalado na sua máquina. Abra seu terminal, rode `python` e
 > digite: `nome = input("Seu nome: ")`, depois `print(nome)`. Teste também
-> `int("25")` para ver a conversão.</script>
+> `int("25")` para ver a conversão.
+
+## Para lembrar
+
+- `input()` espera a pessoa digitar e apertar Enter.
+- O que ele devolve é sempre texto.
+- Use `int()` ou `float()` antes de fazer contas.</script>
   
   
   <button type="button" class="btn btn-primary btn-block to-exercises" data-view="exercicios">Fazer os exercícios <i class="ph-duotone ph-arrow-right"></i></button>
