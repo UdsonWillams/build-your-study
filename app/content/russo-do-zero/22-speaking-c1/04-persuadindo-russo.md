@@ -5,37 +5,30 @@ titulo: Persuadindo
 
 # Persuadindo
 
-Persuadir é convencer alguém. Veja uma frase que faz isso:
+**Persuadir** é convencer alguém a fazer ou aceitar uma coisa. Um jeito comum junta duas partes: um pedido ("experimente") e uma promessa ("você não vai se arrepender").
+
+O português faz assim, e o russo também. Depois você pode mostrar por que aquilo é bom para a pessoa.
+
+Vamos em três partes: o pedido e a promessa, a vantagem para a pessoa e o "pense nisso".
+
+## 1. O pedido e a promessa
+
+O pedido é de uma vez só, na forma da ação completa (**perfectivo**). Para várias pessoas, ou para alguém que você trata por **вы**, a palavra cresce um pouco. A promessa é a ação completa no futuro (perfectivo) de **пожалеть**, "se arrepender", e passa a ideia de resultado garantido.
+
+| Para um amigo | Para вы | Português |
+|---|---|---|
+| **Попробуй!** | **Попробуйте!** | Experimente! |
+| **Подумай!** | **Подумайте!** | Pense! |
+| **Ты не пожалеешь!** | **Вы не пожалеете!** | Você não vai se arrepender! |
+
+Nas frases:
 
 - **Попробуй этот ресторан, ты не пожалеешь!** Experimente este restaurante, você não vai se arrepender!
-
-Ela tem duas partes: um pedido e uma promessa.
-
-## O pedido
-
-- **Попробуй!** Experimente!
-- **Подумай об этом!** Pense nisso!
-
-É um pedido de uma vez só, na forma da ação completa (perfectivo).
-
-Para várias pessoas, ou para alguém que você trata por **вы**, a palavra cresce um pouco:
-
 - **Попробуйте** это блюдо! Experimentem este prato!
-- **Подумайте** о нашем предложении. Pensem na nossa proposta.
 
-## A promessa
+## 2. Mostrar a vantagem
 
-- **Ты не пожалеешь!** Você não vai se arrepender!
-- **Вы не пожалеете!** O senhor não vai se arrepender!
-
-É a ação completa no futuro (perfectivo) de **пожалеть**, "se arrepender". Passa a ideia de resultado garantido.
-
-## Mostrar a vantagem
-
-- Это **выгодно для тебя**. Isso é vantajoso para você.
-- Это **полезно для вашего здоровья**. Isso faz bem à sua saúde.
-
-Depois de **для** (para), a pessoa fica nestas formas (Genitivo):
+"Vantajoso para você" usa **для** (para), e depois dele a pessoa fica nas formas da tabela (**Genitivo**). Também dá para tirar o **для** e usar a forma de "para quem" (**Dativo**).
 
 | Russo | Português |
 |---|---|
@@ -44,13 +37,20 @@ Depois de **для** (para), a pessoa fica nestas formas (Genitivo):
 | для вас | para o senhor, para vocês |
 | для них | para eles |
 
-Também dá para tirar o **для** e usar a forma de "para quem" (Dativo):
+Nas frases:
 
+- Это **выгодно для тебя**. Isso é vantajoso para você.
+- Это **полезно для вашего здоровья**. Isso faz bem à sua saúde.
 - **Вам** это будет выгодно. Isso será vantajoso para o senhor.
 
-## Pensar em algo
+## 3. Pense nisso
 
-Em português, pensamos **em** algo. Em russo, pensamos **sobre** algo, com **о** ou **об**. A palavra seguinte vai para a forma de "sobre o quê" (Preposicional): **это** (isso) vira **об этом** (sobre isso).
+Em português, pensamos **em** algo. Em russo, pensamos **sobre** algo, com **о** ou **об**. A palavra seguinte vai para a forma de "sobre o quê" (**Preposicional**): **это** (isso) vira **об этом** (sobre isso).
+
+Nas frases:
+
+- **Подумай об этом!** Pense nisso!
+- **Подумайте** о нашем предложении. Pensem na nossa proposta.
 
 > 💡 Antes de **этом**, o **о** vira **об**, só para ficar fácil de falar.
 

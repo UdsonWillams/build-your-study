@@ -5,59 +5,57 @@ titulo: O que é aspecto verbal?
 
 # O que é aspecto verbal?
 
-Compare estas duas frases:
+**Aspecto** é o jeito que o russo tem de mostrar se uma ação terminou ou não. **Verbo** é a palavra que diz o que alguém faz: ler, escrever, comer. Por isso o nome "aspecto verbal".
+
+Em português, "eu li" serve para quem leu um pouco e para quem leu até o fim. Em russo, quase toda ação tem duas palavras, uma para cada caso, e você escolhe.
+
+Vamos em três partes: as duas palavras, como escolher e o que não é aspecto.
+
+## 1. As duas palavras: filme e foto
+
+A primeira palavra mostra a ação acontecendo ou se repetindo, como um filme. O nome dela é **imperfectivo**. A segunda mostra a ação pronta, como uma foto. O nome dela é **perfectivo**, que lembra "perfeito", no sentido de completo.
+
+| | O que mostra | Exemplo |
+|---|---|---|
+| 🎬 Filme (imperfectivo) | a ação acontecendo ou se repetindo | **читать**: ler |
+| 📷 Foto (perfectivo) | a ação pronta | **прочитать**: ler até o fim |
+
+Nas frases:
 
 - Я **читал** книгу. Eu estava lendo o livro.
 - Я **прочитал** книгу. Eu li o livro até o fim.
 
-As duas falam do passado. A diferença é outra: na primeira, não sabemos se a pessoa terminou. Na segunda, ela terminou.
+Algumas palavras não têm um par comum, como **знать** (saber) e **жить** (morar, viver).
 
-Em russo, quase toda ação tem duas palavras: uma para "estar fazendo" e outra para "terminar". Essa diferença tem um nome: **aspecto**.
+## 2. Como escolher
 
-> 💡 O título fala em **verbo**. É só a palavra que diz o que alguém faz: ler, escrever, comer.
+Faça uma pergunta: o importante é que a ação terminou? Se sim, use a foto. Se ela estava acontecendo ou acontece sempre, use o filme.
 
-## Filme ou foto
-
-Pense assim:
-
-| | Mostra | Exemplo | Nome nas aulas |
-|---|---|---|---|
-| 🎬 Filme | a ação acontecendo ou se repetindo | читать (ler) | imperfectivo |
-| 📷 Foto | a ação pronta | прочитать (ler até o fim) | perfectivo |
-
-> 💡 Para lembrar os nomes: **perfectivo** lembra "perfeito", no sentido de completo.
-
-## Como escolher
-
-Faça uma pergunta: **o importante é que terminou?**
-
-- **Sim:** use a palavra da foto (perfectivo).
-- **Não**, estava acontecendo ou acontece sempre: use a palavra do filme (imperfectivo).
-
-Veja nas frases:
-
-- Она **писала** письмо весь вечер. Ela passou a noite escrevendo uma carta. (estava acontecendo)
-- Она **написала** письмо. Ela escreveu a carta. (ficou pronta)
-- Я часто **читаю** дома. Leio muito em casa. (acontece sempre)
-
-> ⚠️ Isso não tem a ver com ser passado ou presente. **Читал** e **прочитал** são os dois passado. O que muda é se a ação terminou.
-
-## Mais exemplos
-
-- Вчера я **читал** статью, когда ты позвонил. Ontem eu estava lendo um artigo quando você ligou.
-- Я **читал** статью весь вечер. Eu passei a noite lendo um artigo.
-- Вчера я **прочитал** статью до конца. Ontem eu li o artigo até o fim.
-- Я часто **готовлю** дома. Eu cozinho em casa com frequência.
+| Situação | Frase |
+|---|---|
+| 🎬 estava acontecendo | Она **писала** письмо весь вечер. Ela passou a noite escrevendo uma carta. |
+| 🎬 acontece sempre | Я часто **читаю** дома. Leio muito em casa. |
+| 📷 ficou pronta | Она **написала** письмо. Ela escreveu a carta. |
 
 Nos exercícios, a ação acontecendo é chamada de **processo**. O que fica pronto no fim é o **resultado**.
 
-Quando a ação aconteceu (presente, passado ou futuro) é outro assunto: o **tempo verbal**. São duas escolhas separadas.
+Mais frases com o filme:
 
-Algumas palavras fogem disso e não têm um par comum, como **знать** (saber) e **жить** (morar, viver).
+- Вчера я **читал** статью, когда ты позвонил. Ontem eu estava lendo um artigo quando você ligou.
+- Я **читал** статью весь вечер. Eu passei a noite lendo um artigo.
+- Я часто **готовлю** дома. Eu cozinho em casa com frequência.
 
-## Vai parecer estranho no começo
+E com a foto:
 
-Em português, "eu li" serve para os dois casos, então é normal errar. Ninguém aprende isso de uma vez. O jeito é ver muitos exemplos, e este módulo inteiro é sobre isso.
+- Вчера я **прочитал** статью до конца. Ontem eu li o artigo até o fim.
+
+## 3. Aspecto não é tempo
+
+Dizer quando a ação aconteceu (presente, passado ou futuro) é outro assunto, o **tempo verbal**. São duas escolhas separadas. **Читал** e **прочитал**, por exemplo, são os dois passado.
+
+> ⚠️ Não pense "passado, então terminou". No passado você também precisa escolher entre o filme e a foto.
+
+É normal errar no começo, porque o português não faz essa escolha. Este módulo inteiro é sobre isso.
 
 ## Para lembrar
 

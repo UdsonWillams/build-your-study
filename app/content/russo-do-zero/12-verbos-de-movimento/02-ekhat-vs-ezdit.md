@@ -5,40 +5,53 @@ titulo: Verbos de movimento: ехать vs ездить
 
 # Verbos de movimento: ехать vs ездить
 
-Agora a pessoa vai de carro, ônibus ou trem:
+Esta lição trata das palavras russas para ir **de veículo**: de carro, ônibus ou trem. São **ехать** e **ездить**.
 
-- Я **еду** в Москву. Eu estou indo para Moscou. (agora)
-- Я **езжу** на работу на машине. Eu vou ao trabalho de carro. (todo dia)
+Em português, "vou" serve para ir a pé ou de carro, agora ou todo dia. Em russo, você precisa dizer as duas coisas. A ideia é a mesma de **идти** e **ходить**: uma palavra para a viagem de agora, outra para o costume.
 
-É a mesma ideia de **идти** e **ходить**, só que **de veículo**. As palavras do dicionário são **ехать** e **ездить**.
+Vamos em quatro partes: estar a caminho, ir e voltar, o transporte e a consulta.
 
-## ехать: está a caminho agora
+## 1. ехать: está a caminho agora
 
+Use **ехать** para uma viagem só, para um lado só (**unidirecional**).
+
+Nas frases:
+
+- Я **еду** в Москву. Eu estou indo para Moscou.
 - Он **едет** на автобусе в центр. Ele está indo de ônibus para o centro.
 - Они **едут** в Санкт-Петербург сейчас. Eles estão indo para São Petersburgo agora.
 
-É uma viagem só, para um lado só (**unidirecional**).
+> ⚠️ Em russo, você precisa dizer se vai a pé ou de veículo. **Я иду в Москву** quer dizer que você vai a Moscou andando.
 
-## ездить: vai e volta, se repete
+## 2. ездить: vai e volta, se repete
 
+Use **ездить** para o costume, a ida e volta que se repete (**multidirecional**).
+
+Nas frases:
+
+- Я **езжу** на работу на машине. Eu vou ao trabalho de carro.
 - Он **ездит** на работу каждый день. Ele vai ao trabalho todo dia.
 - Мы **ездим** на дачу летом. Vamos à casa de campo no verão.
 - Мы **ездили** на дачу летом. Íamos à casa de campo no verão.
 
-É costume, ida e volta (**multidirecional**).
+## 3. De quê e para onde
 
-> ⚠️ Em russo, você precisa dizer se vai a pé ou de veículo. **Я иду в Москву** quer dizer que você vai a Moscou andando.
+A palavrinha **на** pode aparecer duas vezes na mesma frase, com dois trabalhos. Uma diz para onde você vai (**Acusativo**). A outra diz o meio de transporte (**Preposicional**).
 
-## De quê e para onde
+| Pergunta | Russo |
+|---|---|
+| para onde? | **на работу**: para o trabalho |
+| de quê? | **на машине**: de carro |
+| de quê? | **на поезде**: de trem |
+| de quê? | **на автобусе**: de ônibus |
 
-Na frase "Я езжу **на работу на машине**", a palavrinha **на** aparece duas vezes:
+Na frase:
 
-- **на работу**: para o trabalho. É para onde você vai (Acusativo).
-- **на машине**: de carro. É o meio de transporte (Preposicional). Também se diz **на поезде** (de trem) e **на автобусе** (de ônibus).
+- Я езжу **на работу на машине**. Eu vou ao trabalho de carro.
 
-## Para consultar
+## 4. Para consultar
 
-O final da palavra muda conforme quem vai. Repare no **з**, que só aparece na coluna do costume:
+O final da palavra muda conforme quem vai. O **з** só aparece na coluna do costume. Nos exercícios, **1ª pessoa** é quem está falando: eu, **я**.
 
 | Quem | Indo agora | Vai sempre |
 |---|---|---|
@@ -48,8 +61,6 @@ O final da palavra muda conforme quem vai. Repare no **з**, que só aparece na 
 | мы | едем | ездим |
 | вы | едете | ездите |
 | они | едут | ездят |
-
-> 💡 Nos exercícios, **1ª pessoa** é quem está falando: eu, **я**.
 
 ## Para lembrar
 

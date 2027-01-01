@@ -5,56 +5,43 @@ titulo: Verbos de citação
 
 # Verbos de citação
 
-Para contar o que alguém falou, você escolhe primeiro a palavra certa: ele disse, perguntou, respondeu, explicou ou pediu?
+**Verbos de citação** são as palavras usadas para contar a fala de alguém: dizer, responder, explicar, perguntar, pedir. **Verbo** é a palavra que diz o que alguém faz.
+
+Para contar o que alguém falou, você escolhe primeiro a palavra certa. Cada uma pede a sua palavra de ligação, assim como em português dizemos "respondeu que" e "pediu que".
+
+Vamos em três partes: dizer, responder e explicar, depois perguntar e por último pedir.
+
+## 1. Dizer, responder e explicar
+
+**Сказать** (dizer) e **ответить** (responder) pedem **что** (que). **Объяснить** (explicar) aceita **что**, para "explicou que", e **почему**, para "explicou por que".
+
+Nas frases:
 
 - Он **ответил, что** не знает. Ele respondeu que não sabe.
-- Она **объяснила, почему** опоздала. Ela explicou por que se atrasou.
-- Он **попросил, чтобы** я подождал. Ele pediu que eu esperasse.
-
-> 💡 **Verbos de citação** são as palavras usadas para contar a fala de alguém: dizer, perguntar, responder. Cada uma pede uma palavra de ligação.
-
-## Dizer e responder: что
-
-- **сказать**: dizer
-- **ответить**: responder
-
-As duas pedem **что** (que):
-
 - Он ответил, **что** занят. Ele respondeu que está ocupado.
+- Она **объяснила, почему** опоздала. Ela explicou por que se atrasou.
 
-## Explicar: что ou почему
+Na última frase, não foi preciso repetir "ela". A palavra **опоздала** já combina com ela.
 
-- **объяснить**: explicar
+## 2. Perguntar: ли, где, почему
 
-Use **что** para "explicou que" e **почему** para "explicou por que":
+A palavra é **спросить** (perguntar). Se a resposta é sim ou não, use **ли** logo depois da ação. Se a pergunta tem "onde" ou "por quê", repita essa palavra: **где**, **почему**.
 
-- Она объяснила, **почему** опоздала. Ela explicou por que se atrasou.
-
-Repare que não foi preciso repetir "ela". A palavra **опоздала** já combina com ela.
-
-## Perguntar: ли, где, почему
-
-- **спросить**: perguntar
-
-Se a resposta é sim ou não, use **ли** logo depois da ação:
+Na frase:
 
 - Я спросил, придёшь **ли** ты. Perguntei se você virá.
 
-Se a pergunta tem onde ou por quê, repita essa palavra: **где**, **почему**.
+## 3. Pedir: чтобы
 
-## Pedir: чтобы
+A palavra é **попросить** (pedir). Com pedido, use **чтобы** e a ação na forma do passado. É a mesma construção de "ele disse para eu ler", da lição anterior.
 
-- **попросить**: pedir
+Na frase:
 
-Com pedido, use **чтобы** e a ação na forma do passado:
-
-- Он попросил, **чтобы** я **подождал**. Ele pediu que eu esperasse.
-
-É a mesma construção de "ele disse para eu ler", da lição anterior.
+- Он **попросил, чтобы** я **подождал**. Ele pediu que eu esperasse.
 
 > ⚠️ Não troque **спросить** (perguntar) por **попросить** (pedir). As duas se parecem, mas uma quer resposta e a outra quer que você faça algo.
 
-## Para consultar
+Para consultar:
 
 | Palavra | Português | Liga com |
 |---|---|---|

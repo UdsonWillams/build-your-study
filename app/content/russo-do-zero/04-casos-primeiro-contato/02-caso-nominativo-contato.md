@@ -5,45 +5,47 @@ titulo: Nominativo: o caso do sujeito
 
 # Nominativo: o caso do sujeito
 
-Veja quem faz a ação nestas frases:
+**Nominativo** é a forma que a palavra russa usa quando é o sujeito. **Sujeito** é quem faz a ação, ou aquilo de que a frase fala. **Caso** é o nome dessas formas que mostram o papel da palavra.
+
+É também a forma que aparece no dicionário. Você já a usa desde o Módulo 1.
+
+Vamos em três partes: quem faz, de que se fala e o cuidado com a ordem das palavras.
+
+## 1. Quem faz a ação
+
+Quando a palavra responde à pergunta "quem faz?", ela fica no nominativo. Essa é a forma sem mexer: se você procurar "livro" no dicionário, vai achar **книга**. É assim que toda palavra nova aparece nas listas.
+
+Nas frases:
 
 - **Студент** читает. O estudante lê.
 - **Девушка** читает. A moça lê.
 - **Студенты** читают. Os estudantes leem.
 
-As palavras em negrito respondem à pergunta "quem lê?". Quem faz a ação se chama **sujeito**. O papel de "quem faz" tem um nome em russo: **nominativo**.
+## 2. Aquilo de que se fala
 
-## Também serve para aquilo de que se fala
+Às vezes ninguém está fazendo nada. A frase só conta algo sobre uma coisa ou um lugar. Essa coisa ou lugar também é o sujeito e fica no nominativo. Em russo, não se fala o "é" nem o "está", então não há nada no lugar deles.
 
-Às vezes ninguém está fazendo nada. A frase só conta algo sobre uma coisa ou um lugar:
+Nas frases:
 
 - **Книга** на столе. O livro está na mesa.
 - **Москва** — столица России. Moscou é a capital da Rússia.
 
-Na primeira frase, falamos do livro. Na segunda, falamos de Moscou. Eles são o sujeito.
+Na primeira frase, falamos do livro. Na segunda, falamos de Moscou.
 
-> 💡 Em russo, não se fala o "é" nem o "está" nessas frases. Por isso não há nada no lugar deles.
+A frase "eu gosto de música" segue a mesma ideia. O russo diz **Мне нравится музыка**, que ao pé da letra é "para mim agrada a música". Quem agrada é a música, por isso **музыка** fica na forma do dicionário.
 
-## É a forma do dicionário
+## 3. A ordem pode enganar
 
-Se você procurar "livro" no dicionário, vai achar **книга**. Essa forma sem mexer é o nominativo.
+O sujeito nem sempre é a primeira palavra. O russo pode pôr outra palavra na frente, e o final continua mostrando quem faz.
 
-Você já usa essa forma desde o Módulo 1. É assim que toda palavra nova aparece nas listas.
+| Frase | Quem lê |
+|---|---|
+| **Студент** читает книгу. O estudante lê um livro. | o estudante |
+| Книгу читает **студент**. Quem lê o livro é o estudante. | o estudante |
 
-## A ordem pode enganar
-
-Compare:
-
-- **Студент** читает книгу. O estudante lê um livro.
-- Книгу читает **студент**. Quem lê o livro é o estudante.
-
-O livro foi para o começo da segunda frase, mas ele não lê nada. Quem lê continua sendo o estudante.
+Na segunda, o livro foi para o começo, mas ele não lê nada.
 
 > 🎯 Não escolha a primeira palavra só porque ela veio primeiro. Pergunte: quem faz? Ou: de quem ou de que se fala?
-
-## Na frase "eu gosto de música"
-
-Em **Мне нравится музыка** (eu gosto de música), a palavra **музыка** fica na forma do dicionário. A frase russa diz, ao pé da letra, "para mim agrada a música". Quem agrada é a música.
 
 ## Para lembrar
 

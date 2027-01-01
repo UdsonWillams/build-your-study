@@ -5,60 +5,76 @@ titulo: Passado dos verbos irregulares
 
 # Passado dos verbos irregulares
 
-Você já viu o passado que segue o modelo: он **читал**, она **читала**. Agora veja "ir a pé", que é **идти**:
+**Verbo** é a palavra da ação: ir, comer, poder. **Irregular** é o que foge do modelo. No modelo normal do passado russo, a palavra do dicionário perde o fim e ganha **л**, **ла** ou **ли**, como em **читал** e **читала**.
+
+O português também tem irregulares: "ir" vira "fui". Em russo, alguns verbos muito usados mudam bastante no passado.
+
+Vamos em cinco partes: ir, comer, poder, morar e a consulta.
+
+## 1. Ir: идти
+
+As formas do passado de "ir a pé" não se parecem com a do dicionário, **идти**. O **ё** só aparece na forma de "ele". Nas outras, ele some.
+
+| Quem | Passado |
+|---|---|
+| ele | **шёл** |
+| ela | **шла** |
+| eles | **шли** |
+
+Nas frases:
 
 - Он **шёл** домой. Ele ia para casa.
 - Она **шла** домой. Ela ia para casa.
 
-**Шёл** e **шла** não se parecem nada com **идти**. São palavras da ação (**verbos**) que fogem do modelo, por isso se chamam **irregulares**. O português também tem isso: "ir" vira "fui".
+## 2. Comer: есть
 
-## Ir: идти
+O verbo de comer, **есть**, perde o fim e fica bem curto.
 
-- ele: **шёл**
-- ela: **шла**
-- eles: **шли**
-
-O **ё** só aparece no masculino, a forma de "ele". Nas outras, ele some.
-
-## Comer: есть
-
-- ele: **ел**
-- ela: **ела**
-- eles: **ели**
+| Quem | Passado |
+|---|---|
+| ele | **ел** |
+| ela | **ела** |
+| eles | **ели** |
 
 Nas frases:
 
 - Она **ела** суп. Ela comeu sopa.
 - Мы **ели** суп. Nós comemos sopa.
 
-## Poder: мочь
+## 3. Poder: мочь
 
-- ele: **мог**
-- ela: **могла**
-- eles: **могли**
+Em "poder", a forma de "ele", **мог**, nem tem o **л** no final. Ele volta nas outras.
 
-Repare que **мог** nem tem o **л** no final. Ele volta nas outras.
+| Quem | Passado |
+|---|---|
+| ele | **мог** |
+| ela | **могла** |
+| eles | **могли** |
+
+Nas frases:
 
 - Он **мог** помочь. Ele podia ajudar.
 - Они **могли** прийти раньше. Eles podiam vir mais cedo.
 
 > ⚠️ **Мог** quer dizer que a pessoa tinha como fazer. Para "conseguiu fazer", existe outra palavra: **смог**.
 
-## Morar: жить
+## 4. Morar: жить
 
-Este é estranho só no presente: я **живу**, ты **живёшь**. No passado, ele segue o modelo normal:
+Este é estranho só no presente: я **живу**, ты **живёшь**. No passado, ele segue o modelo normal. Na frase abaixo, **Москва** vira **в Москве** porque responde "onde?". É a forma do Preposicional, que você viu no Módulo 8.
 
-- ele: **жил**
-- ela: **жила**
-- eles: **жили**
+| Quem | Passado |
+|---|---|
+| ele | **жил** |
+| ela | **жила** |
+| eles | **жили** |
 
 Na frase:
 
 - Мы **жили** в Москве. Nós morávamos em Moscou.
 
-**Москва** virou **в Москве** porque responde "onde?". É a forma do Preposicional, que você viu no Módulo 8.
+## 5. Para consultar
 
-## Para consultar
+A tabela junta os quatro verbos.
 
 | No dicionário | ele | ela | eles |
 |---|---|---|---|

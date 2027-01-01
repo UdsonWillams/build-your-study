@@ -5,52 +5,55 @@ titulo: Concordância de adjetivos no Nominativo
 
 # Concordância de adjetivos no Nominativo
 
-Em português, você diz "gato **preto**" e "gata **preta**". A palavra muda para combinar com o bicho. Em russo é igual. Veja "novo":
+**Adjetivo** é a palavra que diz como a coisa é: novo, grande, azul. **Concordância** é ele combinar com o nome da coisa (o **substantivo**). **Nominativo** é a forma do dicionário, a de quem faz ou é.
 
-- **новый дом**: casa nova
-- **новая книга**: livro novo
-- **новое окно**: janela nova
-- **новые дома**: casas novas
+Em português, você diz "gato preto" e "gata preta". Em russo é igual, com um grupo a mais e um final para cada um.
 
-> 💡 "Novo" diz como a coisa é. Palavras assim se chamam **adjetivos**. A palavra que dá nome à coisa, como casa ou livro, é o **substantivo**.
+Vamos em três partes: os quatro finais, as que se escrevem diferente e o que combina.
 
-## Uma forma para cada grupo
+## 1. Um final para cada grupo
 
-**Ele (masculino):** acaba em **ый**
+"Novo" tem quatro formas: uma para "ele" (**masculino**), uma para "ela" (**feminino**), uma para o terceiro grupo (**neutro**) e uma para mais de um (**plural**), que vale para todos os grupos.
+
+| Grupo | Final | Exemplo |
+|---|---|---|
+| ele | **ый** | **новый дом**: casa nova |
+| ela | **ая** | **новая книга**: livro novo |
+| neutro | **ое** | **новое окно**: janela nova |
+| mais de um | **ые** | **новые дома**: casas novas |
+
+Nas frases:
 
 - **Новый** дом рядом. A casa nova está perto.
-
-**Ela (feminino):** acaba em **ая**
-
 - **Новая** книга интересная. O livro novo é interessante.
 - **Красивая** улица рядом. A rua bonita está perto.
-
-**Terceiro grupo (neutro):** acaba em **ое**
-
 - **Новое** окно. Uma janela nova.
-
-**Mais de um (plural):** acaba em **ые**, para todos os grupos
-
 - **Новые** города большие. As cidades novas são grandes.
 
 > ⚠️ Combine com o grupo da palavra em russo, não com o português. Casa é "ela" para nós, mas **дом** é "ele". Por isso, **новый дом**.
 
-## Algumas palavras escrevem um pouco diferente
+## 2. Algumas escrevem um pouco diferente
 
-- grande: **большой** дом, **большая** книга, **большое** окно, **большие** города
-- azul: **синий** дом, **синяя** книга, **синее** окно, **синие** дома
+"Grande" e "azul" têm os mesmos quatro lugares, com escrita um pouco diferente. No plural de "grande", vai **и**: é a regrinha que você já viu, depois de **ш** não se escreve **ы**. Existe também uma forma mais curta, usada para dizer "são assim".
 
-Preste atenção no plural: **большие**, com **и**. É a regrinha que você já viu: depois de **ш**, não se escreve **ы**.
+| Grupo | grande | azul |
+|---|---|---|
+| ele | **большой** дом | **синий** дом |
+| ela | **большая** книга | **синяя** книга |
+| neutro | **большое** окно | **синее** окно |
+| mais de um | **большие** города | **синие** дома |
 
-Existe também uma forma mais curta, usada para dizer "são assim":
+Na frase, com a forma curta:
 
 - Большие города **интересны**. As cidades grandes são interessantes.
 
-## Por que "Nominativo" no título
+## 3. Com o que o adjetivo combina
 
-É a forma do dicionário, a de quem faz ou é: **Новый дом** стоит здесь. A casa nova fica aqui.
+O adjetivo combina com a coisa em três pontos: o grupo dela (**gênero**), se é uma ou mais de uma (**número**) e o papel dela na frase (**caso**). Nesta lição o papel é sempre o Nominativo, por isso o título. Nas próximas lições, ele muda.
 
-"Novo" combina com a coisa em três pontos: o grupo dela (**gênero**), se é uma ou mais de uma (**número**) e o papel dela na frase (**caso**). Nesta lição, o papel é sempre o mesmo. Nas próximas, ele muda.
+Na frase:
+
+- **Новый дом** стоит здесь. A casa nova fica aqui.
 
 ## Para lembrar
 

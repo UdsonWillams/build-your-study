@@ -5,14 +5,15 @@ titulo: Presente: 2ª conjugação
 
 # Presente: 2ª conjugação
 
-Compare dois verbos, as palavras que dizem o que alguém faz:
+**2ª conjugação** é o segundo modelo do russo para mudar o final do **verbo**, a palavra que diz o que alguém faz. **Conjugar** é fazer essa mudança conforme quem faz: eu, você, eles.
 
-- Ты **читаешь**. Você lê.
-- Ты **говоришь**. Você fala.
+A diferença mais fácil de ver é uma letra. No primeiro modelo, "você" costuma ter um **е** no final. Neste, tem um **и**.
 
-O final não é igual: em **читаешь** aparece **е**, em **говоришь** aparece **и**. O russo tem dois modelos para mudar o final conforme quem faz (**conjugar**). O segundo se chama **2ª conjugação**.
+Vamos em três partes: o modelo, o "л" que aparece com "eu" e como saber qual modelo usar.
 
-## O modelo com "и"
+## 1. O modelo com "и"
+
+A **terminação** (o final da palavra) de **ты** é -ишь. No outro modelo, era -ешь. Depois de letras como **ч**, o final de "eu" e de "eles" tem **у** e **а**: я **учу** (eu ensino), они **учат** (eles ensinam).
 
 | Quem | Falar: говорить |
 |---|---|
@@ -23,27 +24,25 @@ O final não é igual: em **читаешь** aparece **е**, em **говориш
 | вы (vocês, ou você formal) | говорите |
 | они (eles) | говорят |
 
-Para **ты**, a terminação (o final da palavra) é -ишь. No outro modelo, era -ешь.
+Nas frases:
 
 - Он **говорит** по-русски. Ele fala russo.
 - Они **говорят** по-русски. Eles falam russo.
 
-Depois de letras como **ч**, o final tem **у** e **а**: я **учу** (eu ensino), они **учат** (eles ensinam).
+## 2. O "л" que aparece só com "eu"
 
-## O "л" que aparece só com "eu"
+Neste modelo, quando antes do final vem **б, п, в, м** ou **ф**, entra um **л** se quem faz é **я**. Nas outras pessoas, o **л** não aparece. Gostar, que é **любить**, mostra isso:
 
-Gostar é **любить**:
+| Frase | Tradução |
+|---|---|
+| Я **люблю** музыку. | Eu gosto de música. |
+| Ты **любишь** музыку. | Você gosta de música. |
+| Она **любит** музыку. | Ela gosta de música. |
+| Мы **любим** музыку. | Nós gostamos de música. |
 
-- Я **люблю** музыку. Eu gosto de música.
-- Ты **любишь** музыку. Você gosta de música.
-- Она **любит** музыку. Ela gosta de música.
-- Мы **любим** музыку. Nós gostamos de música.
+## 3. Como saber qual modelo usar
 
-Só com **я** entra um **л**. Isso acontece depois de **б, п, в, м, ф**.
-
-## Como saber qual modelo usar
-
-Olhe o fim da palavra no dicionário (**infinitivo**):
+Olhe o fim da palavra no dicionário, a forma sem mexer (**infinitivo**). Ela dá uma boa pista.
 
 | No dicionário | Modelo |
 |---|---|

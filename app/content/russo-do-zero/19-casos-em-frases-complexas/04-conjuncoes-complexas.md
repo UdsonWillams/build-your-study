@@ -5,7 +5,15 @@ titulo: Conjunções complexas
 
 # Conjunções complexas
 
-**Conjunção** é a palavra que cola um pedaço da frase no outro, como "porque", "se" e "quando".
+**Conjunção** é a palavra que cola um pedaço da frase no outro, como "porque", "se" e "quando". As desta lição são as que ligam ideias mais elaboradas: contraste, condição, tempo e objetivo.
+
+O português tem as mesmas ideias. Em russo, o que pede atenção é a forma da ação que vem depois de algumas delas.
+
+Vamos em três grupos: as principais e "embora", "se" e "quando" falando do futuro, e "para que".
+
+## 1. As principais e хотя (embora)
+
+A tabela mostra as principais e o que cada uma quer dizer. **Хотя** quer dizer "embora": mostra que algo acontece apesar de um obstáculo.
 
 | Russo | Português |
 |---|---|
@@ -16,36 +24,34 @@ titulo: Conjunções complexas
 | когда | quando |
 | который | que (o amigo que mora aqui) |
 
-## Хотя: embora
+Na frase:
 
 - **Хотя** он устал, он работает. Embora esteja cansado, ele trabalha.
 
-## Если e когда: se e quando
+## 2. Если e когда: se e quando
+
+**Если** é "se" e **когда** é "quando". Se tudo ainda vai acontecer, os dois lados da frase ficam no futuro. **Позвоню** é uma ligação só, que vai ser feita e pronto: é a forma da ação completa (**perfectivo**). Outra que aparece muito é **найти** (encontrar): **я найду** (vou encontrar), **он найдёт** (ele vai encontrar).
+
+Nas frases:
 
 - **Если** будет время, я **позвоню**. Se eu tiver tempo, vou ligar.
 - **Когда** я **приду** домой, я **позвоню**. Quando eu chegar em casa, vou ligar.
 
-Se tudo ainda vai acontecer, os dois lados da frase ficam no futuro.
+## 3. Чтобы: para e para que
 
-**Позвоню** é uma ligação só, que vai ser feita e pronto. É a forma da ação completa (perfectivo). Outra que aparece muito é **найти** (encontrar): **я найду** (vou encontrar), **он найдёт** (ele vai encontrar).
+**Чтобы** diz o objetivo. Quando é a mesma pessoa nas duas partes, use a palavra da ação sem mexer, como no dicionário (**infinitivo**). Eu estudo e eu encontro, eu ligo e eu convido.
 
-## Чтобы: para
-
-Quando é a mesma pessoa nas duas partes, use a palavra da ação sem mexer, como no dicionário (infinitivo):
+Nas frases:
 
 - Я учусь, **чтобы найти** работу. Estudo para encontrar trabalho.
 - Я звоню, **чтобы пригласить** тебя. Ligo para convidar você.
 
-Eu estudo e eu encontro. Eu ligo e eu convido.
+Quando muda a pessoa, a ação vai para a forma do passado. O sentido não é de passado, só a forma é. Por ser forma de passado, ela combina com a pessoa: **чтобы ты позвонил** (falando com um homem), **чтобы ты позвонила** (falando com uma mulher).
 
-Quando muda a pessoa, a ação vai para a forma do passado:
+Nas frases, eu ligo ou quero, mas quem age é você:
 
 - Я звоню, **чтобы ты не забыл** о встрече. Ligo para que você não esqueça o encontro.
 - Я хочу, **чтобы ты пришёл**. Quero que você venha.
-
-Eu ligo, mas quem não pode esquecer é você. O sentido não é de passado. Só a forma é.
-
-Como é forma de passado, ela combina com a pessoa: **чтобы ты позвонил** (falando com um homem), **чтобы ты позвонила** (falando com uma mulher).
 
 > ⚠️ Não diga "Я хочу, чтобы ты позвонишь". O certo é **Я хочу, чтобы ты позвонил**. Quero que você ligue.
 

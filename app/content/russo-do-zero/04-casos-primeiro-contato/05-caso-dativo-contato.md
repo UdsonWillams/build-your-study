@@ -5,35 +5,35 @@ titulo: Dativo: objeto indireto e "мне нравится"
 
 # Dativo: objeto indireto e "мне нравится"
 
-Veja esta frase:
+**Dativo** é a forma que a palavra russa ganha quando mostra para quem vai alguma coisa. Quem recebe algo, ou para quem se diz algo, se chama **objeto indireto**. A pergunta é "para quem?".
+
+Em português, usamos "para". Em russo, muda o final da palavra. Essa forma também serve para dizer que você gosta ou precisa de algo.
+
+Vamos em três partes: para quem, "eu gosto" e "eu preciso".
+
+## 1. Para quem
+
+A pessoa que recebe vai para o dativo, sem precisar de uma palavrinha no lugar do "para". "Amigo" é **друг** e, nesse papel, vira **другу**.
+
+Na frase:
 
 - Я пишу **другу**. Eu escrevo para um amigo.
 
-Amigo é **друг**. Aqui virou **другу**, porque é a pessoa para quem eu escrevo. Em português usamos "para". Em russo, basta mudar o final.
+## 2. Como dizer "eu gosto"
 
-Quem recebe algo, ou para quem se diz algo, se chama **objeto indireto**. Esse papel na frase tem um nome: **dativo**. A pergunta dele é "para quem?".
+O russo vira a frase ao contrário. Em vez de "eu gosto de música", ele diz "para mim agrada a música". **Мне** quer dizer "para mim" e **ему** quer dizer "para ele": são as formas de **я** (eu) e **он** (ele) no dativo. Quem agrada é a música, então ela é o **sujeito** (quem faz a ação) e fica na forma do dicionário.
 
-## Como dizer "eu gosto"
-
-O russo vira a frase ao contrário. Em vez de "eu gosto de música", ele diz "para mim agrada a música":
+Nas frases:
 
 - **Мне** нравится музыка. Eu gosto de música.
 - **Мне** нравится чай. Eu gosto de chá.
 - **Ему** нравится музыка. Ele gosta de música.
 
-**Мне** quer dizer "para mim" e **ему** quer dizer "para ele". São as formas de **я** (eu) e **он** (ele) no dativo.
-
-Quem agrada é a música, então ela é o **sujeito** (quem faz a ação). Por isso **музыка** fica na forma do dicionário.
-
 > ⚠️ Não diga "Я нравится" para "eu gosto". E não troque **мне** (para mim) por **меня**, que é de outras frases, como "меня зовут".
 
-## Como dizer "eu preciso"
+## 3. Como dizer "eu preciso"
 
-A lógica é a mesma: "para mim é necessário".
-
-- **Мне нужно** время. Eu preciso de tempo.
-
-A palavra **нужно** muda para combinar com a coisa de que você precisa, como "necessário, necessária, necessários" em português:
+A lógica é a mesma: "para mim é necessário". A palavra "necessário" muda para combinar com a coisa de que você precisa, como "necessário, necessária, necessários" em português. São quatro formas: para "ele", para "ela", para o terceiro grupo e para mais de um (**plural**).
 
 | Frase | Tradução |
 |---|---|
@@ -42,7 +42,7 @@ A palavra **нужно** muda para combinar com a coisa de que você precisa, co
 | Мне **нужно** время. | Eu preciso de tempo. |
 | Мне **нужны** деньги. | Eu preciso de dinheiro. |
 
-Mesa é "ele", livro é "ela" e tempo é do terceiro grupo. Dinheiro, em russo, é sempre plural (mais de um).
+Mesa é "ele", livro é "ela" e tempo é do terceiro grupo. Dinheiro, em russo, é sempre plural.
 
 > 💡 A tabela é para consulta. Por enquanto, guarde só **мне нужно время**.
 

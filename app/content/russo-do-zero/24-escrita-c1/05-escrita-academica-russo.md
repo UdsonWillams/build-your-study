@@ -5,49 +5,59 @@ titulo: Escrita acadêmica
 
 # Escrita acadêmica
 
-Um artigo em russo costuma soar assim:
+**Escrita acadêmica** é o jeito de escrever trabalhos de faculdade e artigos de estudo. O texto fala do assunto, e não de quem escreve: ninguém precisa dizer "eu".
+
+O português faz igual com "examina-se" e "é examinado". O russo também tem fórmulas prontas para isso, que você pode guardar inteiras.
+
+Vamos em quatro partes: dizer que algo é examinado, o problema de quê, a opinião de alguém e o "deve-se" para montar o texto.
+
+## 1. É examinado
+
+**Рассматривать** é "examinar". Com **ся** no fim, passa a ser "é examinado": importa o que se examina, não quem examina. Isso se chama **voz passiva**.
+
+A ação combina com a coisa examinada, que fica igual ao dicionário (**Nominativo**).
+
+| Quantas coisas | Na frase | Português |
+|---|---|---|
+| uma | **рассматривается** проблема | é examinado o problema |
+| várias | **рассматриваются** вопросы | são examinadas as questões |
+
+Nas frases:
 
 - **В данной статье рассматривается проблема образования.** Neste artigo é examinado o problema da educação.
-- **Таким образом, можно сделать вывод.** Assim, pode-se tirar uma conclusão.
-
-Repare que ninguém diz "eu". O texto fala do assunto, não de quem escreve.
-
-## É examinado
-
-**Рассматривать** é "examinar". Com **ся** no fim, passa a ser "é examinado": importa o que se examina, não quem examina (voz passiva).
-
-A ação combina com a coisa examinada, que fica igual ao dicionário (Nominativo):
-
-- **рассматривается** проблема: é examinado o problema
-- **рассматриваются** вопросы: são examinadas as questões
 - В работе **рассматриваются** проблемы экономики. No trabalho são examinados os problemas da economia.
 
 > ⚠️ "В статье рассматривается вопросы" está errado. São várias questões: **рассматриваются вопросы**.
 
-## Problema de quê?
+## 2. Problema de quê
 
-"Da educação" explica qual é o problema. Fica na forma de "de quê" (Genitivo):
+"Da educação" explica qual é o problema. Essa explicação fica na forma do "de quê", o **Genitivo**.
 
-- образование: проблема **образования**, o problema da educação
-- экономика: проблемы **экономики**, os problemas da economia
+| Palavra | Na frase | Português |
+|---|---|---|
+| образование | проблема **образования** | o problema da educação |
+| экономика | проблемы **экономики** | os problemas da economia |
 
-## Na opinião de
+## 3. Na opinião de
 
-- мнение, opinião: **по мнению** автора, na opinião do autor
+"Na opinião de" é **по мнению**. **Мнение** é "opinião" e, depois deste **по**, fica na forma do **Dativo**: **мнению**. Guarde o bloco inteiro.
+
+Nas frases:
+
+- **по мнению** автора, na opinião do autor
 - **По мнению** учёных, это важно. Na opinião dos cientistas, isso é importante.
 
-Depois deste **по**, a palavra **мнение** fica no Dativo: **мнению**. Guarde o bloco inteiro.
+## 4. Deve-se, pode-se e as frases do texto
 
-## Deve-se, pode-se
+**Следует** (deve-se) e **можно** (pode-se) não mudam e não têm "quem" (são **impessoais**). Depois deles, a ação vem como no dicionário (**infinitivo**). Em geral se usa a palavra da ação completa (**perfectivo**), como **сделать** e **отметить**, porque importa o resultado.
 
-**Следует** (deve-se) e **можно** (pode-se) não mudam e não têm "quem" (são impessoais). Depois deles, a ação vem como no dicionário (infinitivo):
+Nas frases:
 
 - Следует **сделать** вывод. Deve-se tirar uma conclusão.
 - Следует **отметить**, что это важная проблема. Deve-se notar que este é um problema importante.
+- **Таким образом, можно сделать вывод.** Assim, pode-se tirar uma conclusão.
 
-Em geral, usa-se a palavra da ação completa (perfectivo), como **сделать** e **отметить**, porque importa o resultado.
-
-## Frases para montar o texto
+Para montar o texto, use estes começos:
 
 | Russo | Português |
 |---|---|

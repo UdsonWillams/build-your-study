@@ -5,14 +5,15 @@ titulo: Pronomes pessoais
 
 # Pronomes pessoais
 
-Veja estas frases:
+**Pronome pessoal** é a palavrinha que fica no lugar do nome de alguém: "eu", "você", "ele", "nós". Em vez de repetir "a Maria", você diz "ela".
 
-- **Я дома.** (Ya doma.) Eu estou em casa.
-- **Они здесь.** (Oni zdes'.) Eles estão aqui.
+O russo tem as suas, parecidas em uso com as nossas. A maior diferença está no "você", que tem um jeito para amigo e outro para respeito.
 
-"Eu" e "eles" são palavrinhas que ficam no lugar do nome de alguém. Nas aulas, elas se chamam **pronomes pessoais**. Repare que não há "estou" nem "estão" nas frases em russo. A lição 3 deste módulo explica isso.
+Vamos em três partes: a lista, os dois jeitos de dizer "você" e frases curtas.
 
-## A lista
+## 1. A lista
+
+São oito palavrinhas. Uma delas, **оно**, é para coisas de um grupo que o português não tem, o **neutro**. Ele é o assunto da próxima lição.
 
 | Russo | Leitura | Português |
 |---|---|---|
@@ -25,26 +26,30 @@ Veja estas frases:
 | вы | vy | vocês, ou você (formal) |
 | они | oni | eles, elas |
 
-O terceiro grupo, o neutro, é o assunto da próxima lição.
-
 > ⚠️ **Он**, **она**, **оно** e **они** são parecidos. O último, **они**, é sempre mais de um. Ele serve para "eles" e para "elas".
 
-## Dois jeitos de dizer "você"
+## 2. Dois jeitos de dizer "você"
 
 O russo separa o "você" de amigo do "você" de respeito, que é como o nosso "o senhor" e "a senhora".
 
-- **ты** (ty): amigos, família, crianças e colegas próximos.
-- **вы** (vy): desconhecidos, chefes, pessoas mais velhas e situações formais.
+| Russo | Leitura | Para quem |
+|---|---|---|
+| **ты** | ty | amigos, família, crianças e colegas próximos |
+| **вы** | vy | desconhecidos, chefes, pessoas mais velhas e situações formais |
 
-Na dúvida, comece com **вы** e espere a outra pessoa sugerir o **ты**.
-
-## "Вы" também é "vocês"
-
-A mesma palavra **вы** serve para falar com várias pessoas ou com uma só, com respeito. A situação mostra qual é:
-
-- **Вы врач.** (Vy vrach.) O senhor é médico. Ou: a senhora é médica.
+Na dúvida, comece com **вы** e espere a outra pessoa sugerir o **ты**. A mesma palavra **вы** também é "vocês": serve para falar com várias pessoas ou com uma só, com respeito. A situação mostra qual é.
 
 > 💡 Se você já viu francês, é parecido com o "vous".
+
+## 3. Em frases curtas
+
+Nas frases abaixo, o russo não põe nada no lugar de "estou", "estão" ou "é". A lição 3 deste módulo explica isso.
+
+Nas frases:
+
+- **Я дома.** (Ya doma.) Eu estou em casa.
+- **Они здесь.** (Oni zdes'.) Eles estão aqui.
+- **Вы врач.** (Vy vrach.) O senhor é médico. Ou: a senhora é médica.
 
 Nos próximos módulos, essas palavrinhas vão mudar de forma conforme o papel na frase, como "eu" e "me". Por enquanto, fique só com estas.
 

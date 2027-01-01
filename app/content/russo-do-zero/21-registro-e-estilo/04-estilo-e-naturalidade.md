@@ -5,42 +5,42 @@ titulo: Estilo e naturalidade
 
 # Estilo e naturalidade
 
-Compare:
+**Naturalidade** é falar como as pessoas falam de verdade, sem parecer que você montou a frase palavra por palavra. **Estilo** é o jeito que você escolhe para dizer: mais seco ou mais suave.
 
-- Я не согласен. Eu não concordo.
-- **Честно говоря**, я не согласен. Falando honestamente, eu não concordo.
+O segredo são os **blocos prontos** (em inglês, *chunks*): grupos de palavras que se aprendem inteiros, como "para ser sincero" e "na verdade". Eles vão no começo da frase e tiram o tom seco.
 
-A segunda soa mais natural e menos seca. O segredo é **Честно говоря**, um bloco pronto que se põe no começo da frase.
+Vamos em duas partes: quatro blocos para começar a frase e como dizer que você concorda.
 
-Bloco pronto (em inglês, *chunk*) é um grupo de palavras que se aprende inteiro. Quem fala bem não monta tudo palavra por palavra.
+## 1. Quatro blocos para começar a frase
 
-## Quatro blocos para começar
+Eles nunca mudam, seja homem ou mulher falando. Aprenda cada um como se fosse uma palavra só.
 
-- **Я хочу сказать, что...** Quero dizer que...
-- **Если честно, ...** Para ser sincero, ...
-- **Честно говоря, ...** Falando honestamente, ...
-- **На самом деле...** Na verdade, ...
+| Bloco | Português |
+|---|---|
+| **Я хочу сказать, что...** | Quero dizer que... |
+| **Если честно, ...** | Para ser sincero, ... |
+| **Честно говоря, ...** | Falando honestamente, ... |
+| **На самом деле...** | Na verdade, ... |
 
 Nas frases:
 
 - **Я хочу сказать, что** это не так. Quero dizer que não é assim.
+- **Честно говоря**, я не согласен. Falando honestamente, eu não concordo.
 - **На самом деле** это не так просто. Na verdade, não é tão simples.
-
-**Если честно**, **Честно говоря** e **На самом деле** nunca mudam, seja homem ou mulher falando.
 
 > 💡 Depois de **Если честно** e **Честно говоря** vai vírgula. Depois de **На самом деле**, normalmente não vai.
 
-## Concordo, não concordo
+## 2. Concordar e não concordar
 
-A palavra **согласен** combina com quem concorda:
+Ao pé da letra, o russo diz "estou de acordo". A palavra para isso é **согласен**, e ela combina com quem concorda: homem, mulher ou mais de um. Nas aulas, ela é chamada de **forma curta**.
 
-- Я **согласен**. Concordo. (homem)
-- Я **согласна**. Concordo. (mulher)
-- Мы **согласны**. Concordamos.
+| Quem fala | Concordo |
+|---|---|
+| homem | Я **согласен**. |
+| mulher | Я **согласна**. |
+| nós | Мы **согласны**. |
 
-Nas aulas, ela é chamada de **forma curta**: um jeito mais curto da palavra que diz como a pessoa é ou está. Ao pé da letra, é "estou de acordo".
-
-Para dizer com quem você concorda, use **с** e a forma de "com quem" (Instrumental):
+Para dizer com quem você concorda, use **с** e a forma de "com quem" (**Instrumental**):
 
 - Я согласен **с тобой**. Concordo com você.
 - На самом деле мы согласны **с вами**. Na verdade, concordamos com o senhor.

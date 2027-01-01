@@ -5,55 +5,57 @@ titulo: Verbos reflexivos (-ся/-сь)
 
 # Verbos reflexivos (-ся/-сь)
 
-Compare:
+**Verbo** é a palavra que diz o que alguém faz. **Verbo reflexivo** é o que termina com um pedacinho, **ся** ou **сь**. Muitas vezes, quem faz e quem recebe a ação são a mesma pessoa.
 
-- Я **мою** чашку. Eu lavo a xícara.
-- Я **моюсь**. Eu me lavo.
+Em português, a gente põe "me", "te" ou "se" antes: eu me lavo. Em russo, o pedacinho fica grudado no fim da palavra. E nem sempre ele quer dizer "se".
 
-Na segunda, quem lava e quem é lavado são a mesma pessoa. Em português, a gente põe "me". Em russo, a palavra da ação ganha um pedacinho no fim.
+Vamos em três partes: como se escreve, os sentidos que ele tem e interessar-se por algo.
 
-> 💡 A palavra que diz o que alguém faz se chama **verbo**. Com esse pedacinho no fim, ele é um **verbo reflexivo**.
+## 1. ся ou сь?
 
-## ся ou сь?
+O pedacinho fica sempre grudado no fim de tudo. Para escolher, olhe a letra que vem antes dele. Depois de vogal (а, е, и, о, у, ю...), é **-сь**, como em **моюсь**. Depois de consoante ou de **ь**, é **-ся**: **моет** (lava) vira **моется**.
 
-O pedacinho fica sempre grudado no fim de tudo:
+| Sem o pedacinho | Com o pedacinho |
+|---|---|
+| Я **мою** чашку. Eu lavo a xícara. | Я **моюсь**. Eu me lavo. |
 
-- я **моюсь**: eu me lavo
-- ты **моешься**: você se lava
-- он **моется**: ele se lava
+Veja como fica conforme quem faz:
 
-Olhe a letra que vem antes dele. Depois de vogal (а, е, и, о, у, ю...), é **-сь**: мою, **моюсь**. Depois de consoante ou de **ь**, é **-ся**: моет, **моется**.
+| Russo | Português |
+|---|---|
+| я **моюсь** | eu me lavo |
+| ты **моешься** | você se lava |
+| он **моется** | ele se lava |
 
-## Nem sempre é "se"
+## 2. Nem sempre é "se"
 
-**A pessoa faz em si mesma:**
+Nesta lição aparecem quatro sentidos do pedacinho: a pessoa faz em si mesma, um faz com o outro, algo acontece sem dizer quem faz, ou o sentido é outro e você aprende pronto.
 
-- **мыть**: lavar. **мыться**: lavar-se
-- **одевать**: vestir (outra pessoa). **одеваться**: vestir-se. Он **одевается**. Ele se veste.
+| Sentido | Sem o pedacinho | Com o pedacinho |
+|---|---|---|
+| em si mesma | **мыть**: lavar | **мыться**: lavar-se |
+| em si mesma | **одевать**: vestir (outra pessoa) | **одеваться**: vestir-se |
+| um com o outro | **встречать**: encontrar | **встречаться**: encontrar-se |
+| sentido próprio | **учить**: ensinar, ou aprender alguma coisa | **учиться**: estudar |
 
-**Um faz com o outro:**
+Nas frases:
 
-- **встречать**: encontrar. **встречаться**: encontrar-se
+- Он **одевается**. Ele se veste.
 - Мы **встречаемся** вечером. Nós nos encontramos à noite.
-
-**Acontece, sem dizer quem faz:**
-
-- Дверь **открывается**. A porta se abre.
-
-**O sentido é outro, e você aprende pronto:**
-
-- **учить**: ensinar, ou aprender alguma coisa (учить русский, aprender russo)
-- **учиться**: estudar (учиться в школе, estudar na escola)
+- Дверь **открывается**. A porta se abre. (sem dizer quem abre)
 - Ты **учишься** в университете. Você estuda na universidade.
+
+Com essas palavras também se diz учить русский (aprender russo) e учиться в школе (estudar na escola).
 
 > ⚠️ Depois de **учить**, você diz **o quê**: русский. Essa parte se chama objeto direto. **Учиться** não leva essa parte: você diz onde ou como estuda.
 
-## Interessar-se por algo
+## 3. Interessar-se por algo
 
-- **интересовать**: interessar. **интересоваться**: interessar-se
+**Интересовать** é interessar, e **интересоваться** é interessar-se. Com a segunda, a coisa que interessa ganha a forma do **Instrumental**: **музыка** vira **музыкой**. Guarde a frase inteira.
+
+Na frase:
+
 - Он **интересуется музыкой**. Ele se interessa por música.
-
-Com ele, **музыка** vira **музыкой**, a forma do **Instrumental**. Guarde a frase inteira.
 
 ## Para lembrar
 

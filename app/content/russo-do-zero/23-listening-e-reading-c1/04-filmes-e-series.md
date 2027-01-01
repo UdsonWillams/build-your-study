@@ -5,13 +5,15 @@ titulo: Filmes e séries
 
 # Filmes e séries
 
-Uma conversa sobre séries:
+Aqui você aprende a conversar sobre **filmes e séries**: dizer o que está vendo, do que gosta e o que achou do final.
 
-- **Смотришь новый сериал?** Você está assistindo à nova série?
-- **Мне нравится сюжет.** Eu gosto do enredo.
-- **Концовка была неожиданной.** O final foi inesperado.
+Em português, você diz "eu gosto do enredo". O russo vira a frase ao contrário, como em "o enredo me agrada", e usa um jeito próprio para descrever como o final foi.
 
-## Vocabulário
+Vamos em três partes: o vocabulário, "eu gosto" e "gostei", e como foi o final.
+
+## 1. Vocabulário
+
+São as palavras para falar do que se assiste, das pessoas da história e de como ela acaba.
 
 | Russo | Português |
 |---|---|
@@ -22,39 +24,41 @@ Uma conversa sobre séries:
 | концовка | final |
 | смотреть | assistir |
 
-## Eu gosto
+Na frase:
 
-**Мне нравится сюжет** é como dizer "o enredo me agrada". O enredo é quem faz a ação (sujeito) e fica igual ao dicionário (Nominativo). Quem gosta fica na forma de "para mim" (Dativo): **мне**.
+- **Смотришь новый сериал?** Você está assistindo à nova série?
 
-Se são várias coisas, **нравится** vira **нравятся**:
+## 2. Eu gosto e gostei
 
+Em "o enredo me agrada", o enredo é quem faz a ação (**sujeito**) e fica igual ao dicionário (**Nominativo**). Quem gosta fica na forma de "para mim" (**Dativo**): **мне**. Se são várias coisas, **нравится** vira **нравятся**. Para a impressão que ficou depois de assistir, use **понравиться**, que também combina com a coisa, não com quem gostou.
+
+Nas frases:
+
+- **Мне нравится сюжет.** Eu gosto do enredo.
 - Мне **нравится** этот фильм. Gosto deste filme.
 - Мне **нравятся** эти сериалы. Gosto dessas séries.
-
-> ⚠️ "Я нравлюсь этот фильм" está errado. Comece por **мне**: **Мне нравится этот фильм.**
-
-## Gostei
-
-Para a impressão que ficou depois de assistir, use **понравиться**. A palavra combina com a coisa, não com quem gostou:
-
 - Мне **понравился** фильм. Gostei do filme.
 - Вам **понравилась** концовка? O senhor gostou do final?
 - Мне **понравилось** письмо. Gostei da carta.
 - Мне **понравились** эти сериалы. Gostei dessas séries.
-
-Para dizer que não gostou, ponha **не** na frente:
-
 - Главный герой мне **не понравился**. Não gostei do protagonista.
 
-## Como foi o final
+> ⚠️ "Я нравлюсь этот фильм" está errado. Comece por **мне**: **Мне нравится этот фильм.**
+
+## 3. Como foi o final
+
+Depois de "foi" (**был**, **была**), a palavra que diz como a coisa é costuma ir para o **Instrumental**. O final dela muda entre "ele" e "ela".
+
+| Quem | Foi |
+|---|---|
+| Сюжет был | **неожиданным**, **интересным** |
+| Концовка была | **неожиданной**, **интересной** |
+
+Nas frases:
 
 - неожиданная концовка: final inesperado
-- Концовка **была неожиданной**. O final foi inesperado.
-
-Depois de "foi" (**был**, **была**), a palavra que diz como a coisa é costuma ir para o Instrumental. Repare na diferença entre "ele" e "ela":
-
+- **Концовка была неожиданной.** O final foi inesperado.
 - Сюжет был **неожиданным**, **интересным**. O enredo foi inesperado, interessante.
-- Концовка была **неожиданной**, **интересной**. O final foi inesperado, interessante.
 
 ## Para lembrar
 

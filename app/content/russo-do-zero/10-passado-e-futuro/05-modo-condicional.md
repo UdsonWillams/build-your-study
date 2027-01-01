@@ -5,44 +5,55 @@ titulo: O modo condicional (бы)
 
 # O modo condicional (бы)
 
-Veja o que uma palavrinha faz:
+O **condicional** é o jeito de falar do que não é fato, só imaginação: "eu iria", "eu ajudaria".
 
-- Я **пошёл**. Eu fui.
-- Я **бы пошёл**. Eu iria.
+O português muda o final da palavra da ação. O russo faz diferente: deixa a ação no passado e põe ao lado a palavrinha **бы**. É ela que transforma "fui" em "iria".
 
-A palavra da ação continua no passado: **пошёл**. Foi o **бы** que transformou "fui" em "iria". Esse jeito de falar do que não é fato, só imaginação, se chama **condicional**.
+Vamos em quatro partes: eu faria, se eu tivesse, ontem ou amanhã e onde fica o бы.
 
-## Eu faria: passado com бы
+## 1. Eu faria: passado com бы
+
+A ação continua na forma do passado, e o passado continua combinando com quem faz: um homem diz **я бы пошёл**, e uma mulher, **я бы пошла**. Já o **бы** nunca muda.
+
+| Fato | Imaginado |
+|---|---|
+| Я **пошёл**. Eu fui. | Я **бы пошёл**. Eu iria. |
+
+Nas frases:
 
 - Я **бы помог** тебе. Eu te ajudaria.
 - Мы **бы поехали** вместе. Nós iríamos juntos.
 - Я **хотел бы** поговорить. Eu gostaria de conversar.
 
-O passado continua combinando com quem faz: um homem diz **я бы пошёл**, e uma mulher, **я бы пошла**. Já o **бы** nunca muda.
-
 > ⚠️ **Я помог** quer dizer que eu ajudei. Em **я бы помог**, a ajuda é só imaginada.
 
-## Se eu tivesse: если бы
+## 2. Se eu tivesse: если бы
 
-**Если** é "se". Com **бы**, vira o "se" das coisas imaginadas:
+**Если** é "se". Com **бы**, vira o "se" das coisas imaginadas. O **бы** aparece nas duas partes da frase, e a ação fica no passado nas duas. "Eu tenho" é **у меня есть**. No passado, com tempo, fica **у меня было время**.
+
+Nas frases:
 
 - **Если бы** у меня было время, я **бы** читал больше. Se eu tivesse tempo, eu leria mais.
 - **Если бы** я знал ответ, я **бы** ответил. Se eu soubesse a resposta, eu responderia. (mulher: **я знала, я бы ответила**)
 - Она **бы** пришла, **если бы** могла. Ela viria se pudesse.
 
-Repare que há **бы** nas duas partes, e a ação fica no passado nas duas: **было, читал, знал, ответил**.
+## 3. Ontem, hoje ou amanhã
 
-"Eu tenho" é **у меня есть**. No passado, com tempo, fica **у меня было время**.
+Em português, você diz "eu iria" ou "eu teria ido". Em russo, as duas são uma forma só. Não importa se a ideia é sobre ontem, hoje ou amanhã. O resto da conversa esclarece.
 
-## Uma forma para tudo
+| Português | Russo |
+|---|---|
+| eu iria | **я бы пошёл** |
+| eu teria ido | **я бы пошёл** |
 
-Em português, você diz "eu iria" ou "eu teria ido". Em russo, as duas são **я бы пошёл**. Não importa se a ideia é sobre ontem, hoje ou amanhã. O resto da conversa esclarece.
+## 4. Onde fica o бы
 
-## Onde fica o бы
+Ele é uma palavrinha solta (**partícula**), e não um pedaço grudado no fim da palavra (**sufixo**). Por isso pode mudar de lugar.
 
-Ele é uma palavrinha solta (**partícula**), e não um pedaço grudado no fim da palavra (**sufixo**). Por isso pode mudar de lugar:
+Nas frases, as duas querem dizer "eu iria":
 
-- Я **бы** пошёл. Я пошёл **бы**. As duas querem dizer "eu iria".
+- Я **бы** пошёл.
+- Я пошёл **бы**.
 
 ## Para lembrar
 

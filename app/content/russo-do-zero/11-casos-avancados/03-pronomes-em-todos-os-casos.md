@@ -5,48 +5,61 @@ titulo: Pronomes pessoais em todos os casos
 
 # Pronomes pessoais em todos os casos
 
-Em português, "eu" muda de forma: "**eu** vi", "ela **me** viu", "vem **comigo**". Em russo também:
+**Pronomes pessoais** são as palavrinhas que ficam no lugar do nome da pessoa: eu, você, ele, nós. **Caso** é a forma que a palavra ganha conforme o papel dela na frase.
+
+Em português, "eu" muda de forma: "eu vi", "ela me viu", "vem comigo". Em russo também muda, e há uma forma para cada papel.
+
+Vamos em cinco partes: me e te, para quem, com quem, sobre quem e a consulta.
+
+## 1. Me, te, o: меня, тебя, его
+
+A mesma forma serve para dois papéis: "o quê, quem" (**Acusativo**) e "não tem, de quem" (**Genitivo**). Ela substitui **я**, **ты** e **он** por **меня**, **тебя** e **его**.
+
+Nas frases:
 
 - **Я** говорю. Eu falo.
 - Он видит **меня**. Ele me vê.
-- Он говорит **обо мне**. Ele fala sobre mim.
-
-> 💡 Eu, você, ele, nós são palavrinhas que ficam no lugar do nome da pessoa. Chamam-se **pronomes pessoais**.
-
-## Me, te, o: меня, тебя, его
-
-- Он видит **меня**. Ele me vê.
 - У **меня** нет книги. Eu não tenho livro.
 
-A mesma forma serve para dois papéis: "o quê, quem" (**Acusativo**) e "não tem, de quem" (**Genitivo**).
+## 2. Para quem: мне, тебе, ему
 
-## Para quem: мне, тебе, ему
+A forma de "para quem" é o **Dativo**. A palavra **помогать** (ajudar) pede essa forma: em russo, você dá ajuda "para" alguém.
+
+Nas frases:
 
 - Я помогаю **ей**. Eu ajudo ela. (de **она**)
 - **Мне** нравится музыка. Eu gosto de música.
 - Она идёт к **нам**. Ela vem até nós.
 
-É o **Dativo**. A palavra **помогать** (ajudar) pede essa forma: em russo, você dá ajuda "para" alguém.
+## 3. Com quem: мной, тобой
 
-## Com quem: мной, тобой
+A forma de "com quem" é o **Instrumental**. Para "comigo", a palavrinha "com" ganha uma letra: **со мной**.
+
+Na frase:
 
 - Я говорю с **тобой**. Eu falo com você.
-- comigo: **со мной**
 
-É o **Instrumental**.
+## 4. Sobre quem: мне, тебе, нём
 
-## Sobre quem: мне, тебе, нём
+A forma usada para "sobre quem" é o **Preposicional**. Ele, ela e eles ganham um **н** na frente depois de palavrinhas como у, к, с, о.
 
+| Sozinho | Depois da palavrinha |
+|---|---|
+| вижу **его** | у **него** |
+| пишу **ей** | к **ней** |
+
+Nas frases:
+
+- Он говорит **обо мне**. Ele fala sobre mim.
 - Он думает **обо мне**. Ele pensa em mim.
 - Мы говорим о **них**. Nós falamos sobre eles.
+- Мы идём к **нему**. Nós vamos até ele.
 
-É o **Preposicional**.
+> ⚠️ Não esqueça o **н** depois da palavrinha: с **ними**, о **нём**.
 
-> ⚠️ Ele, ela e eles ganham um **н** na frente depois de palavrinhas como у, к, с, о: вижу **его**, mas у **него**. Пишу **ей**, mas к **ней**. Também: с **ними**, о **нём**, Мы идём к **нему** (nós vamos até ele).
+## 5. Para consultar
 
-## Para consultar
-
-Não precisa decorar. A última coluna já vem com o "sobre":
+A tabela reúne todas as formas. Não precisa decorar. A última coluna já vem com o "sobre".
 
 | Nominativo | Genitivo e Acusativo | Dativo | Instrumental | Preposicional |
 |---|---|---|---|---|

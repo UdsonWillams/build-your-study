@@ -5,45 +5,48 @@ titulo: Expressando gostos
 
 # Expressando gostos
 
-Três jeitos de falar do que você gosta:
+**Expressar gostos** é dizer do que você gosta, o que adora e o que prefere.
+
+Em português, a frase começa com "eu": eu gosto, eu adoro, eu prefiro. O russo faz assim com "adorar" e "preferir", mas "gostar" funciona ao contrário: a coisa agrada a você. Essa é a diferença mais importante.
+
+Vamos em três partes: gostar, uma coisa ou várias e adorar e preferir.
+
+## 1. Мне нравится: gosto de
+
+Pense em "a música agrada a mim". Quem gosta é **мне**, "a mim" (**Dativo**). A coisa que agrada fica igual ao dicionário (**Nominativo**), como **музыка** (música) e **фильм** (filme).
+
+Nas frases:
 
 - **Мне нравится** русская музыка. Eu gosto de música russa.
-- **Я люблю** чай. Eu adoro chá.
-- **Я предпочитаю** кофе. Eu prefiro café.
-
-O primeiro começa com **мне**, e os outros com **я**. Essa é a diferença mais importante.
-
-## Мне нравится: a música me agrada
-
-Pense em "a música agrada a mim":
-
 - Мне нравится **классическая музыка**. Gosto de música clássica.
 - Мне нравится **этот фильм**. Gosto deste filme.
 
-Quem gosta é **мне**, "a mim" (Dativo). A coisa que agrada fica igual ao dicionário (Nominativo): **музыка**, **фильм**.
+## 2. Uma coisa ou várias
 
-## Uma coisa ou várias
+Como é a coisa que agrada, a palavra de "agradar" combina com ela, e não com a pessoa. Uma coisa pede **нравится**. Várias coisas pedem **нравятся**.
+
+Nas frases:
 
 - Мне **нравится** музыка. Gosto de música.
 - Мне **нравятся** книги. Gosto de livros.
 - Мне **нравятся** эти фильмы. Gosto destes filmes.
 
-> ⚠️ **Нравится** combina com a coisa, não com a pessoa. Uma coisa: **нравится**. Várias: **нравятся**.
+> ⚠️ Não faça a palavra combinar com "mim". Mesmo quando quem gosta é uma pessoa só, com livros no plural se diz **нравятся**.
 
-## Я люблю, я предпочитаю
+## 3. Я люблю, я предпочитаю: adoro, prefiro
 
-Aqui funciona como em português: eu amo o quê? Eu prefiro o quê?
+Aqui funciona como em português e a frase começa com **я**: eu amo o quê? Eu prefiro o quê? A coisa responde a "o quê?", e essa forma se chama **Acusativo**. Em **чай** (chá) não se vê mudança. Em "livro novo", sim: **новая книга** vira **новую книгу**.
 
-- Я люблю **чай**. Adoro chá.
-- Я предпочитаю **кофе**. Prefiro café.
+Nas frases:
+
+- **Я люблю** чай. Eu adoro chá.
+- **Я предпочитаю** кофе. Eu prefiro café.
 - Я предпочитаю чай, **а не** кофе. Prefiro chá, e não café.
 - Я люблю **новую книгу**. Gosto muito do livro novo.
 
-A coisa responde a "o quê?", e essa forma se chama **Acusativo**. Em **чай** não se vê mudança. Em "livro novo", sim: **новая книга** vira **новую книгу**.
-
 > 💡 **Кофе** é a mesma palavra em todas as situações. O final dela nunca muda.
 
-## Para consultar
+Para consultar os três jeitos lado a lado:
 
 | Jeito | Quem gosta | A coisa | Exemplo |
 |---|---|---|---|

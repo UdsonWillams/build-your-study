@@ -5,23 +5,27 @@ titulo: Gênero dos substantivos
 
 # Gênero dos substantivos
 
-Em português, a gente diz "**o** livro" e "**a** mesa". Cada coisa é "ele" ou "ela", e ninguém para para pensar nisso.
+**Substantivo** é a palavra que dá nome a uma coisa, pessoa ou lugar: mesa, mãe, escola. **Gênero** é o grupo dessa palavra. Em português são dois grupos: "o livro" é "ele" e "a mesa" é "ela".
 
-Em russo também é assim, com uma diferença: além de "ele" e "ela", existe um terceiro grupo.
+O russo tem os mesmos dois e mais um terceiro. E o grupo de uma palavra em russo nem sempre é o mesmo do português.
 
-> 💡 O título fala em **substantivo**. É só a palavra que dá nome a uma coisa, pessoa ou lugar: mesa, mãe, escola. E **gênero** é o grupo dela: "ele", "ela" ou o terceiro.
+Vamos em três partes: os grupos, como descobrir o grupo e para que serve.
 
-## Os três grupos
+## 1. Os três grupos
 
-- **стол** (stol): mesa. É "ele" (masculino).
-- **книга** (kniga): livro. É "ela" (feminino).
-- **окно** (okno): janela. É do terceiro grupo (neutro).
+O primeiro é o de "ele" (**masculino**). O segundo é o de "ela" (**feminino**). O terceiro não existe em português e se chama **neutro**.
 
-Reparou? Em russo a mesa é "ele" e o livro é "ela". O grupo não segue o português.
+| Grupo | Exemplo |
+|---|---|
+| ele (masculino) | **стол** (stol): mesa |
+| ela (feminino) | **книга** (kniga): livro |
+| terceiro (neutro) | **окно** (okno): janela |
 
-## Como descobrir o grupo
+Repare que em russo a mesa é "ele" e o livro é "ela".
 
-Olhe a última letra da palavra. Quase sempre ela já conta:
+## 2. Como descobrir o grupo
+
+O russo não tem "o" e "a" na frente da palavra. Quem conta o grupo é a última letra:
 
 | A última letra é | Grupo | Exemplo |
 |---|---|---|
@@ -29,26 +33,24 @@ Olhe a última letra da palavra. Quase sempre ela já conta:
 | **о** ou **е** | terceiro (neutro) | море (more): mar |
 | outra letra, como **л** ou **т** | ele (masculino) | стол (stol): mesa |
 
-## A letra que não conta: ь
-
-Quando a palavra termina em **ь**, não dá para saber só de olhar:
+A exceção é a letra **ь**. Uma palavra que termina nela pode ser "ele" ou "ela", e só de olhar não dá para saber:
 
 - **словарь** (slovar'): dicionário. É "ele".
 - **дверь** (dver'): porta. É "ela".
 
 > ⚠️ Com o **ь**, aprenda a palavra já com o grupo dela.
 
-## Para que serve saber isso
+## 3. Para que serve saber isso
 
-Em português, a gente diz "carro **novo**" e "casa **nova**". A palavra "novo" muda para combinar. Em russo é igual:
+Outras palavras da frase mudam para combinar com o grupo. O português faz igual: "carro nov**o**", "casa nov**a**". Palavras como novo, bonito e grande, que dizem como a coisa é, se chamam **adjetivos**.
 
-- **новый стол** (novyy stol): mesa nova
-- **новая книга** (novaya kniga): livro novo
-- **новое окно** (novoye okno): janela nova
+| Grupo | "Novo" em russo |
+|---|---|
+| ele | **новый стол** (novyy stol): mesa nova |
+| ela | **новая книга** (novaya kniga): livro novo |
+| terceiro | **новое окно** (novoye okno): janela nova |
 
-Não precisa decorar esses finais agora. Só repare que "novo" muda junto com a coisa.
-
-> 💡 Palavras como novo, bonito e grande dizem como a coisa é. Nas aulas, elas têm um nome: **adjetivo**.
+> 💡 Não precisa decorar esses finais agora. Só repare que "novo" muda junto com a coisa.
 
 ## Para lembrar
 

@@ -5,46 +5,49 @@ titulo: Colocações com casos
 
 # Colocações com casos
 
-Em português, a gente gosta **de** alguém, mas confia **em** alguém. Ninguém explica por quê: a palavra da ação já vem com a sua palavrinha.
+**Colocações** são combinações de palavras que andam juntas, como "gostar de" e "confiar em". **Caso** é a forma que uma palavra ganha conforme o papel dela na frase.
 
-Em russo é parecido. Só que, em vez da palavrinha, muitas vezes o que muda é o final da palavra seguinte:
+Em português, a palavra da ação já vem com a sua palavrinha, e ninguém explica por quê. Em russo é parecido, só que muitas vezes o que muda é o final da palavra seguinte. Diz-se que o **verbo**, a palavra da ação, **exige** aquele caso.
+
+Vamos em quatro partes: ajudar, interessar-se e orgulhar-se, ter medo e esperar.
+
+## 1. Ajudar: como "para quem"
+
+Depois de **помогать** (ajudar), a pessoa ajudada fica no **Dativo**. Pense em "dar ajuda **para** a mãe". "Mãe" é **мама**, e aqui vira **маме**. Não use **маму**, que é a forma de "eu vejo a mãe".
+
+Nas frases:
 
 - Я помогаю **маме**. Eu ajudo minha mãe.
-
-"Mãe" é **мама**. Depois de **помогать** (ajudar), vira **маме**.
-
-> 💡 Essas combinações que andam juntas se chamam **colocações**. Cada forma da palavra tem um nome, o **caso**. Diz-se que o verbo, a palavra da ação, **exige** aquele caso.
-
-## Ajudar: como "para quem"
-
 - **помогать маме**: ajudar a mãe
 
-É a forma do **Dativo**. Pense em "dar ajuda **para** a mãe". Não use **маму**, que é a forma de "eu vejo a mãe".
+## 2. Interessar-se e orgulhar-se: como "com quem"
 
-## Interessar-se e orgulhar-se: como "com quem"
+**Интересоваться** (interessar-se) e **гордиться** (orgulhar-se) pedem o **Instrumental**. Assim, **музыка** vira **музыкой**, e **сын** (filho) vira **сыном**.
 
-- **интересоваться музыкой**: interessar-se por música
-- Он интересуется **музыкой**. Ele se interessa por música.
-- **гордиться сыном**: orgulhar-se do filho
-- Она гордится **сыном**. Ela se orgulha do filho.
+| Combinação | Frase |
+|---|---|
+| **интересоваться музыкой** | Он интересуется **музыкой**. Ele se interessa por música. |
+| **гордиться сыном** | Она гордится **сыном**. Ela se orgulha do filho. |
 
-É a forma do **Instrumental**: **музыка** virou **музыкой**, e **сын** virou **сыном**.
+## 3. Ter medo: como "de quem"
 
-## Ter medo: como "de quem"
+**Бояться** (ter medo) pede o **Genitivo**. "Cães" é **собаки**, e aqui vira **собак**.
+
+Nas frases:
 
 - **бояться собак**: ter medo de cães
 - Ребёнок боится **собак**. A criança tem medo de cães.
 
-É a forma do **Genitivo**. "Cães" é **собаки**; aqui, vira **собак**.
+## 4. Esperar aceita dois jeitos
 
-## Esperar aceita dois jeitos
+**Ждать** (esperar) aceita a forma de "o quê" (**Acusativo**) e também a mesma de "ter medo de" (Genitivo). As duas estão certas, e a diferença é pequena.
 
-- Я жду **автобус**. Espero o ônibus. (um ônibus certo, que eu já sei qual é)
-- Я жду **автобуса**. Espero um ônibus. (qualquer um que venha)
+| Frase | Sentido |
+|---|---|
+| Я жду **автобус**. | Espero o ônibus. (um certo, que eu já sei qual é) |
+| Я жду **автобуса**. | Espero um ônibus. (qualquer um que venha) |
 
-A primeira é a forma de "o quê" (**Acusativo**). A segunda é igual à de "ter medo de". As duas estão certas, e a diferença é pequena.
-
-## Para consultar
+Para consultar:
 
 | Verbo | Exemplo | Caso |
 |---|---|---|

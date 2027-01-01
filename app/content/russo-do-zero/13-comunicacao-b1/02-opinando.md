@@ -5,47 +5,47 @@ titulo: Opiniões
 
 # Opiniões
 
-Três jeitos de dizer o que você pensa:
+**Opinião** é o que você pensa sobre alguma coisa. Nesta lição você aprende a começar uma frase com "eu acho que", "na minha opinião" e "eu considero que", e a dizer que pensa em alguém.
+
+O russo faz quase como o português: você põe o começo e depois vem uma frase normal. O que muda de um começo para outro é se ele leva "que".
+
+Vamos em três partes: os três começos, o "bom" e o "boa" na opinião e pensar em alguém.
+
+## 1. Três jeitos de começar
+
+**Я думаю** (eu acho) e **Я считаю** (eu considero) pedem **что**, que é o nosso "que". **По-моему** (na minha opinião) não usa "que": a frase vem direto.
+
+Nas frases:
 
 - **Я думаю, что** это хорошая идея. Eu acho que é uma boa ideia.
-- **По-моему**, этот фильм скучный. Na minha opinião, este filme é chato.
-- **Я считаю, что** он прав. Eu considero que ele tem razão.
-
-Depois do começo, vem uma frase normal.
-
-## Com "que" ou sem "que"
-
-**Я думаю** e **Я считаю** pedem **что**, que é o nosso "que":
-
 - Я думаю, **что** это важно. Acho que isso é importante.
+- **Я считаю, что** он прав. Eu considero que ele tem razão.
 - Я считаю, **что** это хорошая идея. Considero que é uma boa ideia.
-
-**По-моему** não usa "que". A frase vem direto:
-
+- **По-моему**, этот фильм скучный. Na minha opinião, este filme é chato.
 - По-моему, план хороший. Na minha opinião, o plano é bom.
 - По-моему, этот план лучше. Na minha opinião, este plano é melhor.
 - По-моему, это важное решение. Na minha opinião, esta é uma decisão importante.
 
 > 💡 Na escrita, há vírgula antes de **что** e depois de **По-моему**.
 
-## Bom, boa: a palavra combina
+## 2. Bom, boa: a palavra combina
 
-A palavra que diz como a coisa é muda junto com a coisa:
+Ao dar opinião, você usa palavras que dizem como a coisa é. Elas mudam junto com a coisa. "Decisão" é **решение**, que é do terceiro grupo (neutro). Por isso se diz **важное**.
 
-- **хороший** план: um bom plano
-- **хорошая** идея: uma boa ideia
-- **важное** решение: uma decisão importante
+| Russo | Português |
+|---|---|
+| **хороший** план | um bom plano |
+| **хорошая** идея | uma boa ideia |
+| **важное** решение | uma decisão importante |
 
-"Decisão" é **решение**, que é do terceiro grupo (neutro). Por isso, **важное**.
+## 3. Pensar em alguém
 
-## Pensar em alguém
+Para dizer em quem você pensa, não há "que". Há a palavrinha **о** (sobre). "Ele" é **он**, uma palavrinha que fica no lugar do nome (**pronome**). Depois de **о**, ela vira **нём**. Essa forma, usada para "sobre quem, sobre o quê", se chama **Preposicional**. "Sobre mim" é **обо мне**.
 
-Aqui não há "que". Há a palavrinha **о** (sobre):
+Nas frases:
 
 - Я думаю **о нём**. Eu penso nele.
 - Я думаю **о нём** хорошо. Eu penso bem dele.
-
-"Ele" é **он**, uma palavrinha que fica no lugar do nome (pronome). Só que, depois de **о**, ela vira **нём**. Essa forma, usada para "sobre quem, sobre o quê", se chama **Preposicional**. "Sobre mim" é **обо мне**.
 
 > ⚠️ Não diga "о он" nem "о я". Diga **о нём** e **обо мне**. Já depois de **что**, a palavra volta ao normal: Я считаю, что **он** прав.
 

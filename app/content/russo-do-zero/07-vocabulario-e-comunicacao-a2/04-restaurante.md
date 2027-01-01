@@ -5,13 +5,15 @@ titulo: Restaurante
 
 # Restaurante
 
-Com três frases você já come em um restaurante:
+Nesta lição você aprende o que dizer num restaurante: pedir o cardápio, pedir a comida, pedir a conta e elogiar o prato. Com três frases você já consegue comer.
 
-- **Можно меню, пожалуйста?** Pode me dar o cardápio, por favor?
-- **Я хочу заказать суп.** Eu quero pedir uma sopa.
-- **Счёт, пожалуйста!** A conta, por favor!
+Em português, você diz "quero uma salada" e a palavra não muda. Em russo, algumas palavras mudam quando são o que você pede, e outras ficam iguais.
 
-## Palavras do restaurante
+Vamos em quatro partes: as palavras, os jeitos de pedir, a forma do pedido e o elogio.
+
+## 1. Palavras e frases do restaurante
+
+Estas são as palavras da mesa, e logo depois vêm as três frases mais úteis.
 
 | Russo | Português |
 |---|---|
@@ -22,36 +24,37 @@ Com três frases você já come em um restaurante:
 | салат | salada |
 | вкусно | gostoso |
 
+Nas frases:
+
+- **Можно меню, пожалуйста?** Pode me dar o cardápio, por favor?
+- **Я хочу заказать суп.** Eu quero pedir uma sopa.
+- **Счёт, пожалуйста!** A conta, por favor!
+
 > 💡 **Меню** nunca muda: é igual para um cardápio ou vários.
 
-## Dois jeitos de pedir
+## 2. Dois jeitos de pedir
 
-O mais curto usa **можно**, que é "pode?" ou "posso?":
+O jeito mais curto usa **можно**, que é "pode?" ou "posso?". O outro diz o que você quer, com **я хочу заказать** (eu quero pedir). Para pedir outra coisa, troque só a última palavra.
+
+Nas frases:
 
 - **Можно салат, пожалуйста?** Pode me dar uma salada, por favor?
-
-O outro diz o que você quer:
-
 - **Я хочу заказать салат.** Eu quero pedir uma salada.
 
-Para pedir outra coisa, troque só a última palavra.
+## 3. Por que "суп" e "салат" não mudam
 
-## Por que "суп" e "салат" não mudam?
-
-Em "Я хочу заказать салат", a salada é o que eu peço. Ela responde à pergunta "o quê?", e essa forma se chama **Acusativo**.
-
-Com algumas palavras, essa forma muda: livro é **книга**, mas "comprar um livro" é **купить книгу**.
-
-Com **суп** e **салат**, a palavra fica igual à do dicionário. São coisas (não são gente nem bicho) e são do grupo "ele".
+A comida que você pede responde à pergunta "o quê?", e essa forma se chama **Acusativo**. Com algumas palavras ela muda: livro é **книга**, mas "comprar um livro" é **купить книгу**. Com **суп** e **салат**, a palavra fica igual à do dicionário. São coisas (não são gente nem bicho) e são do grupo "ele".
 
 > ⚠️ A palavra parece que não mudou, mas o papel dela na frase é outro. Nos exercícios, **салат** depois de **заказать** é **Acusativo**. Não troque por **салата**, que é a forma de "não tem salada" (**Genitivo**).
 
-## Elogiar a comida
+## 4. Elogiar a comida
+
+Para elogiar há duas formas. Sozinho, use **вкусно**. Falando de um prato do grupo "ele", como **суп**, use **вкусный**.
+
+Nas frases:
 
 - **Вкусно!** Gostoso!
 - **Суп вкусный.** A sopa está gostosa.
-
-Sozinho, use **вкусно**. Falando de um prato do grupo "ele", como **суп**, use **вкусный**.
 
 ## Para lembrar
 

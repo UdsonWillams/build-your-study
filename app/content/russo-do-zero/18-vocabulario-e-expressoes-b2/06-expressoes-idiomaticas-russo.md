@@ -5,57 +5,47 @@ titulo: Expressões idiomáticas
 
 # Expressões idiomáticas
 
-Em português, "pagar o pato" não tem nada a ver com pato. Uma frase assim, em que o sentido não está nas palavras, é uma **expressão idiomática**.
+**Expressão idiomática** é uma frase em que o sentido não está nas palavras. Em português, "pagar o pato" não tem nada a ver com pato.
 
-Em russo também há muitas. A imagem ajuda a lembrar, mas aprenda o sentido.
+Em russo também há muitas. A imagem ajuda a lembrar, mas o que você usa é o sentido, e a frase só funciona inteira.
 
-## Cinco expressões
+Vamos em três partes: cinco expressões com o sentido de cada uma, o que muda ao usá-las e por que algumas palavras aparecem com outro final.
 
-**витать в облаках**
+## 1. Cinco expressões
 
-- Ao pé da letra: flutuar nas nuvens
-- Sentido: sonhar acordado
+Cada expressão tem uma imagem, que é a tradução ao pé da letra, e um sentido, que é o que ela quer dizer de verdade.
+
+| Expressão | Ao pé da letra | Sentido |
+|---|---|---|
+| **витать в облаках** | flutuar nas nuvens | sonhar acordado |
+| **бить баклуши** | rachar tocos de madeira | não fazer nada, vadiar |
+| **сломя голову** | quebrando a cabeça | a toda velocidade |
+| **зарубить на носу** | marcar no nariz | guardar bem na memória |
+| **медведь на ухо наступил** | o urso pisou na orelha | não ter ouvido musical |
+
+Nas frases:
+
 - Он **витает в облаках** на уроке. Ele está nas nuvens na aula.
 - Она **витает в облаках**. Ela está nas nuvens.
-
-**бить баклуши**
-
-- Ao pé da letra: rachar tocos de madeira
-- Sentido: não fazer nada, vadiar
 - **Не бей баклуши!** Não fique aí à toa!
 - **Хватит бить баклуши!** Chega de ficar à toa!
-
-**сломя голову**
-
-- Ao pé da letra: quebrando a cabeça
-- Sentido: a toda velocidade
 - Он бежит домой **сломя голову**. Ele corre para casa a toda velocidade.
-
-**зарубить на носу**
-
-- Ao pé da letra: marcar no nariz
-- Sentido: guardar bem na memória
-
-**медведь на ухо наступил**
-
-- Ao pé da letra: o urso pisou na orelha
-- Sentido: não ter ouvido musical
 
 > 🎯 A primeira é fácil: em português, também se diz "estar nas nuvens".
 
-## O que muda e o que não muda
+## 2. O que muda e o que não muda
 
-Só a palavra da ação muda, conforme quem faz: **витать** (no dicionário), он **витает** (ele). O resto fica sempre igual. **Сломя голову** não muda nunca.
+Em **витать в облаках** e **бить баклуши**, o que muda é a palavra da ação, conforme a frase: **витать** é a forma do dicionário, **витает** é a de "ele" ou "ela". O resto fica igual. **Сломя голову** não muda nunca.
 
-## Por que "в облаках"
+> ⚠️ Não troque os finais das outras palavras. A expressão só funciona inteira.
 
-"Nuvens" é **облака**. Para dizer **onde**, "nas nuvens", a palavra vira **облаках**. É a forma do **Preposicional**, e está no **plural**, porque são várias. Nos exercícios, a pergunta sobre o **número** do substantivo (a palavra que dá nome à coisa) é só isto: é uma ou são várias?
+## 3. Por que "в облаках"
+
+Algumas palavras aparecem diferentes por causa da forma que a expressão pede. "Nuvens" é **облака**. Para dizer **onde**, "nas nuvens", a palavra vira **облаках**. É a forma do **Preposicional**, e está no **plural**, porque são várias. Nos exercícios, a pergunta sobre o **número** do substantivo (a palavra que dá nome à coisa) é só isto: é uma ou são várias?
 
 **На носу** também é "onde": "nariz" é **нос**, e "no nariz" é **на носу**.
 
 Já em **на ухо наступил**, o urso põe a pata **sobre** a orelha. É um movimento, então a forma é a de "para onde" (**Acusativo**).
-
-> ⚠️ Não troque os finais. A expressão só funciona inteira.
 
 ## Para lembrar
 

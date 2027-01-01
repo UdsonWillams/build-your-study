@@ -5,50 +5,55 @@ titulo: Discurso indireto
 
 # Discurso indireto
 
-**Discurso indireto** é contar com as suas palavras o que outra pessoa disse:
+**Discurso indireto** é contar com as suas palavras o que outra pessoa disse. Em vez de repetir "Estou cansado", você conta: ele disse que estava cansado.
 
-- Он сказал: "Я устал". Ele disse: "Estou cansado".
-- Он сказал, **что** он устал. Ele disse que estava cansado.
+O português costuma mudar o tempo: "estou" vira "estava". O russo normalmente mantém o tempo da fala original. O que muda são palavras como "eu" e "ele" (**pronomes**), porque agora outra pessoa está contando.
 
-"Eu" virou "ele": palavrinhas como "eu" e "ele" (pronomes) mudam, porque agora outra pessoa está contando. Já **устал** ficou igual.
+Vamos em três partes: contar uma fala, contar uma pergunta e contar um pedido.
 
-## O tempo normalmente não muda
+## 1. Contar uma fala: что
 
-Em português, "estou" vira "estava". Em russo, normalmente fica o mesmo tempo da fala original:
+Para ligar "ele disse" ao resto, use **что** (que). A palavrinha "eu" da fala original vira "ele" ou "ela". O tempo normalmente fica igual: se a pessoa falou no futuro, no relato continua no futuro.
+
+| O que foi dito | Como se conta |
+|---|---|
+| Он сказал: "Я устал". Ele disse: "Estou cansado". | Он сказал, **что** он устал. Ele disse que estava cansado. |
+
+Na frase:
 
 - Она сказала, **что придёт** завтра. Ela disse que virá amanhã.
 
-Ela falou "**приду**" (virei), no futuro. No relato, continua no futuro: **придёт** (virá).
+Ela falou "**приду**" (virei). No relato, fica **придёт** (virá).
 
-## Pergunta com onde, quando, por quê
+## 2. Contar uma pergunta
 
-Repita a palavra da pergunta:
+Se a pergunta tem uma palavra como onde, quando ou por quê, repita essa palavra. Se a pergunta é de sim ou não, use **ли**, que faz o papel do nosso "se". Ela vem depois da ação.
 
-- Она спросила: "Где ты?" Ela perguntou: "Onde você está?"
-- Она спросила, **где** я. Ela perguntou onde eu estava.
+| Pergunta | Como se conta |
+|---|---|
+| Она спросила: "Где ты?" Ela perguntou: "Onde você está?" | Она спросила, **где** я. Ela perguntou onde eu estava. |
+| Он спросил: "Ты идёшь?" Ele perguntou: "Você vem?" | Он спросил, **иду ли** я. Ele perguntou se eu vinha. |
+
+Nas frases:
+
 - Он спросил, **где** находится вокзал. Ele perguntou onde fica a estação.
-
-## Pergunta de sim ou não
-
-Aqui entra **ли**, que faz o papel do nosso "se". Ela vem depois da ação:
-
-- Он спросил: "Ты идёшь?" Ele perguntou: "Você vem?"
-- Он спросил, **иду ли** я. Ele perguntou se eu vinha.
 - Он спросил, **приду ли** я. Ele perguntou se eu viria.
 
 > ⚠️ Se já existe **где** (onde) ou outra palavra de pergunta, não use **ли**.
 
-## Pedido ou ordem
+## 3. Contar um pedido ou uma ordem
 
-Use **чтобы**, que aqui é como "para" em "disse para eu ler":
+Use **чтобы**, que aqui é como o "para" de "disse para eu ler". Depois dele, a ação vem na forma do passado, mesmo sem falar do passado. Ela combina com quem vai fazer: homem **читал**, mulher **читала**.
 
-- Он сказал: "Читай книгу!" Ele disse: "Leia o livro!"
-- Он сказал, **чтобы я читал** книгу. Ele disse para eu ler o livro.
+| O que foi dito | Como se conta |
+|---|---|
+| Он сказал: "Читай книгу!" Ele disse: "Leia o livro!" | Он сказал, **чтобы я читал** книгу. Ele disse para eu ler o livro. |
+
+Na frase:
+
 - Она попросила, **чтобы я подождал**. Ela pediu que eu esperasse.
 
-> 💡 Depois de **чтобы**, a ação vem na forma do passado, mesmo sem falar do passado. Ela combina com quem vai fazer: homem **читал**, mulher **читала**.
-
-## Para consultar
+Para consultar as quatro ligações:
 
 | O que a pessoa fez | Palavra | Exemplo |
 |---|---|---|

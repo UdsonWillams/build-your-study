@@ -5,46 +5,53 @@ titulo: Literatura
 
 # Literatura
 
-Nos livros, você encontra frases que quase ninguém usa na conversa:
+Na **literatura**, os livros, você encontra formas que quase ninguém usa na conversa. São palavras que nascem de uma ação e encurtam a frase.
 
-- Он шёл по улице, **думая** о будущем. Ele andava pela rua, pensando no futuro.
-- **Прочитав** книгу, он заснул. Tendo lido o livro, ele adormeceu.
-- Человек, **читающий** эту книгу, — мой друг. O homem que está lendo este livro é meu amigo.
+O português tem parecidas: "pensando", "tendo lido", "que está lendo". Em russo, há o **gerúndio** (pensando, tendo lido) e o **particípio** (que está lendo), que descreve alguém.
 
-As três formas em destaque vêm de ações. Vamos ver uma de cada vez.
+Vamos em três partes: duas ações ao mesmo tempo, uma ação antes da outra e a palavra que descreve alguém.
 
-## Duas ações juntas: думая
+## 1. Duas ações juntas: думая
+
+A forma de "lendo", "pensando" (gerúndio) mostra uma ação que acontece ao mesmo tempo que a outra. Ela é feita com a palavra da ação em andamento (**imperfectivo**) e nunca muda.
+
+| Ação | Gerúndio |
+|---|---|
+| читать | читая (lendo) |
+| думать | думая (pensando) |
+
+Nas frases:
 
 - **Читая** письмо, она думала о нём. Lendo a carta, ela pensava nele.
+- Он шёл по улице, **думая** о будущем. Ele andava pela rua, pensando no futuro.
 
-Ler e pensar acontecem ao mesmo tempo. É a forma de "lendo", "pensando" (gerúndio), feita com a palavra da ação em andamento (imperfectivo).
+Nessa frase, **улица** (rua) vira **по улице** (pela rua), a forma do **Dativo**, que vem depois de **по**. E **будущее** (futuro) vira **о будущем** (sobre o futuro), a forma do **Preposicional**.
 
-## Uma ação antes da outra: прочитав
+## 2. Uma ação antes da outra: прочитав
 
-- **Написав** письмо, он пошёл домой. Tendo escrito a carta, ele foi para casa.
+Quando uma ação termina antes da outra começar, o gerúndio vem da palavra da ação completa (**perfectivo**). Ele quer dizer "tendo feito".
 
-Primeiro terminou a carta, depois foi. Aqui o gerúndio vem da palavra da ação completa (perfectivo).
-
-| Ao mesmo tempo | Antes |
+| Ação | Gerúndio |
 |---|---|
-| читать: читая (lendo) | прочитать: прочитав (tendo lido) |
-| думать: думая (pensando) | написать: написав (tendo escrito) |
+| прочитать | прочитав (tendo lido) |
+| написать | написав (tendo escrito) |
+
+Nas frases:
+
+- **Прочитав** книгу, он заснул. Tendo lido o livro, ele adormeceu.
+- **Написав** письмо, он пошёл домой. Tendo escrito a carta, ele foi para casa.
 
 > ⚠️ As duas ações têm de ser da mesma pessoa. "Читая книгу, начался дождь" está errado: a chuva não lê. Diga **Когда я читал книгу, начался дождь** (Quando eu lia o livro, começou a chover).
 
-## A palavra que descreve alguém: читающий
+## 3. A palavra que descreve alguém: читающий
 
-**Читающий** quer dizer "que está lendo". Mostra quem faz a ação e se chama **particípio ativo**. Na conversa, seria **который читает**.
+**Читающий** quer dizer "que está lendo". Mostra quem faz a ação e se chama **particípio ativo**. Na conversa, seria **который читает**. O gerúndio nunca muda, mas o particípio muda para combinar com a pessoa.
 
-O gerúndio nunca muda. O particípio muda para combinar com a pessoa:
+Nas frases:
 
+- Человек, **читающий** эту книгу, — мой друг. O homem que está lendo este livro é meu amigo.
 - **человек, читающий** книгу: o homem que está lendo um livro
 - Я знаю **поэта, читающего** свои стихи. Conheço o poeta que está lendo os seus versos.
-
-## Pela rua, no futuro
-
-- улица, rua: **по улице**, pela rua. É a forma do Dativo, que vem depois de **по**.
-- будущее, futuro: **о будущем**, sobre o futuro. É a forma do Preposicional.
 
 ## Para lembrar
 

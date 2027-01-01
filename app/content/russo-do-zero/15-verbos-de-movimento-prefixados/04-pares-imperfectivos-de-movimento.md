@@ -5,35 +5,30 @@ titulo: Pares imperfectivos dos prefixados
 
 # Pares imperfectivos dos prefixados
 
-Compare:
+**Prefixados** são as palavras com um pedacinho colado no começo, como o **при** de **прийти** (chegar a pé). **Imperfectivo** é a palavra usada para o que se repete. Um **par** são as duas palavras para a mesma ação.
 
-- Он **пришёл** в девять. Ele chegou às nove. (uma vez)
-- Он **приходит** в девять. Ele chega às nove. (sempre)
+Em português, "chegou" e "chega" são formas da mesma palavra. Em russo, há duas palavras: uma para o que aconteceu uma vez e outra para o costume.
 
-São duas palavras diferentes: **прийти** e **приходить**. As duas querem dizer "chegar a pé".
+Vamos em três partes: uma vez ou sempre, o que muda na palavra e as frases.
 
-> 💡 **Prefixados** são as palavras com um pedacinho colado no começo, como o **при** de **прийти**.
+## 1. Uma vez ou sempre
 
-## Uma vez ou sempre
+Se aconteceu e terminou, use a palavra **perfectiva**. Se se repete, se é costume, use a **imperfectiva**. Palavras como **часто** (com frequência) e **обычно** (normalmente) são boas pistas da segunda.
 
-- **Aconteceu e terminou** (perfectivo): Он **пришёл**. Ele chegou.
-- **Se repete, é costume** (imperfectivo): Он часто **приходит**. Ele vem com frequência.
+| Quando | Palavra | Frase |
+|---|---|---|
+| uma vez | **прийти** | Он **пришёл** в девять. Ele chegou às nove. |
+| sempre | **приходить** | Он **приходит** в девять. Ele chega às nove. |
 
-Palavras como **часто** (com frequência) e **обычно** (normalmente) são boas pistas da segunda:
+Nas frases:
 
+- Он часто **приходит**. Ele vem com frequência.
 - Она **часто приходит** в девять. Ela chega frequentemente às nove.
 - Он **обычно приезжает** рано. Ele normalmente chega cedo. (de veículo)
 
-## O que muda na palavra
+## 2. O que muda na palavra
 
-O começo fica. A parte da frente continua dizendo "chegar", "entrar" ou "sair". O que muda é o resto:
-
-- **a pé:** прийти, **приходить**. Você já conhece **ходить**, de quem vai sempre.
-- **de veículo:** приехать, **приезжать**.
-
-> ⚠️ Não tire o começo da palavra. Sem o **при**, ela deixa de ser "chegar".
-
-## Os pares
+O começo fica. O resto continua dizendo "chegar", "entrar" ou "sair", só que numa forma diferente. A pé, **прийти** vira **приходить**, e você já conhece **ходить**, de quem vai sempre. De veículo, **приехать** vira **приезжать**.
 
 | Uma vez | Sempre | Português |
 |---|---|---|
@@ -44,17 +39,18 @@ O começo fica. A parte da frente continua dizendo "chegar", "entrar" ou "sair".
 | перейти | переходить | atravessar |
 | приехать | приезжать | chegar (de veículo) |
 
-## Nas frases
+> ⚠️ Não tire o começo da palavra. Sem o **при**, ela deixa de ser "chegar".
+
+## 3. Nas frases, com lugar e hora
+
+Com a palavra de "sempre", o lugar continua com a mesma forma de antes: **в зал**, **из дома**, **эту улицу**. Para dizer a que horas, use **в** antes do número.
+
+Nas frases:
 
 - Она рано **уходит**. Ela vai embora cedo.
 - Люди **входят** в зал. As pessoas entram no salão.
 - Он **выходит** из дома. Ele sai de casa.
 - Мы часто **переходим** эту улицу. Atravessamos esta rua com frequência.
-
-O lugar continua com a mesma forma de antes: **в зал**, **из дома**, **эту улицу**.
-
-## A hora
-
 - Он приходит **в 9 часов**. Ele chega às 9 horas.
 - Он приходит **в девять**. Ele chega às nove.
 

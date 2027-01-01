@@ -5,30 +5,26 @@ titulo: Futuro: simples e composto
 
 # Futuro: simples e composto
 
-O russo tem dois jeitos de falar do futuro:
+O **futuro** é o jeito de dizer o que ainda vai acontecer. O russo tem dois: o **simples**, feito com uma palavra só, e o **composto**, feito com duas.
 
-- Я **прочитаю** статью вечером. Vou ler o artigo até o fim à noite.
-- Я **буду читать** статью вечером. Vou ficar lendo o artigo à noite.
+Em português, "vou ler" serve para tudo. Em russo, o simples serve quando o importante é terminar, e o composto quando o importante é a atividade.
 
-Na primeira, o importante é terminar. Na segunda, é a atividade.
+Vamos em três partes: o futuro simples, o futuro composto e o erro de misturar os dois.
 
-## Futuro simples: uma palavra só
+## 1. Futuro simples: uma palavra só
 
-Use com a palavra da ação pronta (**perfectivo**), como **прочитать**. Você muda o final conforme quem faz (**conjugar**), como no presente, e ela já fala do futuro:
+Use a palavra da ação pronta (**perfectivo**), como **прочитать** ou **закончить** (terminar). Você muda o final conforme quem faz (**conjugar**), como no presente, e ela já fala do futuro.
+
+Nas frases:
 
 - Я **прочитаю** книгу. Vou ler o livro até o fim.
+- Я **прочитаю** статью вечером. Vou ler o artigo até o fim à noite.
 - Они **прочитают** статью. Eles vão ler o artigo até o fim.
-- Я **закончу** работу. Vou terminar o trabalho. (de **закончить**, terminar)
+- Я **закончу** работу. Vou terminar o trabalho.
 
-## Futuro composto: буду e a ação
+## 2. Futuro composto: буду e a ação
 
-Use com a palavra da ação acontecendo (**imperfectivo**), como **читать**. O português faz parecido: "**vou** ler".
-
-- Я **буду читать** книгу. Eu vou ficar lendo o livro.
-- Вы **будете работать** завтра. Vocês vão trabalhar amanhã.
-- Мы **будем обсуждать** план. Nós vamos discutir o plano.
-
-Só a primeira palavra muda conforme quem faz. A segunda fica como no dicionário (**infinitivo**).
+Use **буду** junto com a palavra da ação acontecendo (**imperfectivo**), como **читать**. O português faz parecido: "**vou** ler". Só a primeira palavra muda conforme quem faz. A segunda fica como no dicionário (**infinitivo**). O "eu" (**я**) é a 1ª pessoa.
 
 | Quem | Vai | Exemplo com ler |
 |---|---|---|
@@ -39,9 +35,22 @@ Só a primeira palavra muda conforme quem faz. A segunda fica como no dicionári
 | вы | будете | вы будете читать |
 | они | будут | они будут читать |
 
-> 💡 **Буду** é o futuro de **быть** (ser, estar). Sozinho, quer dizer isso mesmo: Мы **будем** дома. Nós estaremos em casa. O "eu" (**я**) é a 1ª pessoa.
+Nas frases:
 
-> ⚠️ Não misture os dois. "Буду купить" não existe, porque **купить** é perfectivo. Diga **куплю**: vou comprar.
+- Я **буду читать** книгу. Eu vou ficar lendo o livro.
+- Я **буду читать** статью вечером. Vou ficar lendo o artigo à noite.
+- Вы **будете работать** завтра. Vocês vão trabalhar amanhã.
+- Мы **будем обсуждать** план. Nós vamos discutir o plano.
+
+> 💡 **Буду** é o futuro de **быть** (ser, estar). Sozinho, quer dizer isso mesmo: Мы **будем** дома. Nós estaremos em casa.
+
+## 3. Não misture os dois
+
+**Буду** nunca se junta com um perfectivo. Como **купить** (comprar) é perfectivo, o futuro dele é uma palavra só, **куплю**.
+
+| Errado | Certo |
+|---|---|
+| "Буду купить" | **куплю**: vou comprar |
 
 ## Para lembrar
 

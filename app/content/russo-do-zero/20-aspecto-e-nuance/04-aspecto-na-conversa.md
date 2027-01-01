@@ -5,44 +5,47 @@ titulo: Aspecto na conversa natural
 
 # Aspecto na conversa natural
 
-**Aspecto** é a escolha entre mostrar a ação pronta ou acontecendo. Veja numa conversa:
+**Aspecto** é a escolha entre mostrar a ação pronta (**perfectivo**) ou acontecendo (**imperfectivo**). Numa conversa, ela muda o que você está perguntando ou pedindo.
 
-- **Ты уже прочитал книгу?** Você já leu o livro?
+O português faz isso com palavrinhas, como em "já leu?" e "vá entrando". O russo faz isso trocando a forma da palavra da ação.
+
+Vamos em três partes: perguntar e responder, pedir e convidar, e pedir para não fazer.
+
+## 1. Perguntar: já terminou ou alguma vez fez?
+
+Quando a pergunta quer saber do resultado (terminou?), use **прочитал** (perfectivo). Quando a resposta mostra que você ainda está no meio, use **читаю** (imperfectivo). Para saber se a pessoa teve a experiência, sem importar se chegou ao fim, use **читал**, muitas vezes com **когда-нибудь** ("alguma vez").
+
+Nas frases:
+
+- **Ты уже прочитал книгу?** Você já leu o livro? (já terminou?)
 - **Нет, ещё читаю.** Não, ainda estou lendo.
-
-A pergunta quer saber do resultado: terminou? Por isso, **прочитал** (perfectivo). A resposta mostra o processo: ainda estou no meio. Por isso, **читаю** (imperfectivo).
-
-## Já fez ou alguma vez fez?
-
-- **Ты уже прочитал** книгу? Você já leu o livro? (já terminou?)
 - **Ты когда-нибудь читал** Толстого? Você alguma vez leu Tolstói?
 
-**Когда-нибудь** é "alguma vez". A pergunta é sobre a experiência, não sobre chegar ao fim. Por isso, **читал**. Para uma mulher: **Ты когда-нибудь читала Толстого?**
+Para uma mulher: **Ты когда-нибудь читала Толстого?**
 
-## Pedir uma coisa
+## 2. Pedir e convidar
 
-Para um pedido de uma vez, use a forma da ação completa (perfectivo):
+A forma que usamos para pedir ou mandar se chama **imperativo**. Para um pedido de uma vez, use a forma da ação completa (perfectivo). Para receber alguém com simpatia, use a outra forma (imperfectivo), como quem diz "vá entrando, fique à vontade".
+
+Nas frases:
 
 - **Позвони** мне позже! Me ligue mais tarde!
 - Хорошо, **позвоню**. Está bem, vou ligar.
 - **Расскажи**, что случилось! Conte o que aconteceu!
 - **Откройте** окно, пожалуйста. Abra a janela, por favor.
-
-A forma que usamos para pedir ou mandar se chama **imperativo**.
-
-## Convidar
-
-Para receber alguém com simpatia, use a outra forma (imperfectivo):
-
 - **Заходите, садитесь!** Entrem, sentem-se!
 
-É como dizer "vá entrando, fique à vontade".
+## 3. Pedir para não fazer
 
-## Pedir para não fazer
+Com **не**, o pedido normalmente troca para a forma imperfectiva.
+
+| Faça | Não faça |
+|---|---|
+| **позвони** (ligue) | **не звони** (não ligue) |
+
+Na frase:
 
 - **Не звони** мне так поздно. Não me ligue tão tarde.
-
-Compare: **позвони** (ligue), **не звони** (não ligue). Com **не**, o pedido normalmente troca para a forma imperfectiva.
 
 > ⚠️ Para proibir, não diga "Не позвони мне так поздно". Diga **Не звони мне так поздно**.
 

@@ -5,26 +5,27 @@ titulo: Orações relativas: который (quem/que)
 
 # Orações relativas: который (quem/que)
 
-Veja como o russo diz "que" nestas frases:
+**Oração relativa** é um pedaço de frase que explica de quem ou do que estamos falando. Em "o homem que lê é meu irmão", o pedaço "que lê" diz qual homem. Em russo, o "que" (ou "quem") desse pedaço é **который**.
 
-- Мужчина, **который** читает, — мой брат. O homem que lê é meu irmão.
-- Женщина, **которая** работает здесь, — врач. A mulher que trabalha aqui é médica.
+Em português, "que" é sempre igual. Em russo, ele muda conforme a palavra de que fala.
 
-Em português, "que" é sempre igual. Em russo, ele muda: **который** para o homem, **которая** para a mulher.
+Vamos em três partes: combinar com a palavra de antes, quando o "que" recebe a ação e as vírgulas.
 
-> 💡 "Que lê" é um pedaço de frase que explica de qual homem estamos falando. Esse pedaço se chama **oração relativa**.
+## 1. Combine com a palavra de antes
 
-## Combine com a palavra de antes
+A palavra que vem antes do "que" se chama **antecedente**, e é assim que os exercícios a chamam. O "que" combina com ela em dois pontos: o grupo (**gênero**) e se é uma ou mais de uma (**número**).
 
-Olhe a palavra que vem antes do "que". Nos exercícios, ela se chama **antecedente**. O "que" combina com ela em dois pontos: o grupo (**gênero**) e se é uma ou mais de uma (**número**).
-
-- homem, "ele": **мужчина, который**
-- mulher, "ela": **женщина, которая**
-- janela, neutro: **окно, которое**
-- pessoas, mais de um: **люди, которые**
+| Antecedente | "Que" |
+|---|---|
+| homem, "ele" | **мужчина, который** |
+| mulher, "ela" | **женщина, которая** |
+| janela, neutro | **окно, которое** |
+| pessoas, mais de um | **люди, которые** |
 
 Nas frases:
 
+- Мужчина, **который** читает, — мой брат. O homem que lê é meu irmão.
+- Женщина, **которая** работает здесь, — врач. A mulher que trabalha aqui é médica.
 - Книга, **которая** на столе, — новая. O livro que está na mesa é novo.
 - Женщина, **которая** живёт рядом, — моя сестра. A mulher que mora perto é minha irmã.
 - Люди, **которые** живут здесь, добрые. As pessoas que moram aqui são gentis.
@@ -33,20 +34,22 @@ Nas frases:
 
 > ⚠️ **Мужчина** termina em **а**, mas é "ele". Por isso, **который**.
 
-## Quando o "que" recebe a ação
+## 2. Quando o "que" recebe a ação
 
-Compare:
+Às vezes o "que" não é quem faz, e sim quem recebe a ação. Em "o livro que você lê", quem lê é você, e o livro é **o que** você lê. O "que" muda como **книга** muda para **книгу**, na forma do **Acusativo**. Com homem, fica **мужчина, которого я знаю**: o homem que eu conheço. A próxima lição é só sobre isso. Por enquanto, guarde a frase do livro.
 
-- Книга, **которая** на столе, — новая. O livro que está na mesa é novo.
-- Книга, **которую** ты читаешь, интересная. O livro que você lê é interessante.
+| Papel do "que" | Frase |
+|---|---|
+| ele faz ou é | Книга, **которая** на столе, — новая. O livro que está na mesa é novo. |
+| ele recebe a ação | Книга, **которую** ты читаешь, интересная. O livro que você lê é interessante. |
 
-Na segunda, quem lê é você. O livro é **o que** você lê. É a mesma mudança de **книга** para **книгу**, na forma do Acusativo. Com homem, fica **мужчина, которого я знаю**: o homem que eu conheço.
+## 3. Vírgulas
 
-A próxima lição é só sobre isso. Por enquanto, guarde a frase do livro.
+Em russo, o pedaço com **который** fica sempre entre vírgulas. O travessão que aparece depois dele em algumas frases faz o papel de "é".
 
-## Vírgulas
+Na frase:
 
-Em russo, o pedaço com **который** fica sempre entre vírgulas. O travessão que aparece depois faz o papel de "é".
+- Мужчина, **который** читает, — мой брат. O homem que lê é meu irmão.
 
 ## Para lembrar
 

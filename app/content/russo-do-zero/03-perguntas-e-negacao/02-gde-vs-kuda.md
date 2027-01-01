@@ -5,41 +5,49 @@ titulo: где vs куда (onde vs para onde)
 
 # где vs куда (onde vs para onde)
 
-Compare estas duas perguntas:
+**Где** e **куда** são as duas palavras russas para perguntar por um lugar. **Где** pergunta onde alguém está, parado. **Куда** pergunta para onde alguém vai.
+
+Em português, muita gente diz "onde você vai?", e todo mundo entende. Em russo, essa troca não funciona: se a pessoa está indo, use **куда**.
+
+Vamos em três partes: parado ou indo, como escolher e como isso aparece na resposta.
+
+## 1. Parado ou indo
+
+A diferença está no movimento. Cada palavra cobre uma das duas situações, e nos exercícios elas têm um nome.
+
+| Palavra | O que pergunta | Nome nos exercícios |
+|---|---|---|
+| **где** | o lugar onde alguém ou alguma coisa está | **localização** |
+| **куда** | o lugar para onde alguém vai | **destino** |
+
+Nas frases:
 
 - **Где ты?** Onde você está?
 - **Куда ты идёшь?** Para onde você vai?
 
-Na primeira, a pessoa está parada em um lugar. Na segunda, ela está indo para outro. O russo usa uma palavra diferente para cada situação.
+> 💡 **Идёшь** é "você vai", no sentido de ir a pé. Sempre fala de movimento, nunca de estar parado.
 
-## Parado ou indo
+## 2. Como escolher
 
-- **где**: o lugar onde alguém ou alguma coisa está. Nos exercícios, isso se chama **localização**.
-- **куда**: o lugar para onde alguém vai. É o **destino**.
+Antes de perguntar, decida uma coisa: **alguém está indo para algum lugar?** Se sim, use **куда**. Se não, use **где**. Morar não é ir a lugar nenhum, então "onde você mora?" pede **где**.
 
-Em português, muita gente diz "onde você vai?", e todo mundo entende. Em russo, essa troca não funciona. Se a pessoa está indo, use **куда**.
+| Indo? | Pergunta |
+|---|---|
+| sim | **Куда ты идёшь?** Para onde você vai? |
+| não | **Где ты живёшь?** Onde você mora? |
 
-## Como escolher
-
-Faça uma pergunta: **alguém está indo para algum lugar?**
-
-- **Sim:** use **куда**. **Куда ты идёшь?** Para onde você vai?
-- **Não:** use **где**. **Где ты живёшь?** Onde você mora?
-
-Morar não é ir a lugar nenhum. Por isso, "onde você mora?" pede **где**. A resposta pode ser:
+A resposta de onde se mora pode ser:
 
 - **Я живу в Москве.** Eu moro em Moscou.
 
-> 💡 **Идёшь** é "você vai", no sentido de ir a pé. Sempre fala de movimento, nunca de estar parado.
+## 3. A resposta também muda
 
-## Isso vai voltar
+A diferença entre estar e ir aparece de novo na resposta, no final da palavra que diz o lugar. O lugar pode ser o mesmo, mas quem está lá usa um final e quem vai para lá usa outro. Cada forma tem um nome: **Preposicional** (onde está) e **Acusativo** (para onde vai). Você vai ver isso nos Módulos 4 e 8.
 
-A diferença entre estar e ir também aparece na resposta, no final da palavra:
+Nas frases:
 
 - **Я в школе.** Eu estou na escola.
 - **Я иду в школу.** Eu vou para a escola.
-
-O lugar é o mesmo, mas o final mudou: **школе, школу**. Cada uma dessas formas tem um nome: **Preposicional** (onde está) e **Acusativo** (para onde vai). Você vai ver isso nos Módulos 4 e 8.
 
 > 🎯 Por agora, só a pergunta importa: parado é **где**, indo é **куда**.
 

@@ -5,11 +5,15 @@ titulo: Como este curso funciona: CEFR e currículo em espiral
 
 # Como este curso funciona: CEFR e currículo em espiral
 
+Esta lição explica como o curso é organizado. **CEFR** é a escala que mede o seu nível numa língua, do iniciante ao avançado. **Currículo em espiral** quer dizer que os temas difíceis voltam várias vezes, cada vez com um pouco mais.
+
 Aqui não há nada para decorar. É só para você saber o que esperar.
 
-## Os níveis
+Vamos em quatro partes: os níveis, o que o russo tem de diferente, o caminho do curso e como estudar.
 
-O curso usa o **CEFR**, a mesma escala de níveis do curso de inglês:
+## 1. Os níveis
+
+O CEFR é a mesma escala de níveis do curso de inglês. Cada nível tem uma letra e um número, e diz o que você já consegue fazer.
 
 | Nível | Nome | Você já consegue... |
 |---|---|---|
@@ -21,30 +25,30 @@ O curso usa o **CEFR**, a mesma escala de níveis do curso de inglês:
 
 A1 não é dominar a gramática. É se virar com mensagens simples.
 
-## O que o russo tem de diferente
+## 2. O que o russo tem de diferente
 
-O russo é mais distante do português do que o inglês:
+O russo é mais distante do português do que o inglês. São quatro novidades principais, e você não precisa entender todas agora.
 
 - **Alfabeto novo**, chamado cirílico. São só 33 letras.
 - **6 casos**: o final da palavra muda conforme o papel dela na frase. Pense em "eu" e "me": a mesma pessoa, em dois papéis.
 - **Gênero**: cada coisa é "ele", "ela" ou de um terceiro grupo, o neutro.
 - **Aspecto verbal**: quase toda ação tem duas palavras, uma para "estava fazendo" ou "faz sempre" e outra para "terminou".
 
-## O currículo em espiral
+## 3. O caminho do curso
 
-Os casos, o aspecto e os verbos de movimento (como "ir" e "vir") são os temas mais difíceis. Por isso, voltam em vários níveis, cada vez com um pouco mais. Isso é o **currículo em espiral**.
+Os casos, o aspecto e os verbos de movimento (como "ir" e "vir") são os temas mais difíceis. Por isso, voltam em vários níveis, cada vez com um pouco mais. Isso é o **currículo em espiral**. Os casos, por exemplo, aparecem no Módulo 4, só para reconhecer. Os finais das palavras vêm no Módulo 8.
 
-Os casos, por exemplo, aparecem no Módulo 4, só para reconhecer. Os finais das palavras vêm no Módulo 8.
+No B1 ou B2, a ideia é você falar sem travar uma frase comprida, com casos dentro dela. A palavra para "com você" responde a "com quem?", e esse caso se chama **Instrumental**. A palavra para "sobre o quê" usa outro caso, o **Preposicional**.
 
-## Aonde você quer chegar
-
-No B1 ou B2, a ideia é você falar esta frase sem travar:
+Na frase:
 
 - **Я хотел бы поговорить с тобой о том, что произошло вчера.** (Ya khotel by pogovorit' s toboy o tom, chto proizoshlo vchera.) Eu gostaria de conversar com você sobre o que aconteceu ontem.
 
-Nela, **с тобой** (s toboy) é "com você". Responde a "com quem?", e esse caso se chama **Instrumental**. Já **о том** (o tom) responde a "sobre o quê?", e o caso se chama **Preposicional**.
+Nela, **с тобой** (s toboy) é "com você", e **о том** (o tom) começa a parte do "sobre o quê".
 
-## Como estudar
+## 4. Como estudar
+
+O estudo aqui é ouvir e praticar. Faça assim em cada lição:
 
 - Clique nas palavras em russo. Primeiro ouça, depois escreva ou fale.
 - Use o teclado cirílico da tela nos exercícios de digitação.

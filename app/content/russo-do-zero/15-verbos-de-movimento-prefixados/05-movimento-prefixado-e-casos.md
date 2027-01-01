@@ -5,46 +5,53 @@ titulo: Movimento prefixado e os casos
 
 # Movimento prefixado e os casos
 
-Veja a palavra "Moscou" em duas viagens:
+**Movimento prefixado** são as palavras de ir com um pedacinho no começo, como "chegar" e "sair". **Caso** é a forma que uma palavra ganha conforme o papel dela na frase, por exemplo destino ou lugar de saída.
 
-- Он приехал **в Москву**. Ele chegou a Moscou.
-- Она уехала **из Москвы**. Ela saiu de Moscou.
+Em português, "Moscou" fica sempre igual. Em russo, o final muda quando ela é o destino e muda de outro jeito quando é o lugar de onde se sai.
 
-O final mudou porque o papel dela mudou: primeiro é o destino, depois é o lugar de saída. Cada um desses papéis se chama **caso**.
-
-Você já viu essas frases. Aqui elas ficam juntas, em quatro situações.
+Vamos em quatro situações: para onde, de onde, até perto de e atravessar.
 
 ## 1. Para onde: Acusativo
+
+Quando a palavra é o destino, ela fica no **Acusativo**. A palavrinha é **в** ou **на**.
+
+Nas frases:
 
 - Он приехал **в Москву**. Ele chegou a Moscou.
 - Он вошёл **в комнату**. Ele entrou na sala. (sala é **комната**)
 
-A palavrinha é **в** ou **на**.
-
 ## 2. De onde: Genitivo
+
+Quando a palavra é a origem, o lugar de saída, ela fica no **Genitivo**. A palavrinha é **из**, **с** ou **от**. Com pessoas, é **от**.
+
+Nas frases:
 
 - Она уехала **из Москвы**. Ela saiu de Moscou.
 - Мы выехали **из города**. Saímos da cidade de veículo.
 - Она отошла **от друга**. Ela se afastou do amigo.
 
-A palavrinha é **из**, **с** ou **от**. Com pessoas, é **от**.
-
 ## 3. Até perto de: Dativo
+
+Para chegar perto, a palavrinha é **к** e a forma é o **Dativo**. Ela também serve para ir à casa de alguém: **прийти к другу**.
+
+Nas frases:
 
 - Она подошла **к окну**. Ela se aproximou da janela.
 - Я подошёл **к другу**. Eu me aproximei do amigo.
-
-A palavrinha é **к**. Ela também serve para ir à casa de alguém: **прийти к другу**.
 
 > 💡 Compare: **к другу** é na direção do amigo. **От друга** é para longe dele.
 
 ## 4. Atravessar: Acusativo, sem palavrinha
 
+O que é atravessado fica no **Acusativo** e não leva palavrinha de ligação. O nome dessas palavrinhas de ligação é **preposição**.
+
+Na frase:
+
 - Мы перешли **улицу**. Atravessamos a rua.
 
-> ⚠️ Quem decide a forma é a palavrinha (**в, из, к, от**), não só o começo da palavra. O nome dessas palavrinhas de ligação é **preposição**. Por exemplo, **прийти** pode levar **в** com um lugar ou **к** com uma pessoa.
+> ⚠️ Quem decide a forma é a palavrinha (**в, из, к, от**), não só o começo da palavra. Por exemplo, **прийти** pode levar **в** com um lugar ou **к** com uma pessoa.
 
-## Para consultar
+Para consultar as quatro situações:
 
 | Situação | Começo da palavra | Palavrinha | Exemplo |
 |---|---|---|---|

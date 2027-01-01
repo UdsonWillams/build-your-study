@@ -5,14 +5,22 @@ titulo: Registros diferentes
 
 # Registros diferentes
 
-Com um amigo você diz "valeu!". Com um cliente, "agradeço ao senhor". Em russo também:
+**Registro** é o jeito de falar, mais solto ou mais cuidadoso, conforme a pessoa e a situação. Com um amigo você diz "valeu!"; com um cliente, "agradeço ao senhor".
 
-- **Спасибо!** Obrigado! (informal)
-- **Благодарю вас.** Agradeço ao senhor. (formal)
+Falar bem é saber trocar. Em russo, a troca mexe no "você", que pode ser **ты** (amigo) ou **вы** (respeito), na palavra da ação e na saudação.
 
-Esse jeito de falar, mais solto ou mais cuidadoso, se chama **registro**. Falar bem é trocar de registro conforme a pessoa e a situação.
+Vamos em quatro partes: os três registros, pedir com educação, a mesma mensagem para o amigo e para o cliente e passar para o "ты".
 
-## O mesmo pedido em três registros
+## 1. Os três registros
+
+Há o **formal**, para quem pede distância e respeito, o **informal**, para amigos, e um do meio, o **semiformal**. O agradecimento e o pedido mudam em cada um.
+
+| Em russo | Em português |
+|---|---|
+| **Спасибо!** | Obrigado! (informal) |
+| **Благодарю вас.** | Agradeço ao senhor. (formal) |
+
+O mesmo pedido em três registros:
 
 | Registro | Em russo | Em português |
 |---|---|---|
@@ -22,22 +30,23 @@ Esse jeito de falar, mais solto ou mais cuidadoso, se chama **registro**. Falar 
 
 Mulher diz **я хотела бы**. Um exemplo completo: **Можно тебя попросить об одной вещи?** Posso te pedir uma coisa?
 
-## Pedir com educação
+## 2. Pedir com educação
+
+**Не могли бы вы** é "o senhor poderia". Depois desse bloco, a ação vem como no dicionário (**infinitivo**), como **подождать** (esperar) e **отправить** (enviar uma vez). Com amigos, o pedido usa **ты** e fica mais curto.
+
+Nas frases:
 
 - **Не могли бы вы** подождать? O senhor poderia esperar?
 - **Не могли бы вы** отправить мне этот документ? A senhora poderia me enviar este documento?
 - **Будьте добры**, повторите ваш вопрос. Por gentileza, repita sua pergunta.
-
-Depois de **не могли бы вы**, a ação vem como no dicionário (infinitivo): **подождать** (esperar), **отправить** (enviar uma vez).
-
-Com amigos:
-
 - **Ты не мог бы** открыть окно? Você podia abrir a janela?
 - **Подожди** минутку, пожалуйста. Espera um minutinho, por favor.
 
 > ⚠️ "Не мог бы вы" está errado. Com **вы** é sempre **могли**, mesmo falando com uma pessoa só: **Не могли бы вы помочь?**
 
-## A mesma mensagem para o amigo e para o cliente
+## 3. A mesma mensagem para o amigo e para o cliente
+
+Três coisas mudam juntas: o "você" (**ты** ou **вы**, que é o **pronome**), a palavra da ação (**скинь** ou **пришлите**) e a saudação.
 
 | Para o amigo | Para o cliente |
 |---|---|
@@ -46,19 +55,17 @@ Com amigos:
 | Давай завтра созвонимся. (Vamos nos falar amanhã por telefone.) | Предлагаю созвониться завтра. (Proponho nos falarmos amanhã por telefone.) |
 | Ну всё, пока! (Bom, é isso, tchau!) | Всего доброго, до свидания! (Tudo de bom, até logo!) |
 
-Três coisas mudam juntas: o "você" (**ты** ou **вы**, que é o pronome), a palavra da ação (**скинь** ou **пришлите**) e a saudação.
+## 4. Passar para o "ты"
 
-## Passar para o "ты"
+Quando a relação fica próxima, os russos costumam combinar abertamente a mudança de **вы** para **ты**.
 
-Os russos costumam combinar isso abertamente:
+Nas frases:
 
 - **Давайте перейдём на «ты».** Vamos nos tratar por "ты".
 - **Можно на «ты»?** Posso te chamar de "ты"?
 - **Конечно, давай!** Claro, vamos!
 
-## Treine agora
-
-Escreva um pedido de ajuda para um colega próximo e outro para um professor. Confira se o "você", a palavra da ação e a saudação combinam entre si.
+Para treinar, escreva um pedido de ajuda para um colega próximo e outro para um professor. Confira se o "você", a palavra da ação e a saudação combinam entre si.
 
 ## Para lembrar
 

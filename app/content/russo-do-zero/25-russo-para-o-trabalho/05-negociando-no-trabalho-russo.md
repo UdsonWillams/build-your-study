@@ -5,51 +5,58 @@ titulo: Negociando no trabalho
 
 # Negociando no trabalho
 
-Frases para chegar a um acordo:
+**Negociar** é conversar até chegar a um acordo que sirva para os dois lados: sobre salário, prazo, preço ou condições.
+
+Em português, você diz "negociar o prazo" e "aceitar o preço". Em russo, cada uma dessas ideias vem com uma palavrinha própria, e o final da palavra seguinte muda.
+
+Vamos em quatro partes: as frases para chegar a um acordo, o que se negocia, as condições e como ceder.
+
+## 1. Frases para chegar a um acordo
+
+Estas são as frases que abrem e conduzem a negociação. Em **для нас** (para nós), depois de **для** (para) a pessoa vai para a forma chamada **Genitivo**: **мы** (nós) vira **нас**.
+
+Nas frases:
 
 - **Давайте найдём компромисс.** Vamos encontrar um meio-termo.
 - **Я хотел бы обсудить зарплату.** Gostaria de discutir o salário. Mulher diz **хотела бы**.
 - **На каких условиях?** Em que condições?
 - **Это для нас важно.** Isso é importante para nós.
+- **Для нас** особенно важны сроки. Para nós, os prazos são especialmente importantes.
 - **Можно договориться о сроках.** Dá para negociar os prazos.
 - **Я могу пойти навстречу.** Posso ceder.
 
-## Negociar o quê
+## 2. Negociar o quê
 
-**Договориться о** é "chegar a um acordo sobre":
+**Договориться о** é "chegar a um acordo sobre". Depois desse **о**, a palavra vai para a forma de "sobre o quê", o **Preposicional**.
 
-- сроки, prazos: договориться **о сроках**
-- цена, preço: договориться **о цене**
+| Palavra | Na frase | Português |
+|---|---|---|
+| сроки, prazos | договориться **о сроках** | combinar os prazos |
+| цена, preço | договориться **о цене** | combinar o preço |
 
-É a forma de "sobre o quê" (Preposicional).
+## 3. Nestas condições, com estas condições
 
-## Para nós
+A palavrinha **на** serve para as duas ideias, mas o sentido muda. Para dizer em que condições algo acontece, a forma é a mesma de **о сроках**. Para dizer o que você aceita, é a forma do "o quê" (**Acusativo**).
 
-Depois de **для** (para), a pessoa vai para o Genitivo: **мы** (nós) vira **для нас**.
+| Frase | Português |
+|---|---|
+| Мы работаем **на этих условиях**. | Trabalhamos nestas condições. |
+| Мы согласны **на эти условия**. | Concordamos com estas condições. |
 
-- **Для нас** особенно важны сроки. Para nós, os prazos são especialmente importantes.
+Outros exemplos de aceitar (mulher diz **согласна**):
 
-## Nestas condições, com estas condições
+| Palavra | Na frase | Português |
+|---|---|---|
+| ваши условия | Я согласен **на ваши условия**. | Aceito as suas condições. |
+| ваша цена | Я согласен **на вашу цену**. | Aceito o seu preço. |
 
-Compare:
+> ⚠️ Para aceitar uma proposta ou um preço, use **на**: **согласен на вашу цену**. Para concordar com uma pessoa, use **с**: **согласен с вами**, concordo com o senhor (**Instrumental**).
 
-- Мы работаем **на этих условиях**. Trabalhamos nestas condições.
-- Мы согласны **на эти условия**. Concordamos com estas condições.
+## 4. Ceder para alguém
 
-As duas usam **на**, mas o sentido muda. A primeira diz em que condições algo acontece, na mesma forma de **о сроках**. A segunda diz o que você aceita, na forma do "o quê" (Acusativo).
+**Пойти навстречу** é "ir ao encontro" do que o outro quer, ou seja, ceder. **Навстречу** quer dizer "ao encontro" e nunca muda. Quem sai ganhando fica na forma de "para quem", o **Dativo**.
 
-Outros exemplos de aceitar:
-
-- ваши условия: Я согласен **на ваши условия**. Aceito as suas condições.
-- ваша цена: Я согласен **на вашу цену**. Aceito o seu preço.
-
-Mulher diz **согласна**.
-
-> ⚠️ Para aceitar uma proposta ou um preço, use **на**: **согласен на вашу цену**. Para concordar com uma pessoa, use **с**: **согласен с вами**, concordo com o senhor (Instrumental).
-
-## Ceder para alguém
-
-**Навстречу** quer dizer "ao encontro" e nunca muda. **Пойти навстречу** é "ir ao encontro" do que o outro quer, ou seja, ceder. A pessoa beneficiada fica na forma de "para quem" (Dativo):
+Nas frases:
 
 - Банк пошёл **клиенту** навстречу. O banco fez uma concessão ao cliente.
 - Я могу пойти **вам** навстречу. Posso fazer uma concessão a vocês.

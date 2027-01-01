@@ -5,43 +5,43 @@ titulo: Verbos de movimento: лететь vs летать
 
 # Verbos de movimento: лететь vs летать
 
-Agora, voando:
+Esta lição é sobre as duas palavras russas para "voar". **Verbos de movimento** são as palavras que dizem como alguém vai de um lugar a outro, como andar, voar ou nadar.
 
-- Самолёт **летит** в Москву. O avião está voando para Moscou. (agora)
-- Я часто **летаю** в Россию. Eu voo frequentemente para a Rússia. (se repete)
+O português usa "voar" para tudo. O russo escolhe: uma palavra para o voo que acontece agora e outra para o voo que se repete. A ideia é a mesma de **идти** e **ходить**.
 
-A ideia é a mesma de **идти** e **ходить**. As palavras do dicionário são **лететь** e **летать**.
+Vamos em três partes: o voo de agora, o voo de sempre e as formas que acompanham a frase.
 
-## лететь: está no ar agora, em uma rota
+## 1. Voando agora: лететь
+
+A palavra do dicionário é **лететь**. Use quando alguém ou alguma coisa está no ar neste momento, em uma rota. É um voo só, para um lado só (**unidirecional**).
+
+Nas frases:
 
 - Мы **летим** в Москву сейчас. Estamos voando para Moscou agora.
 - Самолёт **летит** над городом. O avião está voando sobre a cidade.
+- Самолёт **летит** в Москву. O avião está voando para Moscou. (agora)
 
-É um voo só, para um lado só (**unidirecional**).
+## 2. Voa sempre, ou sabe voar: летать
 
-## летать: voa sempre, ou sabe voar
+A outra palavra é **летать**. Ela serve para o que se repete, para ida e volta e para quem sabe voar (**multidirecional**).
 
+Nas frases:
+
+- Я часто **летаю** в Россию. Eu voo frequentemente para a Rússia. (se repete)
 - Она часто **летает** в Турцию. Ela voa frequentemente para a Turquia.
-
-Serve para o que se repete, para ida e volta e para quem sabe voar (**multidirecional**).
 
 > 💡 A palavra **часто** (frequentemente) é uma boa pista: com ela, use **летать**.
 
-## Para onde e sobre o quê
+## 3. As formas que mudam na frase
 
-- **Para onde?** Use **в**: **в Москву**, **в Россию**, **в Турцию**. O final muda porque é o destino (Acusativo): **Москва** vira **Москву**.
-- **Por cima de quê?** Use **над**: **над городом** (sobre a cidade). A cidade é **город**, e depois de **над** vira **городом** (Instrumental).
+Para dizer para onde vai o voo, use **в**. O final do lugar muda porque ele é o destino (Acusativo): **Москва** vira **Москву**. Para dizer por cima de que lugar, use **над**. A cidade é **город**, e depois de **над** vira **городом** (Instrumental).
 
-## Eu voo: cuidado com esta forma
+| Pergunta | Exemplo |
+|---|---|
+| para onde? | **в Москву**, **в Россию**, **в Турцию** |
+| por cima de quê? | **над городом** (sobre a cidade) |
 
-A forma do "eu" muda mais do que parece:
-
-- Я **лечу** в Москву. Estou voando para Moscou.
-- Я часто **летаю** в Москву. Voo muito para Moscou.
-
-> ⚠️ Não escolha pela última parte da palavra do dicionário. Olhe a situação: é um voo agora ou é costume?
-
-## Para consultar
+A própria palavra de voar também muda conforme quem voa. A forma do "eu" muda mais do que parece.
 
 | Quem | Voando agora | Voa sempre |
 |---|---|---|
@@ -53,6 +53,13 @@ A forma do "eu" muda mais do que parece:
 | они | летят | летают |
 
 Nos exercícios, **3ª pessoa singular** é a linha de "ele, ela": um só, de quem se fala.
+
+Nas frases:
+
+- Я **лечу** в Москву. Estou voando para Moscou.
+- Я часто **летаю** в Москву. Voo muito para Moscou.
+
+> ⚠️ Não escolha pela última parte da palavra do dicionário. Olhe a situação: é um voo agora ou é costume?
 
 ## Para lembrar
 

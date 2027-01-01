@@ -5,12 +5,15 @@ titulo: Escrita vs fala
 
 # Escrita vs fala
 
-Em português, a gente fala "cê tá" e escreve "você está". Em russo também é assim:
+**Fala** é o jeito solto de conversar. **Escrita** é o jeito cuidado de pôr no papel. O jeito da fala também é chamado de **coloquial**.
 
-- Na fala: **Щас приду!** Já chego!
-- Na escrita: **Сейчас приду.** Já chego.
+Em português, a gente fala "cê tá" e escreve "você está". Em russo também há palavras que encurtam ou trocam na conversa.
 
-## Os atalhos mais comuns
+Vamos em três partes: os atalhos mais comuns, como dizer que alguém "parece inteligente" e o "parece que" da conversa.
+
+## 1. Os atalhos mais comuns
+
+Na fala, algumas palavras encurtam, e outras são trocadas por um jeito mais solto. Os atalhos não dispensam as regras: as palavras continuam mudando conforme o papel na frase. **Очень много** (muitos) serve na fala e na escrita. Num texto formal, **множество** soa mais elegante.
 
 | Na fala | Na escrita | Português |
 |---|---|---|
@@ -19,37 +22,34 @@ Em português, a gente fala "cê tá" e escreve "você está". Em russo também 
 | типа | как будто | tipo, como se |
 | куча | множество | um monte de, uma grande quantidade de |
 
-**Очень много** (muitos) serve nos dois. Num texto formal, **множество** soa mais elegante:
+Nas frases:
 
+- Na fala: **Щас приду!** Já chego!
+- Na escrita: **Сейчас приду.** Já chego.
 - У нас есть **множество** вопросов. Temos uma grande quantidade de perguntas.
 
-O jeito da fala é chamado de **coloquial**. Os atalhos não dispensam as regras: as palavras continuam mudando conforme o papel na frase.
+## 2. "Ele parece inteligente"
 
-## "Ele parece inteligente"
+A fala usa **типа** (tipo). A escrita usa **кажется** (parece), e depois dele a qualidade muda de forma: **умный** vira **умным**. É a forma que as aulas chamam de **Instrumental**. Ela combina com a pessoa. Para dizer a quem parece, use a forma de "para quem" (**Dativo**).
+
+Nas frases:
 
 - Na fala: Он **типа умный**. Ele é, tipo, inteligente.
 - Na escrita: Он **кажется умным**. Ele parece inteligente.
-
-Depois de **кажется** (parece), **умный** vira **умным**. É a forma que as aulas chamam de Instrumental. Ela combina com a pessoa:
-
-- Он кажется **умным**. Ele parece inteligente.
 - Она кажется **умной**. Ela parece inteligente.
 - Они кажутся **умными**. Eles parecem inteligentes.
 - Они кажутся **усталыми**. Eles parecem cansados.
-
-Para dizer a quem parece, use a forma de "para quem" (Dativo):
-
 - Она кажется **мне** умной. Ela me parece inteligente.
 
 > ⚠️ Numa redação, não escreva "Она кажется умная". O certo é **Она кажется умной**.
 
-## "Parece que..."
+## 3. "Parece que..."
 
-Na conversa, é mais comum começar com **кажется**:
+Na conversa, é mais comum começar com **кажется**. Aí ele vai solto, com vírgula, e não muda nada no resto da frase. Também se ouve **кажется, что**.
+
+Na frase:
 
 - **Кажется**, он уже ушёл. Parece que ele já foi embora.
-
-Aqui **кажется** vai solto, com vírgula, e não muda nada no resto da frase. Também se ouve **кажется, что**.
 
 ## Para lembrar
 

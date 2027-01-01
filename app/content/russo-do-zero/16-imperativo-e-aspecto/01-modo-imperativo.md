@@ -5,52 +5,55 @@ titulo: Modo imperativo
 
 # Modo imperativo
 
-Veja como pedir a mesma coisa de dois jeitos:
+**Imperativo** é a forma de pedir ou dar uma ordem, como "leia!" ou "abra!". A palavra da ação muda para virar um pedido.
+
+O português também muda: "lê" para um amigo, "leia" para um senhor. O russo tem uma forma para quem você trata por **ты** (amigo ou criança) e outra para **вы** (desconhecido, chefe ou várias pessoas).
+
+Vamos em quatro partes: as duas formas, de onde elas vêm, frases do dia a dia e uma tabela de consulta.
+
+## 1. Para um amigo e para "vocês" ou "senhor"
+
+A forma de **ты** é a informal. Para fazer a de **вы**, formal ou plural, acrescente **те**. Por isso ela é fácil de reconhecer. Nos verbos que terminam em **ся**, o final fica **-тесь**, como em **садитесь!** (sente-se!).
+
+| Para ты | Para вы |
+|---|---|
+| **читай!** Leia! | **читайте!** Leia! ou Leiam! |
+| **говори!** Fale! | **говорите!** Fale! ou Falem! |
+| **иди!** Vá! | **идите!** Vá! ou Vão! |
+| **пиши!** Escreva! | **пишите!** Escreva! ou Escrevam! |
+| **открой!** Abra! | **откройте!** Abra! ou Abram! |
+
+Nas frases:
 
 - **Читай** книгу! Leia o livro! (para um amigo)
-- **Читайте** книгу! Leia o livro! (para alguém que você trata por "senhor", ou para várias pessoas)
+- **Читайте** книгу! Leia o livro! (formal ou para várias pessoas)
 
-A palavra da ação mudou para virar um pedido ou uma ordem. Essa forma se chama **imperativo**.
+## 2. De onde vem essa forma
 
-> 💡 Com amigo ou criança, você usa a forma de **ты** (informal). Com desconhecido, chefe ou mais de uma pessoa, usa a forma de **вы** (formal ou plural).
+Em geral, a forma de pedir sai do presente, e não da forma do dicionário. Outras muito usadas fogem da regra e você aprende prontas: **ешь!** (coma!) e **дай!** (dê!).
 
-## De um para o outro: acrescente те
-
-- **говори!** Fale! **говорите!** Fale! (formal) ou Falem!
-- **иди!** Vá! **идите!** Vá! (formal) ou Vão!
-- **пиши!** Escreva! **пишите!** Escreva! (formal) ou Escrevam!
-- **открой!** Abra! **откройте!** Abra! (formal) ou Abram!
-
-A forma de **вы** termina em **-те**. Por isso é fácil reconhecer.
-
-Nos verbos que terminam em **ся**, o final fica **-тесь**: **садитесь!** Sente-se!
-
-## De onde vem essa forma
-
-Em geral, a forma de pedir sai do presente, e não da forma do dicionário:
-
-- **писать** é escrever. **Ты пишешь** é "você escreve". O pedido é **пиши!**
-- **идти** é ir. **Ты идёшь** é "você vai". O pedido é **иди!**
-
-Outros muito usados fogem da regra. Aprenda prontos: **ешь!** (coma!) e **дай!** (dê!).
+| No dicionário | No presente | Pedido |
+|---|---|---|
+| **писать** (escrever) | **ты пишешь** (você escreve) | **пиши!** |
+| **идти** (ir) | **ты идёшь** (você vai) | **иди!** |
 
 > ⚠️ Não confunda **вы идёте** (vocês vão) com **идите!** (vão!). A primeira conta um fato. A segunda pede.
 
-## Frases do dia a dia
+## 3. Frases do dia a dia
 
-Normalmente não se diz "você" no pedido. Vai direto a palavra da ação:
+Normalmente não se diz "você" no pedido. Vai direto a palavra da ação. Para suavizar, use um tom gentil e **пожалуйста** (por favor).
+
+Nas frases:
 
 - Иди домой! Vá para casa! (informal)
+- Открой окно! Abra a janela! (informal)
 - Идите прямо. Siga em frente. (formal)
 - Говорите медленнее. Fale mais devagar. (formal)
 - Пишите здесь. Escreva aqui. (formal)
-- Открой окно! Abra a janela! (informal)
 
-Para suavizar, use um tom gentil e **пожалуйста** (por favor).
+## 4. Para consultar
 
-## Para consultar
-
-Não precisa decorar:
+Esta tabela junta as formas mais usadas. Não precisa decorar.
 
 | No dicionário | Para ты | Para вы |
 |---|---|---|

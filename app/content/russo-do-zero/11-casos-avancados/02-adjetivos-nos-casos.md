@@ -5,48 +5,55 @@ titulo: Adjetivos nos casos oblíquos
 
 # Adjetivos nos casos oblíquos
 
-Você já sabe que "casa" muda conforme o papel dela na frase (**caso**). A palavra "novo" muda junto:
+**Adjetivo** é a palavra que diz como a coisa é, como "novo". **Caso** é a forma que a palavra ganha conforme o papel dela na frase. **Casos oblíquos** são todos menos o Nominativo, que é a forma do dicionário.
+
+Em português, "nova" é igual em "uma casa nova" e "numa casa nova". Em russo, "novo" muda junto com o nome da coisa: as duas andam juntas.
+
+Vamos em três partes: palavras "ele", palavras "ela" e a consulta.
+
+## 1. Palavras "ele" (masculino)
+
+Cada papel tem a sua forma de "novo", e o nome da coisa muda junto. No "o quê" (**Acusativo**), a coisa não muda nada, mas gente e bicho mudam.
+
+| Papel | Nome | Forma |
+|---|---|---|
+| onde, sobre o quê | Preposicional | **новом** |
+| de quem, de quê | Genitivo | **нового** |
+| para quem, até onde | Dativo | **новому** |
+| com quem | Instrumental | **новым** |
+| o quê, se for coisa | Acusativo | **новый** |
+| o quê, se for gente ou bicho | Acusativo | **нового** |
+
+Nas frases:
 
 - Это **новый дом**. Esta é uma casa nova.
 - Он живёт в **новом доме**. Ele mora numa casa nova.
+- Мы живём в **старом городе**. Nós moramos na cidade velha.
+- Это ключ от **нового дома**. Esta é a chave da casa nova.
+- Я иду к **новому дому**. Eu vou até a casa nova.
+- Я иду с **новым другом**. Eu vou com um amigo novo.
+- Я вижу **новый дом**. Eu vejo uma casa nova.
+- Я вижу **нового студента**. Eu vejo o estudante novo.
 
-**Дом** virou **доме**, e **новый** virou **новом**. As duas andam juntas.
+A palavrinha **около** (perto de) também pede o Genitivo: около **нового дома**, perto da casa nova.
 
-> 💡 "Novo" diz como a coisa é (**adjetivo**). **Casos oblíquos** são todos os papéis menos o Nominativo, que é a forma do dicionário.
+## 2. Palavras "ela" (feminino)
 
-## Palavras "ele" (masculino)
+Aqui é mais fácil. O "o quê" é **новую**. Para de quem, para quem, com quem e sobre o quê, "novo" vira **новой**. Nos exercícios, esse final aparece como -ой.
 
-Um papel por vez:
+Nas frases:
 
-- **Onde, sobre o quê** (Preposicional): Мы живём в **старом городе**. Nós moramos na cidade velha.
-- **De quem, de quê** (Genitivo): Это ключ от **нового дома**. Esta é a chave da casa nova.
-- **Para quem, até onde** (Dativo): Я иду к **новому дому**. Eu vou até a casa nova.
-- **Com quem** (Instrumental): Я иду с **новым другом**. Eu vou com um amigo novo.
-- **O quê** (Acusativo), se for coisa: Я вижу **новый дом**. Eu vejo uma casa nova. Nada muda.
-- **O quê**, se for gente ou bicho: Я вижу **нового студента**. Eu vejo o estudante novo.
-
-**Около** (perto de) também pede o Genitivo: около **нового дома**, perto da casa nova.
-
-## Palavras "ela" (feminino)
-
-Aqui é mais fácil. Só o "o quê" é diferente:
-
-- **O quê:** Я вижу **новую книгу**. Eu vejo um livro novo.
-
-Em todos os outros, "novo" vira **новой**:
-
+- Я вижу **новую книгу**. Eu vejo um livro novo.
 - Это ключ от **новой квартиры**. Esta é a chave do apartamento novo.
 - Я иду к **новой школе**. Eu vou até a escola nova.
 - Я иду с **новой подругой**. Eu vou com uma amiga nova.
 - Я думаю о **новой работе**. Eu penso no trabalho novo.
 
-Nos exercícios, esse final aparece como -ой.
-
 > 🎯 Não escolha a forma de "novo" sozinha. Pense primeiro na coisa e no papel dela: **в доме**, então **в новом доме**.
 
-## Para consultar
+## 3. Para consultar
 
-Não precisa decorar. O neutro fica igual ao masculino, menos no "o quê": вижу **новое окно**.
+A tabela reúne os casos. Não precisa decorar. O neutro fica igual ao masculino, menos no "o quê": вижу **новое окно**.
 
 | Caso | casa nova | livro novo |
 |---|---|---|

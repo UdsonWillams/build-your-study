@@ -5,14 +5,15 @@ titulo: Entendendo fala nativa
 
 # Entendendo fala nativa
 
-Compare o que se escreve com o que se ouve na rua:
+**Fala nativa** é o jeito rápido como os russos falam no dia a dia. Nela, as palavras muito usadas encolhem, como o nosso "está" que vira "tá".
 
-- Escrito: **Сейчас приду!** Já chego!
-- Falado: **Щас приду!** Já chego!
+Na escrita cuidada, a palavra aparece inteira. No ouvido, ela pode chegar curta ou com um som diferente do que você esperava.
 
-É a mesma frase. Na fala rápida, as palavras muito usadas encolhem, como o nosso "está" que vira "tá".
+Vamos em três partes: as formas encurtadas, os sons que não são gíria e como pedir para repetir.
 
-## As mais comuns
+## 1. As formas encurtadas
+
+Essas formas são para reconhecer de ouvido. Ao escrever, use a palavra completa, a não ser em mensagem entre amigos.
 
 | Escrito | Falado | Português |
 |---|---|---|
@@ -24,38 +25,37 @@ Compare o que se escreve com o que se ouve na rua:
 | вообще | ваще | em geral; com "não", absolutamente |
 | что | чё | o que |
 
-Essas formas são para reconhecer de ouvido. Ao escrever, use a palavra completa, a não ser em mensagem entre amigos.
+Nas frases:
 
+- Escrito: **Сейчас приду!** Já chego!
+- Falado: **Щас приду!** Já chego!
 - **Здрасьте**, а сколько сейчас времени? Oi, que horas são?
 - Я **вообще** ничего не понял. Não entendi absolutamente nada.
 
-## Duas que não são gíria
+## 2. Sons que não são gíria
 
-- **что** soa como **што**
-- **его** soa como **ево**
+Algumas palavras soam diferente do que está escrito na pronúncia normal, até na fala cuidada. A escrita não muda. Já **чё** é bem informal.
 
-Essa é a pronúncia normal, até na fala cuidada. Na escrita, continua **что** e **его**. Já **чё** é bem informal.
+| Escreve-se | Soa como |
+|---|---|
+| **что** | **што** |
+| **его** | **ево** |
 
-## O "o" que soa como "a"
-
-Fora da sílaba forte, o **о** soa quase como "a". Você ouve "харашо", mas escreve **хорошо** (bem).
+O mesmo acontece com o "o". Fora da sílaba forte, o **о** soa quase como "a". Você ouve "харашо", mas escreve **хорошо** (bem).
 
 > ⚠️ O som muda, a escrita não. "Харашо" no papel é erro.
 
-## Quando você não entender
+## 3. Quando você não entender
 
-Pedir para repetir é normal. Com um amigo:
+Pedir para repetir é normal. Há um jeito para amigos e outro para quem você trata por **вы**. **Не понял** é o que diz um homem. Mulher diz **не поняла**.
 
-- **Не понял, повтори!** Não entendi, repita!
-- **Что ты сказал?** O que você disse?
+| Com quem | Russo | Português |
+|---|---|---|
+| amigo | **Не понял, повтори!** | Não entendi, repita! |
+| amigo | **Что ты сказал?** | O que você disse? |
+| вы | **Повторите, пожалуйста, помедленнее.** | Repita um pouco mais devagar, por favor. |
 
-Com alguém que você trata por **вы**:
-
-- **Повторите, пожалуйста, помедленнее.** Repita um pouco mais devagar, por favor.
-
-**Не понял** é o que diz um homem. Mulher diz **не поняла**.
-
-> 💡 **Понял** está no passado e vem de **понять** (entender), a palavra da ação completa (perfectivo). A frase diz que você não chegou a entender.
+> 💡 **Понял** está no passado e vem de **понять** (entender), a palavra da ação completa (**perfectivo**). A frase diz que você não chegou a entender.
 
 ## Para lembrar
 

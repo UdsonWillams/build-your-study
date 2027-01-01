@@ -5,31 +5,34 @@ titulo: Opiniões sutis
 
 # Opiniões sutis
 
-Compare:
+**Opinião sutil** é a opinião dita com cuidado, como uma impressão e não como certeza. Falar assim deixa espaço para o outro discordar.
 
-- **Это сложно.** Isso é difícil.
-- **Мне кажется, что это сложно.** Parece-me que isso é difícil.
+Em português, dizemos "parece-me que", "talvez" e "não concordo totalmente". O russo tem um bloco pronto para cada um desses jeitos.
 
-A primeira soa como certeza. A segunda é mais suave: é só a sua impressão. Falar assim deixa espaço para o outro discordar.
+Vamos em três partes: os blocos para suavizar, o "parece a quem" e o "parecia" do passado.
 
-## Blocos para suavizar
+## 1. Blocos para suavizar
 
-- **Мне кажется, что...** Parece-me que...
-- **Возможно, ты прав.** Talvez você tenha razão.
-- **Не совсем согласен.** Não concordo totalmente.
-- **Отчасти да.** Em parte, sim.
+Uma frase sem bloco soa como certeza. Com um bloco na frente, fica mais suave. **Не совсем** é "não totalmente": discorda sem brigar.
+
+| Bloco | Português |
+|---|---|
+| **Мне кажется, что...** | Parece-me que... |
+| **Возможно, ты прав.** | Talvez você tenha razão. |
+| **Не совсем согласен.** | Não concordo totalmente. |
+| **Отчасти да.** | Em parte, sim. |
 
 Nas frases:
 
+- **Это сложно.** Isso é difícil.
+- **Мне кажется, что это сложно.** Parece-me que isso é difícil.
 - Я **не совсем согласен** с этим. Não concordo totalmente com isso.
 - **Возможно**, мы не совсем правы. Talvez não tenhamos toda a razão.
 - **Возможно**, вы **отчасти** правы. Talvez o senhor tenha razão em parte.
 
-**Не совсем** é "não totalmente". Discorda sem brigar.
+## 2. Parece a quem?
 
-## Parece a quem?
-
-Em português, "parece-**me**". Em russo também, a pessoa fica na forma de "para quem" (Dativo). Só ela muda. **Кажется, что** fica igual:
+Em português, "parece-**me**". Em russo também, a pessoa que tem a impressão fica na forma de "para quem" (**Dativo**). Só ela muda. **Кажется, что** fica igual.
 
 | Russo | Português |
 |---|---|
@@ -41,13 +44,17 @@ Em português, "parece-**me**". Em russo também, a pessoa fica na forma de "par
 | вам кажется | parece ao senhor, a vocês |
 | им кажется | parece a eles |
 
+Na frase:
+
 - **Нам** кажется, что вы правы. Parece-nos que o senhor tem razão.
 
 > ⚠️ "Я кажется, что это сложно" está errado. A impressão chega **a** mim: **Мне кажется, что это сложно**.
 
-## No passado
+## 3. No passado
 
-**Кажется** (parece) vira **казалось** (parecia), para qualquer pessoa:
+**Кажется** (parece) vira **казалось** (parecia), para qualquer pessoa.
+
+Na frase:
 
 - Ей **казалось**, что это просто. Parecia a ela que isso era fácil.
 

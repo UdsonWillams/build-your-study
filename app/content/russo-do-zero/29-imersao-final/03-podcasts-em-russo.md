@@ -5,41 +5,37 @@ titulo: Ouvir podcasts em russo
 
 # Ouvir podcasts em russo
 
+**Podcast** é um programa de áudio que você ouve quando quiser. Nesta lição você aprende a usar podcasts para treinar o ouvido e a falar sobre eles em russo.
+
+Eles cabem em qualquer rotina, como o rádio no caminho: no transporte, na academia, arrumando a casa.
+
+Vamos em quatro partes: como aproveitar e dizer quando você ouve, durante alguma coisa, o que se ouve num episódio e como resumir.
+
+## 1. Como aproveitar e dizer onde ouve
+
+Escolha temas do seu interesse e ouça um pouco todo dia, o que rende mais do que horas no domingo. Para dizer "a caminho de", use **по дороге**. **Работа** (trabalho) vira **работу** porque responde "para onde?" (**acusativo**).
+
+Nas frases:
+
 - **Я слушаю подкасты в дороге.** Ouço podcasts no caminho.
-
-Podcast cabe em qualquer rotina: no transporte, na academia, arrumando a casa.
-
-## Como aproveitar
-
-- Escolha temas do seu interesse.
-- Ouça um pouco todo dia. Rende mais do que horas no domingo.
-- Depois, resuma em voz alta. Assim você treina a escuta e a fala.
-
-## A caminho de algum lugar
-
 - Я слушаю новости **по дороге домой**. Ouço as notícias a caminho de casa.
 - Я слушаю подкасты **по дороге на работу**. Ouço podcasts a caminho do trabalho.
 
-**Работа** vira **работу** porque responde "para onde?" (acusativo).
+## 2. Durante alguma coisa
 
-## Durante alguma coisa
+"Durante" é **во время**, que ao pé da letra é "no tempo **de**". Por isso a palavra seguinte vai para a forma do "de quem, de quê" (**genitivo**): **прогулка** (caminhada) vira **прогулки**.
+
+Nas frases:
 
 - Она слушает подкасты **во время уборки**. Ela ouve podcasts durante a faxina.
 - Подкасты можно слушать **во время прогулки**. Dá para ouvir podcasts durante a caminhada.
 - Мне удобно слушать подкасты **во время тренировки**. Para mim é prático ouvir podcasts durante o treino.
 
-Ao pé da letra, **во время** é "no tempo **de**". Por isso a palavra seguinte vai para a forma do "de quem, de quê" (genitivo): **прогулка** vira **прогулки**.
-
 > ⚠️ "Во время тренировка" está errado. O certo é **во время тренировки**.
 
-## Pedir para contar o episódio
+## 3. O que todo podcast repete
 
-- **Перескажи** мне этот выпуск. Conte-me esse episódio.
-- **Послушай и перескажи** выпуск. Ouça e reconte o episódio.
-
-**Пересказать** é contar com as próprias palavras.
-
-## O que todo podcast repete
+A abertura e a despedida quase não mudam de um programa para outro. Quando você já as conhece, o ouvido descansa e pega melhor o resto.
 
 | Em russo | Em português |
 |---|---|
@@ -50,7 +46,16 @@ Ao pé da letra, **во время** é "no tempo **de**". Por isso a palavra se
 | На этом всё, спасибо, что слушали. | É isso, obrigado por ouvirem. |
 | До встречи в следующем выпуске! | Até o próximo episódio! |
 
-## Um modelo para resumir
+## 4. Resumir o episódio
+
+Depois de ouvir, resuma em voz alta: assim você treina a escuta e a fala. **Пересказать** é contar com as próprias palavras.
+
+Para pedir a um amigo:
+
+- **Перескажи** мне этот выпуск. Conte-me esse episódio.
+- **Послушай и перескажи** выпуск. Ouça e reconte o episódio.
+
+Um modelo para o seu resumo:
 
 | Em russo | Em português |
 |---|---|
@@ -60,9 +65,7 @@ Ao pé da letra, **во время** é "no tempo **de**". Por isso a palavra se
 | Самое интересное было в конце. | O mais interessante foi no final. |
 | Я не понял только одно слово. | Só não entendi uma palavra. |
 
-## Treine agora
-
-Ouça três minutos de um episódio em velocidade normal, sem pausar. Resuma em voz alta com três frases e só então ouça de novo para conferir os detalhes.
+Para treinar, ouça três minutos de um episódio em velocidade normal, sem pausar. Resuma em voz alta com três frases e só então ouça de novo para conferir os detalhes.
 
 ## Para lembrar
 

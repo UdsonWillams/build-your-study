@@ -5,17 +5,25 @@ titulo: Cidade e direções
 
 # Cidade e direções
 
-Você está na rua e quer achar a estação. A pergunta é esta:
+Nesta lição você aprende a perguntar na rua onde fica um lugar e a entender a resposta. Direções são palavras como "esquerda", "direita" e "em frente".
+
+Como em português, a pergunta começa com "onde". A resposta costuma ser curta. Para dizer "perto de alguma coisa", o russo muda o final da palavra.
+
+Vamos em três partes: perguntar, entender a resposta e ficar perto de algo.
+
+## 1. Perguntar onde fica
+
+A pergunta começa com **где находится** ("onde fica") e termina com o lugar. Para perguntar de outro lugar, troque só a última palavra. Você também pode dizer só **где** e o lugar.
+
+Nas frases:
 
 - **Где находится вокзал?** Onde fica a estação?
-
-Para perguntar de outro lugar, troque só a última palavra:
-
 - **Где находится парк?** Onde fica o parque?
+- **Где вокзал?** Onde é a estação?
 
-Você também pode dizer só **Где вокзал?** (Onde é a estação?).
+## 2. Entender a resposta
 
-## Entender a resposta
+Quem explica o caminho costuma começar com **идите**, que é "vá". É a forma educada, boa para falar com quem você não conhece. Depois vem a direção.
 
 | Russo | Português |
 |---|---|
@@ -26,29 +34,24 @@ Você também pode dizer só **Где вокзал?** (Onde é a estação?).
 | рядом | perto |
 | далеко | longe |
 
-Quem explica o caminho costuma começar com **идите**, que é "vá":
+Nas frases:
 
 - **Идите прямо.** Vá em frente.
 - **Идите налево.** Vá à esquerda.
 - **Идите направо.** Vá à direita.
 
-É a forma educada, boa para falar com quem você não conhece.
-
 > ⚠️ **Налево** e **направо** começam igual. Olhe o resto: **лево** é esquerda e **право** é direita.
 
-## Perto de alguma coisa
+## 3. Perto de alguma coisa
 
-Compare:
+"Perto de" é **рядом с**. Depois da palavrinha **с**, o final da palavra muda. "Casa" é **дом** e vira **домом**. É a mesma forma que você usa para dizer "com alguém", e "você", que é **ты**, vira **тобой**.
+
+Nas frases:
 
 - Это **дом**. Isto é uma casa.
 - Магазин рядом с **домом**. A loja fica perto de casa.
-
-A palavra "casa" era **дом** e virou **домом**. Isso acontece por causa da palavrinha **с**, que vem depois de **рядом**.
-
-É a mesma forma que você usa para dizer "com alguém":
-
 - Я иду с **другом**. Eu vou com um amigo.
-- Я иду с **тобой**. Eu vou com você. (**ты** vira **тобой**)
+- Я иду с **тобой**. Eu vou com você.
 
 > 💡 Nas aulas, essa forma que responde "com quem?" ou "com o quê?" se chama **Instrumental**. É o que os exercícios pedem depois de **с**.
 

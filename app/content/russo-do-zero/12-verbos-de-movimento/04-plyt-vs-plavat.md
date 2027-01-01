@@ -5,39 +5,43 @@ titulo: Verbos de movimento: плыть vs плавать
 
 # Verbos de movimento: плыть vs плавать
 
-Agora, na água:
+Esta lição é sobre as duas palavras russas para se mover na água. **Verbos de movimento** são as palavras que dizem como alguém vai de um lugar a outro.
+
+O português usa "nadar" para gente e "navegar" para barco. O russo usa as mesmas duas palavras para os dois, e escolhe entre elas como nos pares anteriores: uma para agora, outra para sempre ou para quem sabe.
+
+Vamos em três partes: indo agora, saber nadar ou nadar sempre e as formas da frase.
+
+## 1. Indo agora, em uma direção: плыть
+
+A palavra do dicionário é **плыть**. Use quando a pessoa ou o barco está indo agora, para um lado só. É um trajeto só (**unidirecional**).
+
+Nas frases:
 
 - Я **плыву** к берегу. Eu estou nadando para a margem. (agora)
-- Он хорошо **плавает**. Ele nada bem. (sabe nadar)
-
-A ideia é a mesma dos pares anteriores. As palavras do dicionário são **плыть** e **плавать**.
-
-## плыть: está indo agora, em uma direção
-
 - Лодка **плывёт** к берегу. O barco está indo para a margem.
 - Мы **плывём** по реке. Estamos navegando pelo rio.
 
-É um trajeto só, para um lado só (**unidirecional**).
+## 2. Sabe nadar, ou nada sempre: плавать
 
-> 💡 O português usa "nadar" para gente e "navegar" para barco. O russo usa **плыть** e **плавать** para os dois.
+A outra palavra é **плавать**. Ela diz que alguém sabe nadar ou que nada com frequência (**multidirecional**). É o mesmo jeito de **ходить**, que serve para "saber andar".
 
-## плавать: sabe nadar, ou nada sempre
-
-- **Sabe:** Он хорошо **плавает**. Ele nada bem.
-- **Se repete:** Она **плавает** каждое утро. Ela nada toda manhã.
-
-É o mesmo jeito de **ходить**, que serve para "saber andar" (**multidirecional**).
+| O que você quer dizer | Frase |
+|---|---|
+| sabe | Он хорошо **плавает**. Ele nada bem. |
+| se repete | Она **плавает** каждое утро. Ela nada toda manhã. |
 
 > ⚠️ Para dizer que alguém sabe nadar, use sempre **плавать**. Com **плыть**, parece que a pessoa está atravessando a água naquele momento.
 
-## Para onde e por onde
+## 3. Para onde, por onde e quem nada
 
-- **Em direção à margem:** **к берегу**. A margem é **берег**.
-- **Pelo rio:** **по реке**. O rio é **река**.
+Para ir em direção à margem, use **к**. Para ir pelo rio, use **по**. Depois dessas duas palavrinhas, o lugar ganha uma forma própria, que se chama Dativo. Por enquanto, guarde as duas expressões inteiras.
 
-Depois de **к** e de **по**, a palavra ganha essa forma, que se chama Dativo. Por enquanto, guarde as duas expressões inteiras.
+| Sentido | Expressão | O lugar |
+|---|---|---|
+| em direção à margem | **к берегу** | **берег**: margem |
+| pelo rio | **по реке** | **река**: rio |
 
-## Para consultar
+A palavra de nadar também muda conforme quem faz:
 
 | Quem | Nadando agora | Nada sempre, sabe nadar |
 |---|---|---|

@@ -5,16 +5,17 @@ titulo: Edição e estilo
 
 # Edição e estilo
 
-Veja o mesmo texto antes e depois da revisão:
+**Edição** é reler o seu texto para corrigir e melhorar. **Estilo** é o jeito de escrever: que palavra vem primeiro e o que dá para tirar sem perder o sentido.
 
-- Antes: Он написал письмо другу вчера вечером, и он был счастлив.
-- Depois: **Вчера вечером он написал письмо другу и был счастлив.** Ontem à noite ele escreveu uma carta ao amigo e estava feliz.
+Você já faz isso em português quando corta um "ele" repetido. Em russo, além disso, é preciso conferir o final de cada palavra e se a ação terminou ou não.
 
-O tempo foi para o começo, e o segundo **он** saiu. Ao revisar o seu texto, olhe estas coisas:
+Vamos em quatro partes, que são as quatro coisas para olhar na revisão: a forma da palavra, a ação terminada ou em andamento, a ordem com as repetições e o "próprio" ou "de outro".
 
 ## 1. A forma da palavra
 
-O erro mais comum está em "para quem" (Dativo):
+O erro mais comum está na forma do "para quem", chamada **Dativo**. É o caso de quem recebe a carta, a ligação ou a ajuda.
+
+Nas frases:
 
 - Я писал **другу**. Eu escrevia ao amigo. Não é "друга".
 - Я позвонил **учителю**. Liguei para o professor.
@@ -22,34 +23,41 @@ O erro mais comum está em "para quem" (Dativo):
 
 > ⚠️ Em português, você ajuda alguém. Em russo, **помочь** (ajudar) é como "dar ajuda **a** alguém": **Я помог другу**.
 
-Já **благодарить** (agradecer) pede outra forma, a do "o quê" (Acusativo): Я благодарю **друга**. Agradeço ao amigo.
+Já **благодарить** (agradecer) pede outra forma, a do "o quê" (**Acusativo**): Я благодарю **друга**. Agradeço ao amigo.
 
 ## 2. Terminou ou estava fazendo?
 
-- Он **написал** письмо. Ele escreveu a carta. (terminou, perfectivo)
-- Он **писал** письмо. Ele estava escrevendo a carta. (em andamento, imperfectivo)
+O russo tem uma palavra para a ação que terminou (**perfectivo**) e outra para a ação em andamento (**imperfectivo**). Na revisão, confira se você escolheu a que diz o que você quer.
+
+Nas frases:
+
+- Он **написал** письмо. Ele escreveu a carta. (terminou)
+- Он **писал** письмо. Ele estava escrevendo a carta. (em andamento)
 - Он написал это письмо **за час**. Ele escreveu esta carta em uma hora. Levou uma hora e ficou pronta.
 
-## 3. A ordem
+## 3. A ordem e as repetições
 
-A ordem mais comum é: quando, quem, ação, o quê.
+A ordem mais comum é: quando, quem, ação, o quê. Ela não é obrigatória: o russo muda a ordem com facilidade, e o que fica no fim da frase recebe o destaque.
 
-- **Утром она написала письмо.** De manhã, ela escreveu uma carta.
+Se a mesma pessoa faz as duas ações, não repita "ele" ou "ela" depois de **и** (e).
 
-Essa ordem não é obrigatória. O russo muda a ordem com facilidade, e o que fica no fim da frase recebe o destaque.
+Na frase:
 
-## 4. As repetições
+- **Утром она написала письмо и пошла на работу.** De manhã, ela escreveu uma carta e foi ao trabalho.
 
-Se a mesma pessoa faz as duas ações, não repita "ele" ou "ela" depois de **и**:
+Agora um texto antes e depois da revisão. O tempo foi para o começo, e o segundo **он** (ele) saiu:
 
-- Утром она написала письмо **и пошла** на работу. De manhã, ela escreveu uma carta e foi ao trabalho.
+- Antes: Он написал письмо другу вчера вечером, и он был счастлив.
+- Depois: **Вчера вечером он написал письмо другу и был счастлив.** Ontem à noite ele escreveu uma carta ao amigo e estava feliz.
 
-## 5. Carta dele ou de outro?
+## 4. Carta dele ou de outro?
+
+**Свой** quer dizer "o próprio": a coisa é de quem faz a ação (o **sujeito**). Com **письмо** (carta), fica **своё**. O nome dessa palavra é **possessivo reflexivo**. Já **его** (dele), nesta situação, aponta para outra pessoa.
+
+Nas frases:
 
 - Он прочитал **своё** письмо. Ele leu a própria carta.
 - Он прочитал **его** письмо. Ele leu a carta de outra pessoa.
-
-**Свой** quer dizer "o próprio" (possessivo reflexivo): a coisa é de quem faz a ação (sujeito). Com **письмо**, fica **своё**.
 
 ## Para lembrar
 

@@ -5,7 +5,15 @@ titulo: Verbos comuns da rotina
 
 # Verbos comuns da rotina
 
-Estas são ações do dia a dia. Na primeira coluna está a palavra como no dicionário. Na última, a forma para dizer "eu":
+Nesta lição você aprende os verbos que mais aparecem no dia a dia. **Verbo** é a palavra que diz o que alguém faz: trabalhar, morar, entender.
+
+No dicionário, cada um aparece sem mexer. Na frase, o final muda conforme quem faz, como em português: "morar" vira "eu moro".
+
+Vamos em quatro partes: a lista, morar e trabalhar, gostar, e entender e saber.
+
+## 1. A lista
+
+A forma do dicionário é o **infinitivo**. Na primeira coluna está essa forma, e na última, a forma para dizer "eu".
 
 | No dicionário | Português | Eu |
 |---|---|---|
@@ -16,33 +24,33 @@ Estas são ações do dia a dia. Na primeira coluna está a palavra como no dici
 | хотеть | querer | я хочу |
 | знать | saber | я знаю |
 
-Palavras que dizem o que alguém faz são os **verbos**. A forma do dicionário é o **infinitivo**.
-
 > ⚠️ Não diga "я жить". Seria como dizer "eu morar". Use a forma da última coluna: **я живу**.
 
-## Morar
+## 2. Morar e trabalhar
+
+O verbo **жить** muda assim: я **живу** (eu moro), ты **живёшь** (você mora), они **живут** (eles moram). Para dizer onde, o lugar responde "onde?" (**preposicional**). **В Бразилии** é "no Brasil". Se fosse "para o Brasil", seria **в Бразилию**.
+
+Nas frases:
 
 - Я **живу** в Бразилии. Eu moro no Brasil.
 - Я **работаю** дома. Eu trabalho em casa.
 
-**В Бразилии** responde "onde?" (**preposicional**). Se fosse "para o Brasil", seria **в Бразилию**.
+## 3. Gostar
 
-O verbo **жить** muda assim: я **живу** (eu moro), ты **живёшь** (você mora), они **живут** (eles moram).
+Depois de **люблю**, aquilo de que você gosta é o que recebe a ação: eu amo o quê? Esse papel se chama **acusativo**. Por isso **музыка** vira **музыку**.
 
-## Gostar
+Na frase:
 
 - Я **люблю** музыку. Eu gosto de música.
 
-A música é o que recebe a ação: eu amo o quê? Por isso **музыка** vira **музыку**. Esse papel se chama **acusativo**.
+## 4. Entender e saber
 
-## Entender e saber
+**Понимаю** é entender o que alguém diz. **Знаю** é saber, ter a informação. A palavra para "russo" também muda: depois de **понимаю** usamos **по-русски**, e depois de **знаю** usamos **русский**.
+
+Nas frases:
 
 - Я **понимаю** по-русски. Eu entendo russo.
 - Я **знаю** русский. Eu sei russo.
-
-**Понимаю** é entender o que alguém diz. **Знаю** é saber, ter a informação.
-
-> 💡 Repare na diferença: depois de **понимаю** usamos **по-русски**. Depois de **знаю**, usamos **русский**.
 
 ## Para lembrar
 

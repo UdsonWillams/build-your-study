@@ -5,53 +5,69 @@ titulo: Dativo: objeto indireto, gosto e necessidade
 
 # Dativo: objeto indireto, gosto e necessidade
 
-Veja a palavra "irmã" em duas frases:
+**Dativo** é a forma que uma palavra russa ganha para responder "para quem?". Quem recebe a coisa se chama **objeto indireto**: em "dou o livro para a irmã", é a irmã.
+
+Em português usamos "para" ou "a". Em russo, o final da palavra muda. A mesma forma serve para dizer do que você gosta, do que precisa e qual é a idade de alguém.
+
+Vamos em cinco partes: para quem, gostar, precisar e idade, as palavrinhas к e по e a consulta.
+
+## 1. Para quem
+
+Quem faz a ação, como "eu", é o **sujeito**. Quem recebe vai para o Dativo, e o final muda. Na palavra de amigo, entra um **у** no final. Na de irmã, o **а** dá lugar a **е**.
+
+| No dicionário | Para quem? |
+|---|---|
+| **друг** (amigo) | **другу** |
+| **сестра** (irmã) | **сестре** |
+
+Nas frases:
 
 - Это **сестра**. Esta é a irmã.
 - Я даю книгу **сестре**. Eu dou o livro para a irmã.
+- Он пишет **другу**. Ele escreve para o amigo.
+- Он пишет **сестре**. Ele escreve para a irmã.
 
-**Сестра** virou **сестре**. O final novo faz o trabalho do nosso "para a". A forma que responde "para quem?" se chama **Dativo**.
+## 2. Gostar
 
-> 💡 Quem recebe a coisa se chama **objeto indireto**. Na frase, é a irmã. Quem faz a ação, "eu", é o **sujeito**.
+Em russo, você não diz "eu gosto". Diz algo como "a música me agrada". **Мне** é "para mim", e é por isso que **я** não aparece. Quando a coisa de que se gosta é mais de uma, **нравится** vira **нравятся**, como "agrada" e "agradam".
 
-## Escrever para alguém
-
-- **друг**: Он пишет **другу**. Ele escreve para o amigo.
-- **сестра**: Он пишет **сестре**. Ele escreve para a irmã.
-
-O amigo ganhou um **у**. Na irmã, o **а** deu lugar a **е**.
-
-## Gostar
-
-Em russo, você não diz "eu gosto". Diz algo como "a música me agrada":
+Nas frases:
 
 - **Мне нравится** музыка. Eu gosto de música.
 - **Мне нравятся** книги. Eu gosto de livros.
 
-**Мне** é "para mim". É por isso que não aparece **я**. E repare: com livros, que são mais de um, **нравится** vira **нравятся**, como "agrada" e "agradam".
+## 3. Precisar e dizer a idade
 
-## Precisar
+Para precisar, o russo diz algo como "o tempo me é necessário". A palavra "necessário" combina com a coisa: muda se ela é "ele", "ela" ou mais de uma. A idade também usa o Dativo para a pessoa.
+
+| Coisa | Necessário |
+|---|---|
+| ele | **нужен** |
+| ela | **нужна** |
+| mais de um | **нужны** |
+
+Nas frases:
 
 - **Мне нужно** время. Eu preciso de tempo.
-
-É como "o tempo me é necessário". A palavra "necessário" combina com a coisa:
-
-- Мне **нужен** билет. Eu preciso de um bilhete. (ele)
-- Мне **нужна** книга. Eu preciso de um livro. (ela)
+- Мне **нужен** билет. Eu preciso de um bilhete.
+- Мне **нужна** книга. Eu preciso de um livro.
 - Мне **нужны** деньги. Eu preciso de dinheiro. (mais de um, em russo)
-
-## Dizer a idade
-
 - **Ей** двадцать лет. Ela tem vinte anos.
 
-## Duas palavrinhas de ligação (preposições): к e по
+## 4. As palavrinhas к e по
 
-- **к** (em direção a): Я иду **к врачу**. Eu vou ao médico.
-- **по** (por): Он говорит **по телефону**. Ele fala por telefone.
+Duas palavrinhas de ligação (**preposições**) pedem o Dativo: **к**, que quer dizer "em direção a", e **по**, que aqui é "por".
+
+Nas frases:
+
+- Я иду **к врачу**. Eu vou ao médico.
+- Он говорит **по телефону**. Ele fala por telefone.
 
 > ⚠️ Para ir até uma pessoa, use **к**, nunca **в**.
 
-## Para consultar
+## 5. Para consultar
+
+As palavrinhas que ficam no lugar do nome têm a sua forma de "para quem?". Com coisas, a ideia é a mesma: **стол, столу** (mesa) e **окно, окну** (janela).
 
 | Quem | Para quem | Português |
 |---|---|---|
@@ -62,8 +78,6 @@ Em russo, você não diz "eu gosto". Diz algo como "a música me agrada":
 | мы | нам | para nós |
 | вы | вам | para vocês |
 | они | им | para eles |
-
-Com coisas é igual: **стол, столу** (mesa) e **окно, окну** (janela).
 
 ## Para lembrar
 

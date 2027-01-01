@@ -5,43 +5,52 @@ titulo: Preposicional dos pronomes pessoais
 
 # Preposicional dos pronomes pessoais
 
-Em português, a gente não diz "ele pensa em eu". Diz "ele pensa em **mim**". A palavra "eu" muda.
+**Pronomes pessoais** são as palavrinhas que ficam no lugar do nome: eu, você, ele, nós. **Preposicional** é a forma que elas ganham depois de **о** (sobre).
 
-Em russo é igual:
+Em português, a gente não diz "ele pensa em eu", diz "ele pensa em **mim**": a palavra muda. Em russo é igual. Com **думать** (pensar), o **о** é o nosso "em", de "pensar em alguém".
+
+Vamos em quatro partes: eu e você, ele e ela, o plural e todos juntos.
+
+## 1. Eu e você
+
+Para falar sobre si, **я** (eu) vira **мне**. Antes de **мне**, a palavrinha **о** vira **обо**, só para ficar mais fácil de falar. Para "você", a forma é **тебе**, com o **о** comum.
+
+| Quem | Sobre quem |
+|---|---|
+| **я**: eu | **обо мне**: sobre mim |
+| **ты**: você | **о тебе**: sobre você |
+
+Nas frases:
 
 - **Я** думаю. Eu penso.
-- Он думает **обо мне**. Ele pensa em mim.
-
-**Я** virou **мне**. Isso acontece com todas as palavrinhas que ficam no lugar do nome: eu, você, ele, nós. Elas se chamam **pronomes pessoais**.
-
-> 💡 A forma usada depois de **о** (sobre) se chama **Preposicional**. Com **думать** (pensar), esse **о** é o nosso "em": pensar em alguém.
-
-## Eu e você
-
 - Он думает **обо мне**. Ele pensa em mim.
 - Они говорят **обо мне**. Eles falam sobre mim.
 - Я думаю **о тебе**. Eu penso em você.
 
-> ⚠️ Antes de **мне**, a palavrinha **о** vira **обо**. É só para ficar mais fácil de falar. Guarde **обо мне** como se fosse uma palavra só.
+> ⚠️ Guarde **обо мне** como se fosse uma palavra só.
 
-## Ele e ela
+## 2. Ele e ela
+
+Depois de **о**, "ele" é **нём** e "ela" é **ней**. Você também vai encontrar **его** e **неё** para ele e ela, mas são de outros papéis na frase. Depois de **о**, use **нём** e **ней**.
+
+Nas frases:
 
 - Она думает **о нём**. Ela pensa nele.
 - Он думает **о ней**. Ele pensa nela.
 
-Olhe a diferença: **нём** é ele, **ней** é ela.
+## 3. Nós, vocês e eles
 
-Você também vai encontrar **его** e **неё** para ele e ela. São de outros papéis na frase. Depois de **о**, use **нём** e **ней**.
+No plural, as formas são **нас**, **вас** e **них**. As duas primeiras rimam, o que ajuda a guardar.
 
-## Nós, vocês e eles
+Nas frases:
 
 - Они говорят **о нас**. Eles falam sobre nós.
 - Мы говорим **о вас**. Nós falamos sobre vocês.
 - Мы говорим **о них**. Nós falamos sobre eles.
 
-**Нас** e **вас** rimam, o que ajuda a guardar.
+## 4. Todos juntos, para consultar
 
-## Todos juntos, para consultar
+A tabela reúne todas as formas. Se quiser decorar, leia em voz alta sempre com o **о** junto.
 
 | Quem | Sobre quem | Português |
 |---|---|---|
@@ -52,8 +61,6 @@ Você também vai encontrar **его** e **неё** para ele e ela. São de outr
 | мы | о нас | sobre nós |
 | вы | о вас | sobre vocês |
 | они | о них | sobre eles |
-
-Se quiser decorar, leia em voz alta sempre com o **о** junto.
 
 ## Para lembrar
 

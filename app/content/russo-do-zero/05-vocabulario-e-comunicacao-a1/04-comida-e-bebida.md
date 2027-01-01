@@ -5,6 +5,16 @@ titulo: Comida e bebida
 
 # Comida e bebida
 
+Nesta lição você aprende os nomes de comidas e bebidas comuns e como dizer o que você bebe, o que come e do que gosta.
+
+Em português, a palavra "água" é sempre igual. Em russo, o final de algumas palavras muda conforme o papel na frase. Para "gostar", há dois jeitos.
+
+Vamos em três partes: os nomes, beber e comer, e dizer que gosta.
+
+## 1. Os nomes
+
+Esta é a forma do dicionário, a que você usa para dizer o que a coisa é.
+
 | Russo | Português |
 |---|---|
 | хлеб | pão |
@@ -15,39 +25,32 @@ titulo: Comida e bebida
 | яблоко | maçã |
 | еда | comida |
 
-## Beber e comer
+## 2. Beber e comer
+
+A bebida ou a comida é o que recebe a ação: eu bebo o quê? Chá. O que recebe a ação é o **objeto**, e esse papel se chama **acusativo**. Nele, a água, que é **вода**, vira **воду**. O chá e o pão não mudam.
+
+Nas frases:
 
 - Я **пью** чай. Eu bebo chá.
 - Я **пью** воду. Eu bebo água.
 - Я **ем** хлеб. Eu como pão.
 
-A bebida ou a comida é o que recebe a ação: eu bebo o quê? Chá. O que recebe a ação é o **objeto**, e esse papel se chama **acusativo**.
+## 3. Dois jeitos de dizer que gosta
 
-Repare na água: ela é **вода**, mas aqui virou **воду**. O chá e o pão não mudaram.
+O primeiro funciona como em português: você é quem gosta. O segundo é ao contrário, "para mim agrada". O **мне** quer dizer "para mim", no papel de "para quem?" (**dativo**). Quem agrada é a comida ou a bebida, por isso ela é o **sujeito** (quem faz a ação de agradar) e fica na forma do dicionário (**nominativo**).
 
-## Dois jeitos de dizer que gosta
+| Jeito | Frase |
+|---|---|
+| eu gosto | Я **люблю** кофе. Eu gosto de café. |
+| eu gosto | Я **люблю** молоко. Eu gosto muito de leite. |
+| para mim agrada | **Мне нравится** хлеб. Eu gosto de pão. |
+| para mim agrada | **Мне нравится** кофе. Eu gosto de café. |
 
-O primeiro funciona como em português:
-
-- Я **люблю** кофе. Eu gosto de café.
-- Я **люблю** молоко. Eu gosto muito de leite.
-
-O segundo é ao contrário, "para mim agrada":
-
-- **Мне нравится** хлеб. Eu gosto de pão.
-- **Мне нравится** кофе. Eu gosto de café.
-
-> 💡 **Люблю** costuma ser mais forte. É a mesma palavra de "eu amo".
-
-Em **мне нравится**, o **мне** quer dizer "para mim". É o papel de "para quem?" (**dativo**).
-
-E quem agrada? O café. Por isso o café é o **sujeito** da frase, ou seja, quem faz a ação de agradar. Ele fica na forma do dicionário (**nominativo**).
+**Люблю** costuma ser mais forte. É a mesma palavra de "eu amo".
 
 > ⚠️ Não misture os dois. Diga **я люблю** ou **мне нравится**, nunca "я нравится" para "eu gosto".
 
-## O café nunca muda
-
-**Кофе** tem sempre a mesma forma, em qualquer frase. É uma palavra que veio de outra língua, e várias delas são assim.
+> 💡 **Кофе** tem sempre a mesma forma, em qualquer frase. É uma palavra que veio de outra língua, e várias delas são assim.
 
 ## Para lembrar
 

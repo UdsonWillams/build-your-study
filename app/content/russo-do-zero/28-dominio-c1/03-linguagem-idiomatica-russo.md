@@ -5,11 +5,15 @@ titulo: Linguagem idiomática
 
 # Linguagem idiomática
 
-Em português, "engolir sapo" não tem nada a ver com sapo. O russo também tem frases assim, em que o sentido não vem das palavras (sentido figurado). São as **expressões idiomáticas**.
+**Linguagem idiomática** são frases prontas em que o sentido não vem das palavras, mas da figura que elas formam (**sentido figurado**). Em português, "engolir sapo" não tem nada a ver com sapo.
 
-- **Не вешай нос!** Não fique triste! (ao pé da letra: não pendure o nariz)
+O russo também tem essas **expressões idiomáticas**. Elas deixam a fala natural, desde que usadas na hora certa.
 
-## Quatro para começar
+Vamos em quatro partes: quatro expressões para começar, como elas aparecem na fala, mais expressões e o que muda nelas.
+
+## 1. Quatro para começar
+
+A tabela mostra o que as palavras dizem e o que a expressão quer dizer de verdade. Guarde o sentido, não a tradução.
 
 | Expressão | Ao pé da letra | Sentido |
 |---|---|---|
@@ -18,29 +22,25 @@ Em português, "engolir sapo" não tem nada a ver com sapo. O russo também tem 
 | рукой подать | é só estender a mão | ser perto |
 | заварить кашу | preparar o mingau | criar confusão |
 
-## Como elas aparecem na fala
+## 2. Como elas aparecem na fala
 
-**Вешать нос** vem quase sempre com "não", para consolar:
+Cada uma tem seu jeito de entrar na frase. **Вешать нос** vem quase sempre com "não", para consolar. **Рукой подать** costuma vir com **от... до...** (de... até...). **Заварить кашу** fala de quem criou o problema. **Держать язык за зубами** é guardar segredo.
 
+Nas frases:
+
+- **Не вешай нос!** Não fique triste! (ao pé da letra: não pendure o nariz)
 - **Не вешайте нос**, всё получится. Não desanimem, vai dar certo.
-
-**Рукой подать** costuma vir com **от... до...** (de... até...):
-
 - **От дома до парка** рукой подать. De casa até o parque é um pulo.
 - Магазин рядом, **рукой подать**. A loja é perto, é só esticar a mão.
-
-**Заварить кашу** fala de quem criou o problema:
-
 - Кто **заварил** эту **кашу**? Quem criou essa confusão?
 - Сам заварил кашу, сам и расхлёбывай. Você criou a confusão, você que resolva. (ao pé da letra: você fez o mingau, você que tome)
-
-**Держать язык за зубами** é guardar segredo:
-
 - Он **держал язык за зубами**. Ele ficou de bico calado.
 
-> ⚠️ "Держать язык за зубы" está errado. A língua está parada **atrás** dos dentes, e para dizer onde algo está, **за** pede **зубами** (instrumental).
+> ⚠️ "Держать язык за зубы" está errado. A língua está parada **atrás** dos dentes, e para dizer onde algo está, **за** pede **зубами** (**instrumental**).
 
-## Mais expressões
+## 3. Mais expressões
+
+Estas também são comuns na conversa. Entre parênteses vai a imagem que cada uma usa.
 
 | Em russo | Em português |
 |---|---|
@@ -51,9 +51,11 @@ Em português, "engolir sapo" não tem nada a ver com sapo. O russo também tem 
 | Мы живём душа в душу. | Vivemos em perfeita harmonia. (alma na alma) |
 | Она взяла себя в руки. | Ela se controlou. (tomou a si mesma nas mãos) |
 
-## O que muda e o que fica igual
+## 4. O que muda, o que fica e quando usar
 
-A palavra da ação (verbo) muda conforme quem faz e quando. O resto fica fixo:
+A palavra da ação (**verbo**) muda conforme quem faz e quando. O resto fica fixo.
+
+Nas frases:
 
 - **Возьми** себя в руки! Controle-se!
 - Вчера я **сел** в лужу на собрании. Ontem passei vergonha na reunião.
@@ -61,9 +63,7 @@ A palavra da ação (verbo) muda conforme quem faz e quando. O resto fica fixo:
 
 > 💡 Expressões demais soam forçadas. Use poucas, na hora certa. Quase todas as daqui são de conversa informal, então evite num e-mail de trabalho.
 
-## Treine agora
-
-Escolha duas expressões e invente uma situação sua para cada uma.
+Para treinar, escolha duas expressões e invente uma situação sua para cada uma.
 
 ## Para lembrar
 

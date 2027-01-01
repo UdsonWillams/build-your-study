@@ -5,38 +5,43 @@ titulo: Negação com "не"
 
 # Negação com "не"
 
-Veja como a frase vira negativa:
+**Negação** é o jeito de dizer que não: "eu **não** leio". Em russo, a palavrinha para isso é **не**.
 
-- **Я читаю.** Eu leio.
-- **Я не читаю.** Eu não leio.
+Ela fica no mesmo lugar que o nosso "não" costuma ficar, logo antes daquilo que você nega. O resto da frase não muda.
 
-Só entrou uma palavra: **не**. Ela é o nosso "não" e fica no mesmo lugar que em português, antes da ação. O resto da frase não mudou.
+Vamos em três partes: negar uma ação, negar uma frase sem "sou" ou "é" e escolher o que negar.
 
-Mais exemplos:
+## 1. Negar uma ação
 
-- **Он говорит по-русски.** Ele fala russo.
-- **Он не говорит по-русски.** Ele não fala russo.
+Para dizer que alguém não faz alguma coisa, ponha **не** logo antes da palavra da ação. Nos exercícios, essa palavra (ler, falar, entender) é chamada de **verbo**.
+
+| Afirmando | Negando |
+|---|---|
+| **Я читаю.** Eu leio. | **Я не читаю.** Eu não leio. |
+| **Он говорит по-русски.** Ele fala russo. | **Он не говорит по-русски.** Ele não fala russo. |
+
+Mais frases:
+
 - **Она не говорит по-русски.** Ela não fala russo.
 - **Я не понимаю.** Eu não entendo.
 
-> 💡 Nos exercícios, a palavra da ação (ler, falar, entender) é chamada de **verbo**.
+## 2. Quando não há "sou" na frase
 
-## Quando não há "sou" na frase
+Em russo, o "sou" e o "é" não aparecem no presente. Então o **не** fica logo antes do que você quer negar, mesmo que não seja uma ação.
 
-Em russo, o "sou" e o "é" não aparecem no presente. Então o **не** fica logo antes do que você quer negar:
+| Afirmando | Negando |
+|---|---|
+| **Я студент.** Eu sou estudante. | **Я не студент.** Eu não sou estudante. |
 
-- **Я студент.** Eu sou estudante.
-- **Я не студент.** Eu não sou estudante.
+## 3. O "не" nega a palavra que vem depois
 
-## O "не" nega a palavra que vem depois
+A palavra logo depois do **не** é a que está sendo negada. Antes de montar a frase, pergunte: o que eu quero negar? Ponha o **не** bem antes dessa palavra.
 
-Olhe sempre a palavra logo depois do **не**. É ela que está sendo negada:
-
-- **Я не читаю.** Eu não leio. Nega a ação de ler.
-- **Это не моя книга.** Este não é o meu livro. Nega o "meu": é um livro, mas não é meu.
-- **Это не мой дом.** Esta não é a minha casa. É uma casa, mas não é minha.
-
-Então, antes de montar a frase, pergunte: o que eu quero negar? Ponha o **не** bem antes dessa palavra.
+| Frase | O que é negado |
+|---|---|
+| **Я не читаю.** Eu não leio. | a ação de ler |
+| **Это не моя книга.** Este não é o meu livro. | o "meu": é um livro, mas não é meu |
+| **Это не мой дом.** Esta não é a minha casa. | o "meu": é uma casa, mas não é minha |
 
 > ⚠️ Não confunda **не** com **нет**. **Не** vai dentro da frase, antes de outra palavra. **Нет** é o "não" que você responde sozinho e também quer dizer "não há". A próxima lição fala dele.
 

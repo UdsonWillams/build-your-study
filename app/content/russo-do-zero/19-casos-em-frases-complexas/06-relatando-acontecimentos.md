@@ -5,40 +5,45 @@ titulo: Relatando acontecimentos
 
 # Relatando acontecimentos
 
-Relatar é contar o que aconteceu. Um relato simples diz onde você estava e o que houve:
+**Relatar** é contar o que aconteceu: onde você estava, o que houve e para quem você contou depois.
+
+O português diz "me ligaram" e "contei ao meu amigo". O russo faz parecido, mas quem recebe a ligação ou a notícia muda de forma.
+
+Vamos em três partes: o relato simples com "me ligaram", contar para alguém e falar do que aconteceu.
+
+## 1. Onde eu estava e o que houve
+
+Um relato simples diz onde você estava (**на работе**, forma de "onde", Preposicional) e o que aconteceu. Para "me ligaram", sem dizer quem, use a forma de "eles" e não ponha o "eles", como em português. Quem recebe a ligação ou o recado fica na forma de "para quem" (**Dativo**): **мне** (para mim), **ей** (para ela).
+
+Nas frases:
 
 - Вчера я был **на работе**, когда мне **позвонили**. Ontem eu estava no trabalho quando me ligaram.
-
-**На работе** diz onde (Preposicional). **Позвонили** conta o que aconteceu de uma vez.
-
-## "Me ligaram"
-
-Em português, dizemos "me ligaram" sem dizer quem. Em russo é igual: use a forma de "eles" e não ponha o "eles".
-
 - **Мне позвонили.** Me ligaram.
 - **Мне сказали**, что магазин закрыт. Me disseram que a loja está fechada.
 - **Ей позвонили** вечером. Ligaram para ela à noite.
 
-Quem recebe a ligação ou o recado fica na forma de "para quem" (Dativo): **мне** (para mim), **ей** (para ela).
-
 > ⚠️ "Меня позвонили" está errado. **Меня** é a forma de "o quê" (Acusativo), como em "me viram". A ligação é **para** mim: **Мне позвонили**.
 
-## Contar para alguém
+## 2. Contar para alguém
+
+A pessoa que ouve a notícia também vai para a forma de "para quem" (Dativo). Por isso **друг** vira **другу** e **сестра** vira **сестре**.
+
+Nas frases:
 
 - Я рассказал **другу** о том, что случилось. Contei ao meu amigo o que aconteceu.
 - Я рассказал **сестре** о том, что произошло. Contei à minha irmã o que aconteceu.
 
-**Друг** vira **другу** e **сестра** vira **сестре**, porque é para quem eu conto.
+**Случилось** e **произошло** querem dizer "aconteceu". As duas, e também **позвонили**, mostram algo que aconteceu e terminou (**perfectivo**).
 
-**Случилось** e **произошло** querem dizer "aconteceu". As duas, e também **позвонили**, mostram algo que aconteceu e terminou (perfectivo).
+## 3. O que aconteceu, tudo o que aconteceu
 
-## O que aconteceu, tudo o que aconteceu
+**О** é "sobre". Depois dele, **то** (aquilo) vira **о том**, e **всё** (tudo) vira **обо всём**. As duas mudanças são a forma de "sobre o quê" (Preposicional).
+
+Nas frases:
 
 - **о том, что** случилось: sobre o que aconteceu
 - Мы поговорили **обо всём, что** произошло. Conversamos sobre tudo o que aconteceu.
 - Я помню **всё, что** случилось. Lembro tudo o que aconteceu.
-
-**Всё** é "tudo". Depois de "sobre", vira **обо всём**. É a mesma mudança de **то** para **о том** (sobre o quê, Preposicional).
 
 > 💡 "Sobre" é **о**, mas antes de **всём** vira **обо**, só para ficar fácil de falar.
 

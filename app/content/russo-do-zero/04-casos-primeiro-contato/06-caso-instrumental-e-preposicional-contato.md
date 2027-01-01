@@ -5,46 +5,47 @@ titulo: Instrumental e Preposicional: "с другом" e "в школе"
 
 # Instrumental e Preposicional: "с другом" e "в школе"
 
-Faltam dois papéis. O primeiro responde "com quem?" e "com o quê?". O segundo responde "onde?" e "sobre o quê?".
+**Instrumental** e **preposicional** são os dois casos que faltam, ou seja, duas formas que a palavra ganha conforme o papel na frase. O instrumental responde "com quem?" e "com o quê?". O preposicional responde "onde?" e "sobre o quê?".
 
-## Com quem?
+Em português, a gente resolve com "com", "em" e "sobre". Em russo, além disso, o final da palavra muda.
+
+Vamos em três partes: com quem e com o quê, onde e sobre o quê, e estar ou ir.
+
+## 1. Instrumental: com quem e com o quê
+
+Para dizer com quem, use **с**, que quer dizer "com", e mude o final da palavra. "Amigo" é **друг** e "mãe" é **мама**.
+
+Nas frases:
 
 - Я иду **с другом**. Eu vou com um amigo.
 - Я говорю **с мамой**. Eu falo com a mãe.
 
-O **с** quer dizer "com". Depois dele, **друг** virou **другом** e **мама** virou **мамой**. Esse papel se chama **instrumental**.
+O nome vem de "instrumento": o objeto que você usa para fazer algo. Para dizer com que ferramenta, basta mudar o final, sem o **с**. "Caneta" é **ручка**.
 
-## Com o quê?
-
-O nome vem de "instrumento": o objeto que você usa para fazer algo.
+Na frase:
 
 - Я пишу **ручкой**. Eu escrevo com uma caneta.
 
-Caneta é **ручка**. Aqui virou **ручкой**, e só isso já diz "com uma caneta".
-
 > ⚠️ Com pessoa, use **с**: с другом. Com ferramenta, não use: diga **пишу ручкой**, nunca "пишу с ручкой".
 
-## Onde?
+## 2. Preposicional: onde e sobre o quê
+
+O nome vem de **preposição**, que é uma palavrinha de ligação, como "em" e "com". O preposicional nunca aparece sozinho: sempre vem depois de uma delas, em geral **в** (em), **на** (em, sobre) ou **о** (sobre um assunto). O **о** apresenta aquilo em que você pensa ou de que fala.
+
+Nas frases:
 
 - Я **в школе**. Eu estou na escola.
-
-Escola é **школа**. Para dizer onde você está, ela vira **школе**.
-
-## Sobre o quê?
-
 - Я думаю **о книге**. Eu penso no livro.
 - Я думаю **о тебе**. Eu penso em você.
 
-O **о** apresenta o assunto: aquilo em que você pensa ou de que fala.
+## 3. Estar ou ir?
 
-O papel de "onde" e "sobre o quê" se chama **preposicional**. O nome vem de **preposição**, que é uma palavrinha de ligação, como "em" e "com". Ele nunca aparece sozinho: sempre vem depois de uma delas, em geral **в** (em), **на** (em, sobre) ou **о** (sobre um assunto).
+"Escola" é **школа**. Com essa palavra, o final mostra se você está lá ou se está indo. Quem está usa o preposicional. Quem vai usa o **acusativo**, a forma de direção que você viu antes.
 
-## Estar ou ir?
-
-- Я **в школе**. Eu estou na escola.
-- Я иду **в школу**. Eu vou para a escola.
-
-A primeira diz onde estou. A segunda diz para onde vou, e isso é o acusativo que você viu antes.
+| Situação | Frase |
+|---|---|
+| estou lá | Я **в школе**. Eu estou na escola. |
+| estou indo | Я иду **в школу**. Eu vou para a escola. |
 
 > 🎯 Guarde o par **в школе** (na escola) e **в школу** (para a escola).
 

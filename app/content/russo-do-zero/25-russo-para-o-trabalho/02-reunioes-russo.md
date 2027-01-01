@@ -5,7 +5,17 @@ titulo: Reuniões
 
 # Reuniões
 
-Frases que conduzem uma reunião do começo ao fim:
+Nesta lição você aprende as frases para participar de uma **reunião** de trabalho em russo: abrir a conversa, propor o que fazer e passar de um assunto a outro.
+
+Muitas começam com "vamos", como em português. O que muda em russo é o final de algumas palavras, conforme você começa por um assunto ou passa para outro.
+
+Vamos em quatro partes: as frases do começo ao fim, o "vamos" do convite, discutir um assunto e mudar de ponto.
+
+## 1. Do começo ao fim
+
+Estas frases conduzem a reunião inteira. Aprenda cada uma como um bloco. **Повестка дня** quer dizer "pauta".
+
+Nas frases:
 
 - **Давайте начнём.** Vamos começar.
 - **Что у нас на повестке дня?** O que temos na pauta?
@@ -13,36 +23,38 @@ Frases que conduzem uma reunião do começo ao fim:
 - **Перейдём к следующему пункту.** Vamos ao próximo ponto.
 - **Подведём итоги.** Vamos resumir.
 
-## Vamos fazer: давайте
+## 2. Vamos fazer: давайте
 
-**Давайте** é o "vamos" do convite. Depois dele vem a forma de "nós" da ação completa (perfectivo), porque você quer chegar a um resultado:
+**Давайте** é o "vamos" do convite. Depois dele pode vir a forma de "nós" da ação completa (**perfectivo**), quando você quer chegar a um resultado.
+
+Nas frases:
 
 - Давайте **обсудим** план. Vamos discutir o plano.
 - Давайте **решим** этот вопрос сегодня. Vamos resolver esta questão hoje.
 
-## Discutir ou falar sobre
+## 3. Discutir ou falar sobre
 
-As duas frases dizem quase o mesmo, mas se montam de outro jeito:
+**Обсудить** (discutir) e **поговорить** (falar) dizem quase o mesmo, mas se montam de outro jeito. É como em português: "discutir o plano", sem "sobre", e "falar sobre o plano".
 
-- Давайте **обсудим план**. Vamos discutir o plano.
-- Давайте **поговорим о плане**. Vamos falar sobre o plano.
+| Frase | Português |
+|---|---|
+| Давайте **обсудим план**. | Vamos discutir o plano. |
+| Давайте **поговорим о плане**. | Vamos falar sobre o plano. |
 
-É como em português: "discutir o plano", sem "sobre". **План** aqui está na forma do "o quê" (Acusativo).
+Na primeira, **план** está na forma do "o quê" (**Acusativo**).
 
-> ⚠️ "Обсудить о плане" está errado. **О** só entra com **поговорить** e **говорить** (falar).
+> ⚠️ "Обсудить о плане" está errado. **О** (sobre) entra com **поговорить** e **говорить** (falar), não com **обсудить**.
 
-## Começar por, passar para
+## 4. Começar por, passar para
 
-**С** marca de onde você começa. **К** marca para onde você passa:
+**С** marca de onde você começa, e depois dele a palavra vai para a forma chamada **Genitivo**. **К** marca para onde você passa, e depois dele vem o **Dativo**.
 
-- отчёт: Давайте начнём **с отчёта**. Vamos começar pelo relatório.
-- вопрос: Перейдём **к вопросу** о бюджете. Vamos à questão do orçamento.
+| Palavra | Na frase | Português |
+|---|---|---|
+| отчёт | Давайте начнём **с отчёта**. | Vamos começar pelo relatório. |
+| вопрос | Перейдём **к вопросу** о бюджете. | Vamos à questão do orçamento. |
 
-Depois deste **с**, a palavra vai para o Genitivo. Depois de **к**, para o Dativo.
-
-## Para consultar
-
-Não precisa decorar.
+Esta tabela é para consulta. Não precisa decorar.
 
 | Palavra | Na frase | Português |
 |---|---|---|
@@ -54,7 +66,7 @@ Não precisa decorar.
 | повестка дня | на повестке дня | na pauta |
 | повестка дня | утвердим повестку дня | aprovaremos a pauta |
 
-**О бюджете** e **на повестке** estão no Preposicional. **Повестку** está na mesma forma de **план** em "discutir o plano".
+**О бюджете** e **на повестке** estão no **Preposicional**, a forma de "sobre o quê" e "onde". **Повестку** está na mesma forma de **план** em "discutir o plano".
 
 ## Para lembrar
 

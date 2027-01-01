@@ -5,42 +5,46 @@ titulo: Expressões de tempo e os casos
 
 # Expressões de tempo e os casos
 
-Aqui estão os jeitos mais comuns de dizer **quando**. Cada um pede uma forma da palavra (**caso**), então aprenda a expressão inteira.
+As **expressões de tempo** são os jeitos de dizer **quando** algo acontece: na segunda, em maio, há um ano. Os **casos** são as formas que a palavra assume conforme o papel dela na frase.
 
-## No dia e no mês
+O português junta uma palavrinha ao tempo, e o tempo não muda. Em russo, cada expressão pede a sua forma, então aprenda a expressão inteira.
 
-- Я работаю **в понедельник**. Eu trabalho na segunda.
-- **в мае**: em maio
+Vamos em três grupos: o dia e o mês, o que vai acontecer e o que já aconteceu, e o período do começo ao fim.
 
-A palavrinha é a mesma, **в**. Mas a forma muda:
+## 1. No dia e no mês
+
+Para o dia da semana e para o mês, a palavrinha é a mesma, **в**. O que muda é a forma da palavra que vem depois:
 
 - com dia da semana, usamos a forma do **Acusativo**: **понедельник** fica igual
 - com mês, usamos a forma de "onde" (**Preposicional**): **май** vira **мае**
 
+Na frase:
+
+- Я работаю **в понедельник**. Eu trabalho na segunda.
+
 > ⚠️ Não diga "в май" para "em maio". Com mês, é **в мае**.
 
-## Daqui a um tempo: через
+## 2. Daqui a um tempo e há um tempo: через e назад
+
+**Через** quer dizer "daqui a": vem antes do tempo e fala do futuro. **Назад** quer dizer "há": vem depois do tempo e fala do passado, do tempo que já correu. Ele funciona como o nosso "atrás", em "um ano atrás".
+
+Nas frases:
 
 - Мы встретимся **через час**. Nós nos encontraremos daqui a uma hora.
-
-**Через** vem antes do tempo e fala do futuro.
-
-## Há um tempo: назад
-
 - Он уехал **год назад**. Ele partiu há um ano.
 - Я уехал **два года назад**. Eu parti há dois anos.
 
-**Назад** vem depois do tempo e fala do passado, do tempo que já correu. Funciona como o nosso "atrás": "um ano atrás".
-
 > 🎯 Olhe a posição: **через час** (daqui a uma hora), **час назад** (há uma hora). Nos dois, **час** está no Acusativo e não muda.
 
-## Do começo ao fim: с... до...
+## 3. Do começo ao fim: с... до...
+
+Para marcar o começo e o fim de um período, use **с** (desde) e **до** (até). Depois delas, "manhã" (**утро**) vira **утра** e "noite" (**вечер**) vira **вечера**. É a forma do **Genitivo**.
+
+Na frase:
 
 - Мы работаем **с утра до вечера**. Trabalhamos de manhã até a noite.
 
-"Manhã" é **утро** e "noite" é **вечер**. Depois de **с** (desde) e **до** (até), viram **утра** e **вечера**. É a forma do **Genitivo**.
-
-## Para consultar
+A tabela junta tudo, para consultar:
 
 | Expressão | Português | Caso |
 |---|---|---|

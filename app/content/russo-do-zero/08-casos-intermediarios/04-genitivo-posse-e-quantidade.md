@@ -5,59 +5,68 @@ titulo: Genitivo: posse, у+есть, нет e quantidades
 
 # Genitivo: posse, у+есть, нет e quantidades
 
-Veja o nome "Anna" em duas frases:
+**Genitivo** é a forma que uma palavra russa ganha para dizer "de quem": o "da" de "livro da Anna". Posse é isso, algo que é de alguém.
+
+Em português usamos a palavrinha "de". Em russo, o final da palavra muda. A mesma forma aparece quando se diz que não há algo e quando se conta. Para "ter", o russo usa **у** com **есть** ("há"), e para "não ter", **нет**.
+
+Vamos em cinco partes: de quem, ter e não ter, contar, as palavrinhas e consulta.
+
+## 1. De quem
+
+Para dizer que algo é de alguém, o nome do dono vem depois e muda o final. Esse final faz o trabalho do nosso "da".
+
+Nas frases:
 
 - Это **Анна**. Esta é a Anna.
 - Это книга **Анны**. É o livro da Anna.
 
-**Анна** virou **Анны**. Esse final novo faz o trabalho do nosso "da". A forma que diz "de quem" se chama **Genitivo**.
+## 2. Ter e não ter
 
-Ela serve para mais três coisas: ter, não ter e contar.
+Para "ter", o russo não usa um verbo como o nosso. É como dizer "comigo há um livro": **у меня есть**. Para as outras pessoas: **у тебя** (você), **у него** (ele), **у неё** (ela), **у нас** (nós), **у вас** (vocês), **у них** (eles). Para "não ter", troque **есть** por **нет**. Aí a coisa que falta também muda de forma.
 
-## Ter
+| No dicionário | Depois de нет |
+|---|---|
+| **книга** (livro) | **книги** |
+| **вода** (água) | **воды** |
+| **время** (tempo) | **времени** |
 
-O russo não usa a palavra "ter" aqui. É como dizer "comigo há um livro":
+Nas frases:
 
 - **У меня есть** книга. Eu tenho um livro.
 - **У него есть** машина. Ele tem um carro.
+- У меня нет **книги**. Eu não tenho um livro.
+- Здесь нет **воды**. Aqui não há água.
+- У неё нет **времени**. Ela não tem tempo.
 
-Para as outras pessoas: **у тебя** (você), **у неё** (ela), **у нас** (nós), **у вас** (vocês), **у них** (eles).
+## 3. Contar
 
-## Não ter
+O nome da coisa contada (**substantivo**) muda conforme o número. A forma de 2, 3 e 4 é a mesma de "нет книги": **Genitivo singular** (de um só). A de 5 a 20 é o **Genitivo plural** (de mais de um). O número 1 usa a forma do dicionário, o **Nominativo**. Depois do 20, olhe a última palavra do número.
 
-Troque **есть** por **нет**. Agora a coisa que falta também muda:
+| Número | livro | mesa |
+|---|---|---|
+| **1** | одна **книга** | один **стол** |
+| **2, 3 e 4** | две **книги** | два **стола** |
+| **5 a 20** | пять **книг** | пять **столов** |
 
-- **книга**: У меня нет **книги**. Eu não tenho um livro.
-- **вода**: Здесь нет **воды**. Aqui não há água.
-- **время**: У неё нет **времени**. Ela não tem tempo.
-
-## Contar
-
-O nome da coisa contada (substantivo) muda conforme o número. Veja livros e mesas:
-
-- **1**: одна **книга**, один **стол** (a forma do dicionário, **Nominativo**)
-- **2, 3 e 4**: две **книги**, два **стола**
-- **5 a 20**: пять **книг**, пять **столов**
-
-A forma de 2, 3 e 4 é a mesma de "нет книги": **Genitivo singular** (de um só). A de 5 a 20 é o **Genitivo plural** (de mais de um).
-
-Depois do 20, olhe a última palavra: 21 **книга**, 22 **книги**, 25 **книг**.
+Depois do 20: 21 **книга**, 22 **книги**, 25 **книг**.
 
 > ⚠️ Cuidado com o 12: o número termina em 2, mas usa a forma do cinco, 12 **книг**. O mesmo vale para 11, 13 e 14.
 
-## Palavrinhas que pedem essa forma
+## 4. Palavrinhas que pedem essa forma
 
-São palavrinhas de ligação (preposições):
+Algumas palavrinhas de ligação (**preposições**) sempre levam a palavra seguinte para o Genitivo.
 
-- **из** (vindo de): Я из **Бразилии**. Eu sou do Brasil.
-- **для** (para): Это подарок для **мамы**. Isso é um presente para a mãe.
-- **у** (na casa de, perto de): Я у **друга**. Estou na casa de um amigo.
-- **до** (até): до **вокзала**, até a estação.
-- **после** (depois de): после **работы**, depois do trabalho.
+| Palavrinha | Exemplo |
+|---|---|
+| **из** (vindo de) | Я из **Бразилии**. Eu sou do Brasil. |
+| **для** (para) | Это подарок для **мамы**. Isso é um presente para a mãe. |
+| **у** (na casa de, perto de) | Я у **друга**. Estou na casa de um amigo. |
+| **до** (até) | до **вокзала**, até a estação |
+| **после** (depois de) | после **работы**, depois do trabalho |
 
-## Para consultar
+## 5. Para consultar
 
-Não precisa decorar:
+A tabela mostra como a palavra fica depois de **нет**. Não precisa decorar.
 
 | Tem | Não tem |
 |---|---|

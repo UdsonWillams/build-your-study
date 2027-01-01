@@ -5,48 +5,46 @@ titulo: Imperativo formal (вы) e polidez
 
 # Imperativo formal (вы) e polidez
 
-Você está na rua e quer perguntar a um desconhecido:
+**Imperativo** é a forma de pedir ou dar ordem: "diga", "espere", "ajude". O imperativo **formal** é o que você usa com um desconhecido, um chefe ou uma pessoa mais velha, ou seja, com quem você trata por **вы**. **Polidez** é ser educado ao pedir.
 
-- **Скажите, пожалуйста**, где вокзал? Diga-me, por favor, onde fica a estação?
+Em português, muda pouco: "espera" para um amigo, "espere" para um desconhecido. Em russo, a diferença é sempre clara, porque a forma de **вы** termina em **-те**.
 
-Há duas coisas educadas aí: **скажите** acaba em **-те**, e **пожалуйста** é "por favor".
+Vamos em três partes: a forma com **-те**, pedir algo para você e pedir um pouco de algo.
 
-> 💡 A forma de pedir ou dar ordem se chama **imperativo**. A forma com **-те** é a de **вы**. Serve para tratar uma pessoa com respeito e também para falar com várias.
+## 1. A forma com -те
 
-## Do informal para o formal
+Pegue a forma que você usa com um amigo e ponha **-те** no fim. Ela serve para uma pessoa tratada com respeito e também para várias pessoas. **Пожалуйста** é "por favor" e deixa o pedido mais suave.
 
 | Para um amigo | Formal | Português |
 |---|---|---|
-| Скажи! | Скажите! | Diga! |
-| Подожди! | Подождите! | Espere! |
-| Помоги! | Помогите! | Ajude! |
-| Скажи, пожалуйста! | Скажите, пожалуйста! | Diga, por favor! |
+| Скажи! | **Скажите!** | Diga! |
+| Подожди! | **Подождите!** | Espere! |
+| Помоги! | **Помогите!** | Ajude! |
+| Скажи, пожалуйста! | **Скажите, пожалуйста!** | Diga, por favor! |
 
-**Пожалуйста** suaviza, mas não troca uma forma pela outra. Com um desconhecido, diga **подождите**, mesmo que já tenha dito "por favor".
+Nas frases:
 
-## A quem você pede: мне
+- **Скажите, пожалуйста**, где вокзал? Diga-me, por favor, onde fica a estação?
+- **Подождите, пожалуйста.** Aguarde, por favor.
+- **Скажите, пожалуйста, ещё раз.** Diga, por favor, mais uma vez.
+
+> ⚠️ "Por favor" não torna o pedido formal. Com um desconhecido, diga **подождите**, mesmo que já tenha dito **пожалуйста**.
+
+## 2. Pedir algo para você: мне
+
+"Me ajude", "me diga" e "me dê" têm a palavra "me", que aqui quer dizer "para mim". Em russo é **мне**. Essa forma, que responde "para quem?", se chama **Dativo**.
 
 - **Помогите мне**, пожалуйста! Ajude-me, por favor!
-- **Скажите мне**. Diga-me.
+- **Скажите мне.** Diga-me.
 - **Дайте мне** воды. Dê-me água.
 
-Nos três, "me" é **мне**. É a forma de "para mim", que responde "para quem?" (**Dativo**).
+O "me" de "ele me vê" é outra palavra, **меня**: он видит меня. Com ajudar, dizer e dar, use **мне**.
 
-> ⚠️ Em português, "me" é igual em "me ajude" e "me viu". Em russo, não: **Помогите мне**, mas **он видит меня** (ele me vê). Com ajudar, dizer e dar, use **мне**.
+## 3. Pedir um pouco: воды
 
-## Um pouco de água: воды
-
-Água é **вода**. Mas para pedir água, sem dizer quanto, a palavra vira **воды**:
+Água é **вода**. Quando você pede água sem dizer quanto, a palavra vira **воды**, que quer dizer "um pouco de água". Essa forma é o **Genitivo**, e esse uso se chama **Genitivo de quantidade**.
 
 - Дайте мне **воды**. Dê-me (um pouco de) água.
-
-É a forma do **Genitivo**. Aqui, ela se chama **Genitivo de quantidade**, porque quer dizer "um pouco de".
-
-## Frases para usar já
-
-- Подождите, пожалуйста. Aguarde, por favor.
-- Помогите мне, пожалуйста. Ajude-me, por favor.
-- Скажите, пожалуйста, ещё раз. Diga, por favor, mais uma vez.
 
 ## Para lembrar
 

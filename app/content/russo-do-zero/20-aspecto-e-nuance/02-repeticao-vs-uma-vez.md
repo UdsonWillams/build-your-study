@@ -5,50 +5,53 @@ titulo: Repetição vs uma vez
 
 # Repetição vs uma vez
 
-Compare:
+**Repetição** é a ação que acontece várias vezes, como um costume. **Uma vez** é a ação que acontece só uma vez e fica pronta.
+
+O português também separa as duas: "ligava" era costume, "ligou" foi uma vez. O russo usa uma palavra para cada caso: **звонить** para o que se repete (**imperfectivo**) e **позвонить** para uma vez só (**perfectivo**).
+
+Vamos em três partes: a diferença no passado, as palavras que avisam repetição e o futuro.
+
+## 1. Costume ou uma vez só, no passado
+
+Ação que se repete usa a forma de **звонить**. Ação de uma vez, pronta, usa a de **позвонить**. Com "ler" é igual: **читал** para o costume e **прочитал** para uma leitura até o fim.
+
+Nas frases:
 
 - Он **иногда звонит** мне. Ele às vezes me liga.
 - Он **позвонил** мне **вчера**. Ele me ligou ontem.
-
-Na primeira, a ligação se repete. Na segunda, foi uma vez só.
-
-- Ação que se repete: **звонить** (imperfectivo).
-- Ação de uma vez, pronta: **позвонить** (perfectivo).
-
-Com "ler" é igual:
-
+- Раньше она часто **звонила** мне. Antes ela me ligava com frequência.
+- Вчера она **позвонила** мне. Ontem ela me ligou.
 - Я часто **читал** эту книгу. Eu lia esse livro com frequência.
 - Я **прочитал** эту книгу вчера. Eu li esse livro ontem, até o fim.
 
-## Palavras que avisam repetição
+## 2. Palavras que avisam repetição
 
-- **часто**: com frequência
-- **иногда**: às vezes
-- **обычно**: normalmente
-- **всегда**: sempre
-- **каждый день**: todo dia
-- **каждый вечер**: toda noite
+Algumas palavras dizem que a ação acontece várias vezes. Viu uma delas? Quase sempre é a forma da repetição (imperfectivo).
 
-Viu uma delas? Quase sempre é a forma da repetição (imperfectivo).
+| Russo | Português |
+|---|---|
+| **часто** | com frequência |
+| **иногда** | às vezes |
+| **обычно** | normalmente |
+| **всегда** | sempre |
+| **каждый день** | todo dia |
+| **каждый вечер** | toda noite |
+
+Nas frases:
 
 - **Каждый вечер** он **читает** газету. Toda noite ele lê o jornal.
 - **Обычно** он **звонит** мне вечером. Normalmente ele me liga à noite.
 
-## No passado
+No presente não há escolha. O que acontece agora ou sempre usa **читаю**, **звоню** (imperfectivo).
 
-- Раньше она часто **звонила** мне. Antes ela me ligava com frequência.
-- Вчера она **позвонила** мне. Ontem ela me ligou.
+## 3. No futuro
 
-> 💡 O português também separa as duas: "ligava" era costume, "ligou" foi uma vez.
+Para um hábito que ainda vai acontecer, use **буду** com a palavra da ação sem mexer: **буду звонить**. Para uma vez só, basta uma palavra: **позвоню**.
 
-## No futuro
+Nas frases:
 
 - Я **буду звонить** тебе каждый день. Vou ligar para você todo dia.
 - Завтра я **позвоню** тебе. Amanhã eu ligo para você.
-
-Para um hábito, use **буду** com a palavra da ação sem mexer: **буду звонить**. Para uma vez só, basta uma palavra: **позвоню**.
-
-No presente não há escolha. O que acontece agora ou sempre usa **читаю**, **звоню** (imperfectivo).
 
 > ⚠️ Não diga "Я позвоню тебе каждый день". **Позвоню** é uma ligação só. Para todo dia: **Я буду звонить тебе каждый день**.
 

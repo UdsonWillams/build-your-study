@@ -5,50 +5,55 @@ titulo: Conversa natural
 
 # Conversa natural
 
-Numa conversa, quem escuta também fala. São reações curtas, como o nosso "sério?" e "nossa!":
+**Conversa natural** é aquela em que quem escuta também fala, com reações curtas como o nosso "sério?" e "nossa!".
+
+O português também muda o sentido pelo tom: "sério?" pergunta, "sério." confirma. O russo tem as suas reações prontas e também usa o tom de voz.
+
+Vamos em três partes: as reações, as palavras que mudam com a voz e como escolher a reação certa.
+
+## 1. As reações
+
+São blocos curtos para mostrar que você está ouvindo: surpresa, elogio, "entendi", "e daí?" e um jeito de mudar de assunto.
+
+| Russo | Português |
+|---|---|
+| **Правда?!** | Sério?! |
+| **Вот это да!** | Nossa! |
+| **Здорово!** | Legal! |
+| **Понятно.** | Entendido. |
+| **Ну и что?** | E daí? |
+| **Кстати, ...** | Aliás, ... |
+
+Nas frases:
 
 - **Я выиграл в лотерею!** Eu ganhei na loteria!
 - **Правда?! Вот это да!** Sério?! Nossa!
+- **Кстати**, ты читал эту книгу? Aliás, você leu esse livro?
+- **Ну и что?** Это не проблема. E daí? Isso não é problema.
 
 Uma mulher diz **Я выиграла в лотерею!**
 
-## As reações
+> 💡 Como o nosso "e daí?", **Ну и что?** pode soar grosseiro se a pessoa contou algo importante para ela.
 
-- **Правда?!** Sério?!
-- **Вот это да!** Nossa!
-- **Здорово!** Legal!
-- **Понятно.** Entendido.
-- **Ну и что?** E daí?
-- **Кстати, ...** Aliás, ...
+## 2. A voz muda o sentido
 
-## O tom de voz muda o sentido
+**Правда** é a mesma palavra para perguntar e para confirmar. Só a melodia da voz muda. Já **здорово** muda de sentido conforme a parte forte da palavra.
 
-- **Правда?** É verdade? (a voz sobe: você quer confirmar)
-- **Правда.** É verdade. (a voz desce: você concorda)
+| Como se diz | Sentido |
+|---|---|
+| **Правда?** (a voz sobe) | É verdade? Você quer confirmar. |
+| **Правда.** (a voz desce) | É verdade. Você concorda. |
+| **здо́рово** | legal, que ótimo |
+| **здоро́во** | e aí (cumprimento bem informal) |
 
-A palavra é a mesma. Só a melodia da voz muda.
-
-Outra que engana é **здорово**. O que muda é a parte forte da palavra:
-
-- **здо́рово**: legal, que ótimo
-- **здоро́во**: e aí (cumprimento bem informal)
-
-## Numa conversa
+Na conversa:
 
 - **Он уже в Москве.** Ele já está em Moscou.
 - **Правда? Здорово!** Sério? Que legal!
 
-E para puxar outro assunto ligado ao que se falava, use **кстати**:
+## 3. Escolha a reação certa
 
-- **Кстати**, ты читал эту книгу? Aliás, você leu esse livro?
-
-## E daí?
-
-- **Ну и что?** Это не проблема. E daí? Isso não é problema.
-
-> 💡 Como o nosso "e daí?", **Ну и что?** pode soar grosseiro se a pessoa contou algo importante para ela.
-
-## Escolha a reação certa
+A reação tem de combinar com a notícia. Para uma ótima notícia, comemore com surpresa e alegria.
 
 Um amigo conta que conseguiu trabalho:
 

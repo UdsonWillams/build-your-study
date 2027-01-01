@@ -5,48 +5,44 @@ titulo: Escolhendo o aspecto no imperativo
 
 # Escolhendo o aspecto no imperativo
 
-Compare estes dois pedidos:
+**Imperativo** é a forma de pedir ou dar ordem. **Aspecto** é a diferença entre fazer uma vez, até o fim (**perfectivo**), e repetir ou estar fazendo (**imperfectivo**). Aqui você aprende qual escolher ao pedir.
+
+Em português, "ligue" serve para uma vez e para toda semana. Em russo, a palavra muda.
+
+Vamos em três partes: uma vez, repetir ou convidar e não fazer.
+
+## 1. Uma vez, com resultado
+
+Quando você quer a coisa feita, use o perfectivo.
+
+Nas frases:
 
 - **Позвони** мне вечером! Ligue para mim à noite! (uma vez)
-- **Звони** мне каждую неделю! Ligue para mim toda semana! (sempre)
-
-Em português, "ligue" serve para os dois. Em russo, a palavra muda.
-
-> 💡 A diferença entre "fazer uma vez, até o fim" (perfectivo) e "repetir ou estar fazendo" (imperfectivo) se chama **aspecto**. E a forma de pedir ou dar ordem é o **imperativo**.
-
-## Uma vez, com resultado
-
-Você quer a coisa feita. Use o perfectivo:
-
 - **Открой** окно! Abra a janela!
 - **Закончи** отчёт! Termine o relatório!
 - **Прочитай** эту статью! Leia este artigo! (até o fim)
 
-## Sempre, aos poucos ou como convite
+## 2. Sempre, aos poucos ou como convite
 
-Você pensa na atividade, não no resultado. Use o imperfectivo:
+Quando você pensa na atividade, não no resultado, use o imperfectivo. Palavras como **каждую неделю** (toda semana) mostram que a ação se repete. Com elas, a escolha é **звони**, e não **позвони**. Às vezes, as duas formas são possíveis, e o que muda é o tom.
 
+Nas frases:
+
+- **Звони** мне каждую неделю! Ligue para mim toda semana! (sempre)
 - **Звони** мне! Ligue para mim! (sempre que quiser)
 - **Открывай** дверь! Vá abrindo a porta!
 
-Palavras como **каждую неделю** (toda semana) mostram que a ação se repete. Com elas, a escolha é **звони**, e não **позвони**.
+## 3. Não faça
 
-Às vezes, as duas formas são possíveis. O que muda é o tom.
+Para proibir, use a palavra de repetir, com **не**. Para avisar alguém sobre um descuido, use a outra.
 
-## Não faça
+| O que você quer | Exemplo |
+|---|---|
+| proibir | Не **звони**! Não ligue! |
+| proibir um costume | Не **опаздывай** на работу! Não chegue atrasado ao trabalho! |
+| avisar de um descuido | Не **забудь**! Não esqueça! |
 
-Para proibir, use a palavra de repetir, com **не**:
-
-- Не **звони**! Não ligue!
-- Не **опаздывай** на работу! Não chegue atrasado ao trabalho! (não faça disso um costume)
-
-Para avisar alguém sobre um descuido, use a outra:
-
-- Не **забудь**! Não esqueça!
-
-## Para consultar
-
-Não precisa decorar:
+Para consultar tudo junto:
 
 | O que você quer | Exemplo | Nome nas aulas |
 |---|---|---|

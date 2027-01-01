@@ -5,47 +5,45 @@ titulo: Verbos com prefixo (coloquial)
 
 # Verbos com prefixo (coloquial)
 
-Veja a palavra "ligar" (telefonar) em duas frases:
+**Verbo** é a palavra que diz o que alguém faz. **Prefixo** é um pedacinho colado no começo da palavra, como em "refazer" e "desfazer". **Coloquial** é a fala do dia a dia.
 
-- Он **звонил** вчера. Ele ligou ontem. (conta que houve ligação, sem falar do resultado)
-- Он **позвонил** вчера. Ele ligou ontem. (uma vez, e pronto)
+Em russo, muitas vezes o prefixo é o que mostra que a ação ficou completa. A palavra que mostra algo acontecendo ou se repetindo é **imperfectiva**, e a que mostra a ação completa é **perfectiva**. Essa diferença é o **aspecto**.
 
-O que mudou foi o pedacinho **по** no começo. Um pedacinho colado no começo da palavra se chama **prefixo**. O português também tem: fazer, **re**fazer, **des**fazer.
+Vamos em três partes: o prefixo que completa, entender e falar.
 
-> 💡 A palavra da ação (**verbo**) que mostra algo acontecendo ou se repetindo é **imperfectiva**. A que mostra a ação completa é **perfectiva**. Essa diferença é o **aspecto**.
+## 1. Quando o prefixo mostra "completo"
 
-## Quando o prefixo indica "completo"
+Acrescente o pedacinho na frente e a ação passa a ser completa. O prefixo não é sempre o mesmo, pode ser **по**, **про** ou **с**. Aprenda as duas palavras juntas, como um par.
 
-- **звонить**: ligar. **позвонить**: ligar uma vez
-- **читать**: ler. **прочитать**: ler até o fim
-- **делать**: fazer. **сделать**: fazer e concluir
+| Acontecendo ou se repetindo | Completo |
+|---|---|
+| **звонить**: ligar | **позвонить**: ligar uma vez |
+| **читать**: ler | **прочитать**: ler até o fim |
+| **делать**: fazer | **сделать**: fazer e concluir |
 
 Nas frases:
 
+- Он **звонил** вчера. Ele ligou ontem. (conta que houve ligação, sem falar do resultado)
+- Он **позвонил** вчера. Ele ligou ontem. (uma vez, e pronto)
 - Он **прочитал** письмо. Ele leu a carta até o fim.
 - Я **сделаю** это сегодня. Eu farei isso hoje.
 
-Repare que o prefixo não é sempre o mesmo: **по**, **про**, **с**. Aprenda as duas palavras juntas, como um par.
+## 2. Entender: понимать e понять
 
-## Pares que não seguem isso
+Este par não segue o modelo: as duas palavras já começam com **по**, e o que muda é o resto. **Понимать** é entender, ir entendendo. **Понять** é entender de uma vez. Mulher diz **поняла**. E **сразу** (imediatamente) é uma palavra que diz quando ou como algo acontece (**advérbio**), que aqui vem antes da ação.
 
-**Entender.** As duas já começam com **по**. O que muda é o resto:
+Nas frases:
 
-- **понимать**: entender, ir entendendo
-- **понять**: entender de uma vez
 - Я **понял**! Eu entendi!
 - Я сразу **понял**. Entendi imediatamente.
 
-Mulher diz **поняла**. E **сразу** (imediatamente) é uma palavra que diz quando ou como algo acontece (**advérbio**). Aqui, ela vem antes da ação.
-
-**Falar e dizer.** São duas palavras bem diferentes:
-
-- **говорить**: falar
-- **сказать**: dizer (uma vez)
-
 > ⚠️ Prefixo não garante ação completa: **понимать** começa com **по** e mostra ação em andamento. E o prefixo também pode mudar o sentido, como nos verbos de movimento do Módulo 15.
 
-## Para consultar
+## 3. Falar e dizer
+
+Aqui são duas palavras bem diferentes. **Говорить** é "falar". **Сказать** é "dizer" uma vez.
+
+A tabela junta os pares da lição, para consultar:
 
 | Acontecendo ou se repetindo | Completo | Português |
 |---|---|---|

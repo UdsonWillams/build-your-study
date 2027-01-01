@@ -5,7 +5,15 @@ titulo: Pedidos educados
 
 # Pedidos educados
 
-Estas quatro frases servem na rua, na loja e no restaurante:
+Um pedido educado é o jeito de pedir ajuda ou alguma coisa sem parecer que está dando uma ordem. Serve na rua, na loja e no restaurante.
+
+Como em português, o russo tem o "por favor" e frases mais suaves. A diferença é que algumas palavras mudam de forma dentro do pedido, como "eu" e "água".
+
+Vamos em quatro partes: as frases prontas, pedir ajuda, pedir algo e o que soa rude.
+
+## 1. Frases prontas
+
+Estas quatro frases resolvem a maioria das situações. A palavra **пожалуйста** é o "por favor", e deixa o pedido mais gentil.
 
 | Russo | Português |
 |---|---|
@@ -14,36 +22,34 @@ Estas quatro frases servem na rua, na loja e no restaurante:
 | Помогите, пожалуйста! | Ajude-me, por favor! |
 | Извините! | Desculpe! / Com licença! |
 
-**Пожалуйста** é o "por favor". Ele deixa o pedido mais gentil.
+## 2. Pedir ajuda
 
-## Pedir ajuda
+No pedido de ajuda, "eu" não aparece como **я**, e sim como **мне**. É como em português: a gente não diz "ajude eu", diz "**me** ajude". **Мне** é "para mim" ou "a mim". Essa forma, que responde "para quem?", se chama **Dativo**. Cuidado para não usar **меня**, que é outra forma de "eu".
+
+Na frase:
 
 - **Помогите мне, пожалуйста!** Ajude-me, por favor!
 
-"Eu" é **я**, mas aqui aparece **мне**. É como em português: a gente não diz "ajude eu", diz "**me** ajude". Cuidado para não usar **меня**, que é outra forma de "eu".
+## 3. Pedir algo
 
-> 💡 **Мне** é "para mim" ou "a mim". Essa forma, que responde "para quem?", se chama **Dativo**.
+Você pode pedir com **можно мне** ou com **дайте** (dê-me), e a água muda de um jeito em cada um. Depois de **можно мне**, **вода** pode virar **воды**, o que dá a ideia de "um pouco **de** água". A forma que traz esse "de" se chama **Genitivo**. Depois de **дайте**, a água vira **воду**, porque é a coisa que você pede ("dê o quê?"). Essa forma se chama **Acusativo**. **Меню** nunca muda.
 
-## Pedir algo para beber
+Nas frases:
 
 - **Можно мне чай?** Pode me dar um chá?
 - **Можно мне кофе?** Posso tomar café?
 - **Можно мне воды?** Posso tomar um pouco de água?
-
-Repare na água. No dicionário é **вода**, mas aqui é **воды**. Essa mudança dá a ideia de "um pouco **de** água".
-
-A forma que traz esse "de" se chama **Genitivo**. Então, na mesma frase, **мне** é Dativo (para mim) e **воды** é Genitivo (de água).
-
-## Pedir com "dê-me"
-
 - **Дайте, пожалуйста, меню.** Dê-me o cardápio, por favor.
 - **Дайте, пожалуйста, воду.** Dê-me a água, por favor.
 
-Aqui a água vira **воду**, porque é a coisa que você pede ("dê o quê?"). Essa forma se chama **Acusativo**. **Меню** nunca muda.
+## 4. O que soa rude
 
-## O que soa rude
+Dizer só o que você quer, ou exigir que seja agora, soa como ordem. Prefira a pergunta com **можно мне**.
 
-**Хочу чай!** (Quero chá!) e **Чай сейчас!** (Chá agora!) soam como ordem. Prefira **Можно мне чай?**
+| Soa como ordem | Melhor |
+|---|---|
+| **Хочу чай!** (Quero chá!) | **Можно мне чай?** |
+| **Чай сейчас!** (Chá agora!) | **Можно мне чай?** |
 
 > ⚠️ **Помогите** e **дайте** são as formas para falar com desconhecidos, como um atendente. Com amigos, o russo usa outra forma, mais curta.
 

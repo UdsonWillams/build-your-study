@@ -5,50 +5,48 @@ titulo: Plural básico
 
 # Plural básico
 
-**Plural** é só falar de mais de um: uma mesa, duas mesas.
+**Plural** é o jeito de falar de mais de um: uma mesa, duas mesas.
 
-Em português, a gente põe um "s" no fim. Em russo não existe esse "s". O que muda é o som do final da palavra.
+Em português, a gente põe um "s" no fim. Em russo não existe esse "s". O que muda é o final da palavra: entra um som diferente, que depende de como ela termina.
 
-Vamos por partes, um tipo de palavra de cada vez.
+Vamos em três partes: o final mais comum, o final com "i" e o final com "a".
 
 ## 1. O mais comum: termina em "y"
 
-Leia em voz alta e repare no final:
+Muitas palavras fazem o plural com a letra **ы**, que na leitura aparece como "y". Em algumas, ela é só acrescentada. Nas que terminam em "a", o "a" sai e o **ы** entra no lugar.
 
-- **стол** (stol): mesa. **столы** (stoly): mesas
-- **студент** (student): estudante. **студенты** (studenty): estudantes
-- **мама** (mama): mãe. **мамы** (mamy): mães
-
-Percebeu? No plural, todas terminam com o mesmo som: **ы**.
-
-> 💡 Em "мама", o "a" do final sai e o **ы** entra no lugar. Em "стол", é só acrescentar.
+| Um | Mais de um |
+|---|---|
+| **стол** (stol): mesa | **столы** (stoly): mesas |
+| **студент** (student): estudante | **студенты** (studenty): estudantes |
+| **мама** (mama): mãe | **мамы** (mamy): mães |
 
 ## 2. Às vezes, termina em "i"
 
-Algumas palavras usam **и** no lugar de **ы**. É o nosso "i" de "vida":
+Algumas palavras usam **и** no lugar de **ы**. É o nosso "i" de "vida". Por enquanto, aprenda cada uma com o seu plural, como um par.
 
-- **книга** (kniga): livro. **книги** (knigi): livros
-- **неделя** (nedelya): semana. **недели** (nedeli): semanas
-- **словарь** (slovar'): dicionário. **словари** (slovari): dicionários
+| Um | Mais de um |
+|---|---|
+| **книга** (kniga): livro | **книги** (knigi): livros |
+| **неделя** (nedelya): semana | **недели** (nedeli): semanas |
+| **словарь** (slovar'): dicionário | **словари** (slovari): dicionários |
 
-Por enquanto, aprenda cada uma com o seu plural, como um par.
-
-## 3. Janela e mar: termina em "a"
-
-As palavras que terminam em **о** ou **е** fazem o plural com som de "a":
-
-- **окно** (okno): janela. **окна** (okna): janelas
-- **море** (more): mar. **моря** (morya): mares
-
-## Uma regrinha que ajuda a escrever
-
-Por que é "книги" e não "книгы"? Porque o russo nunca escreve **ы** depois destas sete letras:
+Há uma regrinha que ajuda a escrever. O russo nunca escreve **ы** depois destas sete letras:
 
 **г, к, х, ш, ж, ч, щ**
 
-Depois delas, vem sempre **и**. Não precisa decorar hoje. Volte aqui quando tiver dúvida.
+Depois delas, vem sempre **и**. É por isso que se escreve **книги**, e não "книгы". Não precisa decorar hoje. Volte aqui quando tiver dúvida.
 
 > ⚠️ Algumas palavras fogem da regra, como em qualquer língua: **друг** (drug), amigo, vira **друзья** (druz'ya), amigos.
+
+## 3. Janela e mar: termina em "a"
+
+As palavras que terminam em **о** ou **е** fazem o plural com som de "a". O final antigo sai e o novo entra.
+
+| Um | Mais de um |
+|---|---|
+| **окно** (okno): janela | **окна** (okna): janelas |
+| **море** (more): mar | **моря** (morya): mares |
 
 ## Para lembrar
 
@@ -56,7 +54,7 @@ Depois delas, vem sempre **и**. Não precisa decorar hoje. Volte aqui quando ti
 - livro, livros: **книга, книги**
 - janela, janelas: **окно, окна**
 
-Sabendo estes três pares, você já tem o modelo para quase todas as outras palavras.
+Estes três pares são o modelo para muitas outras palavras.
 
 # Exercícios
 

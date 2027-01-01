@@ -5,14 +5,15 @@ titulo: Nuance com prefixos
 
 # Nuance com prefixos
 
-**Prefixo** é o pedacinho no começo da palavra, como o "re" de "refazer". Em russo, ele diz para onde vai o movimento:
+**Prefixo** é o pedacinho no começo da palavra, como o "re" de "refazer". **Nuance** é uma diferença fina de sentido.
 
-- Она **вошла** в комнату. Ela entrou no quarto.
-- Она **вышла** из дома. Ela saiu de casa.
+O português costuma usar palavras diferentes: "entrar", "sair", "chegar". O russo parte muitas vezes da ideia de "ir" e troca o começo da palavra, que mostra para onde vai o movimento.
 
-Mudou só o começo, e a cena virou outra. É essa diferença fina de sentido que o título chama de **nuance**.
+Vamos em três partes: os verbos de movimento, a palavra que vem depois deles e o passado.
 
-## Os verbos
+## 1. O começo muda o sentido
+
+**Verbo** é a palavra que diz a ação. **Идти** é "ir a pé". Os outros verbos da tabela têm um começo que aponta a direção. Fora **идти**, que mostra a ação acontecendo, todos falam da ação completa (**perfectivo**).
 
 | Verbo | Português |
 |---|---|
@@ -24,26 +25,35 @@ Mudou só o começo, e a cena virou outra. É essa diferença fina de sentido qu
 | перейти | atravessar |
 | зайти | dar uma passada rápida |
 
-Fora **идти**, que mostra a ação acontecendo, todos falam da ação completa (perfectivo).
+Nas frases:
 
-## Nas frases
+- Она **вошла** в комнату. Ela entrou no quarto.
+- Она **вышла** из дома. Ela saiu de casa.
+
+## 2. A palavra que vem depois
+
+A palavrinha que vem depois do verbo pede uma forma (**caso**) na palavra seguinte.
+
+| Trecho | O que diz | Forma |
+|---|---|---|
+| **в комнату**, **в парк** | para dentro do quarto, para o parque | para onde vai (Acusativo) |
+| **из дома** | de casa | depois de **из**, "de quem, de onde" (Genitivo) |
+| **к нам** | até nós, à nossa casa | depois de **к**, "para quem" (Dativo) |
+
+Movimento para um lugar é **в парк**. Se você já está lá, é **в парке** (onde, Preposicional).
+
+Nas frases:
 
 - Он **зашёл к нам** на минуту. Ele passou aqui por um minuto.
 - Мы **вышли из дома** и **пошли в парк**. Saímos de casa e fomos ao parque.
 - Мы **перешли через улицу**. Atravessamos a rua. (também se diz **перешли улицу**)
 - Он уже **ушёл с работы**. Ele já saiu do trabalho.
 
-## A palavra que vem depois
+> ⚠️ "Он вышел из дом" está errado. **Из** pede a forma do Genitivo: **вышел из дома**.
 
-- **в комнату**, **в парк**: para dentro do quarto, para o parque. Diz para onde vai (Acusativo).
-- **из дома**: de casa. Depois de **из**, a forma é a de "de quem, de onde" (Genitivo).
-- **к нам**: até nós, à nossa casa. Depois de **к**, a forma é a de "para quem" (Dativo).
+## 3. O passado, para consultar
 
-Movimento para um lugar é **в парк**. Se você já está lá, é **в парке** (onde, Preposicional).
-
-> ⚠️ "Он вышел из дом" está errado. **Из** sempre muda a palavra: **вышел из дома**.
-
-## O passado, para consultar
+No passado, a palavra combina com quem fez: ele, ela ou mais de um. Na forma de "ele", só **вышел** se escreve com **е**. Os outros da tabela levam **ё**.
 
 | Ele | Ela | Eles | Português |
 |---|---|---|---|
@@ -53,8 +63,6 @@ Movimento para um lugar é **в парк**. Se você já está lá, é **в па
 | ушёл | ушла | ушли | foi embora, foram embora |
 | перешёл | перешла | перешли | atravessou, atravessaram |
 | зашёл | зашла | зашли | deu uma passada, deram uma passada |
-
-Só **вышел** se escreve com **е**.
 
 ## Para lembrar
 

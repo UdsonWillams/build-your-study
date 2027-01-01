@@ -5,49 +5,31 @@ titulo: Prefixos в- (entrar) e вы- (sair de dentro)
 
 # Prefixos в- (entrar) e вы- (sair de dentro)
 
-Imagine a porta de uma sala:
+Esta lição é sobre entrar e sair de um lugar fechado, como uma sala ou uma loja. **Prefixo** é o pedacinho no começo da palavra que mostra a direção: **в** é para dentro e **вы** é para fora.
 
-- Он **вошёл** в комнату. Ele entrou na sala.
-- Она **вышла** из комнаты. Ela saiu da sala.
+O português usa "entrar" e "sair". O russo usa a palavra de "ir" com um desses pedacinhos na frente.
 
-O pedacinho no começo da palavra (**prefixo**) mostra a direção: **в** é para dentro, **вы** é para fora.
+Vamos em quatro partes: entrar e sair, o lugar na frase, a diferença para "ir embora" e o que se repete.
 
-## A pé ou de veículo
+## 1. Entrar e sair, a pé ou de veículo
+
+O começo mostra se é para dentro ou para fora. O resto mostra se a pessoa vai a pé ou de veículo.
 
 | Sentido | A pé | De veículo |
 |---|---|---|
 | entrar | войти | въехать |
 | sair de dentro | выйти | выехать |
 
+Nas frases:
+
+- Он **вошёл** в комнату. Ele entrou na sala.
+- Она **вышла** из комнаты. Ela saiu da sala.
 - Она **вышла** из магазина. Ela saiu da loja.
 - Мы **вышли** из здания. Saímos do prédio.
 - Машина **въехала** в гараж. O carro entrou na garagem.
 - Машина **выехала** из города. O carro saiu da cidade.
 
-> 💡 O prefixo **в** às vezes ganha um **о** para ficar mais fácil de falar: **войти, вошёл**. Por isso os exercícios escrevem **в(о)-**.
-
-## Entrou onde, saiu de onde
-
-Veja a palavra **комната** (sala, cômodo) mudar:
-
-- вошёл **в комнату**: entrou na sala. É para onde ele foi (**Acusativo**).
-- вышла **из комнаты**: saiu da sala. É de onde ela veio, a origem (**Genitivo**).
-
-> ⚠️ "Entrou na sala" não é "в комнате". Essa forma (**Preposicional**) é para quem já está lá dentro: Он **в комнате**. Ele está na sala.
-
-## Ele saiu: ушёл ou вышел?
-
-- Он **ушёл**. Ele foi embora.
-- Он **вышел** из магазина. Ele saiu da loja, passou de dentro para fora.
-
-## Uma vez ou sempre
-
-As palavras acima são de algo que aconteceu e terminou (perfectivo). Para o que se repete ou está acontecendo (imperfectivo), há outras:
-
-- entrar: **входить** (a pé), **въезжать** (de veículo)
-- sair: **выходить** (a pé), **выезжать** (de veículo)
-
-## Para consultar
+A forma no passado muda conforme quem faz:
 
 | Ação | Ele | Ela | Eles |
 |---|---|---|---|
@@ -55,6 +37,37 @@ As palavras acima são de algo que aconteceu e terminou (perfectivo). Para o que
 | sair a pé | вышел | вышла | вышли |
 | entrar de veículo | въехал | въехала | въехали |
 | sair de veículo | выехал | выехала | выехали |
+
+> 💡 O prefixo **в** às vezes ganha um **о** para ficar mais fácil de falar: **войти, вошёл**. Por isso os exercícios escrevem **в(о)-**.
+
+## 2. Entrou onde, saiu de onde
+
+A palavra do lugar muda conforme a direção. **Комната** (sala, cômodo) tem uma forma para onde a pessoa foi (**Acusativo**) e outra para de onde ela veio, a origem (**Genitivo**).
+
+| Russo | Português | Caso |
+|---|---|---|
+| вошёл **в комнату** | entrou na sala | Acusativo |
+| вышла **из комнаты** | saiu da sala | Genitivo |
+
+> ⚠️ "Entrou na sala" não é "в комнате". Essa forma (**Preposicional**) é para quem já está lá dentro: Он **в комнате**. Ele está na sala.
+
+## 3. Ele saiu: ушёл ou вышел?
+
+Os dois podem ser "ele saiu" em português, mas não são iguais. **Ушёл** é ir embora. **Вышел** é passar de dentro para fora.
+
+Nas frases:
+
+- Он **ушёл**. Ele foi embora.
+- Он **вышел** из магазина. Ele saiu da loja.
+
+## 4. Uma vez ou sempre
+
+As palavras do primeiro grupo são de algo que aconteceu e terminou (**perfectivo**). Para o que se repete ou está acontecendo (**imperfectivo**), há outras.
+
+| Sentido | A pé | De veículo |
+|---|---|---|
+| entrar | **входить** | **въезжать** |
+| sair | **выходить** | **выезжать** |
 
 ## Para lembrar
 

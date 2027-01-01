@@ -5,13 +5,15 @@ titulo: A frase-motivo completa
 
 # A frase-motivo completa
 
-Lembra da meta do curso, lá no Módulo 1? Era conseguir dizer esta frase:
+A **frase-motivo** é a frase que era a meta do curso, lá no Módulo 1: conseguir dizer "eu gostaria de conversar com você sobre o que aconteceu ontem".
 
-- **Я хотел бы поговорить с тобой о том, что произошло вчера.** Eu gostaria de conversar com você sobre o que aconteceu ontem.
+Você já viu todas as peças. Em português, ela sai de uma vez. Em russo, cada peça tem a sua forma, e há uma "ponte" no meio que o português quase esconde.
 
-Você já viu todas as peças. Agora é só juntar.
+Vamos em três partes: a frase peça por peça, quem fala e com quem, e a ponte.
 
-## Peça por peça
+## 1. Peça por peça
+
+A frase tem seis peças. Algumas estão numa forma ligada ao papel na frase (**caso**). Outras mostram se a ação é vista como completa (**perfectivo**).
 
 | Peça | Português | O que ela é |
 |---|---|---|
@@ -22,28 +24,37 @@ Você já viu todas as peças. Agora é só juntar.
 | что произошло | que aconteceu | já aconteceu e terminou (perfectivo no passado) |
 | вчера | ontem | quando |
 
-## Quem está falando?
+Na frase inteira:
 
-**Хотел** vem de **хотеть** (querer) e combina com a pessoa. **Бы** nunca muda:
+- **Я хотел бы поговорить с тобой о том, что произошло вчера.** Eu gostaria de conversar com você sobre o que aconteceu ontem.
 
-- **Я хотел бы** поговорить. Eu gostaria de conversar. (homem)
-- **Я хотела бы** поговорить. Eu gostaria de conversar. (mulher)
-- **Мы хотели бы** поговорить. Nós gostaríamos de conversar.
+## 2. Quem fala e com quem
 
-## Com quem?
+**Хотел** vem de **хотеть** (querer) e combina com quem fala: homem, mulher ou mais de um. **Бы** nunca muda. A pessoa com quem se conversa vem depois de **с**, na forma de "com quem" (Instrumental).
+
+| Quem fala | Eu gostaria de conversar |
+|---|---|
+| homem | **Я хотел бы** поговорить. |
+| mulher | **Я хотела бы** поговорить. |
+| nós | **Мы хотели бы** поговорить. |
+
+| Com quem | Português |
+|---|---|
+| поговорить **с тобой** | conversar com você |
+| поговорить **с вами** | conversar com o senhor, com vocês |
+
+Na frase:
 
 - Она хотела бы поговорить **с ним**. Ela gostaria de conversar com ele.
-- поговорить **с тобой**: conversar com você
-- поговорить **с вами**: conversar com o senhor, com vocês
 
-## A ponte: о том, что
+## 3. A ponte: о том, что
 
-Em português, dizemos "sobre **o que** aconteceu". Em russo, dizemos algo como "sobre **aquilo que** aconteceu". O "aquilo" é **то**, e ele muda conforme a palavrinha de antes:
+Em português, dizemos "sobre **o que** aconteceu". Em russo, dizemos algo como "sobre **aquilo que** aconteceu". O "aquilo" é **то**, e ele muda conforme a palavrinha de antes. Já **что** pertence ao pedaço seguinte e fica igual.
+
+Nas frases:
 
 - Я думаю **о том**, что ты сказал. Penso no que você disse.
 - Я начну **с того**, что произошло утром. Vou começar pelo que aconteceu de manhã.
-
-Já **что** pertence ao pedaço seguinte e fica igual nas duas.
 
 > ⚠️ Não pule a ponte. "Поговорить о что произошло" está errado. O certo é **поговорить о том, что произошло**.
 

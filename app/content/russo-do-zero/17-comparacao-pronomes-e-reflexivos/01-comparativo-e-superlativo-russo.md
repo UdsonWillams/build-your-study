@@ -5,56 +5,58 @@ titulo: Comparativo e superlativo
 
 # Comparativo e superlativo
 
-Veja como a palavra "novo" muda:
+**Comparativo** é o jeito de dizer que uma coisa é mais do que outra: mais nova, mais bonita, melhor. **Superlativo** é o jeito de dizer que ela é a mais de todas: a mais nova, a mais bonita.
 
-- **новый** дом: uma casa nova
+O português usa "mais" nos dois casos. O russo tem um jeito para cada um: no comparativo, a palavra muda no final; no superlativo, entra uma palavrinha na frente.
+
+Vamos em três grupos: o comparativo comum, os que fogem da regra e o superlativo.
+
+## 1. Comparativo: mais novo, mais bonito
+
+Novo, bonito e alto são palavras que dizem como a coisa é (**adjetivo**). Para dizer "mais", o final delas vira **-ее**. Esse final não muda: serve para "ele", para "ela" e para mais de um.
+
+| Como é | Mais |
+|---|---|
+| **новый**: novo | **новее**: mais novo |
+| **красивый**: bonito | **красивее**: mais bonito |
+
+Na frase:
+
 - Этот дом **новее**. Esta casa é mais nova.
-- **самый новый** дом: a casa mais nova
 
-Na segunda, você compara. Na terceira, diz que nenhuma outra é tão nova. Vamos ver uma de cada vez.
+## 2. Comparativos que fogem da regra
 
-> 💡 Novo, bonito e grande dizem como a coisa é (**adjetivo**). A forma de "mais novo" se chama **comparativo**. A de "o mais novo de todos" se chama **superlativo**.
+Algumas palavras muito usadas têm uma forma própria. O português também faz isso: ninguém diz "mais bom", diz "melhor".
 
-## Mais novo: a palavra acaba em ее
+| Como é | Mais |
+|---|---|
+| **хороший**: bom | **лучше**: melhor |
+| **плохой**: ruim | **хуже**: pior |
+| **большой**: grande | **больше**: maior |
+| **лёгкий**: fácil, leve | **легче**: mais fácil, mais leve |
 
-Em português são duas palavras, "mais novo". Em russo, em geral, basta uma:
-
-- **новый**: novo. **новее**: mais novo
-- **красивый**: bonito. **красивее**: mais bonito
-
-O final é **-ее**, igual para tudo: "ele", "ela" ou mais de um.
-
-## Os que fogem da regra
-
-Em português, a gente não diz "mais bom", diz "melhor". Em russo também há palavras assim:
-
-- **хороший**: bom. **лучше**: melhor
-- **плохой**: ruim. **хуже**: pior
-- **большой**: grande. **больше**: maior
-- **лёгкий**: fácil, leve. **легче**: mais fácil, mais leve
-
-Nas frases:
+Para dizer "do que", use **чем**. Nas frases:
 
 - Моя идея **лучше**. Minha ideia é melhor.
 - Этот вариант **лучше**. Esta opção é melhor.
 - Этот тест **легче**, чем предыдущий. Este teste é mais fácil do que o anterior.
 
-Nessa última, **чем** é o nosso "do que".
-
 > ⚠️ **Хорошее** existe, mas quer dizer "bom" (com palavras do terceiro grupo, o neutro). Para "melhor", é sempre **лучше**.
 
-## O mais de todos: самый
+## 3. Superlativo: o mais de todos
 
-Ponha **самый** antes de "novo", "bonito", "alto":
+Aqui a palavra não ganha o final **-ее**. Você põe **самый** na frente dela, e as duas combinam com a coisa, como em "o mais bonito" e "a mais bonita".
+
+| Grupo | Exemplo |
+|---|---|
+| ele | **самый красивый** город в мире: a cidade mais bonita do mundo |
+| ela | **самая красивая** девушка: a moça mais bonita |
+
+Na frase:
 
 - Это **самый высокий** дом. Esta é a casa mais alta.
-- **самый красивый** город в мире: a cidade mais bonita do mundo
 
-As duas palavras combinam com a coisa. Com uma palavra do grupo "ela", ficam assim:
-
-- **самая красивая** девушка: a moça mais bonita
-
-Elas também mudam conforme o papel na frase: в **самом новом** доме, "na casa mais nova".
+As duas também mudam conforme o papel na frase: в **самом новом** доме, "na casa mais nova".
 
 ## Para lembrar
 

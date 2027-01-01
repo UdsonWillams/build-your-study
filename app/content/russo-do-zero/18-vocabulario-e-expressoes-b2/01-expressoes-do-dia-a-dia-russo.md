@@ -5,46 +5,55 @@ titulo: Expressões do dia a dia
 
 # Expressões do dia a dia
 
-Estas quatro frases você vai usar toda semana. Aprenda cada uma inteira:
+Nesta lição você aprende quatro frases que vai usar toda semana: para dizer que tanto faz, que aceita com prazer, que não tem tempo e que precisa trabalhar. **Expressão** é um grupo de palavras que se aprende inteiro.
 
-- **Мне всё равно.** Para mim tanto faz.
-- **Я с удовольствием.** Com prazer. (aceitando um convite)
-- **У меня нет времени.** Não tenho tempo.
-- **Мне надо работать.** Preciso trabalhar.
+Em cada uma, uma palavra muda o final conforme o papel dela na frase. Cada um desses papéis tem um nome, o **caso**.
 
-Agora vamos ver por que as palavras têm essa forma. O final muda conforme o papel da palavra na frase, e cada papel tem um nome (**caso**).
+Vamos em quatro partes: as quatro frases, o "para mim", o "com prazer" e o "sem tempo".
 
-## Мне: para mim
+## 1. As quatro frases
 
-Em português, "eu" preciso trabalhar. Em russo, é como dizer "para mim é preciso trabalhar". Por isso você usa **мне**, e não **я**:
+Aprenda cada frase inteira antes de pensar na gramática. Na hora de falar, a forma certa vem junto.
+
+| Russo | Português |
+|---|---|
+| **Мне всё равно.** | Para mim tanto faz. |
+| **Я с удовольствием.** | Com prazer. (aceitando um convite) |
+| **У меня нет времени.** | Não tenho tempo. |
+| **Мне надо работать.** | Preciso trabalhar. |
+
+> 🎯 Decore a frase, não a regra.
+
+## 2. Мне: para mim
+
+Em português, "eu" preciso trabalhar. Em russo, é como dizer "para mim é preciso trabalhar". Por isso você usa **мне**, e não **я**. **Мне** responde "para quem?" (**Dativo**).
+
+Nas frases:
 
 - **Мне** надо работать. Preciso trabalhar.
 - **Мне** надо купить билет. Preciso comprar uma passagem.
 - **Мне** всё равно. Para mim tanto faz.
 
-**Мне** responde "para quem?" (**Dativo**).
-
 > ⚠️ Não troque por **меня**. As duas podem virar "me" em português, mas aqui só cabe **мне**.
 
-## С удовольствием: com prazer
+## 3. С удовольствием: com prazer
 
-"Prazer" é **удовольствие**. Depois de **с** (com), vira **удовольствием**. É a forma de "com quem, com o quê" (**Instrumental**).
+"Prazer" é **удовольствие**. Depois de **с** (com), vira **удовольствием**. É a forma de "com quem, com o quê" (**Instrumental**). Você pode juntar uma ação.
 
-Você pode juntar uma ação:
+Na frase:
 
 - Я **с удовольствием** помогу. Terei prazer em ajudar.
 
-## Нет времени: sem tempo
+## 4. Нет времени: sem tempo
 
-"Tempo" é **время**. Depois de **нет**, quando algo falta, vira **времени** (**Genitivo**):
+"Tempo" é **время**. Depois de **нет**, quando algo falta, vira **времени** (**Genitivo**). É o mesmo que acontece com **книга** (livro).
+
+Nas frases:
 
 - У меня нет **времени**. Não tenho tempo.
+- У меня нет **книги**. Não tenho livro.
 
-É o mesmo que acontece com **книга**: у меня нет **книги**, "não tenho livro".
-
-> 🎯 Decore a frase, não a regra. Na hora de falar, a forma certa vem junto.
-
-## Para consultar
+Para consultar:
 
 | Expressão | Português | Caso |
 |---|---|---|

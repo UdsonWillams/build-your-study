@@ -5,15 +5,15 @@ titulo: Palavras interrogativas
 
 # Palavras interrogativas
 
-Veja três perguntas bem comuns:
+**Palavra interrogativa** é a palavra de fazer pergunta: "quem", "o que", "onde", "quando". Ela já diz o que você quer saber: uma pessoa, uma coisa, um lugar.
 
-- **Кто это?** Quem é?
-- **Что это?** O que é isso?
-- **Где ты?** Onde você está?
+O português põe essa palavra no começo da pergunta. O russo faz do mesmo jeito.
 
-A primeira palavra já diz o que você quer saber: uma pessoa, uma coisa, um lugar. Palavras assim se chamam **interrogativas**, ou seja, palavras de fazer pergunta.
+Vamos em duas partes: a lista das palavras e como montar a pergunta.
 
-## A lista
+## 1. A lista
+
+Cada palavra pede um tipo de resposta. A última coluna mostra o que você quer descobrir com ela.
 
 | Russo | Português | Você quer saber |
 |---|---|---|
@@ -28,20 +28,19 @@ A primeira palavra já diz o que você quer saber: uma pessoa, uma coisa, um lug
 
 > ⚠️ **Где** e **куда** parecem a mesma coisa, mas não são. **Где** é o lugar onde alguém está. **Куда** é para onde alguém vai. A próxima lição é só sobre isso.
 
-## Como montar a pergunta
+## 2. Como montar a pergunta
 
-Ponha a palavra da pergunta no começo e siga com a frase, como em português:
+Ponha a palavra da pergunta no começo e siga com a frase, como em português. Não falta nada depois. Se você estuda inglês, deve lembrar do "do" e do "does" das perguntas. Em russo, não existe essa palavrinha extra.
 
+Nas frases:
+
+- **Кто это?** Quem é?
+- **Что это?** O que é isso?
+- **Где ты?** Onde você está?
 - **Когда ты работаешь?** Quando você trabalha?
 - **Сколько это стоит?** Quanto isso custa?
 
-Não falta nada nessas frases. Se você estuda inglês, deve lembrar do "do" e do "does" das perguntas. Em russo, não existe essa palavrinha extra.
-
-## Uma frase para guardar inteira
-
-- **Как дела?** Como vai?
-
-Ao pé da letra, é algo como "como vão as coisas?". Você já usou essa frase nas saudações.
+Uma pergunta você pode guardar inteira: **Как дела?**, "como vai?". Ao pé da letra, é algo como "como vão as coisas?". Você já usou essa frase nas saudações.
 
 ## Para lembrar
 

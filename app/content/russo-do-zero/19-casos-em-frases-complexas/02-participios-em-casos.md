@@ -5,29 +5,37 @@ titulo: Particípios concordando em caso
 
 # Particípios concordando em caso
 
-Veja duas maneiras de dizer a mesma coisa:
+**Particípio** é uma palavra que nasce de uma ação e descreve alguém, fazendo o trabalho de "que está lendo". **Concordar em caso** quer dizer mudar de forma junto com a palavra descrita, conforme o papel dela na frase (**caso**).
+
+O português usa "que está lendo" ou "lendo". O russo pode usar o "que" com **который** ou juntar tudo numa palavra só.
+
+Vamos em três partes: o que é essa palavra, como ela copia a de antes e os pares prontos.
+
+## 1. Uma palavra no lugar de "que está lendo"
+
+A ação "ler" é **читать**. Dela nasce **читающий**, "que está lendo". O nome é **particípio presente**, porque a ação está acontecendo. Ele diz o mesmo que **который читает**.
+
+Nas frases:
 
 - Я вижу человека, **который читает** книгу. Vejo o homem que está lendo o livro.
 - Я вижу человека, **читающего** книгу. Vejo o homem que está lendo o livro.
 
-Na segunda, uma palavra só faz o trabalho de "que está lendo". Ela nasce da ação "ler" (**читать**) e se chama **particípio presente**: a ação está acontecendo.
+## 2. A forma copia a palavra de antes
 
-## A forma copia a palavra de antes
+**Читающий** descreve alguém, então se comporta como "novo" ou "bonito" (**adjetivo**). Ele combina com o nome da pessoa ou coisa (**substantivo**) em três pontos: "ele" ou "ela" (gênero), um ou mais de um (número) e papel na frase (caso). Já o que a pessoa lê não muda por causa disso. Continua **книгу**, como em "читать книгу".
 
-**Читающий** descreve alguém, então se comporta como "novo" ou "bonito" (adjetivos). Ele combina com o nome da pessoa ou coisa (substantivo) em três pontos: "ele" ou "ela" (gênero), um ou mais de um (número) e papel na frase (caso).
+Nas frases:
 
 - Я вижу **человека, читающего** книгу. Vejo o homem que está lendo o livro. (Acusativo: quem eu vejo)
 - Он разговаривает с **девушкой, читающей** книгу. Ele conversa com a moça que está lendo o livro. (Instrumental: com quem)
 - Я помогаю **студенту, читающему** эту статью. Ajudo o estudante que está lendo este artigo. (Dativo: para quem vai a ajuda)
 - Мы говорим о **девушке, читающей** письмо. Falamos da moça que está lendo a carta. (Preposicional: sobre quem)
 
-O que a pessoa lê não muda por causa disso. Continua **книгу**, como em "читать книгу".
-
 > 🎯 Com **который** é diferente. Ele não copia o papel da palavra de antes. Em "человека, **который** читает", который fica na forma de quem faz, porque é ele quem lê.
 
-## Os pares prontos, para consultar
+## 3. Os pares prontos, para consultar
 
-Não precisa decorar.
+A tabela mostra a pessoa e o particípio mudando juntos em cada papel. Não precisa decorar. Na segunda linha, **читающего** vale para gente e bicho. Com uma coisa que é "ele", a forma fica igual à primeira linha: **читающий**.
 
 | Papel | Ele | Ela |
 |---|---|---|
@@ -36,8 +44,6 @@ Não precisa decorar.
 | para quem | человеку, читающему | девушке, читающей |
 | com quem | с человеком, читающим | с девушкой, читающей |
 | sobre quem | о человеке, читающем | о девушке, читающей |
-
-Na segunda linha, **читающего** vale para gente e bicho. Com uma coisa que é "ele", a forma fica igual à primeira linha: **читающий**.
 
 > ⚠️ Não diga "Я говорю с человеком, читающий книгу". Os dois mudam juntos: **с человеком, читающим книгу**.
 

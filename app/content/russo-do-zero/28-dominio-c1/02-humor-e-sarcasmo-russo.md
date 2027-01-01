@@ -5,19 +5,25 @@ titulo: Humor e sarcasmo
 
 # Humor e sarcasmo
 
-Alguém quebra um copo e você diz "Parabéns, hein!". Não é elogio. Você disse o contrário do que pensa, e o tom mostrou isso.
+**Sarcasmo**, ou **ironia**, é dizer o contrário do que se pensa, deixando o tom mostrar a verdade. É o nosso "parabéns, hein!" para quem acabou de quebrar um copo. Humor é o lado que faz rir.
 
-Isso é **sarcasmo**, ou ironia. Em russo funciona igual:
+Em russo funciona igual. As palavras são de elogio, mas o sentido é de queixa, e quem avisa é a voz e a situação (**contexto**).
 
-- **Ну, отлично!** Ah, ótimo! (com tom irônico, é frustração)
-- **Очень интересно!** Muito interessante! (com tom seco, não tem nada de interessante)
-- **Прекрасно, просто прекрасно!** Lindo, simplesmente lindo! (quando algo deu errado, é irritação)
+Vamos em quatro partes: como perceber, a mesma frase com dois sentidos, frases que costumam ser irônicas e um diálogo.
 
-## Como perceber
+## 1. Como perceber
 
-Preste atenção ao tom de voz e à situação (contexto). Se a frase parece boa demais para o que aconteceu, deve ser ironia.
+Preste atenção ao tom de voz e à situação. Se a frase parece boa demais para o que aconteceu, deve ser ironia.
 
-## A mesma frase, dois sentidos
+| Em russo | Em português |
+|---|---|
+| **Ну, отлично!** | Ah, ótimo! (com tom irônico, é frustração) |
+| **Очень интересно!** | Muito interessante! (com tom seco, não tem nada de interessante) |
+| **Прекрасно, просто прекрасно!** | Lindo, simplesmente lindo! (quando algo deu errado, é irritação) |
+
+## 2. A mesma frase, dois sentidos
+
+A frase não muda nada: o que muda é o que aconteceu antes dela. Por isso o sentido pode ser sincero ou irônico.
 
 | Em russo | Em português |
 |---|---|
@@ -26,7 +32,11 @@ Preste atenção ao tom de voz e à situação (contexto). Se a frase parece boa
 | Какая прекрасная погода! (dia de sol) | Que tempo lindo! (sincero) |
 | Какая прекрасная погода! (tempestade) | Que tempo lindo! (irônico) |
 
-## Frases que já costumam ser irônicas
+## 3. Frases que já costumam ser irônicas
+
+Algumas frases quase sempre vêm com ironia, como o nosso "sei, claro". Em **помог** (ajudou), você fala com um homem; com uma mulher, é **помогла**.
+
+Nas frases:
 
 - **Ага, конечно**, он придёт вовремя. Sei, claro que ele vai chegar na hora. (não acredito)
 - **Ага, конечно, я так и поверил.** Sei, até parece que eu acreditei.
@@ -34,11 +44,11 @@ Preste atenção ao tom de voz e à situação (contexto). Se a frase parece boa
 - **Ну спасибо, помог!** Obrigado, hein, ajudou muito! (a ajuda só atrapalhou)
 - **Ну и погодка!** Que tempinho, hein!
 
-Com **помог**, você fala com um homem. Com uma mulher, é **помогла**.
-
 > ⚠️ Se alguém disser "Ну спасибо!" com ironia, não responda **Пожалуйста!** (de nada). É uma queixa. Diga **Извини, я не хотел.** Desculpa, não foi por querer. (Mulher diz **не хотела**.)
 
-## Um diálogo irônico
+## 4. Um diálogo irônico
+
+Na conversa abaixo, uma pessoa dá más notícias e a outra responde com elogios falsos. No fim, ela pergunta se é sério.
 
 | Em russo | Em português |
 |---|---|
@@ -49,9 +59,7 @@ Com **помог**, você fala com um homem. Com uma mulher, é **помогла
 | — Ты шутишь или серьёзно? | Você está brincando ou falando sério? |
 | — Шучу, конечно. | Brincando, claro. |
 
-## Treine agora
-
-Leia o diálogo duas vezes: uma com voz sincera, outra com voz irônica.
+Para treinar, leia o diálogo duas vezes: uma com voz sincera, outra com voz irônica.
 
 > 🎯 Ficou na dúvida numa conversa real? Pergunte **Ты серьёзно?** (Sério?) ou **Это шутка?** (É piada?).
 

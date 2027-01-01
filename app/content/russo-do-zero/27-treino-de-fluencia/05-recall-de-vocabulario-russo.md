@@ -5,36 +5,46 @@ titulo: Recall de vocabulário
 
 # Recall de vocabulário
 
-Tape a palavra russa e olhe só para "livro". Conseguiu dizer **книга**? Isso é **recall ativo**: lembrar a palavra sem ajuda. É bem mais forte do que só reconhecer quando ela aparece.
+**Recall ativo** é lembrar a palavra sem ajuda: você olha só para "livro" e tira da memória a palavra russa. É bem mais forte do que só reconhecer a palavra quando ela aparece.
 
-## Como treinar
+Funciona como na escola: quem tenta responder antes de olhar o caderno guarda melhor. Em russo, vale treinar também as formas que mudam muito.
 
-- **Teste-se:** veja a tradução e diga a palavra em russo.
+Vamos em quatro partes: como treinar, as formas difíceis, cartões com frases e quando revisar.
+
+## 1. Como treinar
+
+O treino tem três hábitos: testar a si mesmo, tentar lembrar antes de conferir e repetir em intervalos, o que se chama **repetição espaçada**. Ela fixa na memória de longo prazo.
+
+- **Teste-se:** veja a tradução e diga a palavra em russo. Para "livro", a resposta é **книга**.
 - **Tente lembrar antes de conferir:** Вспомни слово перед проверкой. Lembre a palavra antes de conferir.
-- **Repita em intervalos** (repetição espaçada): Я повторяю новые слова через несколько дней. Repasso as palavras novas depois de alguns dias. Isso fixa na memória de longo prazo.
+- **Repita em intervalos:** Я повторяю новые слова через несколько дней. Repasso as palavras novas depois de alguns dias.
 
 > 💡 Reler a lista não é recall. Quem se testa lembra muito mais.
 
-## Teste também as formas difíceis
+## 2. Teste também as formas difíceis
 
-Algumas palavras mudam por completo quando é mais de um (plural):
+Algumas palavras mudam por completo quando é mais de um (**plural**). E, depois de número, a palavra muda também: com dois, três e quatro, é **слова**; de cinco a vinte, é **слов**, a forma do "de quem" para mais de um (**genitivo plural**). É como dizer "cinco **de** palavras".
 
-- **человек**, pessoa. **люди**, pessoas
-- **ребёнок**, criança. **дети**, crianças
+| Um | Mais de um |
+|---|---|
+| **человек**, pessoa | **люди**, pessoas |
+| **ребёнок**, criança | **дети**, crianças |
 
-E, depois de número, a palavra muda também:
-
-- **три слова**, três palavras
-- **пять слов**, cinco palavras
-- **десять новых слов**, dez palavras novas
-
-Com dois, três e quatro, é **слова**. De cinco a vinte, é **слов**, a forma do "de quem" para mais de um (genitivo plural). É como dizer "cinco **de** palavras".
+| Com número | Português |
+|---|---|
+| **три слова** | três palavras |
+| **пять слов** | cinco palavras |
+| **десять новых слов** | dez palavras novas |
 
 > ⚠️ "Десять слова" está errado. O certo é **десять слов**.
 
-## Faça cartões com frases
+## 3. Faça cartões com frases
 
-Uma frase curta faz você lembrar a palavra e o uso: **В парке играют дети.** No parque brincam crianças.
+Uma frase curta faz você lembrar a palavra e o uso dela. Por isso, em vez de anotar a palavra sozinha, anote uma frase inteira.
+
+Na frase:
+
+- **В парке играют дети.** No parque brincam crianças.
 
 Cubra a coluna em russo e tente dizer cada frase:
 
@@ -46,9 +56,7 @@ Cubra a coluna em russo e tente dizer cada frase:
 | Эти люди живут рядом с нами. | Essas pessoas moram perto de nós. |
 | Мы не виделись два года. | Não nos vemos há dois anos. |
 
-## Guarde a palavra com a forma que dá trabalho
-
-Esta tabela é para consulta:
+Guarde também a palavra com a forma que dá trabalho. Esta tabela é para consulta:
 
 | Palavra | Forma que dá trabalho |
 |---|---|
@@ -57,7 +65,9 @@ Esta tabela é para consulta:
 | год (ano) | два года (dois anos), пять лет (cinco anos) |
 | брат (irmão) | братья (irmãos), у братьев (na casa dos irmãos) |
 
-## Treine agora
+## 4. Quando revisar
+
+Os intervalos vão crescendo conforme você acerta. O que você erra volta para o começo da fila.
 
 Revise hoje, amanhã, em três dias e em uma semana. O que você acertar sem esforço passa para o intervalo seguinte. O que errar volta para o primeiro dia.
 

@@ -5,50 +5,60 @@ titulo: Feedback
 
 # Feedback
 
-**Feedback** em russo é **обратная связь**. Para elogiar um colega:
+**Feedback** é o retorno que você dá sobre o trabalho de alguém: o que ficou bom e o que pode melhorar. Em russo se chama **обратная связь**.
+
+Como em português, elogio pode ser direto, mas a crítica fica melhor suavizada, com um "acho que vale a pena".
+
+Vamos em quatro partes: elogiar e agradecer, dizer que alguém está indo bem, criticar com jeito e pedir atenção.
+
+## 1. Elogiar e agradecer
+
+Depois de **за** (por) e de **ценить** (valorizar), a palavra vai para a forma do "o quê", chamada **Acusativo**.
+
+| Palavra | Na frase | Português |
+|---|---|---|
+| ваша работа | спасибо за **вашу работу** | obrigado pelo seu trabalho |
+| обратная связь | спасибо за **обратную связь** | obrigado pelo feedback |
+| ваша поддержка | я ценю **вашу поддержку** | valorizo o seu apoio |
+
+Palavras de "ela" que terminam em **ь**, como **связь** (ligação) e **помощь** (ajuda), ficam iguais. Só a palavra da frente muda.
+
+Nas frases:
 
 - **Хорошая работа!** Bom trabalho!
-- **У вас хорошо получается.** Você vai bem nisso.
 - **Спасибо за вашу работу.** Obrigado pelo seu trabalho.
 - **Я ценю вашу помощь.** Eu valorizo sua ajuda.
-
-E para agradecer quando o feedback é para você:
-
 - **Спасибо за обратную связь!** Obrigado pelo feedback!
 
-## Agradecer e valorizar
+## 2. Está indo bem
 
-Depois de **за** (por) e de **ценить** (valorizar), a palavra vai para a forma do "o quê" (Acusativo):
+**Получается** é "está dando certo". A pessoa vem com **у**, na forma do **Genitivo**.
 
-- ваша работа: спасибо за **вашу работу**, obrigado pelo seu trabalho
-- обратная связь: спасибо за **обратную связь**, obrigado pelo feedback
-- ваша поддержка: я ценю **вашу поддержку**, valorizo o seu apoio
-
-Palavras de "ela" que terminam em **ь**, como **связь** e **помощь**, ficam iguais. Só a palavra da frente muda.
-
-## Está indo bem
-
-**Получается** é "está dando certo". A pessoa vem com **у**, na forma do Genitivo:
+Nas frases:
 
 - **У вас** хорошо получается. Você vai bem nisso.
 - **У тебя** отлично получается. Você está indo muito bem.
 - **У тебя** уже лучше получается. Você já está se saindo melhor.
 
-## Criticar com jeito
+## 3. Criticar com jeito
+
+Para a crítica não soar dura, use **мне кажется** (acho, me parece) e **стоит** (vale a pena). Depois de **стоит**, a ação vem como no dicionário (**infinitivo**).
+
+Nas frases:
 
 - **Можно улучшить отчёт.** O relatório pode ser melhorado.
 - **Мне кажется**, текст стоит сократить. Acho que vale a pena encurtar o texto.
 - **Мне кажется**, отчёт стоит доработать. Acho que vale a pena aprimorar o relatório.
 
-**Мне кажется** (acho, me parece) e **стоит** (vale a pena) suavizam a crítica. Depois de **стоит**, a ação vem como no dicionário (infinitivo).
+## 4. Prestar atenção em
 
-## Prestar atenção em
+**Обратить внимание** (prestar atenção) vem com **на**, e a palavra seguinte fica na mesma forma de **за вашу работу**.
+
+Nas frases:
 
 - Обратите внимание **на сроки**. Prestem atenção aos prazos.
 - Стоит обратить внимание **на детали**. Vale a pena prestar atenção aos detalhes.
 - Стоит обратить внимание **на каждую деталь**. Vale a pena prestar atenção a cada detalhe.
-
-**Обратить внимание** vem sempre com **на**, e a palavra seguinte fica na mesma forma de **за вашу работу**.
 
 > ⚠️ Em português é "atenção **a**", mas "внимание к деталям" não serve aqui. Com **обратить**, diga **обратить внимание на детали**.
 

@@ -5,51 +5,46 @@ titulo: Usando o aspecto no passado
 
 # Usando o aspecto no passado
 
-Compare estas duas frases, as duas no passado:
+**Aspecto** é a escolha entre duas palavras russas para a mesma ação. Uma mostra a ação acontecendo (**imperfectivo**, o filme). A outra mostra a ação pronta (**perfectivo**, a foto).
 
-- Я **писал** письмо. Eu estava escrevendo uma carta. (talvez não terminei)
+No passado, o português troca "estava escrevendo" por "escrevi". O russo troca a palavra: **писал** é o filme e **написал** é a foto.
+
+Vamos em três partes: quando usar o filme, quando usar a foto e os dois na mesma frase.
+
+## 1. Quando usar o filme
+
+Use o filme em três casos: a ação estava acontecendo, ela se repetia, ou você só conta que ela aconteceu, sem falar se terminou.
+
+| Caso | Frase |
+|---|---|
+| estava acontecendo | Она **писала** письмо. Ela estava escrevendo uma carta. |
+| se repetia | В детстве я часто **читал**. Na infância eu lia com frequência. |
+| se repetia | Мы часто **читали** вместе. Nós líamos juntos com frequência. |
+| só conta que aconteceu | Я **читал** эту книгу. Eu já li este livro. |
+
+Na última frase, a pessoa diz que leu o livro em algum momento. Se terminou ou não, ela não está contando.
+
+> ⚠️ O filme não quer dizer sempre "não terminou". Ele só não fala do fim.
+
+## 2. Quando usar a foto
+
+Use a foto quando a ação terminou e está pronta, e também quando uma coisa veio depois da outra.
+
+Nas frases:
+
 - Я **написал** письмо. Eu escrevi a carta. (está pronta)
-
-**Писал** mostra a ação acontecendo (**imperfectivo**, o filme). **Написал** mostra a ação pronta (**perfectivo**, a foto).
-
-## Quando usar o filme
-
-**Estava acontecendo:**
-
-- Она **писала** письмо. Ela estava escrevendo uma carta.
-
-**Se repetia:**
-
-- В детстве я часто **читал**. Na infância eu lia com frequência.
-- Мы часто **читали** вместе. Nós líamos juntos com frequência.
-
-**Só conta que aconteceu:**
-
-- Я **читал** эту книгу. Eu já li este livro.
-
-Nesta última, a pessoa diz que leu o livro em algum momento. Se terminou ou não, ela não está contando.
-
-## Quando usar a foto
-
-**Terminou, está pronto:**
-
 - Я **сделал** работу. Eu fiz o trabalho. (com **делал**, seria "eu estava fazendo")
 - Я **написал** письмо за час. Eu escrevi a carta em uma hora.
-
-**Uma coisa depois da outra:**
-
 - Я **написал** письмо и **отправил** его. Eu escrevi a carta e a enviei.
 
-## Os dois na mesma frase
+## 3. Os dois na mesma frase
 
-Uma coisa estava acontecendo, e outra aconteceu no meio:
+Às vezes uma coisa estava acontecendo e outra aconteceu no meio. O que estava em andamento é o filme. O que aconteceu de repente é a foto. O português faz igual com "estava escrevendo" e "tocou".
+
+Nas frases:
 
 - Я **писал** письмо, когда **зазвонил** телефон. Eu estava escrevendo uma carta quando o telefone tocou.
 - Когда я **вошёл**, он **писал** письмо. Quando eu entrei, ele estava escrevendo uma carta.
-
-O que estava em andamento é o filme. O que aconteceu de repente é a foto. O português faz igual: "estava escrevendo" e "tocou".
-
-> ⚠️ O filme não quer dizer sempre "não terminou". Ele só não fala do fim.
 
 ## Para lembrar
 

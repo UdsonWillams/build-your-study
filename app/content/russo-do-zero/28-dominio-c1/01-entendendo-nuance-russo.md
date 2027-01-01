@@ -5,44 +5,58 @@ titulo: Entendendo nuance
 
 # Entendendo nuance
 
-Compare a força destas três frases:
+**Nuance** é a diferença fina de sentido entre frases parecidas. "Gosto", "amo" e "adoro" falam da mesma coisa, mas com forças diferentes.
 
-- **Мне нравится.** Eu gosto. (neutro)
-- **Я люблю это.** Eu amo isso. (forte)
-- **Я обожаю это.** Eu adoro isso. (muito forte)
+O russo também tem degraus assim. Para percebê-los, preste atenção ao tom de voz e ao **contexto** (a situação), porque o dicionário sozinho não basta.
 
-Essa diferença fina de sentido se chama **nuance**. Outro exemplo:
+Vamos em quatro partes: a força do gostar e do elogio, gostei ou amo, a escala de opiniões e as palavrinhas que mudam o tom.
 
-- **Всё хорошо.** Está tudo bem. (neutro)
-- **Всё отлично!** Está tudo ótimo! (entusiasmado)
+## 1. Fraco, forte e muito forte
 
-> 💡 Para perceber a nuance, preste atenção ao tom de voz e ao contexto (a situação). O dicionário sozinho não basta.
+A mesma opinião pode ser neutra, contida ou cheia de entusiasmo. A escolha da palavra diz o tamanho do que você sente.
 
-## Elogio fraco e elogio forte
+| Força | Em russo | Em português |
+|---|---|---|
+| neutro | **Мне нравится.** | Eu gosto. |
+| forte | **Я люблю это.** | Eu amo isso. |
+| muito forte | **Я обожаю это.** | Eu adoro isso. |
+| neutro | **Всё хорошо.** | Está tudo bem. |
+| entusiasmado | **Всё отлично!** | Está tudo ótimo! |
 
-- Суп **неплохой**. A sopa não está ruim.
-- **Неплохо.** Nada mau. (contido)
-- **Замечательно!** Maravilhoso! (bem forte)
-- **Великолепно!** Magnífico! (bem forte)
+Nos elogios acontece o mesmo:
+
+| Força | Em russo | Em português |
+|---|---|---|
+| contido | **Неплохо.** | Nada mau. |
+| contido | Суп **неплохой**. | A sopa não está ruim. |
+| bem forte | **Замечательно!** | Maravilhoso! |
+| bem forte | **Великолепно!** | Magnífico! |
+
+Na frase:
+
 - Это было **не просто хорошо, а великолепно**. Não foi só bom, foi magnífico.
 
-## Não gostar um pouco ou muito
+Para o que desagrada, há também o delicado e o duro:
 
-- Мне **не очень понравился** концерт. Não gostei muito do show. (delicado)
-- Я **терпеть не могу** очереди. Não suporto filas. (muito forte)
+| Força | Em russo | Em português |
+|---|---|---|
+| delicado | Мне **не очень понравился** концерт. | Não gostei muito do show. |
+| muito forte | Я **терпеть не могу** очереди. | Não suporto filas. |
 
-## Gostei ou amo
+## 2. Gostei ou amo
+
+**Понравиться** é gostar, no sentido de ter uma boa impressão. **Любить** (amar) é um carinho que dura. **Обожать** é adorar.
+
+Nas frases:
 
 - Мне **понравился** этот фильм. Gostei deste filme. (impressão de agora)
 - Я **люблю** этот фильм. Amo este filme. (carinho que dura)
 
-No dicionário: **понравиться** (gostar, causar boa impressão), **любить** (amar) e **обожать** (adorar).
-
 > ⚠️ Para um filme que você viu ontem pela primeira vez, diga **мне понравился**. **Я люблю** soa estranho para uma primeira impressão.
 
-## Da rejeição ao entusiasmo
+## 3. Da rejeição ao entusiasmo
 
-Todas respondem a **Как тебе фильм?** (O que achou do filme?):
+À pergunta **Как тебе фильм?** (O que achou do filme?) cabem respostas bem diferentes. Elas vão da pior à melhor. **Ничего** é "nada", mas na fala também quer dizer "nada mau".
 
 | Em russo | Em português |
 |---|---|
@@ -52,9 +66,9 @@ Todas respondem a **Как тебе фильм?** (O que achou do filme?):
 | Хороший фильм, мне понравился. | Bom filme, gostei. |
 | Потрясающе! Обязательно посмотри! | Incrível! Você tem que ver! |
 
-**Ничего** é "nada", mas na fala também quer dizer "nada mau".
+## 4. Palavrinhas que mudam o tom
 
-## Palavrinhas que mudam o tom
+Uma palavra pequena muda o que a frase deixa no ar: pressa, demora, dúvida ou surpresa.
 
 | Em russo | Em português |
 |---|---|
@@ -63,9 +77,7 @@ Todas respondem a **Как тебе фильм?** (O que achou do filme?):
 | Он всё-таки пришёл. | Ele acabou vindo. (apesar das dúvidas) |
 | Он даже пришёл! | Ele até veio! (surpresa) |
 
-## Treine agora
-
-Avalie sua última refeição com três frases: uma neutra, uma contida e uma entusiasmada. Depois compare a força de cada palavra.
+Para treinar, avalie sua última refeição com três frases: uma neutra, uma contida e uma entusiasmada. Depois compare a força de cada palavra.
 
 ## Para lembrar
 

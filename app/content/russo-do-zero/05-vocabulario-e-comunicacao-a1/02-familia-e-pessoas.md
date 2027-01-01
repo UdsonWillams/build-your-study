@@ -5,6 +5,16 @@ titulo: Família e pessoas
 
 # Família e pessoas
 
+Nesta lição você aprende as palavras da família e três jeitos de falar das pessoas próximas: apresentar, dizer quem você tem e dizer com quem você vai.
+
+Em português, a palavra "irmão" é igual nas três frases. Em russo, o final dela pode mudar conforme o papel na frase.
+
+Vamos em quatro partes: as palavras, apresentar, "eu tenho" e "com".
+
+## 1. As palavras
+
+Estas são as pessoas mais comuns, na forma do dicionário.
+
 | Russo | Português |
 |---|---|
 | мама | mãe |
@@ -17,38 +27,40 @@ titulo: Família e pessoas
 
 > ⚠️ **Семья** e **сестра** começam parecido, mas são coisas diferentes: família e irmã.
 
-Com três modelos de frase, você já fala da sua família.
+## 2. Apresentar: "este é o meu..."
 
-## 1. Apresentar: "este é o meu..."
+Use **это** e depois "meu". É igual ao português: **мой** é "meu" e **моя** é "minha". Mãe e família são "ela", então usam **моя**. Irmão é "ele", então usa **мой**. Nessa frase, a pessoa fica na forma do dicionário (**nominativo**).
+
+Nas frases:
 
 - Это **моя мама**. Esta é a minha mãe.
 - Это **моя семья**. Esta é a minha família.
 - Это **мой брат**. Este é o meu irmão.
 
-É igual ao português: **мой** é "meu" e **моя** é "minha". Mãe e família são "ela", então usam **моя**. Irmão é "ele", então usa **мой**.
+## 3. Dizer quem você tem: "eu tenho..."
 
-Nesse modelo, a pessoa fica na forma do dicionário (**nominativo**).
+Comece com **у меня есть**. O **меня** é "eu" no papel que mostra de quem é (**genitivo**). O irmão e a irmã ficam sem mudar.
 
-## 2. Dizer quem você tem: "eu tenho..."
+Nas frases:
 
 - **У меня есть** брат. Eu tenho um irmão.
 - **У меня есть** сестра. Eu tenho uma irmã.
 
-O **меня** é "eu" no papel que mostra de quem é (**genitivo**). O irmão e a irmã ficam sem mudar: **брат, сестра**.
+## 4. Dizer com quem você vai: "com..."
 
-## 3. Dizer com quem você vai: "com..."
-
-- Я иду **с другом**. Eu vou com um amigo.
-- Я иду **с братом**. Eu vou com o meu irmão.
-- Я иду **с сестрой**. Eu vou com a minha irmã.
-
-Depois de **с** (com), a palavra muda. É o papel de "com quem?" (**instrumental**).
+Depois de **с** (com), a palavra muda o final. É o papel de "com quem?" (**instrumental**).
 
 | Sozinha | Com "com" |
 |---|---|
 | друг (amigo) | с другом |
 | брат (irmão) | с братом |
 | сестра (irmã) | с сестрой |
+
+Nas frases:
+
+- Я иду **с другом**. Eu vou com um amigo.
+- Я иду **с братом**. Eu vou com o meu irmão.
+- Я иду **с сестрой**. Eu vou com a minha irmã.
 
 > 🎯 A pessoa é a mesma. O final muda porque o papel dela na frase mudou: у меня есть **брат**, mas я иду с **братом**.
 

@@ -5,41 +5,42 @@ titulo: Gerúndios (деепричастия)
 
 # Gerúndios (деепричастия)
 
-Veja duas ações na mesma frase:
+**Gerúndio** é a forma da ação que acompanha outra ação, como "lendo" em "lendo o livro, ele bebia chá". A ação principal é beber. "Lendo" só conta o que acontecia junto. Em russo, o nome é **деепричастие**.
+
+O russo tem dois gerúndios: um para o que acontece ao mesmo tempo ("lendo") e outro para o que terminou antes ("tendo lido"). Os dois são **invariáveis**: nunca mudam, seja ele, ela ou eles.
+
+Vamos em três partes: ao mesmo tempo, terminou antes e quem faz as ações.
+
+## 1. Ao mesmo tempo: "lendo"
+
+Este vem da palavra de "estar fazendo", como **читать** (ler). Por isso se chama gerúndio **imperfectivo**. As duas ações acontecem juntas, ou seja, são simultâneas.
 
 - **Читая** книгу, он пил чай. Lendo o livro, ele bebia chá.
-- **Прочитав** книгу, он уснул. Tendo lido o livro, ele adormeceu.
-
-A ação principal é a segunda: bebia, adormeceu. A outra só acompanha. Essa forma se chama **gerúndio**, como o nosso "lendo", "fazendo". Em russo, o nome é **деепричастие**.
-
-## Ao mesmo tempo: читая
-
 - Он шёл, **читая** книгу. Ele andava, lendo um livro.
 
-As duas ações acontecem juntas (são simultâneas). **Читая** vem de **читать**, a palavra de "estar fazendo". Por isso, nas aulas, é o gerúndio **imperfectivo**.
+## 2. Terminou antes: "tendo lido"
 
-## Uma terminou antes: прочитав
-
-- **Прочитав** книгу, он пошёл спать. Tendo lido o livro, ele foi dormir.
-- **Закончив** работу, она пошла домой. Tendo terminado o trabalho, ela foi para casa.
-- **Приехав** в Москву, она позвонила мне. Tendo chegado a Moscou, ela me ligou.
-
-Primeiro ele leu até o fim, depois foi dormir. **Прочитав** vem de **прочитать**, a palavra da ação completa. É o gerúndio **perfectivo**.
+Este vem da palavra da ação completa, como **прочитать** (ler até o fim). Por isso se chama gerúndio **perfectivo**. Primeiro uma ação termina, depois começa a outra.
 
 Nestes exemplos, a forma é quase igual à do passado de "ele". Só muda a última letra:
 
 | Ação | Ele fez | Tendo feito |
 |---|---|---|
-| прочитать (ler até o fim) | прочитал | прочитав |
-| сделать (fazer) | сделал | сделав |
-| закончить (terminar) | закончил | закончив |
-| приехать (chegar) | приехал | приехав |
+| прочитать (ler até o fim) | прочитал | **прочитав** |
+| сделать (fazer) | сделал | **сделав** |
+| закончить (terminar) | закончил | **закончив** |
+| приехать (chegar) | приехал | **приехав** |
 
-> 💡 O gerúndio nunca muda. É **прочитав** para ele, para ela e para eles: ele é **invariável**, não combina com nada.
+Nas frases:
 
-## As duas ações são da mesma pessoa
+- **Прочитав** книгу, он уснул. Tendo lido o livro, ele adormeceu.
+- **Прочитав** книгу, он пошёл спать. Tendo lido o livro, ele foi dormir.
+- **Закончив** работу, она пошла домой. Tendo terminado o trabalho, ela foi para casa.
+- **Приехав** в Москву, она позвонила мне. Tendo chegado a Moscou, ela me ligou.
 
-Em "Прочитав книгу, **он** уснул", quem leu e quem adormeceu é a mesma pessoa: **он**. Ele é o sujeito, ou seja, quem faz.
+## 3. Quem faz as duas ações
+
+As duas ações precisam ser da mesma pessoa. Em "Прочитав книгу, **он** уснул", quem leu e quem adormeceu é **он** (ele). Quem faz a ação se chama **sujeito**.
 
 > ⚠️ "Прочитав книгу, начался дождь" está errado. A frase diria que a chuva leu o livro.
 

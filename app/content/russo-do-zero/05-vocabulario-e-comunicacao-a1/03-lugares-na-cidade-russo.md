@@ -5,6 +5,16 @@ titulo: Lugares na cidade
 
 # Lugares na cidade
 
+Nesta lição você aprende os nomes dos lugares mais comuns da cidade e como dizer três coisas sobre eles: que você vai até lá, que você já está lá e que algo fica perto.
+
+Em português, a palavra "escola" é sempre igual: "vou para a escola", "estou na escola". Em russo, o final dela muda conforme o que você quer dizer.
+
+Vamos em quatro partes: os nomes, ir, estar e ficar perto.
+
+## 1. Os nomes dos lugares
+
+Esta é a forma da palavra quando você só diz o que é o lugar:
+
 | Russo | Português |
 |---|---|
 | школа | escola |
@@ -15,42 +25,38 @@ titulo: Lugares na cidade
 | работа | trabalho (o local) |
 | улица | rua |
 
-Para mostrar um lugar, use a palavra como está na lista:
+Na frase:
 
 - Это мой **город**. Esta é a minha cidade.
 
-## Ir para um lugar
+## 2. Ir para um lugar
+
+Aqui a pergunta é "para onde?". A palavrinha **в** quer dizer "para" e vem antes do lugar. Palavras como **школа**, que terminam em **а**, mudam o final. As que são como **парк** ficam iguais. Essa forma de direção se chama **acusativo**.
 
 - Я иду **в школу**. Eu vou para a escola.
 - Я иду **в парк**. Eu vou para o parque.
 
-Essas frases respondem "para onde?". Mostram a direção, e esse papel se chama **acusativo**. **Школа** virou **школу**. **Парк** ficou igual.
+## 3. Estar em um lugar
 
-## Estar em um lugar
+Agora a pergunta é "onde?". A palavrinha é a mesma, **в**, mas quer dizer "em", e o lugar passa a terminar em **е**. Essa forma de localização se chama **preposicional**.
 
 - Я **в магазине**. Eu estou na loja.
 - Я **в городе**. Eu estou na cidade.
 
-Agora a pergunta é "onde?". Mostram o lugar, a localização. Esse papel se chama **preposicional**. **Магазин** virou **магазине** e **город** virou **городе**.
-
-> 🎯 Antes de falar, decida: estou indo ou já estou lá? Indo: **в школу**. Já lá: **в школе**.
-
-## Duas palavras que usam на
-
-Quase todos os lugares da lista usam **в**. Com trabalho e rua, use **на**:
+Trabalho e rua usam **на** no lugar de **в**, tanto para ir quanto para estar:
 
 | Para onde? | Onde? |
 |---|---|
-| на работу (para o trabalho) | на работе (no trabalho) |
-| на улицу (para a rua) | на улице (na rua) |
+| **на работу** (para o trabalho) | **на работе** (no trabalho) |
+| **на улицу** (para a rua) | **на улице** (na rua) |
 
-> ⚠️ O final muda do mesmo jeito. Só a palavrinha da frente é outra. Aprenda junto: **на работе, на улице**.
+> 🎯 Antes de falar, decida: estou indo ou já estou lá? Indo: **в школу**. Já lá: **в школе**.
 
-## Perto de
+## 4. Ficar perto de um lugar
+
+"Perto de" ou "ao lado de" é **рядом с**. Depois dele, a palavra também muda. É a mesma forma de **с другом** (com um amigo), chamada **instrumental**.
 
 - Магазин **рядом с домом**. A loja fica perto de casa.
-
-**Рядом с** quer dizer "perto de" ou "ao lado de". Depois dele, **дом** vira **домом**. É o mesmo papel de **с другом** (com um amigo), o instrumental.
 
 ## Para lembrar
 

@@ -5,46 +5,57 @@ titulo: Comparando com чем
 
 # Comparando com чем
 
-Para dizer "mais alto **do que** eu", o russo usa **чем**:
+**Comparar** é dizer se uma coisa é mais, menos ou igual a outra. A palavra russa **чем** é o nosso "do que".
+
+Em português, dizemos "mais alto do que eu" e "tão alto quanto eu". O russo também liga as duas partes com uma palavrinha, e tem ainda um jeito sem ela, em que a segunda pessoa muda de forma.
+
+Vamos em três partes: comparar com **чем**, comparar sem **чем** e dizer que são iguais.
+
+## 1. Com чем
+
+A palavra de "mais alto", "mais velho" ou "maior" é a forma de comparar, o **comparativo**. Depois dela, ponha **чем**. Na escrita, vem uma vírgula antes.
+
+| Russo | Português |
+|---|---|
+| **выше** | mais alto |
+| **старше** | mais velho |
+| **младше** | mais novo, de idade |
+| **больше** | maior |
+| **меньше** | menor |
+
+Nas frases:
 
 - Он выше, **чем** я. Ele é mais alto do que eu.
 - Москва больше, **чем** Сочи. Moscou é maior do que Sochi.
 - Это лучше, **чем** то. Isto é melhor do que aquilo.
-
-**Чем** é o nosso "do que". Nessas comparações, vem uma vírgula antes.
-
-Veja mais duas:
-
 - Анна **старше**, чем Мария. Anna é mais velha do que Maria.
 - Этот фильм **интереснее**, чем тот. Este filme é mais interessante do que aquele.
 
-> 💡 Palavras como **выше** (mais alto), **старше** (mais velho), **младше** (mais novo, de idade), **больше** (maior) e **меньше** (menor) são a forma de comparar, o **comparativo**.
+## 2. Sem чем
 
-## Outro jeito, sem чем
+Você pode tirar o **чем**. Aí a pessoa muda de forma: **я** vira **меня**. É a forma do **Genitivo**, a mesma de "у **меня** есть". As duas maneiras dizem a mesma coisa.
 
-Você pode tirar o **чем**. Aí a pessoa muda de forma:
+| Jeito | Frase |
+|---|---|
+| com **чем** | Он выше, чем **я**. Ele é mais alto do que eu. |
+| sem **чем** | Он выше **меня**. Ele é mais alto do que eu. |
 
-- Он выше, чем **я**. Ele é mais alto do que eu.
-- Он выше **меня**. Ele é mais alto do que eu.
-
-As duas dizem a mesma coisa. Na segunda, **я** virou **меня**. É a forma do **Genitivo**, a mesma de "у **меня** есть".
-
-Outro exemplo:
+Na frase:
 
 - Он младше **меня**. Ele é mais novo do que eu.
 
 > ⚠️ Escolha um jeito só. Com **чем**, use **я**. Sem **чем**, use **меня**. "Он младше я" está errado.
 
-## Tão alto quanto
+## 3. Tão alto quanto
 
-Quando os dois são iguais, use **такой же**, a palavra e **как**:
+Quando os dois são iguais, use **такой же**, a palavra e **как**. **Такой** e **высокий** combinam com quem você descreve: para "ela", ficam **такая** e **высокая**. A palavrinha **же** não muda.
+
+Nas frases:
 
 - Он **такой же** высокий, **как** я. Ele é tão alto quanto eu.
 - Она **такая же** высокая, **как** я. Ela é tão alta quanto eu.
 
-**Такой** e **высокий** combinam com quem você descreve: para "ela", ficam **такая** e **высокая**. A palavrinha **же** não muda.
-
-> 🎯 Repare que aqui a palavra é **высокий** (alto), e não **выше** (mais alto). E a ligação é **как**, não **чем**.
+> 🎯 Aqui a palavra é **высокий** (alto), e não **выше** (mais alto). E a ligação é **как**, não **чем**.
 
 ## Para lembrar
 

@@ -5,45 +5,55 @@ titulo: Contando histórias
 
 # Contando histórias
 
-Veja uma história bem curta:
+Nesta lição você aprende a contar em russo algo que aconteceu. Uma história tem duas coisas: o que já estava acontecendo (o cenário) e o que aconteceu no meio disso (o acontecimento).
+
+Em português, a gente separa as duas: "ele ia" é diferente de "ele viu". O russo também separa, com dois tipos de palavra de ação.
+
+Vamos em quatro partes: cenário e acontecimento, ligar as duas ações, a ordem dos fatos e dizer se terminou.
+
+## 1. Cenário e acontecimento
+
+O **cenário** é o que estava acontecendo ou se repetia. A palavra de ação que serve para isso se chama **imperfectivo**. O **acontecimento** é o que aconteceu e ficou completo, o "evento pontual" dos exercícios. A palavra que serve para isso se chama **perfectivo**.
+
+Na frase:
 
 - Он **шёл** домой и вдруг **увидел** друга. Ele ia para casa e de repente viu um amigo.
 
-Ela tem duas partes. **Шёл** (ia) é o que já estava acontecendo. **Увидел** (viu) é o que aconteceu no meio disso.
-
-## O cenário e o acontecimento
-
-Em português, a gente também separa: "ele **ia**" e "ele **viu**".
-
-- **Cenário:** o que estava acontecendo ou se repetia. O nome dessa forma é **imperfectivo**.
-- **Acontecimento:** o que aconteceu e ficou completo, o "evento pontual" dos exercícios. O nome dessa forma é **perfectivo**.
+**Шёл** (ia) é o cenário. **Увидел** (viu) é o acontecimento.
 
 > 🎯 Antes de escolher a palavra, pergunte: o que já estava acontecendo? Isso é o cenário.
 
-## Quando e enquanto
+## 2. Quando e enquanto
+
+Para juntar o cenário e o acontecimento, há duas palavrinhas: **когда**, que é "quando", e **пока**, que é "enquanto".
+
+Nas frases:
 
 - Я **шёл** домой, когда **начался** дождь. Eu ia para casa quando começou a chover.
 - Я **читал**, когда **позвонил** друг. Eu estava lendo quando um amigo ligou.
 - Пока она **готовила**, он **пришёл**. Enquanto ela cozinhava, ele chegou.
 
-**Когда** é "quando" e **пока** é "enquanto".
+## 3. Uma coisa depois da outra
 
-## Uma coisa depois da outra
+Para pôr os fatos em ordem, **сначала** é "primeiro" e **потом** é "depois". Quando as ações ficaram prontas uma após a outra, as duas são completas. Quando uma delas só durou um tempo, ela fica na forma do cenário.
+
+Nas frases:
 
 - Он **пришёл** и **сел**. Ele chegou e se sentou.
 - Сначала он **работал**, потом **отдохнул**. Primeiro ele trabalhou, depois descansou.
 
-**Сначала** é "primeiro" e **потом** é "depois".
-
 Na primeira frase, as duas ações estão prontas. Na segunda, **работал** mostra o trabalho durando, e **отдохнул** fecha a história.
 
-## Terminou ou não
+## 4. Terminou ou não
+
+A escolha da palavra também conta se você chegou ao fim. A imperfectiva não diz se terminou. A perfectiva diz que a coisa ficou pronta. Para um costume no passado, volte à imperfectiva.
+
+Nas frases:
 
 - Вчера я **читал** книгу. Ontem eu estava lendo o livro. (não diz se terminou)
 - Вчера я **прочитал** книгу. Ontem eu li o livro até o fim.
 - Вчера я **написал** письмо другу. Ontem escrevi uma carta para um amigo. (ficou pronta)
-
-Para um costume no passado, volte ao cenário: Она часто **готовила**. Ela cozinhava com frequência.
+- Она часто **готовила**. Ela cozinhava com frequência.
 
 > 💡 No passado, a palavra combina com quem faz: **он читал**, **она читала**. Uma mulher diz: Я **прочитала** книгу.
 

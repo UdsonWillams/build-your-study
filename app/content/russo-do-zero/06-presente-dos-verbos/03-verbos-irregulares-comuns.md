@@ -5,14 +5,15 @@ titulo: Verbos irregulares comuns
 
 # Verbos irregulares comuns
 
-Em português, "eu vou" não se parece com "ir". Ninguém explica por quê, a gente só aprende. Em russo também há **verbos** (palavras que dizem o que alguém faz) que fogem do modelo. Eles se chamam **irregulares**.
+**Verbo irregular** é a palavra de ação que foge do modelo quando muda conforme quem faz. Em português, "eu vou" não se parece com "ir", e a gente só aprende. O russo também tem os seus.
 
 São três, e você vai usar todos os dias. Aprenda primeiro as frases. As tabelas são para consulta.
 
+Vamos em três partes: querer, ir a pé e comer.
+
 ## 1. Querer: хотеть
 
-- Я **хочу** есть. Eu quero comer.
-- Она **хочет** кофе. Ela quer café.
+"Querer" mistura os dois modelos que você viu. As formas de uma pessoa só têm **ч** e seguem a 1ª conjugação. As de mais de uma têm **т** e seguem a 2ª. Para "eu", diz-se **хочу**, e não "хочую".
 
 | Um só | Mais de um |
 |---|---|
@@ -20,14 +21,16 @@ São três, e você vai usar todos os dias. Aprenda primeiro as frases. As tabel
 | ты хочешь (você quer) | вы хотите (vocês querem) |
 | он / она хочет (ele / ela quer) | они хотят (eles querem) |
 
-A coluna da esquerda tem **ч** e segue a 1ª conjugação. A da direita tem **т** e segue a 2ª. É uma mistura dos dois modelos.
+Nas frases:
 
-Repare que se diz **хочу**, e não "хочую".
+- Я **хочу** есть. Eu quero comer.
+- Она **хочет** кофе. Ela quer café.
+
+> 🎯 Os exercícios falam em "1ª pessoa". É só a forma de **я** (eu): **хочу, иду, ем**.
 
 ## 2. Ir a pé, agora: идти
 
-- Я **иду** домой. Eu vou para casa (a pé).
-- Мы **идём** домой. Nós vamos para casa (a pé).
+**Идти** é ir a pé, no momento em que se fala. No dicionário ela é **идти**, mas na frase aparece como **иду**, **идёшь** e as outras formas da tabela.
 
 | Um só | Mais de um |
 |---|---|
@@ -35,12 +38,16 @@ Repare que se diz **хочу**, e não "хочую".
 | ты идёшь (você vai) | вы идёте (vocês vão) |
 | он / она идёт (ele / ela vai) | они идут (eles vão) |
 
-> ⚠️ **Идти** é ir a pé. Para ir de carro ou de ônibus, o russo usa outro verbo: **ехать**.
+Nas frases:
+
+- Я **иду** домой. Eu vou para casa (a pé).
+- Мы **идём** домой. Nós vamos para casa (a pé).
+
+> ⚠️ Para ir de carro ou de ônibus, o russo usa outro verbo: **ехать**.
 
 ## 3. Comer: есть
 
-- Ты **ешь**. Você come.
-- Мы **едим** суп. Nós comemos sopa.
+Em "comer", as formas de uma pessoa só são bem curtas, e as de mais de uma ganham um **д**.
 
 | Um só | Mais de um |
 |---|---|
@@ -48,9 +55,12 @@ Repare que se diz **хочу**, e não "хочую".
 | ты ешь (você come) | вы едите (vocês comem) |
 | он / она ест (ele / ela come) | они едят (eles comem) |
 
-> 💡 Este **есть** (comer) se escreve igual ao de **у меня есть** (eu tenho). São duas palavras diferentes, e a frase mostra qual é.
+Nas frases:
 
-> 🎯 Os exercícios falam em "1ª pessoa". É só a forma de **я** (eu): **хочу, иду, ем**.
+- Ты **ешь**. Você come.
+- Мы **едим** суп. Nós comemos sopa.
+
+> 💡 Este **есть** (comer) se escreve igual ao de **у меня есть** (eu tenho). São duas palavras diferentes, e a frase mostra qual é.
 
 ## Para lembrar
 

@@ -5,7 +5,17 @@ titulo: Conversas técnicas
 
 # Conversas técnicas
 
-Perguntas e respostas de uma conversa entre desenvolvedores:
+**Conversa técnica** é a troca de perguntas e respostas entre quem desenvolve sistemas: como algo foi feito, por que quebrou, o que falta.
+
+Em português, "nós precisamos" e "o projeto tem" são diretos. O russo monta essas duas ideias de outro jeito, como "para nós é preciso" e "junto ao projeto".
+
+Vamos em quatro partes: as perguntas e respostas, o "precisar", o passado para homem, mulher e "vocês", e o "o projeto tem".
+
+## 1. Perguntas e respostas
+
+Estas são frases comuns numa conversa entre desenvolvedores. Guarde cada uma inteira.
+
+Nas frases:
 
 - **Как ты это реализовал?** Como você implementou isso?
 - **Почему падает сервер?** Por que o servidor está caindo?
@@ -14,44 +24,51 @@ Perguntas e respostas de uma conversa entre desenvolvedores:
 - **Это решение масштабируется.** Esta solução escala (cresce sem quebrar).
 - **Нам нужно увеличить скорость.** Precisamos aumentar a velocidade.
 
-## Precisar: нужно
+## 2. Precisar: нужно
 
-Em **нам нужно**, quem precisa fica na forma de "para quem" (Dativo). É como dizer "para nós é necessário":
+Com **нужно** (é preciso), quem precisa fica na forma de "para quem", chamada **Dativo**. É como dizer "para nós é necessário". A ação vem como no dicionário (**infinitivo**), como **увеличить** (aumentar) e **обновить** (atualizar).
 
-- мы: **Нам** нужно увеличить скорость. Precisamos aumentar a velocidade.
-- клиенты: **Клиентам** нужно обновить приложение. Os clientes precisam atualizar o aplicativo.
-- команда: **Команде** нужно тестировать. A equipe precisa testar.
-- наша команда: **Нашей команде** нужно тестировать. A nossa equipe precisa testar.
-
-A ação vem como no dicionário (infinitivo): **увеличить**, **обновить**.
-
-> ⚠️ "Команда нужно тестировать" está errado. Diga **Команде нужно тестировать**.
+| Quem precisa | Na frase | Português |
+|---|---|---|
+| мы | **Нам** нужно увеличить скорость. | Precisamos aumentar a velocidade. |
+| клиенты | **Клиентам** нужно обновить приложение. | Os clientes precisam atualizar o aplicativo. |
+| команда | **Команде** нужно тестировать. | A equipe precisa testar. |
+| наша команда | **Нашей команде** нужно тестировать. | A nossa equipe precisa testar. |
 
 Também dá para precisar de uma coisa: **Разработчику нужно время.** O desenvolvedor precisa de tempo.
 
-## Homem, mulher, "vocês"
+> ⚠️ "Команда нужно тестировать" está errado. Diga **Команде нужно тестировать**.
 
-No passado, a ação combina com quem fez:
+## 3. Homem, mulher, "vocês"
 
-- a um homem: Как **ты** это **реализовал**?
-- a uma mulher: Как **ты** это **реализовала**?
-- a várias pessoas ou com respeito: Как **вы** это **реализовали**?
+No passado, a palavra da ação combina com quem fez. Há uma forma para homem, outra para mulher e outra para várias pessoas ou para tratar alguém com respeito.
+
+| Para quem você fala | Na frase |
+|---|---|
+| um homem | Как **ты** это **реализовал**? |
+| uma mulher | Как **ты** это **реализовала**? |
+| várias pessoas ou com respeito | Как **вы** это **реализовали**? |
+
+Na frase:
+
 - Как **вы решили** эту задачу? Como o senhor resolveu essa tarefa?
 
 > 💡 Com **вы**, use sempre a forma de "vocês", mesmo falando com uma pessoa só.
 
-## O projeto tem, o servidor cai
+## 4. O projeto tem, o servidor cai
 
-Para perguntar o que o projeto tem, use **у**. A palavra vai para o Genitivo:
+Para perguntar o que o projeto tem, use **у**. A palavra depois dele vai para o **Genitivo**.
 
-- проект: Какая архитектура **у проекта**? Qual é a arquitetura do projeto?
-- этот сервис: Какая база данных **у этого сервиса**? Qual é o banco de dados deste serviço?
+| Palavra | Na frase | Português |
+|---|---|---|
+| проект | Какая архитектура **у проекта**? | Qual é a arquitetura do projeto? |
+| этот сервис | Какая база данных **у этого сервиса**? | Qual é o banco de dados deste serviço? |
 
-Em **Почему падает сервер?**, o servidor é quem cai (sujeito). Fica igual ao dicionário (Nominativo), mesmo no fim da frase:
+Já quem faz a ação (o **sujeito**) fica igual ao dicionário (**Nominativo**), mesmo no fim da frase. Em **Почему падает сервер?**, o servidor é quem cai. O mesmo vale aqui:
 
 - Почему **сервер** снова не отвечает? Por que o servidor está sem responder de novo?
 
-Já em **увеличить скорость** e **используем микросервисы**, a coisa recebe a ação: é o "o quê" (Acusativo). Nestas duas palavras, ele é igual ao dicionário.
+Em **увеличить скорость** e **используем микросервисы**, a coisa recebe a ação: é o "o quê" (**Acusativo**). Nestas duas palavras, ele é igual ao dicionário.
 
 ## Para lembrar
 

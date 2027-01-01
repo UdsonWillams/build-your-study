@@ -42,6 +42,57 @@ R: где ты
 - `Áudio:` (opcional) é o texto lido em voz alta, quando a pontuação difere de `R:`.
 - `Voz:` (opcional) força a voz, como `pt-BR`. Sem ela, o app escolhe pelo alfabeto.
 
+## O molde de uma lição
+
+Toda lição nova, de qualquer curso, segue esta ordem. O modelo é "O alfabeto cirílico", do
+curso de russo.
+
+1. **Resumo:** a primeira frase diz o que é o assunto e explica os nomes do título. Depois vem
+   para que serve e em quantas partes a lição vai.
+2. **Grupos numerados** (2 a 5): cada um explica primeiro. A tabela e os exemplos vêm depois.
+3. **Atenção:** só se houver um erro comum, dentro do grupo em que ele acontece.
+4. **Para lembrar:** 2 a 4 linhas no fim.
+
+Para copiar:
+
+```
+# Título
+
+**Assunto** é ... (o que é, em palavras do dia a dia).
+
+Serve para ... Em português, a gente ...
+
+Vamos em duas partes: ... e ...
+
+## 1. Primeiro grupo
+
+O que é e quando usar.
+
+| ... | ... |
+| --- | --- |
+| ... | ... |
+
+## 2. Segundo grupo
+
+O que muda em relação ao primeiro.
+
+Nas frases:
+
+- **...** tradução
+
+> ⚠️ O erro comum deste grupo.
+
+## Para lembrar
+
+- ...
+- ...
+```
+
+- Não comece a lição nem um grupo com exemplo, tabela ou "Veja como...".
+- Não suponha que a pessoa conhece gramática ou termos técnicos. Diga com palavras simples e
+  ponha o nome técnico junto: "a palavra que diz como a coisa é (**adjetivo**)".
+- Frases curtas e uma ideia por vez.
+
 ## Xadrez
 
 ````

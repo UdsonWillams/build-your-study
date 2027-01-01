@@ -5,59 +5,61 @@ titulo: Adjetivos no plural (todos os casos)
 
 # Adjetivos no plural (todos os casos)
 
-Veja "novo" quando se fala de mais de um (**plural**):
+**Adjetivo** é a palavra que diz como a coisa é, como "novo". **Plural** é falar de mais de um. **Caso** é a forma que a palavra ganha conforme o papel na frase.
 
-- **новые дома**: casas novas
-- **новые книги**: livros novos
-- **новые окна**: janelas novas
+Em português dizemos "novos" ou "novas", conforme o grupo. No plural russo, o grupo da palavra não importa: há uma forma para cada papel.
 
-Em russo, casa é "ele", livro é "ela" e janela é neutro. Mesmo assim, "novo" ficou igual nas três. No plural, o grupo da palavra não importa. Só importa o papel na frase (**caso**): uma forma para cada papel.
+Vamos em quatro partes: a forma do dicionário, os outros papéis, a troca de ы por и e a consulta.
 
-> 💡 "Novo" diz como a coisa é. Nas aulas, é o **adjetivo**.
+## 1. A forma do dicionário: новые
 
-## Onde, sobre o quê: новых
+Na forma do dicionário, "novo" fica igual para os três grupos. Em russo, casa é "ele", livro é "ela" e janela é neutro, e mesmo assim:
 
-É a forma do **Preposicional**:
+| Russo | Português |
+|---|---|
+| **новые дома** | casas novas |
+| **новые книги** | livros novos |
+| **новые окна** | janelas novas |
+
+No "o quê" (**Acusativo**), coisa fica como no dicionário. Gente e bicho (**animados**) mudam.
+
+Nas frases:
+
+- Я вижу **новые дома**. Eu vejo casas novas.
+- Я вижу **новых студентов**. Eu vejo os estudantes novos.
+
+## 2. Os outros papéis
+
+Cada papel tem a sua forma. O **Genitivo** (quantidade, não tem) vem, por exemplo, depois de **много** (muito), e usa a mesma forma do "onde".
+
+| Papel | Nome | Forma |
+|---|---|---|
+| onde, sobre o quê | Preposicional | **новых** |
+| quantidade, não tem | Genitivo | **новых** |
+| para quem | Dativo | **новым** |
+| com quem | Instrumental | **новыми** |
+
+Nas frases:
 
 - Он живёт в **новых домах**. Ele mora em casas novas.
 - Мы говорим о **старых друзьях**. Nós falamos sobre velhos amigos.
-
-## Quantidade, não tem: новых
-
-O **Genitivo** usa a mesma forma. Ele vem, por exemplo, depois de **много** (muito):
-
 - много **новых книг**: muitos livros novos
-
-## Para quem: новым
-
-É a forma do **Dativo**:
-
 - Я пишу **новым друзьям**. Eu escrevo para os amigos novos.
-
-## Com quem: новыми
-
-É a forma do **Instrumental**:
-
 - Мы идём с **новыми друзьями**. Nós vamos com amigos novos.
 - Она работает с **опытными врачами**. Ela trabalha com médicos experientes.
 
-## O quê: coisa ou gente?
+## 3. Às vezes, и no lugar de ы
 
-É o **Acusativo**:
+Depois de г, к, х, ж, ш, ч, щ e em palavras como **синий** (azul), entra **и** onde as outras têm **ы**. Por isso os exercícios escrevem os finais aos pares: -ых/-их, -ым/-им, -ыми/-ими.
 
-- Coisa fica como no dicionário: Я вижу **новые дома**. Eu vejo casas novas.
-- Gente e bicho (**animados**) mudam: Я вижу **новых студентов**. Eu vejo os estudantes novos.
+| Palavra | Formas |
+|---|---|
+| grande | **большие** города, в **больших** городах, с **большими** городами |
+| azul | **синие** дома, в **синих** домах |
 
-## Às vezes, и no lugar de ы
+## 4. Para consultar
 
-- grande: **большие** города, в **больших** городах, с **большими** городами
-- azul: **синие** дома, в **синих** домах
-
-Isso acontece depois de г, к, х, ж, ш, ч, щ e em palavras como **синий**. Por isso os exercícios escrevem os finais aos pares: -ых/-их, -ым/-им, -ыми/-ими.
-
-## Para consultar
-
-Não precisa decorar:
+A tabela mostra todos os casos. Não precisa decorar.
 
 | Caso | casas novas |
 |---|---|

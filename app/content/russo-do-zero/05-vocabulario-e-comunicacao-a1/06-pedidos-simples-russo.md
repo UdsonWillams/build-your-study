@@ -5,45 +5,53 @@ titulo: Pedidos simples
 
 # Pedidos simples
 
+Nesta lição você aprende a pedir alguma coisa com educação, agradecer e pedir desculpa. Pedido é a frase que a gente usa num café, numa loja ou com um desconhecido.
+
+Em português, a gente diz "posso...?" ou "me dá..., por favor". O russo tem uma frase para cada um desses jeitos.
+
+Vamos em três partes: como pedir, a palavra que muda no pedido e como agradecer.
+
+## 1. Como pedir
+
+Há dois jeitos educados. Com **можно**, você pergunta se pode: basta dizer a palavra e a coisa que quer, com tom de pergunta. Com **дайте**, você pede que a pessoa dê, e junta o **пожалуйста** ("por favor").
+
 | Russo | Português |
 |---|---|
 | Можно...? | Pode...? / Posso...? |
 | Дайте, пожалуйста... | Dê-me, por favor... |
-| Спасибо! | Obrigado! |
-| Пожалуйста! | Por favor / De nada! |
-| Извините! | Desculpe / Com licença! |
 
-## Perguntar se pode: можно
+Nas frases:
 
 - **Можно** чай? Posso tomar um chá?
 - **Можно** воды? Pode me dar um pouco de água?
-
-Basta dizer **можно** e a coisa que você quer, com tom de pergunta.
-
-## Pedir que a pessoa dê: дайте
-
 - **Дайте, пожалуйста,** чай. Dê-me chá, por favor.
 - **Дайте, пожалуйста,** воды. Dê-me água, por favor.
 
-> ⚠️ Não esqueça o **пожалуйста** depois de **дайте**. Sem ele, o pedido pode soar como ordem.
-
-## Por que "воды" e não "вода"?
-
-Água é **вода**. Quando você quer "um pouco de água", sem dizer quanto, ela vira **воды**. Em português também aparece um "de" nessa hora: um pouco **de** água.
-
-Esse papel se chama **genitivo**. É o mesmo de **у меня нет времени** (não tenho tempo).
-
-Já em **Дайте, пожалуйста, чай**, você pede o chá, sem a ideia de "um pouco". Aí o chá é só o que a pessoa vai dar (**acusativo**), e a palavra fica igual: **чай**.
-
-## Можно ou хочу?
-
 **Хочу** quer dizer "quero". Está certo, mas é direto, como chegar em um balcão dizendo "quero água". Para pedir algo a alguém, prefira **можно** ou **дайте, пожалуйста**.
 
-## Agradecer e pedir desculpa
+> ⚠️ Não esqueça o **пожалуйста** depois de **дайте**. Sem ele, o pedido pode soar como ordem.
 
-- **Спасибо большое!** Muito obrigado!
-- **Пожалуйста!** De nada!
-- **Извините!** Desculpe. Também serve para "com licença", ao chamar alguém.
+## 2. Por que "воды" e não "вода"?
+
+Água é **вода**. Quando você quer "um pouco de água", sem dizer quanto, ela vira **воды**. Em português também aparece um "de" nessa hora: um pouco **de** água. Esse papel se chama **genitivo**. É o mesmo de **у меня нет времени** (não tenho tempo).
+
+Quando você pede a coisa em si, sem a ideia de "um pouco", ela é só o que a pessoa vai dar (**acusativo**). Com o chá, a palavra fica igual.
+
+| Pedido | Ideia |
+|---|---|
+| Можно **воды**? | um pouco de água |
+| Дайте, пожалуйста, **чай**. | o chá |
+
+## 3. Agradecer e pedir desculpa
+
+Depois do pedido, vêm o agradecimento e a resposta. A palavra para pedir desculpa também serve para chamar a atenção de alguém.
+
+| Russo | Português |
+|---|---|
+| Спасибо! | Obrigado! |
+| Спасибо большое! | Muito obrigado! |
+| Пожалуйста! | Por favor / De nada! |
+| Извините! | Desculpe / Com licença! |
 
 > 💡 Você também vai ouvir **Большое спасибо!**. Quer dizer a mesma coisa.
 

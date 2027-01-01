@@ -5,13 +5,15 @@ titulo: Debugging
 
 # Debugging
 
-Quando algo quebra, a conversa costuma ser esta:
+**Debugging**, ou depuração, é procurar o que está quebrado num programa e consertar. Nesta lição você aprende a falar de erros, causas e correções em russo.
 
-- **Можешь воспроизвести ошибку?** Você consegue reproduzir o erro?
-- **Я нашёл причину сбоя.** Encontrei a causa da falha.
-- **Давай исправим этот баг.** Vamos corrigir esse bug.
+Em português, dizemos "a causa da falha" e "por causa do erro" sem mexer nas palavras. Em russo, o final delas muda.
 
-## As palavras
+Vamos em quatro partes: as palavras, a causa de quê, o "por causa de" e a correção em andamento ou pronta.
+
+## 1. As palavras
+
+Quando algo quebra, a conversa gira em torno de erro, falha e causa. Estas são as palavras principais.
 
 | Russo | Português |
 |---|---|
@@ -22,38 +24,44 @@ Quando algo quebra, a conversa costuma ser esta:
 | сбой | falha |
 | причина | causa |
 
-## A causa de quê
+Nas frases:
 
-Em **причину сбоя** há duas mudanças:
+- **Можешь воспроизвести ошибку?** Você consegue reproduzir o erro?
+- **Я нашёл причину сбоя.** Encontrei a causa da falha.
+- **Давай исправим этот баг.** Vamos corrigir esse bug.
 
-- причина: нашёл **причину**, encontrei a causa. É a forma do "o quê" (Acusativo).
-- сбой: причина **сбоя**, a causa da falha. É a forma de "de quê" (Genitivo).
+## 2. A causa de quê
 
-Outro exemplo:
+Em **причину сбоя** há duas mudanças. A causa é o que você encontrou, o "o quê" (**Acusativo**). A falha explica de que causa se fala, o "de quê" (**Genitivo**).
 
-- эта проблема: ищем причину **этой проблемы**, procuramos a causa deste problema
+| Palavra | Na frase | Português |
+|---|---|---|
+| причина | нашёл **причину** | encontrei a causa |
+| сбой | причина **сбоя** | a causa da falha |
+| эта проблема | ищем причину **этой проблемы** | procuramos a causa deste problema |
 
 **Баг** é coisa, então fica igual em "corrigir o bug": исправить **этот баг**.
 
-## Por causa de
+## 3. Por causa de
 
-**Из-за** é "por causa de", quase sempre para algo ruim. A palavra seguinte fica na mesma forma de **сбоя**:
+**Из-за** é "por causa de", quase sempre para algo ruim. A palavra seguinte fica na mesma forma de **сбоя** (da falha).
 
-- новая версия: Тесты падают **из-за новой версии**. Os testes falham por causa da nova versão.
-- ошибка: Сервер упал **из-за ошибки**. O servidor caiu por causa de um erro.
+| Palavra | Na frase | Português |
+|---|---|---|
+| новая версия | Тесты падают **из-за новой версии**. | Os testes falham por causa da nova versão. |
+| ошибка | Сервер упал **из-за ошибки**. | O servidor caiu por causa de um erro. |
 
 > ⚠️ "Из-за ошибка" está errado. É **из-за ошибки**, com **и**: depois de **к**, **г** e **ш** nunca se escreve **ы**.
 
-## Corrigindo ou corrigido
+## 4. Corrigindo ou corrigido
+
+**Исправлял** mostra o trabalho em andamento (**imperfectivo**). **Исправил** mostra a correção pronta (**perfectivo**). Quando você tenta e não consegue o resultado, use **не могу** (não consigo) com a palavra da ação completa.
+
+Nas frases:
 
 - Я всё утро **исправлял** этот сбой. Passei a manhã corrigindo essa falha.
 - Наконец я его **исправил**. Finalmente a corrigi.
 - Я уже **исправил** этот баг. Já corrigi este bug.
-
-**Исправлял** mostra o trabalho em andamento (imperfectivo). **Исправил** mostra a correção pronta (perfectivo).
-
-Quando você tenta e não consegue o resultado, use **не могу** com a palavra da ação completa:
-
 - Я не могу **воспроизвести** этот сбой. Não consigo reproduzir esta falha.
 
 ## Para lembrar

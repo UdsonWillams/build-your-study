@@ -5,16 +5,15 @@ titulo: Sentido implícito
 
 # Sentido implícito
 
-Veja esta conversa:
+**Sentido implícito** é o que se entende sem ser dito. Se você pergunta se alguém terminou o trabalho e ouve "quase", entende que não terminou.
 
-- — Ты закончил работу? Você terminou o trabalho?
-- — Почти. Quase.
+O português faz isso o tempo todo com "vamos ver" e "vamos marcar um dia". O russo tem as suas frases desse tipo.
 
-A pessoa não disse "não", mas você entendeu: ainda não terminou. Isso é **sentido implícito**: o que se entende sem ser dito.
+Vamos em duas partes: frases que dizem mais do que parece e o "está na hora" para se despedir ou começar algo.
 
-> 💡 A pergunta usa **закончил**, o passado da ação completa (perfectivo), porque quer saber se o trabalho ficou pronto.
+## 1. Frases que dizem mais do que parece
 
-## Frases que dizem mais do que parece
+Cada frase tem uma tradução e, por trás dela, o que a pessoa quer que você entenda. **Посмотрим** e **может быть** muitas vezes adiam um "não" sem dizer a palavra. O tom de voz e a situação completam o sentido.
 
 | O que se diz | Tradução | O que se entende |
 |---|---|---|
@@ -24,32 +23,33 @@ A pessoa não disse "não", mas você entendeu: ainda não terminou. Isso é **s
 | Посмотрим. | Vamos ver. | talvez não |
 | Может быть. | Talvez. | talvez não |
 
-**Посмотрим** e **может быть** muitas vezes adiam um "não" sem dizer a palavra:
+Nas frases:
 
+- — Ты закончил работу? Você terminou o trabalho?
+- — Почти. Quase.
 - — Придёшь завтра? Você vem amanhã?
 - — Посмотрим. Vamos ver.
 
-O tom de voz e a situação completam o sentido.
+> 💡 A pergunta usa **закончил**, o passado da ação completa (**perfectivo**), porque quer saber se o trabalho ficou pronto.
 
-## Está na hora: пора
+## 2. Está na hora: пора
 
-- **Мне пора.** Está na hora de eu ir.
-- **Нам пора начинать.** Está na hora de começarmos.
-- **Им пора домой.** Está na hora de eles irem para casa.
+**Пора** quer dizer "está na hora". A pessoa fica na forma de "para quem" (**Dativo**). Depois dele, a ação vem como no dicionário (**infinitivo**), em geral a palavra de "estar fazendo" (**imperfectivo**): **пора идти** (hora de ir), **пора начинать** (hora de começar), e não "начать". No passado, acrescente **было**.
 
-A pessoa fica na forma de "para quem" (Dativo). Para consulta:
+Para consulta:
 
 | Eu | Você | Ele | Ela | Nós | Vocês, o senhor | Eles |
 |---|---|---|---|---|---|---|
 | мне | тебе | ему | ей | нам | вам | им |
 
-> ⚠️ "Я пора идти" está errado. O certo é **Мне пора идти.**
+Nas frases:
 
-Depois de **пора**, a ação vem como no dicionário (infinitivo). Em geral, é a palavra de "estar fazendo" (imperfectivo): **пора идти** (hora de ir), **пора начинать** (hora de começar), e não "начать".
-
-No passado, acrescente **было**:
-
+- **Мне пора.** Está na hora de eu ir.
+- **Нам пора начинать.** Está na hora de começarmos.
+- **Им пора домой.** Está na hora de eles irem para casa.
 - Им **было** пора идти домой. Estava na hora de eles irem para casa.
+
+> ⚠️ "Я пора идти" está errado. O certo é **Мне пора идти.**
 
 ## Para lembrar
 

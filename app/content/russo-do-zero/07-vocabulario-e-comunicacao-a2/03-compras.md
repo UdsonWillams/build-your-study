@@ -5,13 +5,15 @@ titulo: Compras
 
 # Compras
 
-Na loja, a pergunta mais útil é esta:
+Nesta lição você aprende a se virar numa loja: perguntar o preço, dizer se está caro ou barato e contar o que quer comprar.
 
-- **Сколько стоит это?** Quanto custa isso?
+Em português, "livro" é sempre "livro". Em russo, algumas palavras mudam o final quando são a coisa que você compra.
 
-Você também vai ouvir **Сколько это стоит?** O sentido é o mesmo.
+Vamos em três partes: o preço, o que você quer comprar e a diferença entre querer comprar e comprar.
 
-## Palavras da loja
+## 1. O preço e as palavras da loja
+
+A pergunta mais útil na loja é "quanto custa isso?". Em russo ela é **Сколько стоит это?** Você também vai ouvir **Сколько это стоит?** O sentido é o mesmo.
 
 | Russo | Português |
 |---|---|
@@ -27,30 +29,30 @@ Para comentar o preço:
 - **Это дорого!** Isto é caro!
 - **Это дёшево.** Isto é barato.
 
-## Dizer o que você quer comprar
+## 2. Dizer o que você quer comprar
 
-Comece com **я хочу купить** (eu quero comprar) e diga a coisa:
+Comece com **я хочу купить** (eu quero comprar) e diga a coisa. A coisa comprada responde à pergunta "o quê?", e essa forma da palavra se chama **Acusativo**. Quando a palavra do dicionário termina em **а**, como as de livro e água, esse **а** dá lugar a **у**. A palavra de pão não muda.
+
+| Coisa | No dicionário | Depois de "quero comprar" |
+|---|---|---|
+| pão | **хлеб** | **хлеб** (não mudou) |
+| livro | **книга** | **книгу** (mudou) |
+| água | **вода** | **воду** (mudou) |
+
+Nas frases:
 
 - Я хочу купить **хлеб**. Eu quero comprar pão.
 - Я хочу купить **книгу**. Eu quero comprar um livro.
 - Я хочу купить **воду**. Eu quero comprar água.
 
-Olhe bem para essas palavras. No dicionário, elas são assim:
+## 3. Quero comprar ou estou comprando
 
-- pão: **хлеб**. Na frase: **хлеб**. Não mudou.
-- livro: **книга**. Na frase: **книгу**. Mudou.
-- água: **вода**. Na frase: **воду**. Mudou.
+Você pode dizer que quer comprar (**хочу купить**) ou que compra (**покупаю**). Nos dois casos o livro é a coisa comprada, então ele fica igual: **книгу**.
 
-Quando a palavra termina em **а**, como livro e água, esse **а** dá lugar a **у** na hora de dizer o que você compra.
-
-> 💡 A coisa comprada responde à pergunta "o quê?". Nas aulas, essa forma da palavra se chama **Acusativo**.
-
-## Quero comprar ou estou comprando
+Nas frases:
 
 - Я **хочу купить** книгу. Eu quero comprar um livro.
 - Я **покупаю** книгу. Eu compro um livro.
-
-O livro fica igual nas duas: **книгу**.
 
 > ⚠️ Não diga "я покупаю книга". Depois de comprar, use **книгу**.
 

@@ -5,50 +5,65 @@ titulo: Relatos com casos precisos
 
 # Relatos com casos precisos
 
-Um relato quase sempre responde a três perguntas: contou para quem, sobre o quê, o quê?
+**Relato** é contar a alguém algo que você viu, fez ou sabe. **Caso** é a forma que a palavra toma conforme o papel dela na frase: quem recebe a notícia, o assunto, a coisa contada.
 
-- Я рассказал **другу** о **поездке** в Россию. Contei ao amigo sobre a viagem à Rússia.
-- Он объяснил **мне** **причину** своего решения. Ele me explicou o motivo da sua decisão.
+Em português, quem mostra o papel são palavrinhas como "a", "sobre" e "de". Em russo, o final da própria palavra também muda.
 
-Cada resposta tem a sua forma da palavra.
+Um relato quase sempre responde a três perguntas, e é por elas que vamos, em quatro partes: para quem, sobre o quê, o quê e o motivo de quê.
 
-## Para quem?
+## 1. Para quem você contou
 
-Quem ouve o relato fica no Dativo:
+Quem ouve o relato fica na forma do "para quem", chamada **Dativo**.
 
-- друг: рассказал **другу**, contou ao amigo
-- брат: рассказала **брату**, contou ao irmão
-- друзья: рассказал **друзьям**, contou aos amigos
-- студенты: объяснила **студентам**, explicou aos alunos
+| Palavra | Na frase | Português |
+|---|---|---|
+| друг | рассказал **другу** | contou ao amigo |
+| брат | рассказала **брату** | contou ao irmão |
+| друзья | рассказал **друзьям** | contou aos amigos |
+| студенты | объяснила **студентам** | explicou aos alunos |
 
 > ⚠️ "Он объяснил меня причину" está errado. Explicou **para mim**: **Он объяснил мне причину.**
 
-## Sobre o quê?
+## 2. Sobre o quê
 
-Depois de **о** (sobre), a palavra vai para o Preposicional:
+O assunto vem depois de **о** (sobre), e a palavra vai para o **Preposicional**.
 
-- поездка: о **поездке**, sobre a viagem
-- проблемы: о **проблемах**, sobre os problemas
-- новые фильмы: о **новых фильмах**, sobre os filmes novos
-- новые планы: о **новых планах**, sobre os planos novos
+| Palavra | Na frase | Português |
+|---|---|---|
+| поездка | о **поездке** | sobre a viagem |
+| проблемы | о **проблемах** | sobre os problemas |
+| новые фильмы | о **новых фильмах** | sobre os filmes novos |
+| новые планы | о **новых планах** | sobre os planos novos |
 
-"Onde" usa a mesma forma: Мы говорили о проблемах **на работе**. Falamos sobre os problemas no trabalho.
+O "onde" usa essa mesma forma. Já o "para onde" é outra: **в Россию**, à Rússia (**Acusativo**).
 
-Já "para onde" é outra: **в Россию**, à Rússia (Acusativo).
+Nas frases:
 
-## O quê?
+- Я рассказал другу о **поездке** в Россию. Contei ao amigo sobre a viagem à Rússia.
+- Мы говорили о проблемах **на работе**. Falamos sobre os problemas no trabalho.
 
-A coisa contada ou explicada também fica no Acusativo:
+## 3. O quê
+
+A coisa contada ou explicada fica na forma do "o quê", o **Acusativo**.
 
 - причина: объяснил **причину**, explicou o motivo
+
+Na frase:
+
 - Она объяснила студентам **тему** урока. Ela explicou aos alunos o tema da aula.
 
-## Motivo de quê?
+## 4. Motivo de quê
 
-Quando uma palavra explica a anterior, como em "motivo **da decisão**", ela vai para o Genitivo:
+Quando uma palavra explica a anterior, como em "o motivo **da decisão**", ela vai para a forma do "de quê", o **Genitivo**.
 
-- решение: причина **решения**, o motivo da decisão
-- своё решение: причина **своего решения**, o motivo da própria decisão
+| Palavra | Na frase | Português |
+|---|---|---|
+| решение | причина **решения** | o motivo da decisão |
+| своё решение | причина **своего решения** | o motivo da própria decisão |
+
+Nas frases:
+
+- Он объяснил мне **причину** своего решения. Ele me explicou o motivo da sua decisão.
 - Мы знаем причину **решения директора**. Sabemos o motivo da decisão do diretor.
 
 > 💡 **Её** (dela) nunca muda: причина **её** решения, o motivo da decisão dela.

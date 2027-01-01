@@ -5,30 +5,30 @@ titulo: A forma curta dos adjetivos
 
 # A forma curta dos adjetivos
 
-Veja a palavra "livre" em dois lugares:
+**Adjetivo** é a palavra que diz como alguém ou algo é: novo, livre, pronto. A **forma curta** é uma versão dessa palavra com o final menor. As que você já conhecia, como **новый** e **новая**, são a **forma longa**.
 
-- **свободное** место: um lugar livre
-- Место **свободно**. O lugar está livre.
+Em português, a palavra fica igual em "um lugar livre" e "o lugar está livre". Em russo, no segundo caso ela pode ficar mais curta.
 
-Na segunda frase, a palavra ficou mais curta. É isso que vamos ver.
+Vamos em três partes: onde ela aparece, como combina e quando usar a longa.
 
-> 💡 A palavra que diz como alguém ou algo é se chama **adjetivo**. As formas que você já conhecia, como **новый** e **новая**, são a **forma longa**. Esta é a **forma curta**.
+## 1. Onde a forma curta aparece
 
-## Onde a forma curta aparece
+Ela vem depois da pessoa ou da coisa, onde o português usa "é" ou "está". O "está" não aparece em russo no presente: você diz, ao pé da letra, "ele feliz". De quem se fala é o **sujeito** (ele). O que se conta dele é o **predicado** (está feliz). Por isso as aulas dizem que a forma curta é usada "como predicado, depois do sujeito".
 
-Ela vem depois da pessoa ou da coisa, onde o português usa "é" ou "está":
+| Forma | Russo | Português |
+|---|---|---|
+| longa | **свободное** место | um lugar livre |
+| curta | Место **свободно**. | O lugar está livre. |
+
+Nas frases:
 
 - Он **рад**. Ele está feliz.
 - Она **рада**. Ela está feliz.
 - Они **рады**. Eles estão felizes.
 
-O "está" não aparece em russo no presente. Você diz, ao pé da letra, "ele feliz".
+## 2. Ela também combina
 
-De quem se fala é o **sujeito** (ele). O que se conta dele é o **predicado** (está feliz). Por isso as aulas dizem que a forma curta é usada "como predicado, depois do sujeito".
-
-## Ela também combina
-
-Muda para "ele", "ela", terceiro grupo (neutro) e mais de um:
+A forma curta muda para "ele", "ela", terceiro grupo (neutro) e mais de um. Não precisa decorar. **Открыт** vem da ação de abrir, mas combina do mesmo jeito.
 
 | Ele | Ela | Neutro | Mais de um | Português |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ Muda para "ele", "ela", terceiro grupo (neutro) e mais de um:
 | свободен | свободна | свободно | свободны | livre |
 | открыт | открыта | открыто | открыты | aberto |
 
-Não precisa decorar. **Открыт** vem da ação de abrir, mas combina do mesmo jeito. Veja nas frases:
+Nas frases:
 
 - Они **готовы** начать. Eles estão prontos para começar.
 - Она **свободна**. Ela está livre.
@@ -45,16 +45,14 @@ Não precisa decorar. **Открыт** vem da ação de abrir, mas combina do me
 - Окно **открыто**. A janela está aberta.
 - Он **счастлив**. Ele é feliz, afortunado.
 
-## Longa ou curta?
+## 3. Longa ou curta?
 
-Antes da palavra que dá nome à coisa ou pessoa (**substantivo**), só a longa: **красивая девушка** (uma moça bonita), **красивые дома** (casas bonitas).
+Antes da palavra que dá nome à coisa ou pessoa (**substantivo**), só a longa: **красивая девушка** (uma moça bonita), **красивые дома** (casas bonitas). Depois da pessoa, as duas podem aparecer. A curta costuma falar do momento e, com algumas palavras, soa mais formal.
 
-Depois da pessoa, as duas podem aparecer:
-
-- Девушка **красивая**. A moça é bonita. (como ela é: longa)
-- Она **рада**. Ela está feliz. (como ela está agora: curta)
-
-A curta costuma falar do momento e, com algumas palavras, soa mais formal.
+| Frase | Português | Forma |
+|---|---|---|
+| Девушка **красивая**. | A moça é bonita. (como ela é) | longa |
+| Она **рада**. | Ela está feliz. (como ela está agora) | curta |
 
 > ⚠️ Nem toda palavra tem uma forma curta comum. E **рад** é o contrário: na prática, só tem a curta.
 

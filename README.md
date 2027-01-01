@@ -29,6 +29,7 @@ tópico e navegação sequencial (anterior/próximo).
 
 | Versão     | O que trouxe |
 | ---------- | ------------ |
+| **v4.3.0** | Lições de russo e inglês (as 257 da v4.2.0) reorganizadas no mesmo molde: primeiro o que é o assunto, depois cada parte explicada antes dos exemplos. Caixa "Atenção" com cor mais suave |
 | **v4.2.0** | Explicações de russo e inglês reescritas em linguagem simples, sem supor que a pessoa conhece termos de gramática. Exercícios que recusavam resposta certa foram corrigidos |
 | **v4.1.0** | Vídeos também em inglês e russo: agora todo módulo de todo curso tem o seu. Os que são falados em inglês levam a bandeira |
 | **v4.0.0** | Um vídeo do YouTube por módulo em xadrez, Python, SQL e lógica, como complemento da lição. Só carrega quando a pessoa toca |

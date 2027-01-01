@@ -5,9 +5,17 @@ titulo: Comunicação precisa
 
 # Comunicação precisa
 
-Alguém diz "a reunião é às três". Três de qual horário? Em prazos, números e decisões, vale confirmar para ninguém entender errado (ambiguidade).
+**Comunicação precisa** é falar de um jeito que não deixe dúvida. Quando uma frase pode ser entendida de duas formas, há **ambiguidade**: "a reunião é às três", mas no horário de onde?
 
-## Frases para confirmar
+Em prazos, números e decisões, vale confirmar. O russo tem frases prontas para isso, como o nosso "só para confirmar".
+
+Vamos em quatro partes: as frases para confirmar, uma conversa, os jeitos de marcar o dia e os números e limites.
+
+## 1. Frases para confirmar
+
+**Уточните** é "esclareça". Com essas frases você pede o detalhe ou repete o que entendeu. **Точная сумма** é "o valor exato"; quando é o que você pede, vira **точную сумму**.
+
+Nas frases:
 
 - **Уточните, пожалуйста.** Esclareça, por favor.
 - **Уточните, пожалуйста, дату.** Esclareça, por favor, a data.
@@ -16,9 +24,9 @@ Alguém diz "a reunião é às três". Três de qual horário? Em prazos, númer
 - **Другими словами**, ... Em outras palavras, ...
 - **Если я правильно понял**, встреча переносится на понедельник. Se entendi corretamente, a reunião passa para segunda. (Mulher diz **поняла**.)
 
-**Точная сумма** é "o valor exato". Quando ele é o que você pede, vira **точную сумму**.
+## 2. Uma conversa em que confirmar evita um erro
 
-## Uma conversa em que confirmar evita um erro
+Na conversa abaixo, a hora parece clara, mas há dois horários diferentes em jogo. Uma pergunta resolve.
 
 | Em russo | Em português |
 |---|---|
@@ -29,13 +37,17 @@ Alguém diz "a reunião é às três". Três de qual horário? Em prazos, númer
 | — Верно. Продлится около часа. | Certo. Vai durar cerca de uma hora. |
 | — Хорошо, договорились. | Ótimo, combinado. |
 
-## Três jeitos de marcar o dia
+## 3. Três jeitos de marcar o dia
 
-- Ответьте **до среды**. Responda até quarta. (o limite)
-- Макет будет готов **к четвергу**. O layout estará pronto para quinta. (nesse dia já estará pronto)
-- Увидимся **в субботу**. Nos vemos no sábado. (o dia em que acontece)
+"Até", "para" e "no" dia são ideias diferentes. Em russo, a palavrinha da frente muda, e o final do dia muda junto. **До** marca o limite, **к** diz quando algo já estará pronto e **в** diz o dia em que acontece.
 
-A palavrinha da frente muda o final do dia. Veja com **пятница** (sexta):
+| Na frase | Português |
+|---|---|
+| Ответьте **до среды**. | Responda até quarta. |
+| Макет будет готов **к четвергу**. | O layout estará pronto para quinta. |
+| Увидимся **в субботу**. | Nos vemos no sábado. |
+
+Veja os três com **пятница** (sexta):
 
 | Em russo | Em português | Nome da forma |
 |---|---|---|
@@ -45,7 +57,9 @@ A palavrinha da frente muda o final do dia. Veja com **пятница** (sexta):
 
 > 💡 Para não deixar dúvida sobre o último dia, acrescente **включительно** (inclusive): **до пятницы включительно**, até sexta, inclusive.
 
-## Números e limites
+## 4. Números e limites
+
+Para quantidades, diga se é o mínimo, o máximo, o valor exato ou uma estimativa. Em **с понедельника по пятницу**, o primeiro dia tem a mesma forma de "até sexta", e o último, a de "na sexta". O último dia está incluído.
 
 | Em russo | Em português |
 |---|---|
@@ -56,11 +70,7 @@ A palavrinha da frente muda o final do dia. Veja com **пятница** (sexta):
 | в течение недели | no prazo de uma semana |
 | примерно сто рублей | cerca de cem rublos |
 
-Em **с понедельника по пятницу**, o primeiro dia tem a mesma forma de "até sexta", e o último, a de "na sexta". O último dia está incluído.
-
-## Treine agora
-
-Diga em russo o seu horário de trabalho ou de estudo, com os dias e as horas.
+Para treinar, diga em russo o seu horário de trabalho ou de estudo, com os dias e as horas.
 
 ## Para lembrar
 

@@ -5,13 +5,15 @@ titulo: Vocabulário de programação
 
 # Vocabulário de programação
 
-Três frases que todo programador usa:
+Nesta lição você aprende as palavras russas de **programação**, o trabalho de escrever as instruções que o computador segue: código, programa, erro e outras.
 
-- **В коде есть ошибка.** No código há um erro.
-- **Я запускаю программу.** Eu executo o programa.
-- **Эта функция возвращает результат.** Esta função retorna um resultado.
+Muitas lembram o português. A diferença é que, em russo, o final delas muda na frase como o de qualquer palavra russa.
 
-## As palavras
+Vamos em quatro partes: as palavras, onde está o erro e o que você executa, a variável e o verbo "executar".
+
+## 1. As palavras
+
+Estas são as palavras que você vai usar no resto da lição. Três delas não lembram em nada o português: **ошибка** (erro), **переменная** (variável) e **запускать** (executar).
 
 | Russo | Português |
 |---|---|
@@ -23,25 +25,33 @@ Três frases que todo programador usa:
 | запускать | executar, rodar |
 | библиотека | biblioteca |
 
-Muitas lembram o português, mas o final delas muda na frase como o de qualquer palavra russa.
+Nas frases:
 
-## Onde está o erro
+- **В коде есть ошибка.** No código há um erro.
+- **Я запускаю программу.** Eu executo o programa.
+- **Эта функция возвращает результат.** Esta função retorna um resultado.
 
-- код: **в коде**, no código
-- эта функция: **в этой функции** есть ошибка, nesta função há um erro
+## 2. Onde está o erro e o que você executa
 
-É a forma de "onde" (Preposicional).
+Para dizer **onde** algo está, a palavra vai para a forma de "onde", chamada **Preposicional**.
 
-## O que você executa
+| Palavra | Na frase | Português |
+|---|---|---|
+| код | **в коде** | no código |
+| эта функция | **в этой функции** есть ошибка | nesta função há um erro |
 
-- программа: запускаю **программу**, executo o programa
-- библиотека: проект использует **библиотеку**, o projeto usa uma biblioteca
+Já a coisa que recebe a ação, o "o quê", vai para o **Acusativo**.
 
-É a forma do "o quê" (Acusativo).
+| Palavra | Na frase | Português |
+|---|---|---|
+| программа | запускаю **программу** | executo o programa |
+| библиотека | проект использует **библиотеку** | o projeto usa uma biblioteca |
 
-## Variável: uma palavra diferente
+## 3. Variável: uma palavra diferente
 
-**Переменная** dá nome a uma coisa, mas muda como as palavras do tipo "novo" (adjetivo). Compare com **новая**:
+**Переменная** dá nome a uma coisa, mas muda como as palavras que dizem como a coisa é, do tipo "novo" (**adjetivo**). Ela acompanha os finais de **новая** (nova).
+
+Nas frases:
 
 - **новая переменная**: uma nova variável
 - Я объявил **новую переменную**. Declarei uma nova variável.
@@ -49,16 +59,17 @@ Muitas lembram o português, mas o final delas muda na frase como o de qualquer 
 
 > ⚠️ "В переменне" não existe. Diga **в переменной**.
 
-## Rodar e rodar até o fim
+## 4. Rodar e rodar até o fim
+
+**Запускать** é para o que dura ou se repete (**imperfectivo**). **Запустить** é para uma vez, pronto (**perfectivo**).
+
+Nas frases:
 
 - Я **запускал** тесты весь день. Fiquei rodando testes o dia todo.
 - Я **запустил** программу, и она работает. Executei o programa e ele está funcionando.
-
-**Запускать** é para o que dura ou se repete (imperfectivo). **Запустить** é para uma vez, pronto (perfectivo).
-
 - Я каждый день **запускаю** программу. Executo o programa todos os dias.
 
-Como se repete todo dia, é **запускаю**. **Запущу** seria "vou executar", uma vez, no futuro.
+Como a última frase fala de algo que se repete todo dia, é **запускаю**. **Запущу** seria "vou executar", uma vez, no futuro.
 
 ## Para lembrar
 

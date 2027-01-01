@@ -5,43 +5,57 @@ titulo: Localizando objetos
 
 # Localizando objetos
 
-Perdeu o telefone? Pergunte e veja a resposta:
+Localizar um objeto é dizer onde ele está: em cima da mesa, dentro da bolsa, debaixo da mesa. É o que você precisa quando perde o telefone ou as chaves.
+
+Em português, "mesa" é sempre igual. Em russo, uma palavrinha indica o lugar e o final do nome muda. Também não há palavra para "está".
+
+Vamos em quatro partes: perguntar onde, em cima e dentro, debaixo e as palavras da lição.
+
+## 1. Perguntar onde está
+
+A pergunta começa com **где** (onde). A resposta diz o objeto e o lugar, sem "está": em russo, a frase é só "telefone sobre a mesa".
+
+Nas frases:
 
 - **Где мой телефон?** Onde está meu telefone?
 - **Телефон на столе.** O telefone está sobre a mesa.
 
-Repare que não há palavra para "está". Em russo, a frase é só "telefone sobre a mesa".
+## 2. Em cima e dentro: на e в
 
-## Em cima: на
+A palavrinha **на** quer dizer "em cima de", e **в** quer dizer "dentro de". Depois delas, para dizer onde algo está, o nome muda o final. Muitas palavras ficam com **е** no final. Essa forma se chama **Preposicional**.
+
+| No dicionário | Onde está |
+|---|---|
+| **стол** (mesa) | **на столе** |
+| **сумка** (bolsa) | **в сумке** |
+
+Nas frases:
 
 - Это **стол**. Isto é uma mesa.
 - Книга на **столе**. O livro está sobre a mesa.
-
-A palavra "mesa" mudou: **стол, столе**.
-
-## Dentro: в
-
 - Это **сумка**. Isto é uma bolsa.
 - Ключи в **сумке**. As chaves estão na bolsa.
 
-A palavra "bolsa" também mudou: **сумка, сумке**.
+## 3. Debaixo: под
 
-> 💡 Essa forma, que diz onde algo está depois de **на** e **в**, se chama **Preposicional**. Muitas palavras ficam com **е** no final, como **столе** e **сумке**.
+A palavrinha **под** quer dizer "debaixo de". Com ela, a mesa ganha outro final: **столом**. É a mesma forma de "com quem?" e "com o quê?", chamada **Instrumental**.
 
-## Debaixo: под
+Na frase:
 
 - Телефон под **столом**. O telefone está debaixo da mesa.
 
-Com **под**, a mesa tem outro final: **столом**. É a mesma forma de "com quem?" e "com o quê?", chamada **Instrumental**.
+Os dois lugares da mesa, lado a lado:
 
-Então compare:
-
-- **на столе**: sobre a mesa
-- **под столом**: debaixo da mesa
+| Russo | Português |
+|---|---|
+| **на столе** | sobre a mesa |
+| **под столом** | debaixo da mesa |
 
 > ⚠️ Tudo isso vale para dizer **onde** a coisa está. Quando ela está indo para lá, o final é outro: **в сумке** é "na bolsa", e **в сумку** é "para dentro da bolsa". Com **под** também muda: **под стол** é "para debaixo da mesa".
 
-## Palavras da lição
+## 4. Palavras da lição
+
+Aqui estão juntas as expressões desta lição, com mais uma: **рядом**, que quer dizer "perto".
 
 | Russo | Português |
 |---|---|

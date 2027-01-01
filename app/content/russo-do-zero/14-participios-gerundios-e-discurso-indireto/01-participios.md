@@ -5,53 +5,61 @@ titulo: Particípios (причастия)
 
 # Particípios (причастия)
 
-Compare:
+**Particípio** é uma palavra que vem de uma ação, mas descreve alguém ou alguma coisa, como "novo" ou "bonito". Em português, "lido", "assinado" e "escrito" são assim.
 
-- человек, **который читает** книгу: a pessoa que lê o livro
-- человек, **читающий** книгу: a pessoa que lê o livro
+O russo consegue dizer "que lê" em uma palavra só. Na conversa, porém, o mais comum é usar **который** (que). O particípio aparece mais em livros, jornais e documentos.
 
-O sentido é o mesmo. Em russo, "que lê" pode virar uma palavra só: **читающий**. Essa palavra vem de uma ação (ler), mas descreve alguém, como "novo" ou "bonito". O nome dela é **particípio**.
+Vamos em quatro partes: o que ele é, quem faz a ação, quem recebe a ação e o que já ficou pronto.
 
-> 🎯 Na fala do dia a dia, prefira **который** (que). O particípio é mais comum em livros, jornais e documentos.
+## 1. Uma palavra no lugar de "que lê"
 
-## Quem faz a ação
+Você pode descrever uma pessoa de dois jeitos com o mesmo sentido. O primeiro usa **который** e uma ação. O segundo junta tudo num particípio.
+
+| Jeito | Russo | Português |
+|---|---|---|
+| com **который** | человек, **который читает** книгу | a pessoa que lê o livro |
+| com particípio | человек, **читающий** книгу | a pessoa que lê o livro |
+
+> 🎯 Na fala do dia a dia, prefira **который**.
+
+## 2. Quem faz a ação
+
+Quando a pessoa descrita é quem faz a ação, o nome é **particípio ativo**. Para o presente, parta da forma de "eles". Para o passado, há **читавший**: que lia, que leu.
+
+| Forma de "eles" | Particípio |
+|---|---|
+| они **читают** (eles leem) | **читающий**: que lê |
+| они **работают** (eles trabalham) | **работающий**: que trabalha |
+
+Na frase:
 
 - Студент, **читающий** книгу, сидит у окна. O estudante que está lendo o livro está sentado perto da janela.
 
-O estudante lê: é ele quem faz. Este é o **particípio ativo**. Para o presente, parta da forma de "eles":
+## 3. Quem recebe a ação
 
-- они **читают**, eles leem: **читающий**, que lê
-- они **работают**, eles trabalham: **работающий**, que trabalha
+Quando a coisa descrita recebe a ação, o nome é **particípio passivo**. O livro não lê, ele é lido. No masculino, a palavra é **читаемый**.
 
-Para o passado, há **читавший**: que lia, que leu.
-
-## Quem recebe a ação
+Na frase:
 
 - книга, **читаемая** всеми: o livro que é lido por todos
 
-O livro não lê, ele é lido. Este é o **particípio passivo**. No masculino, é **читаемый**.
+## 4. Já ficou pronto
 
-## Já ficou pronto
+Para algo que já foi feito até o fim, o particípio vem da ação completa (**perfectivo**). Assim, **прочитать** (ler até o fim) dá **прочитанный**. Ele muda como "novo" muda, conforme a coisa. Quem fez a ação também ganha outra forma: "o diretor" é **директор**, "pelo diretor" é **директором** (**Instrumental**). "Por todos" é **всеми**.
 
-O português tem palavras parecidas: "lido", "assinado", "escrito".
+| Grupo | Exemplo |
+|---|---|
+| ele | **прочитанный** документ |
+| ela | **прочитанная** книга |
+| terceiro | **прочитанное** письмо |
+
+Nas frases:
 
 - **Прочитанная** книга лежит здесь. O livro lido está aqui.
 - Документ, **подписанный** директором, на столе. O documento assinado pelo diretor está na mesa.
 - Письмо, **написанное** вчера, лежит на столе. A carta escrita ontem está na mesa.
 
-Elas vêm da ação completa (perfectivo): **прочитать**, ler até o fim, dá **прочитанный**.
-
 > ⚠️ Livro lido até o fim é **прочитанная книга**. **Читаемая** é o livro que as pessoas leem, ou que é legível.
-
-## Combina com a coisa
-
-O particípio muda como "novo" muda:
-
-- **прочитанный** документ (ele)
-- **прочитанная** книга (ela)
-- **прочитанное** письмо (terceiro grupo)
-
-E quem fez a ação ganha outra forma: "o diretor" é **директор**, "pelo diretor" é **директором** (Instrumental). "Por todos" é **всеми**.
 
 ## Para lembrar
 

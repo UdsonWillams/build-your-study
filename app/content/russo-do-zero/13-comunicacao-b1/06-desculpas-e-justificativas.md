@@ -5,46 +5,44 @@ titulo: Desculpas e justificativas
 
 # Desculpas e justificativas
 
-Uma desculpa completa tem três partes: pedir desculpa, dizer o que aconteceu e explicar.
+**Desculpa** é o que você diz quando atrapalhou alguém. **Justificativa** é a explicação do motivo. Uma desculpa completa tem três partes: pedir desculpa, dizer o que aconteceu e explicar.
 
-- **Извините** за опоздание! Desculpe o atraso!
-- **Я не смог** прийти, **потому что** был занят. Não consegui vir porque estava ocupado.
+O português e o russo fazem isso na mesma ordem. O novo em russo é que o final das palavras muda conforme quem fala, homem ou mulher.
 
-## Pedir desculpa
+Vamos em três partes: pedir desculpa, explicar o porquê e dizer que não conseguiu.
+
+## 1. Pedir desculpa
+
+Há duas palavras para "desculpe": **Извините** e **Простите**. Elas querem dizer o mesmo. Depois delas, **за** é o "por" de "desculpe por". Guarde a frase inteira.
+
+Nas frases:
 
 - **Извините!** Desculpe!
 - **Извините за опоздание!** Desculpe o atraso!
-- **Простите за опоздание!** Quer dizer o mesmo.
+- **Простите за опоздание!** Desculpe o atraso!
 
-**За** é o "por" de "desculpe por". Guarde a frase inteira.
+## 2. Lamentar e explicar
 
-## Infelizmente
+Para dizer "infelizmente", use **К сожалению**. Para dar o motivo, use **потому что**, que é "porque". **Я не успел** quer dizer que não consegui a tempo.
+
+Nas frases:
 
 - **К сожалению**, я опоздал. Infelizmente, me atrasei.
 - **К сожалению**, я не успел. Infelizmente, não deu tempo.
+- **Я не смог** прийти, **потому что** был занят. Não consegui vir porque estava ocupado.
 
-**Я не успел** quer dizer que não consegui a tempo.
+> 💡 Não confunda **потому что** com **поэтому**, que é "por isso".
 
-## Explicar o porquê
+## 3. Não consegui ou não podia
 
-**Потому что** é "porque":
+São duas palavras diferentes. **Смог** fala do resultado: naquele dia, não deu certo, e pronto. É a forma da ação completa (**perfectivo**). **Мог** fala da situação: eu não tinha como, não era possível. É a forma do que durava (**imperfectivo**).
 
-- Я не смог прийти, **потому что** был занят. Não consegui vir porque estava ocupado.
-
-> 💡 Não confunda com **поэтому**, que é "por isso".
-
-## Não consegui ou não podia
+Nas frases:
 
 - Я не **смог** прийти. Não consegui vir.
 - Я не **мог** прийти. Eu não podia vir.
 
-**Смог** fala do resultado: naquele dia, não deu certo, e pronto. É a forma da ação completa (perfectivo).
-
-**Мог** fala da situação: eu não tinha como, não era possível. É a forma do que durava (imperfectivo).
-
 > 🎯 Pense no português: "não consegui" é **не смог**, "não podia" é **не мог**.
-
-## Homem ou mulher
 
 No passado, a palavra combina com quem fala:
 

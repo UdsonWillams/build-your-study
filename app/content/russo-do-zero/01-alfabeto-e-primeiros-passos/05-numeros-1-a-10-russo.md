@@ -5,7 +5,13 @@ titulo: Números de 1 a 10
 
 # Números de 1 a 10
 
-Ouça cada número e repita em voz alta. O zero vem de brinde.
+Nesta lição você aprende a contar de 1 a 10 em russo, e o zero vem de brinde. São onze palavras curtas, que você vai usar em preço, hora, telefone e idade.
+
+Alguns números são parecidos entre si e pedem atenção. Ouça cada um e repita em voz alta. Vamos em três partes: a lista, o sinal mole no final e os que confundem.
+
+## 1. A lista
+
+Cada número aparece em algarismo, em letras russas e com a leitura no nosso alfabeto.
 
 | Número | Cirílico | Leitura |
 |---|---|---|
@@ -21,25 +27,25 @@ Ouça cada número e repita em voz alta. O zero vem de brinde.
 | 9 | девять | devyat' |
 | 10 | десять | desyat' |
 
-## Repare no final
+> 🎯 Primeiro leia de 1 a 10 em ordem. Depois treine fora de ordem, escrevendo a palavra em cirílico e não só o algarismo.
+
+## 2. O sinal mole no final
 
 Do 5 ao 10, todos terminam em **ь**, o sinal mole. O zero também. Essa letra não tem som: ela só deixa mais macio o som da letra de antes.
 
 Na hora de escrever, não esqueça o **ь**: **пять**, **шесть**, **семь**, **восемь**, **девять**, **десять**.
 
-## Cuidado com os parecidos
+## 3. Os que confundem
 
-- **три** (tri) é 3. **четыре** (chetyre) é 4. Os dois têm "t" e "r", então ouça a palavra inteira.
+Alguns números se parecem na escrita ou no som. Ouça a palavra inteira antes de decidir qual é.
+
+- **три** (tri) é 3. **четыре** (chetyre) é 4. Os dois têm "t" e "r".
 - **девять** (devyat') é 9. **десять** (desyat') é 10. Só uma letra muda: **в** no 9, **с** no 10.
 - **семь** (sem') é 7. **семья** (sem'ya) é família.
 
-> 💡 Em **один** (odin), a parte forte é o final. Por isso o **о** soa quase como "a": "adin". Já em **восемь** (vosem'), a parte forte é o começo, e o **о** soa como "o" mesmo.
-
-## Mais adiante
+A parte forte da palavra também muda o som do **о**. Em **один** (odin), a parte forte é o final. Por isso o **о** soa quase como "a": "adin". Já em **восемь** (vosem'), a parte forte é o começo, e o **о** soa como "o" mesmo.
 
 Em português, a palavra muda quando a gente conta: um livro, dois livros. Em russo, ela também muda, mas de um jeito próprio. Você vai ver isso a partir do Módulo 4. Por agora, bastam os números.
-
-> 🎯 Primeiro leia de 1 a 10 em ordem. Depois treine fora de ordem, escrevendo a palavra em cirílico e não só o algarismo.
 
 ## Para lembrar
 

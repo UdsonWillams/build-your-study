@@ -5,13 +5,15 @@ titulo: Viagem
 
 # Viagem
 
-Três frases resolvem boa parte de uma viagem:
+Nesta lição você aprende o que dizer numa viagem: comprar o bilhete, perguntar o preço, dizer como se vai e falar do aeroporto. Com três frases você já resolve boa parte dela.
 
-- **Я покупаю билет.** Eu compro o bilhete.
-- **Сколько стоит билет?** Quanto custa o bilhete?
-- **Я еду в аэропорт.** Eu vou para o aeroporto.
+Em português, "trem" e "aeroporto" são sempre iguais na frase. Em russo, o final de algumas palavras muda conforme o que você quer dizer.
 
-## Palavras da viagem
+Vamos em quatro partes: as palavras, comprar o bilhete, ir de trem e o aeroporto.
+
+## 1. Palavras e frases da viagem
+
+Estes são os nomes que mais aparecem numa viagem, na forma do dicionário. As três frases logo depois da tabela são as mais úteis.
 
 | Russo | Português |
 |---|---|
@@ -23,31 +25,41 @@ Três frases resolvem boa parte de uma viagem:
 | поездка | viagem |
 | багаж | bagagem |
 
+Nas frases:
+
+- **Я покупаю билет.** Eu compro o bilhete.
+- **Сколько стоит билет?** Quanto custa o bilhete?
+- **Я еду в аэропорт.** Eu vou para o aeroporto.
+
 > ⚠️ Não confunda **билет** (bilhete) com **багаж** (bagagem).
 
-## Comprar o bilhete
+## 2. Comprar o bilhete
 
-Em "Я покупаю билет", o bilhete é o que eu compro. A forma que responde "o quê?" se chama **Acusativo**.
+Quando você diz o que compra, a palavra responde à pergunta "o quê?". Essa forma se chama **Acusativo**. A boa notícia: com **билет**, nada muda. É a mesma palavra do dicionário.
 
-A boa notícia: com **билет**, nada muda. É a mesma palavra do dicionário.
+Na frase:
 
-## Ir de trem
+- **Я покупаю билет.** Eu compro o bilhete.
 
-Agora compare:
+## 3. Ir de trem
+
+Para dizer o transporte, o russo usa a palavrinha **на** (em), como se fosse "ele vai no trem". Depois dela, o final da palavra muda: **поезд, поезде**. O avião segue o mesmo modelo: **самолёт, на самолёте**.
+
+Nas frases:
 
 - Это **поезд**. Isto é um trem.
 - Он едет на **поезде**. Ele vai de trem.
 
-O final mudou: **поезд, поезде**. Para dizer o transporte, o russo usa a palavrinha **на** (em), como se fosse "ele vai no trem". O avião segue o mesmo modelo: **самолёт, на самолёте**.
-
 > 💡 Essa forma, que aparece depois de **на** e **в** para dizer onde a pessoa está, se chama **Preposicional**.
 
-## Ir para o aeroporto ou estar nele
+## 4. Ir para o aeroporto ou estar nele
+
+A palavrinha **в** serve para os dois casos. Quando você está indo para lá, **аэропорт** não muda. Quando você já está lá, vira **аэропорту**. É uma forma especial dessa palavra, então aprenda como está.
+
+Nas frases:
 
 - Я еду в **аэропорт**. Eu vou para o aeroporto.
 - Я в **аэропорту**. Eu estou no aeroporto.
-
-Quando você está indo para lá, **аэропорт** não muda. Quando você já está lá, vira **аэропорту**. É uma forma especial dessa palavra, então aprenda como está.
 
 ## Para lembrar
 

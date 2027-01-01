@@ -5,16 +5,15 @@ titulo: Pares comuns de aspecto
 
 # Pares comuns de aspecto
 
-Compare:
+Um **par de aspecto** são duas palavras russas para a mesma ação. Uma mostra a ação acontecendo ou se repetindo (**imperfectivo**). A outra mostra a ação pronta (**perfectivo**).
 
-- Что ты **делаешь**? O que você está fazendo?
-- Я **сделал** домашнее задание. Eu fiz o dever de casa.
+Em português usamos uma palavra só, como "fazer". Em russo, você aprende as duas juntas e escolhe conforme o caso.
 
-**Делать** é a ação acontecendo (**imperfectivo**). **Сделать** é a ação pronta (**perfectivo**). As duas formam um par.
+Vamos em três partes: os pares mais usados, o par que não se parece e como escolher.
 
-## Os pares mais usados
+## 1. Os pares mais usados
 
-Aprenda as duas palavras juntas:
+A maioria dos pares se parece: entra um pedaço na frente ou muda o meio da palavra. Aprenda as duas palavras juntas.
 
 | Acontecendo ou se repetindo (imperfectivo) | Pronto (perfectivo) |
 |---|---|
@@ -25,29 +24,29 @@ Aprenda as duas palavras juntas:
 | **решать**: resolver, ainda tentando | **решить**: resolver, solução encontrada |
 | **говорить**: falar | **сказать**: dizer, uma vez |
 
-## O par que não se parece
+Nas frases:
 
-**Говорить** e **сказать** são duas palavras bem diferentes, mas formam um par:
+- Что ты **делаешь**? O que você está fazendo?
+- Я **сделал** домашнее задание. Eu fiz o dever de casa.
+
+## 2. O par que não se parece
+
+**Говорить** e **сказать** são duas palavras bem diferentes, mas formam um par. Falar é algo que dura. Dizer acontece uma vez e pronto. Nos exercícios, o que acontece uma vez só é chamado de **pontual**. O português ajuda, porque "falar" e "dizer" também são duas palavras diferentes.
+
+Nas frases:
 
 - Она **говорит** с мамой. Ela está falando com a mãe.
 - Она **сказала** правду. Ela disse a verdade.
 
-Falar é algo que dura. Dizer acontece uma vez e pronto. Nos exercícios, o que acontece uma vez só é chamado de **pontual**.
+## 3. Como escolher
 
-> 💡 O português ajuda: "falar" e "dizer" também são duas palavras diferentes.
+Se a ação se repete, é um hábito, e hábito pede o imperfectivo. A palavra **обычно** (normalmente) mostra isso. Para dizer que ficou pronto, comece pela palavra certa do par, como **решить**, e só depois mude o final.
 
-## Hábito é imperfectivo
-
-- Я обычно **читаю** перед сном. Eu normalmente leio antes de dormir.
-
-**Обычно** (normalmente) mostra que a ação se repete. Por isso, **читаю**.
-
-## Cuidado com "resolve" e "resolveu"
-
-- Он **решает** задачу. Ele está resolvendo o problema.
-- Он **решил** задачу. Ele resolveu o problema.
-
-Para dizer que ficou pronto, comece pela palavra certa do par, **решить**, e só depois mude o final.
+| Situação | Frase |
+|---|---|
+| hábito | Я обычно **читаю** перед сном. Eu normalmente leio antes de dormir. |
+| acontecendo | Он **решает** задачу. Ele está resolvendo o problema. |
+| pronto | Он **решил** задачу. Ele resolveu o problema. |
 
 ## Para lembrar
 

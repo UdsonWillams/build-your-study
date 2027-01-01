@@ -5,53 +5,54 @@ titulo: Preposicional: lugar (в/на) e assunto (о/об)
 
 # Preposicional: lugar (в/на) e assunto (о/об)
 
-Veja a palavra "quarto" em duas frases:
+**Preposicional** é a forma que uma palavra russa ganha para dizer onde alguém ou algo está, ou sobre o que se fala. O nome vem de **preposição**, uma palavrinha de ligação como "em" e "sobre": essa forma só aparece depois de uma delas.
+
+Em português, "quarto" não muda em "estou no quarto". Em russo, o final da palavra muda.
+
+Vamos em quatro partes: onde, sobre o quê, as palavras que terminam em "i" e uma tabela de consulta.
+
+## 1. Onde: в e на
+
+Para dizer onde, use **в**, que é "dentro de", ou **на**, que é "em cima de". Depois delas, o final da palavra muda, muitas vezes para **е**. **На** também serve para alguns lugares abertos e atividades: **на улице** (na rua), **на работе** (no trabalho).
+
+| No dicionário | Onde? |
+|---|---|
+| **комната** (quarto) | **в комнате** (no quarto) |
+
+Nas frases:
 
 - Это **комната**. Isto é um quarto.
 - Я в **комнате**. Eu estou no quarto.
-
-O quarto é o mesmo. O final mudou porque agora ele diz **onde** eu estou. Essa forma da palavra se chama **Preposicional**.
-
-> 💡 O nome vem de **preposição**, que é uma palavrinha de ligação, como "em" e "sobre". Essa forma só aparece depois de uma palavrinha dessas.
-
-## Onde: в e на
-
-**В** é "dentro de":
-
 - Он живёт в **Москве**. Ele mora em Moscou.
 - Мы живём в **городе**. Nós moramos na cidade.
-
-**На** é "em cima de":
-
 - Книга на **столе**. O livro está na mesa.
-
-**На** também serve para alguns lugares abertos e atividades: **на улице** (na rua), **на работе** (no trabalho).
 
 > ⚠️ Isso vale para quem já está no lugar. Quando a pessoa está indo para lá, a forma é outra (**Acusativo**), que você vê neste módulo.
 
-## Sobre o quê: о
+## 2. Sobre o quê: о
 
-A mesma forma serve para o assunto da conversa. **О** é "sobre":
+A mesma forma serve para o assunto da conversa, depois de **о** (sobre). Se a palavra seguinte começa com som de vogal, como o "a" de América, **о** vira **об**, porque é mais fácil de falar.
+
+Nas frases:
 
 - Мы говорим о **книге**. Nós falamos sobre o livro.
 - Она говорит о **работе**. Ela fala sobre o trabalho.
 - Я думаю о **тебе**. Eu penso em você.
-
-Se a palavra seguinte começa com som de vogal, como o "a" de América, **о** vira **об**, porque é mais fácil de falar:
-
 - Она рассказывает **об Америке**. Ela fala sobre a América.
 
-## As que terminam em "i"
+## 3. As que terminam em "i"
 
-Quase todas as palavras até aqui acabaram em **е**. Algumas acabam em **и**:
+Nem toda palavra termina em **е** nessa forma. Algumas acabam em **и**, que soa como "i".
 
-- **дверь** (porta). Ключ в **двери**. A chave está na porta.
-- **Россия** (Rússia). Он живёт в **России**. Ele mora na Rússia.
-- **здание** (prédio). Он в **здании**. Ele está no prédio.
+| No dicionário | Na frase |
+|---|---|
+| **дверь** (porta) | Ключ в **двери**. A chave está na porta. |
+| **Россия** (Rússia) | Он живёт в **России**. Ele mora na Rússia. |
+| **здание** (prédio) | Он в **здании**. Ele está no prédio. |
 
-## Para consultar
+## 4. Tabela de consulta
 
-Não precisa decorar. Volte aqui quando tiver dúvida.
+Esta tabela junta a forma do dicionário e a forma de "onde?". Não precisa decorar: volte aqui quando tiver dúvida.
 
 | No dicionário | Onde? | Português |
 |---|---|---|

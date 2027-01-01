@@ -5,68 +5,64 @@ titulo: O plural em todos os casos
 
 # O plural em todos os casos
 
-**Plural** é falar de mais de um. Você já sabe que o final da palavra muda conforme o papel dela na frase (**caso**). Com mais de um, também muda.
+**Plural** é falar de mais de um. **Caso** é a forma que a palavra ganha conforme o papel dela na frase: para quem, com quem, sobre o quê.
 
-Veja a palavra "amigos", que é **друзья** (um amigo é **друг**):
+Em português, "amigos" é igual em qualquer frase. Em russo, o final muda conforme o papel, também quando é mais de um. Um amigo é **друг** e os amigos são **друзья**.
+
+Vamos em cinco partes: três finais fáceis, o que se vê, o Genitivo, a consulta e as frases com amigos.
+
+## 1. Para quem, com quem, sobre quem
+
+Três papéis têm finais fáceis no plural, que servem para quase todas as palavras, sejam "ele", "ela" ou do terceiro grupo. Os exercícios escrevem assim: -ам/-ям, -ами/-ями, -ах/-ях.
+
+| Papel | Final | Nome |
+|---|---|---|
+| para quem | **ам** ou **ям** | **Dativo** |
+| com quem, com o quê | **ами** ou **ями** | **Instrumental** |
+| onde, sobre o quê | **ах** ou **ях** | **Preposicional** |
+
+As formas:
+
+| No plural | Para | Com | Em, sobre |
+|---|---|---|---|
+| **друзья** (amigos) | **друзьям** | с **друзьями** | о **друзьях** |
+| **книги** (livros) | **книгам** | с **книгами** | о **книгах** |
+
+Nas frases:
 
 - Я пишу **друзьям**. Eu escrevo para os amigos.
+- Я иду с **друзьями**. Eu vou com os amigos.
 - Они идут с **друзьями**. Eles vão com os amigos.
 - Мы говорим о **друзьях**. Nós falamos sobre os amigos.
-
-Vamos ver um de cada vez.
-
-## Para quem: acaba em ам
-
-Esta é a forma do **Dativo**:
-
-- amigos: **друзья**. Para os amigos: **друзьям**
-- livros: **книги**. Para os livros: **книгам**
-
-O final é **ам** ou **ям**.
-
-## Com quem, com o quê: acaba em ами
-
-Esta é a forma do **Instrumental**:
-
-- Я иду с **друзьями**. Eu vou com os amigos.
-- com os livros: с **книгами**
-
-O final é **ами** ou **ями**.
-
-## Onde, sobre o quê: acaba em ах
-
-Esta é a forma do **Preposicional**:
-
 - Они говорят о **книгах**. Eles falam sobre os livros.
-- nas mesas: на **столах**
+- Nas mesas: на **столах**.
 
-O final é **ах** ou **ях**.
+## 2. O quê: coisa ou gente?
 
-> 🎯 Boa notícia: esses três finais servem para todas as palavras, seja "ele", "ela" ou do terceiro grupo. Os exercícios escrevem assim: -ам/-ям, -ами/-ями, -ах/-ях.
+A forma de quem recebe a ação se chama **Acusativo**. Coisas ficam iguais ao plural normal. Gente e bicho mudam, e a forma deles é igual à do Genitivo, que vem a seguir.
 
-## O quê: coisa ou gente?
+Nas frases:
 
-Esta é a forma do **Acusativo**:
+- Я вижу **столы**. Eu vejo as mesas.
+- Я вижу **студентов**. Eu vejo os estudantes.
+- Я вижу **сестёр**. Eu vejo as irmãs.
 
-- Coisas ficam iguais ao plural normal: Я вижу **столы**. Eu vejo as mesas.
-- Gente e bicho mudam: Я вижу **студентов**. Eu vejo os estudantes. Я вижу **сестёр**. Eu vejo as irmãs.
+## 3. O mais difícil: o Genitivo
 
-Para gente e bicho, essa forma é igual à do Genitivo, que vem agora.
+O **Genitivo** é a forma que você usa depois de cinco. Aqui cada tipo de palavra faz de um jeito.
 
-## O mais difícil: o Genitivo
-
-É a forma que você usa depois de cinco. Cada tipo de palavra faz de um jeito:
-
-- пять **столов**: cinco mesas
-- пять **книг**: cinco livros
-- пять **окон**: cinco janelas
-- пять **друзей**: cinco amigos
+| Russo | Português |
+|---|---|
+| пять **столов** | cinco mesas |
+| пять **книг** | cinco livros |
+| пять **окон** | cinco janelas |
+| пять **друзей** | cinco amigos |
 
 > ⚠️ Não há um final só. Aprenda cada palavra junto com o "cinco".
 
-## Para consultar
+## 4. Para consultar
 
-Não precisa decorar esta tabela:
+A tabela mostra todos os casos no plural. Não precisa decorar.
 
 | Caso | mesas | livros | janelas |
 |---|---|---|---|

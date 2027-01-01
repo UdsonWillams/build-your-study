@@ -5,13 +5,15 @@ titulo: Documentação técnica
 
 # Documentação técnica
 
-Um manual em russo fala com você assim:
+**Documentação técnica** são os textos que ensinam a instalar, configurar e usar um programa: manuais e guias.
 
-- **Откройте настройки.** Abra as configurações.
-- **Запустите приложение.** Execute o aplicativo.
-- **Следуйте инструкциям.** Siga as instruções.
+Como em português, o manual dá ordens educadas ao leitor, do tipo "abra" e "configure". Em russo, essas ordens quase sempre têm a mesma cara, e algumas palavras que vêm depois mudam o final.
 
-## As palavras
+Vamos em quatro partes: as palavras, as instruções do manual, instruir e seguir, e o "antes de".
+
+## 1. As palavras
+
+Estas palavras aparecem no título e no corpo de quase todo manual. Algumas dão nome à coisa, como "instalação", e outras dizem a ação, como "configurar".
 
 | Russo | Português |
 |---|---|
@@ -24,9 +26,9 @@ Um manual em russo fala com você assim:
 | инструкция | instrução |
 | руководство | guia |
 
-## Dar instruções
+## 2. Dar instruções
 
-O manual trata você por **вы** e usa a forma do pedido (imperativo), que com **вы** termina em **те**:
+O manual trata você por **вы** e usa a forma do pedido (**imperativo**), que com **вы** termina em **те**. A coisa pedida vem na forma do "o quê" (**Acusativo**).
 
 | Ação | No manual | Português |
 |---|---|---|
@@ -36,34 +38,46 @@ O manual trata você por **вы** e usa a forma do pedido (imperativo), que com 
 | запустить | запустите | execute |
 | сохранить | сохраните | salve |
 
-A coisa vem na forma do "o quê" (Acusativo): **Настройте программу.** Configure o programa.
+Nas frases:
+
+- **Откройте настройки.** Abra as configurações.
+- **Запустите приложение.** Execute o aplicativo.
+- **Настройте программу.** Configure o programa.
 
 > ⚠️ **Настройте** é "configure". **Настроите**, com **и**, é "o senhor vai configurar". Uma letra muda tudo.
 
-## Instrução de quê
+## 3. Instrução de quê e seguir o quê
 
-- установка: **инструкция по установке**, instrução de instalação
-- настройка: **инструкция по настройке**, instrução de configuração
+Em "instrução de instalação", o russo usa **по**, que aqui quer dizer "sobre", "relativo a". A palavra seguinte fica na forma chamada **Dativo**.
+
+| Palavra | Na frase | Português |
+|---|---|---|
+| установка | **инструкция по установке** | instrução de instalação |
+| настройка | **инструкция по настройке** | instrução de configuração |
+
+**Следовать** (seguir) pede essa mesma forma, como se fosse "obedecer **a**".
+
+| Palavra | Na frase | Português |
+|---|---|---|
+| инструкция | следуйте **инструкции** | siga a instrução |
+| инструкции | следуйте **инструкциям** | siga as instruções |
+| это руководство | следуйте **этому руководству** | siga este guia |
+
+Nas frases:
+
+- **Следуйте инструкциям.** Siga as instruções.
 - Руководство **по установке** лежит в архиве. O guia de instalação está no arquivo compactado.
-
-Este **по** quer dizer "sobre", "relativo a". A palavra seguinte fica no Dativo.
-
-## Seguir o quê
-
-**Следовать** (seguir) pede essa mesma forma, como se fosse "obedecer **a**":
-
-- инструкция: следуйте **инструкции**, siga a instrução
-- инструкции: следуйте **инструкциям**, siga as instruções
-- это руководство: следуйте **этому руководству**, siga este guia
 
 > 🎯 Junte tudo: **Следуйте инструкции по установке.** Siga a instrução de instalação.
 
-## Antes de
+## 4. Antes de
 
-**Перед** é "antes de". Depois dele, a palavra vai para o Instrumental:
+**Перед** é "antes de". Depois dele, a palavra vai para a forma chamada **Instrumental**.
 
-- запуск: **Перед запуском** сохраните файл. Antes de executar, salve o arquivo.
-- использование: **Перед использованием** прочитайте документацию. Antes do uso, leia a documentação.
+| Palavra | Na frase | Português |
+|---|---|---|
+| запуск | **Перед запуском** сохраните файл. | Antes de executar, salve o arquivo. |
+| использование | **Перед использованием** прочитайте документацию. | Antes do uso, leia a documentação. |
 
 ## Para lembrar
 

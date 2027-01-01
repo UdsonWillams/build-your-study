@@ -5,7 +5,15 @@ titulo: Registro formal
 
 # Registro formal
 
-**Registro** é o jeito de falar que combina com a situação. Com um amigo, você diz "oi". Num e-mail de trabalho, diz "prezado". O jeito formal serve para documentos, e-mails e discursos.
+**Registro** é o jeito de falar que combina com a situação. O **registro formal** é o jeito respeitoso, usado em documentos, e-mails de trabalho e discursos.
+
+Com um amigo, você diz "oi". Num e-mail de trabalho, diz "prezado". O russo faz o mesmo: tem cumprimentos e agradecimentos mais solenes e trata a pessoa por **вы**.
+
+Vamos em três partes: as palavras formais e o **вы**, o e-mail do começo ao fim e como agradecer.
+
+## 1. Palavras formais e o tratamento por вы
+
+No formal, use **вы**, mesmo falando com uma pessoa só. A ação também vai para a forma de вы. Em cartas, você pode ver **Вы** com letra maiúscula, em sinal de respeito. Algumas palavras do dia a dia também trocam. **Спасибо** serve em situações formais, e **благодарю** é mais solene.
 
 | Com amigos | Formal | Português |
 |---|---|---|
@@ -14,38 +22,36 @@ titulo: Registro formal
 | я хочу | я хотел бы, я прошу | eu quero / eu gostaria, eu peço |
 | да | да, конечно / безусловно | sim / sim, claro / sem dúvida |
 
-**Спасибо** também serve em situações formais. **Благодарю** é mais solene.
+## 2. O e-mail: começo, meio e fim
 
-## Começo, meio e fim de um e-mail
+Um e-mail formal abre com "prezado", faz o pedido no meio e fecha com "atenciosamente". A palavra "prezado" combina com a pessoa: homem, mulher ou mais de um. Uma mulher escreve **я хотела бы**.
 
-- **Уважаемый Иван!** Prezado Ivan!
-- **Я хотел бы попросить вас...** Gostaria de pedir ao senhor...
-- **С уважением, ...** Atenciosamente, ...
+| Parte | Russo | Português |
+|---|---|---|
+| começo | **Уважаемый Иван!** | Prezado Ivan! |
+| meio | **Я хотел бы попросить вас...** | Gostaria de pedir ao senhor... |
+| fim | **С уважением, ...** | Atenciosamente, ... |
 
-No meio, diga o que você pede:
+| Para quem | Prezado |
+|---|---|
+| homem | **Уважаемый** Иван! |
+| mulher | **Уважаемая** Анна Петровна! |
+| mais de um | **Уважаемые** коллеги! |
+
+Na frase:
 
 - Я хотел бы попросить вас **о помощи**. Gostaria de pedir sua ajuda.
 
-Uma mulher escreve **я хотела бы**.
-
-## "Prezado" combina com a pessoa
-
-- **Уважаемый** Иван! Prezado Ivan!
-- **Уважаемая** Анна Петровна! Prezada Anna Petrovna!
-- **Уважаемые** коллеги! Prezados colegas!
-
 > 💡 **Петровна** não é sobrenome. É o **patronímico**, uma palavra feita com o nome do pai: Anna, filha de Piotr. Para tratar um adulto com respeito, o russo usa o nome e o patronímico.
 
-## Sempre вы
+## 3. Agradecer
 
-No formal, use **вы**, mesmo falando com uma pessoa só. A ação também vai para a forma de вы. Em cartas, você pode ver **Вы** com letra maiúscula, em sinal de respeito.
+Depois de **благодарю**, a pessoa fica na forma **вас** (**Acusativo**, o mesmo de "o quê"). O motivo vem depois de **за**.
 
-## Agradecer
+Nas frases:
 
 - **Благодарю вас за помощь.** Agradeço a sua ajuda.
 - **Благодарю вас за внимание.** Agradeço a sua atenção.
-
-A pessoa fica na forma **вас** (Acusativo, o mesmo de "o quê"). O motivo vem depois de **за**.
 
 > ⚠️ Em português, agradecemos **a** alguém. Por isso dá vontade de dizer "Благодарю вам", mas está errado. O certo é **Благодарю вас**.
 
