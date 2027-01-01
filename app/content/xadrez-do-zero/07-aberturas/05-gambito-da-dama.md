@@ -5,39 +5,48 @@ titulo: Gambito da Dama
 
 # Gambito da Dama
 
-Quando as brancas começam com o peão da dama, a ideia mais conhecida é oferecer o peão de c4 para desviar o peão de d5 do centro.
+O **Gambito da Dama** é um começo de partida em que as brancas saem com o peão da dama e depois oferecem o peão de c4. **Gambito** é oferecer material na abertura, quase sempre um peão, em troca de algo.
+
+A ideia é desviar o peão preto de d5 do centro.
+
+Vamos em quatro partes: o que é um gambito, as respostas das pretas, como recuperar o peão e o jeito dessa abertura.
+
+## 1. A oferta
+
+Quem faz um gambito quer **tempo**, **espaço** ou ataque em troca do que entregou. Alguns são arriscados. O da Dama é dos mais seguros, porque o peão volta.
+
+Estes são os lances:
 
 **1. d4 d5 2. c4**
 
 ```xadrez
-rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 1
+rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 1
 setas: c4d5 d5c4
 ```
 
-## É mesmo um sacrifício?
+Então é mesmo um sacrifício? Quase não. Se as pretas capturam, as brancas recuperam o peão com calma e ficam com mais centro. E, se as pretas tentam segurá-lo com **b5**, costumam se complicar.
 
-Quase não. Se as pretas capturam, as brancas recuperam o peão com calma e ficam com mais centro. E, se as pretas tentam segurá-lo com **b5**, costumam se complicar.
+## 2. As pretas podem recusar
 
-## As pretas podem
+As pretas não são obrigadas a capturar. Elas têm outras opções para manter o peão de d5 firme:
 
 - **Recusar** com e6, uma posição sólida.
 - Apoiar com **c6**, a defesa Eslava, que deixa livre o bispo de c8.
 
-## O que é um gambito
+## 3. Como recuperar o peão
 
-É oferecer material na abertura, quase sempre um peão, em troca de **tempo**, **espaço** ou ataque. Alguns são arriscados. O da Dama é dos mais seguros, porque o peão volta.
+Se as pretas capturam (**dxc4**), jogue **e3** ou **e4**. O bispo de f1 ataca o peão de c4, e as pretas não conseguem segurá-lo sem se enfraquecer. No exercício desta lição, você vai castigar quem tenta.
 
-## Como recuperar o peão
+## 4. Diferença para e4
 
-Depois de dxc4, jogue **e3** ou **e4**. O bispo de f1 ataca o peão de c4, e as pretas não conseguem segurá-lo sem se enfraquecer. No exercício desta lição, você vai castigar quem tenta.
-
-## Diferença para e4
-
-As partidas com **d4** costumam abrir mais devagar. O peão de d4 já nasce defendido pela dama, e a luta fica em torno de d5 e das colunas c e d. Se você gosta de planejar com calma, experimente.
-
-## Série de TV
+As partidas com **d4** costumam abrir mais devagar que as com e4. O peão de d4 já nasce defendido pela dama, e a luta fica em torno de d5 e das colunas c e d. Se você gosta de planejar com calma, experimente.
 
 É esta abertura que dá nome à série **O Gambito da Rainha**.
+
+## Para lembrar
+
+- 1. d4 d5 2. c4.
+- Se as pretas capturam, o peão volta: jogue e3 ou e4.
 
 # Exercícios
 

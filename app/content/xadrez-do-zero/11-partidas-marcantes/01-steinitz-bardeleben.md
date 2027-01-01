@@ -5,9 +5,15 @@ titulo: Steinitz: a torre intocável, 1895
 
 # Steinitz: a torre intocável, 1895
 
+Esta é uma partida famosa em que uma torre fica à mercê das peças adversárias, dando xeque atrás de xeque, e mesmo assim não pode ser capturada sem prejuízo.
+
 **Wilhelm Steinitz** foi o primeiro campeão mundial oficial. Aos 59 anos, já sem o título, jogou em Hastings, na Inglaterra, contra **Curt von Bardeleben**. O adversário entendeu o que vinha, levantou, saiu do salão e **deixou o relógio correr**.
 
-## O momento
+Vamos em três partes: a torre que entra, o passeio dela e a lição para o seu jogo.
+
+## 1. O momento e o passeio
+
+No lance 22, a torre branca captura em e7 com xeque.
 
 ```xadrez
 r1r1k3/pp1qn2p/5pp1/3p2N1/6Q1/8/PP3PPP/2R1R1K1 w - - 2 22
@@ -21,21 +27,28 @@ A torre captura em e7 e dá xeque. Ninguém pode tocá-la:
 - Com a dama, **22... Dxe7 23. Txc8+ Txc8 24. Dxc8+**, e as brancas ficam com uma peça a mais.
 - Com o rei, as brancas trazem a outra torre para e1 com xeque, e o rei não acha abrigo.
 
-## A torre passeia
-
 **22... Rf8 23. Tf7+ Rg8 24. Tg7+ Rh8 25. Txh7+**
 
 Quatro xeques seguidos, sempre com a torre ao alcance do rei ou da dama. As pretas ainda têm uma ameaça própria: mate em c1, na última fileira das brancas. Por isso cada lance branco **precisa** ser xeque.
 
-## Por que foi bom
+## 2. Por que foi bom
+
+A defesa preta tem um ponto fraco: peças que dependem uma da outra.
 
 Dama e torre pretas estão ligadas: a dama de d7 protege a torre de c8. Se ela sai, o par desmonta. É **sobrecarga**: uma peça com dois trabalhos.
 
-## Leve para as suas partidas
+## 3. Leve para as suas partidas
+
+Quando você também está sob ameaça, a escolha dos lances fica mais restrita.
 
 Se o adversário ameaça mate, continue dando xeques que melhorem a sua posição. E procure peças com dois trabalhos: um sacrifício as obriga a escolher.
 
 > Tema: desvio, do módulo 5.
+
+## Para lembrar
+
+- Sob ameaça de mate, dê xeques que melhorem a posição.
+- Procure peças com dois trabalhos.
 
 # Exercícios
 

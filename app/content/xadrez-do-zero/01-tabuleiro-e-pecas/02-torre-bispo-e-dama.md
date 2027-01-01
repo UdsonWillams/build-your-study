@@ -5,38 +5,44 @@ titulo: Torre, bispo e dama
 
 # Torre, bispo e dama
 
-Estas três peças andam em linha reta, quantas casas quiserem, até encontrar algo no caminho.
+A **torre**, o **bispo** e a **dama** são as três peças que andam em linha reta, quantas casas quiserem, até encontrar algo no caminho.
 
-## Torre
+A diferença entre elas é a direção da linha. Saber isso mostra o que cada uma ataca.
 
-Anda na **coluna** e na **fileira**.
+Vamos em três partes: como cada uma anda, o que acontece com peças no caminho e quanto cada uma vale.
+
+## 1. Como cada uma anda
+
+A **torre** anda na **coluna** (em pé) e na **fileira** (deitada). As casas marcadas mostram até onde ela chega:
 
 ```xadrez
 8/8/8/8/3R4/8/8/8 w - - 0 1
 casas: d1 d2 d3 d5 d6 d7 d8 a4 b4 c4 e4 f4 g4 h4
 ```
 
-## Bispo
+O **bispo** anda na **diagonal**, a linha inclinada. Por isso, passa a partida inteira em casas da mesma cor.
 
-Anda na **diagonal**. Por isso, passa a partida inteira em casas da mesma cor.
+Veja as diagonais dele:
 
 ```xadrez
 8/8/8/8/3B4/8/8/8 w - - 0 1
 casas: a1 b2 c3 e5 f6 g7 h8 a7 b6 c5 e3 f2 g1
 ```
 
-## Dama
+A **dama** junta a torre e o bispo. É a peça mais forte.
 
-Junta a torre e o bispo. É a peça mais forte.
+Ela alcança todas estas casas:
 
 ```xadrez
 8/8/8/8/3Q4/8/8/8 w - - 0 1
 casas: d1 d2 d3 d5 d6 d7 d8 a4 b4 c4 e4 f4 g4 h4 a1 b2 c3 e5 f6 g7 h8 a7 b6 c5 e3 f2 g1
 ```
 
-## Peças no caminho
+## 2. Peças no caminho
 
 Nenhuma das três pula. Peça **sua** no caminho bloqueia. Peça **do adversário** pode ser capturada: você ocupa a casa dela e para ali.
+
+Neste exemplo, há peças no caminho da torre:
 
 ```xadrez
 8/8/3p4/8/1P1R4/8/8/8 w - - 0 1
@@ -46,7 +52,17 @@ casas: d5 d6 c4 e4 f4 g4 h4 d3 d2 d1
 
 A torre pode capturar o peão em d6, mas não passa dele. Do lado esquerdo, para em c4.
 
-## Quanto vale cada uma
+Antes de mover, pense assim:
+
+1. Siga a linha da peça com os olhos, casa por casa, até bater em algo.
+2. Se bateu em peça sua, pare **antes** dela.
+3. Se bateu em peça adversária, você pode parar **nela**, capturando.
+
+## 3. Valor e uso de cada peça
+
+Cada peça tem um valor em pontos, que ajuda a decidir trocas. Antes de capturar, veja se a peça está **defendida** (protegida por outra): se estiver, a sua será capturada de volta.
+
+A tabela traz os valores:
 
 | Peça | Valor |
 |---|---|
@@ -56,21 +72,15 @@ A torre pode capturar o peão em d6, mas não passa dele. Do lado esquerdo, para
 | Cavalo | 3 |
 | Peão | 1 |
 
-Os valores ajudam a decidir trocas. Antes de capturar, veja se a peça está **defendida**: se estiver, a sua será capturada de volta.
-
-## Como pensar antes de mover
-
-1. Siga a linha da peça com os olhos, casa por casa, até bater em algo.
-2. Se bateu em peça sua, pare **antes** dela.
-3. Se bateu em peça adversária, você pode parar **nela**, capturando.
-
-## Quando cada uma brilha
-
 A **torre** precisa de espaço. No começo da partida ela fica presa atrás dos peões e só entra no jogo quando uma coluna se abre. O **bispo** gosta de diagonais longas, e os dois juntos cobrem as casas claras e as escuras. A **dama** faz de tudo, mas, por valer tanto, precisa fugir de qualquer peça que a ataque. Por isso não convém sair com ela cedo.
 
-## Erro comum
+> ⚠️ Não capture só porque dá para capturar. Antes, olhe quem **defende** a casa de chegada. Trocar uma dama por um peão defendido é o jeito mais rápido de perder uma partida.
 
-Capturar porque dá para capturar. Antes, olhe quem **defende** a casa de chegada. Trocar uma dama por um peão defendido é o jeito mais rápido de perder uma partida.
+## Para lembrar
+
+- Torre: coluna e fileira. Bispo: diagonal. Dama: as duas coisas.
+- Nenhuma das três pula peças.
+- Antes de capturar, veja quem defende.
 
 # Exercícios
 

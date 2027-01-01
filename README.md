@@ -9,7 +9,7 @@ O que começou como um treino de Python virou uma plataforma multi-curso: hoje o
 Estudaí tem **6 trilhas completas**, cobrindo programação, banco de dados,
 fundamentos de ciência da computação, dois idiomas e xadrez.
 
-**Use agora, sem instalar nada:** <https://udsonwillams.github.io/build-your-study/>
+**Use agora, sem instalar nada:** <https://udsonwillams.github.io/estudai/>
 
 ## Cursos disponíveis
 
@@ -29,6 +29,7 @@ tópico e navegação sequencial (anterior/próximo).
 
 | Versão     | O que trouxe |
 | ---------- | ------------ |
+| **v4.4.0** | Xadrez, Python, Lógica, SQL e o resto do inglês no mesmo molde da v4.3.0: todas as lições dos seis cursos seguem agora a mesma ordem |
 | **v4.3.0** | Lições de russo e inglês (as 257 da v4.2.0) reorganizadas no mesmo molde: primeiro o que é o assunto, depois cada parte explicada antes dos exemplos. Caixa "Atenção" com cor mais suave |
 | **v4.2.0** | Explicações de russo e inglês reescritas em linguagem simples, sem supor que a pessoa conhece termos de gramática. Exercícios que recusavam resposta certa foram corrigidos |
 | **v4.1.0** | Vídeos também em inglês e russo: agora todo módulo de todo curso tem o seu. Os que são falados em inglês levam a bandeira |

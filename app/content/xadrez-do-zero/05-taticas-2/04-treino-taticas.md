@@ -5,15 +5,23 @@ titulo: Treino: qual é a tática?
 
 # Treino: qual é a tática?
 
-Aqui ninguém avisa o tema. Procure nesta ordem:
+Uma **tática** é um golpe de poucos lances que ganha algo ou dá mate. Neste treino, ninguém avisa qual golpe é.
+
+Procurar sempre na mesma ordem ajuda a não deixar passar nada.
+
+Vamos em três partes: a ordem da busca, o que fazer se travar e o mate em dois.
+
+## 1. A ordem da busca
+
+Comece pelos lances que deixam o adversário com menos escolha. E, antes de jogar, imagine a melhor resposta dele.
+
+Procure nesta ordem:
 
 1. **Xeques.** São os lances mais forçados.
-2. **Capturas.** Principalmente de peças soltas.
+2. **Capturas.** Principalmente de peças soltas (sem defesa).
 3. **Ameaças.** Garfo, cravada, espeto e ataque descoberto.
 
-E, antes de jogar, imagine a melhor resposta do adversário.
-
-## Se travar
+## 2. Se travar
 
 Não tente ver tudo de uma vez. Escolha **um** xeque e siga até o fim: para onde o rei vai? E depois? Se não der em nada, volte ao começo e teste o próximo. Jogadores fortes fazem o mesmo, só que mais rápido.
 
@@ -24,9 +32,16 @@ Também ajuda procurar os **sinais** que você já conhece:
 - duas peças na mesma linha;
 - um defensor com trabalho demais.
 
-## Mate em dois
+## 3. Mate em dois
 
-Nos exercícios de mate em dois, o primeiro lance quase sempre é xeque, mas nem sempre. Às vezes é um lance quieto, que tira a última casa de fuga. Se nenhum xeque funcionar, procure esse tipo de lance.
+**Mate em dois** é quando você dá o mate no seu segundo lance, seja qual for a resposta. Nos exercícios desse tipo, o primeiro lance quase sempre é xeque, mas nem sempre.
+
+> 💡 Às vezes é um lance quieto (sem xeque nem captura), que tira a última casa de fuga. Se nenhum xeque funcionar, procure esse tipo de lance.
+
+## Para lembrar
+
+- Xeques, capturas e ameaças, nessa ordem.
+- Siga um xeque de cada vez até o fim.
 
 # Exercícios
 

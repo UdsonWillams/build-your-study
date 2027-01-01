@@ -5,7 +5,15 @@ titulo: Abertura Escocesa
 
 # Abertura Escocesa
 
-Na Italiana e na Espanhola, as brancas preparam o avanço d4 com calma. Na Escocesa, elas jogam **d4 logo no terceiro lance** e abrem o centro de uma vez.
+A **Abertura Escocesa** é um começo de partida em que as brancas avançam o peão da dama para d4 **logo no terceiro lance** e abrem o centro de uma vez.
+
+Na Italiana e na Espanhola, elas preparam esse avanço com calma.
+
+Vamos em três partes: os lances, as respostas das pretas e para quem ela serve.
+
+## 1. Os lances
+
+Os dois primeiros lances você já conhece. No terceiro, em vez de mexer o bispo, as brancas avançam o peão:
 
 **1. e4 e5 2. Cf3 Cc6 3. d4**
 
@@ -15,22 +23,27 @@ setas: d4e5
 casas: d4 e5
 ```
 
-## Lance por lance
-
 O peão de d4 ataca e5. As pretas quase sempre capturam: **3... exd4**. O cavalo recaptura com **4. Cxd4** e fica forte no centro.
 
 O resultado é uma posição **aberta**: colunas e diagonais livres, peças saindo rápido e chances para os dois lados.
 
-## As respostas das pretas
+## 2. As respostas das pretas
+
+Depois que o cavalo branco chega a d4, as pretas têm duas jogadas que desenvolvem e já atacam alguma coisa:
 
 - **Cf6** ataca o peão de e4 e desenvolve.
 - **Bc5** ataca o cavalo de d4 e pede uma decisão.
 
-Trocar os cavalos em d4 não é bom para as pretas: a dama branca recaptura no centro, e nenhum cavalo sobra para atacá-la.
+Trocar os cavalos em d4 não é bom para as pretas: a dama branca recaptura no centro e, sem o cavalo de c6, fica mais difícil expulsá-la de lá.
 
-## Para quem é
+## 3. Para quem é
 
-Para quem gosta de jogo aberto e não quer estudar tanto quanto na Espanhola. O nome vem de um torneio por correspondência entre **Edimburgo e Londres**, no século 19.
+A Escocesa combina com quem gosta de jogo aberto e não quer estudar tanto quanto na Espanhola. O nome vem de um torneio por correspondência entre **Edimburgo e Londres**, no século 19.
+
+## Para lembrar
+
+- 1. e4 e5 2. Cf3 Cc6 3. d4.
+- O centro abre cedo e as peças saem rápido.
 
 # Exercícios
 

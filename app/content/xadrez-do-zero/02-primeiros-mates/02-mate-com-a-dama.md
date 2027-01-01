@@ -5,20 +5,26 @@ titulo: Mate com a dama
 
 # Mate com a dama
 
-A dama sozinha não dá mate: ela precisa de alguém que a **apoie** ou que tire as casas de fuga. O ajudante mais comum é o rei.
+O **mate com a dama** é o xeque-mate em que a dama ataca o rei adversário com a ajuda de outra peça. Sozinha ela não consegue: precisa de alguém que a **apoie** (proteja) ou que tire as casas de fuga.
 
-## Dama colada no rei
+O ajudante mais comum é o seu rei.
 
-A dama encosta no rei adversário e o seu rei a protege. Ninguém pode capturá-la.
+Vamos em três partes: os dois desenhos com o rei, o peão como ajudante e o que conferir antes de jogar.
+
+## 1. Com a ajuda do rei
+
+No primeiro desenho, a dama encosta no rei adversário e o seu rei a protege. Ninguém pode capturá-la.
+
+A seta mostra a proteção:
 
 ```xadrez
 7k/6Q1/6K1/8/8/8/8/8 w - - 0 1
 setas: g6g7
 ```
 
-## Dama na borda
+No segundo, com os reis frente a frente, a dama dá xeque ao longo da borda. O seu rei tira as três casas da frente.
 
-Com os reis frente a frente, a dama dá xeque ao longo da borda. O seu rei tira as três casas da frente.
+Veja a dama na borda:
 
 ```xadrez
 Q3k3/8/4K3/8/8/8/8/8 w - - 0 1
@@ -26,21 +32,23 @@ setas: a8e8
 casas: d7 e7 f7
 ```
 
-## Cuidado com o afogamento
+## 2. Com a ajuda de um peão
 
-A dama domina tantas casas que é fácil deixar o rei **sem lance e sem xeque**. Aí empata. Antes de jogar, confira se sobra uma casa para ele, ou se o seu lance é xeque.
+Um peão em f6 ou h6, perto do rei adversário que fez o roque, protege a casa **g7**. A dama que chega lá dá mate, e isso acontece em muitas partidas de verdade.
 
-## Como conferir se é mate
+## 3. Antes de jogar, confira
 
 Depois de imaginar o lance, olhe as casas em volta do rei, uma a uma. Cada casa precisa estar atacada por você ou ocupada por peça dele. A dama sozinha cobre muitas, mas quase sempre **uma escapa**, e é essa que o seu rei ou outra peça precisa cobrir.
 
-## Por que o apoio importa
-
 Se a dama encosta no rei sem proteção, ele simplesmente a captura. É o erro mais comum nesse mate. Antes de encostar, pergunte: **quem protege a minha dama ali?** Pode ser o rei, um peão, um bispo, qualquer peça.
 
-## Peão que ajuda
+> ⚠️ A dama domina tantas casas que é fácil deixar o rei **sem lance e sem xeque**. Aí empata (afogamento). Antes de jogar, confira se sobra uma casa para ele, ou se o seu lance é xeque.
 
-Um peão em f6 ou h6, perto do rei adversário no roque, protege a casa **g7**. A dama que chega lá dá mate, e isso acontece em muitas partidas de verdade.
+## Para lembrar
+
+- A dama precisa de um ajudante.
+- Dama colada no rei precisa de proteção.
+- Sem lance e sem xeque é empate.
 
 # Exercícios
 

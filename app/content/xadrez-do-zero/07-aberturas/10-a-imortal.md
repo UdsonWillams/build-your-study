@@ -5,17 +5,25 @@ titulo: Partida famosa: a Imortal, 1851
 
 # Partida famosa: a Imortal, 1851
 
-**Londres**, 1851. Adolf Anderssen e Lionel Kieseritzky jogaram uma partida amistosa. Anderssen entregou um bispo, as duas torres e a dama, e deu mate com três peças leves. Ela ficou conhecida como **a Imortal**.
+**A Imortal** é uma das partidas mais famosas do xadrez. Em **Londres**, em 1851, Adolf Anderssen e Lionel Kieseritzky jogaram uma partida amistosa, e Anderssen entregou um bispo, as duas torres e a dama.
 
-## A abertura
+Mesmo assim, ele deu mate com três peças leves, que são os cavalos e os bispos.
+
+Vamos em três partes: a abertura, o ataque final e o que aprender.
+
+## 1. A abertura
+
+A partida começou com o **Gambito do Rei**: as brancas dão um peão para abrir a coluna f e tomar o centro. Era a moda da época, quando atacar era quase obrigação.
+
+Os dois primeiros lances foram:
 
 **1. e4 e5 2. f4 exf4**
 
-É o **Gambito do Rei**: as brancas dão um peão para abrir a coluna f e tomar o centro. Era a moda da época, quando atacar era quase obrigação.
-
-## O ataque
+## 2. O ataque
 
 As pretas saíram cedo com a **dama** e passaram a partida capturando peças. Enquanto isso, as brancas desenvolviam e cercavam o rei.
+
+Veja a posição a dois lances do fim:
 
 ```xadrez
 r1bk2nr/p2p1pNp/n2B4/1p1NP2P/6P1/3P1Q2/P1P1K3/q5b1 w - - 0 1
@@ -29,11 +37,18 @@ Conte o material: as pretas têm a dama, as duas torres e as quatro peças leves
 
 A dama desvia o último defensor de e7, e o bispo termina.
 
-## O que aprender
+## 3. O que aprender
 
-- Material parado não defende ninguém. O que conta é **quem está perto do rei**.
-- Sair com a dama para caçar peças custa tempo de desenvolvimento.
-- Esse estilo é bonito, mas arriscado. Com boa defesa, as pretas teriam chances.
+A Imortal deixa uma ideia que serve para qualquer partida sua.
+
+> 🎯 Material parado não defende ninguém. O que conta é **quem está perto do rei**.
+
+Sair com a dama para caçar peças custa tempo de desenvolvimento. E o estilo de Anderssen é bonito, mas arriscado: com boa defesa, as pretas teriam chances.
+
+## Para lembrar
+
+- Peças perto do rei valem mais que peças paradas longe.
+- Dama que só caça peças atrasa o resto do time.
 
 # Exercícios
 

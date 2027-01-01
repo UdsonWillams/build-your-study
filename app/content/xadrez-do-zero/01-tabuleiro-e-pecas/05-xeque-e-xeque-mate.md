@@ -5,13 +5,21 @@ titulo: Xeque e xeque-mate
 
 # Xeque e xeque-mate
 
-## Xeque
+**Xeque** é o ataque ao rei. **Xeque-mate** é o xeque sem saída, que acaba a partida. Dar o mate é o objetivo do jogo.
+
+Quem leva um xeque precisa resolvê-lo antes de qualquer outra coisa.
+
+Vamos em três partes: como sair do xeque, o que é o mate e os empates.
+
+## 1. Como sair do xeque
 
 O rei está em **xeque** quando uma peça adversária o ataca. Quem está em xeque precisa resolver na hora. Só há três jeitos:
 
 1. **Capturar** a peça que ataca.
 2. **Bloquear** o caminho, colocando uma peça no meio.
 3. **Fugir** com o rei para uma casa segura.
+
+Neste diagrama, a torre preta ataca o rei branco:
 
 ```xadrez
 4r2k/8/8/8/8/8/3B4/4K3 w - - 0 1
@@ -20,9 +28,19 @@ setas: e8e1 d2e3
 
 Aqui, o bispo pode bloquear em e3. O rei também pode sair da coluna.
 
-## Xeque-mate
+Quando receber um xeque, pergunte sempre nesta ordem:
+
+1. Posso **capturar** quem me ataca, sem perder algo maior?
+2. Posso **bloquear** com uma peça que eu queria mesmo desenvolver (tirar do lugar inicial)?
+3. Se não, para onde o rei vai com mais segurança?
+
+Essa ordem existe por um motivo: mover o rei tira o direito ao roque.
+
+## 2. O xeque-mate
 
 Se nenhum dos três jeitos funciona, é **xeque-mate** e a partida acaba.
+
+Este é um exemplo de mate:
 
 ```xadrez
 3R2k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1
@@ -31,27 +49,21 @@ setas: d8g8
 
 É o **mate do corredor**: a torre ataca pela última fileira e os próprios peões prendem o rei.
 
-## Afogamento
+Dar xeque por dar pode ajudar o adversário: ele sai do xeque com um lance útil, e a sua peça ficou no lugar errado. Um bom xeque **ganha algo**: uma peça, um tempo (um lance de vantagem) ou o próprio mate.
 
-Se quem deve jogar **não está em xeque**, mas não tem nenhum lance possível, a partida **empata**. Cuidado com isso quando estiver ganhando.
+## 3. Os empates
 
-## Uma ordem para não esquecer nada
+**Empate** é quando ninguém ganha. Se quem deve jogar **não está em xeque**, mas não tem nenhum lance possível, é o **afogamento**, e a partida empata.
 
-Quando receber um xeque, pergunte sempre nesta ordem:
+> ⚠️ Cuidado com o afogamento quando estiver ganhando.
 
-1. Posso **capturar** quem me ataca, sem perder algo maior?
-2. Posso **bloquear** com uma peça que eu queria mesmo desenvolver?
-3. Se não, para onde o rei vai com mais segurança?
+A partida também empata por acordo, quando a mesma posição se repete três vezes, quando ninguém tem peças para dar mate, ou quando passam 50 lances de cada lado sem captura nem movimento de peão.
 
-Essa ordem existe por um motivo: mover o rei tira o direito ao roque.
+## Para lembrar
 
-## Xeque nem sempre é bom
-
-Dar xeque por dar pode ajudar o adversário: ele sai do xeque com um lance útil, e a sua peça ficou no lugar errado. Um bom xeque **ganha algo**: uma peça, um tempo ou o próprio mate.
-
-## Outras formas de empatar
-
-Além do afogamento, a partida empata por acordo, quando a mesma posição se repete três vezes, quando ninguém tem peças para dar mate, ou quando passam 50 lances de cada lado sem captura nem movimento de peão.
+- Xeque: capture, bloqueie ou fuja.
+- Sem saída, é xeque-mate.
+- Sem lance e sem xeque, é empate.
 
 # Exercícios
 

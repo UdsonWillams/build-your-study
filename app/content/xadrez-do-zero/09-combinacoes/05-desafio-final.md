@@ -5,11 +5,15 @@ titulo: Desafio final
 
 # Desafio final
 
-Chegou a última lição. São posições sem dica, com os temas do curso inteiro misturados.
+O **desafio final** é um conjunto de posições para resolver sem dica, com os temas do curso inteiro misturados. Chegou a última lição.
 
-## Antes de começar
+Você já conhece tudo o que precisa: o que ajuda agora é procurar em ordem.
 
-Relembre a ordem de busca:
+Vamos em duas partes: como buscar o lance e o que fazer depois do curso.
+
+## 1. Antes de começar
+
+Relembre a ordem de busca, do lance que mais obriga o adversário ao que menos obriga.
 
 1. **Xeques**, até o fim de cada linha.
 2. **Capturas**, contando atacantes e defensores.
@@ -21,13 +25,18 @@ E as perguntas que destravam:
 - Que casa de fuga **falta** fechar?
 - Se eu entregar esta peça, ele é **obrigado** a aceitar?
 
-## E depois do curso?
+## 2. E depois do curso?
 
 Jogue. Nada substitui partidas de verdade. Prefira as mais lentas, de dez minutos ou mais, para ter tempo de usar o que aprendeu. Depois de cada uma, volte ao momento em que a partida virou e descubra o que você não viu.
 
 Continue resolvendo táticas, poucas por dia, mas todo dia. A revisão do app traz de volta as posições que você errou, e refazer a mesma posição até reconhecê-la de cara é um dos melhores treinos que existem.
 
 E, quando perder, lembre que todas as partidas famosas deste curso também tiveram alguém do outro lado. Boa sorte!
+
+## Para lembrar
+
+- Xeques, capturas, ameaças.
+- Jogue partidas lentas e reveja os erros.
 
 # Exercícios
 
